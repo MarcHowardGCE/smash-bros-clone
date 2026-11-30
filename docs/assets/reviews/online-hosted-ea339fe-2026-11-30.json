@@ -1,0 +1,365 @@
+{
+  "revision": "ea339fe97d1a215f033b172e8b5566002408ad39",
+  "date": "2026-11-30",
+  "workflow": "https://github.com/MarcHowardGCE/smash-bros-clone/actions/runs/46412949058",
+  "ci": {
+    "passed": 3194,
+    "skipped": 14,
+    "conclusion": "success"
+  },
+  "revisionChecks": {
+    "renderHealthz": "ea339fe97d1a215f033b172e8b5566002408ad39",
+    "bluehostMeta": "ea339fe97d1a215f033b172e8b5566002408ad39"
+  },
+  "directSmoke": {
+    "expected": "ea339fe97d1a215f033b172e8b5566002408ad39",
+    "host": "https://play.zandarecords.com",
+    "fighters": [
+      "zane-corvo",
+      "velvet-reply"
+    ],
+    "stageId": "stage10",
+    "liveReconnectMs": 886,
+    "pausedReconnectMs": 997,
+    "pauseTick": 84,
+    "resume": true,
+    "confirmedLeave": true,
+    "pageErrors": []
+  },
+  "faultInjection": {
+    "method": "Browser WebSocket subclass delays send and onmessage callbacks with per-connection FIFO queues. Added delay is on top of actual hosted latency; no packet loss. Switching profiles drains in order.",
+    "expected": "ea339fe97d1a215f033b172e8b5566002408ad39",
+    "date": "2026-11-30T12:07:51.795Z",
+    "host": "https://play.zandarecords.com",
+    "cases": [
+      {
+        "seats": 2,
+        "fighters": [
+          "zane-corvo",
+          "velvet-reply"
+        ],
+        "stage": "stage10",
+        "profiles": [
+          {
+            "name": "normal",
+            "up": 0,
+            "down": [
+              0
+            ],
+            "clients": [
+              {
+                "client": 0,
+                "frames": 37,
+                "frameGapP95": 66.60000000000036,
+                "snapshotGapP95": 104,
+                "acknowledgementAgeP95": null,
+                "snapshots": 30
+              },
+              {
+                "client": 1,
+                "frames": 37,
+                "frameGapP95": 66.70000000000073,
+                "snapshotGapP95": 102,
+                "acknowledgementAgeP95": null,
+                "snapshots": 31
+              }
+            ]
+          },
+          {
+            "name": "added-80ms-round-trip",
+            "up": 40,
+            "down": [
+              40
+            ],
+            "clients": [
+              {
+                "client": 0,
+                "frames": 36,
+                "frameGapP95": 50.099999999998545,
+                "snapshotGapP95": 103,
+                "acknowledgementAgeP95": null,
+                "snapshots": 28
+              },
+              {
+                "client": 1,
+                "frames": 37,
+                "frameGapP95": 50.100000000000364,
+                "snapshotGapP95": 103,
+                "acknowledgementAgeP95": null,
+                "snapshots": 28
+              }
+            ]
+          },
+          {
+            "name": "ordered-jitter",
+            "up": 80,
+            "down": [
+              40,
+              140,
+              70,
+              180
+            ],
+            "clients": [
+              {
+                "client": 0,
+                "frames": 37,
+                "frameGapP95": 83.29999999999927,
+                "snapshotGapP95": 127,
+                "acknowledgementAgeP95": null,
+                "snapshots": 22
+              },
+              {
+                "client": 1,
+                "frames": 37,
+                "frameGapP95": 83.29999999999927,
+                "snapshotGapP95": 146,
+                "acknowledgementAgeP95": null,
+                "snapshots": 22
+              }
+            ]
+          },
+          {
+            "name": "ordered-stall",
+            "up": 40,
+            "down": [
+              40,
+              40,
+              250,
+              40
+            ],
+            "clients": [
+              {
+                "client": 0,
+                "frames": 38,
+                "frameGapP95": 83.29999999999927,
+                "snapshotGapP95": 185,
+                "acknowledgementAgeP95": null,
+                "snapshots": 19
+              },
+              {
+                "client": 1,
+                "frames": 38,
+                "frameGapP95": 83.30000000000109,
+                "snapshotGapP95": 160,
+                "acknowledgementAgeP95": null,
+                "snapshots": 18
+              }
+            ]
+          }
+        ],
+        "liveReconnectMs": 1095,
+        "pausedReconnectMs": 977,
+        "resume": true,
+        "confirmedLeave": true,
+        "errors": [],
+        "assetErrors": []
+      },
+      {
+        "seats": 4,
+        "fighters": [
+          "all-rounder",
+          "swift",
+          "zane-corvo",
+          "velvet-reply"
+        ],
+        "stage": "stage10",
+        "profiles": [
+          {
+            "name": "normal",
+            "up": 0,
+            "down": [
+              0
+            ],
+            "clients": [
+              {
+                "client": 0,
+                "frames": 17,
+                "frameGapP95": 183.3000000000029,
+                "snapshotGapP95": 168,
+                "acknowledgementAgeP95": null,
+                "snapshots": 17
+              },
+              {
+                "client": 1,
+                "frames": 16,
+                "frameGapP95": 199.89999999999964,
+                "snapshotGapP95": 177,
+                "acknowledgementAgeP95": null,
+                "snapshots": 16
+              },
+              {
+                "client": 2,
+                "frames": 17,
+                "frameGapP95": 166.70000000000073,
+                "snapshotGapP95": 152,
+                "acknowledgementAgeP95": null,
+                "snapshots": 17
+              },
+              {
+                "client": 3,
+                "frames": 18,
+                "frameGapP95": 183.29999999999927,
+                "snapshotGapP95": 159,
+                "acknowledgementAgeP95": null,
+                "snapshots": 17
+              }
+            ]
+          },
+          {
+            "name": "added-80ms-round-trip",
+            "up": 40,
+            "down": [
+              40
+            ],
+            "clients": [
+              {
+                "client": 0,
+                "frames": 17,
+                "frameGapP95": 133.3000000000029,
+                "snapshotGapP95": 113,
+                "acknowledgementAgeP95": null,
+                "snapshots": 17
+              },
+              {
+                "client": 1,
+                "frames": 17,
+                "frameGapP95": 199.90000000000146,
+                "snapshotGapP95": 206,
+                "acknowledgementAgeP95": null,
+                "snapshots": 16
+              },
+              {
+                "client": 2,
+                "frames": 17,
+                "frameGapP95": 166.60000000000036,
+                "snapshotGapP95": 136,
+                "acknowledgementAgeP95": null,
+                "snapshots": 17
+              },
+              {
+                "client": 3,
+                "frames": 18,
+                "frameGapP95": 183.39999999999964,
+                "snapshotGapP95": 165,
+                "acknowledgementAgeP95": null,
+                "snapshots": 18
+              }
+            ]
+          },
+          {
+            "name": "ordered-jitter",
+            "up": 80,
+            "down": [
+              40,
+              140,
+              70,
+              180
+            ],
+            "clients": [
+              {
+                "client": 0,
+                "frames": 18,
+                "frameGapP95": 150,
+                "snapshotGapP95": 204,
+                "acknowledgementAgeP95": null,
+                "snapshots": 17
+              },
+              {
+                "client": 1,
+                "frames": 17,
+                "frameGapP95": 183.29999999999927,
+                "snapshotGapP95": 207,
+                "acknowledgementAgeP95": null,
+                "snapshots": 15
+              },
+              {
+                "client": 2,
+                "frames": 17,
+                "frameGapP95": 150,
+                "snapshotGapP95": 207,
+                "acknowledgementAgeP95": null,
+                "snapshots": 15
+              },
+              {
+                "client": 3,
+                "frames": 18,
+                "frameGapP95": 200.10000000000036,
+                "snapshotGapP95": 226,
+                "acknowledgementAgeP95": null,
+                "snapshots": 16
+              }
+            ]
+          },
+          {
+            "name": "ordered-stall",
+            "up": 40,
+            "down": [
+              40,
+              40,
+              250,
+              40
+            ],
+            "clients": [
+              {
+                "client": 0,
+                "frames": 17,
+                "frameGapP95": 133.39999999999782,
+                "snapshotGapP95": 222,
+                "acknowledgementAgeP95": null,
+                "snapshots": 16
+              },
+              {
+                "client": 1,
+                "frames": 17,
+                "frameGapP95": 200,
+                "snapshotGapP95": 224,
+                "acknowledgementAgeP95": null,
+                "snapshots": 16
+              },
+              {
+                "client": 2,
+                "frames": 17,
+                "frameGapP95": 166.70000000000073,
+                "snapshotGapP95": 141,
+                "acknowledgementAgeP95": null,
+                "snapshots": 17
+              },
+              {
+                "client": 3,
+                "frames": 17,
+                "frameGapP95": 200,
+                "snapshotGapP95": 221,
+                "acknowledgementAgeP95": null,
+                "snapshots": 15
+              }
+            ]
+          }
+        ],
+        "liveReconnectMs": 1520,
+        "pausedReconnectMs": 987,
+        "resume": true,
+        "confirmedLeave": true,
+        "errors": [],
+        "assetErrors": []
+      }
+    ]
+  },
+  "recordingReview": [
+    {
+      "file": "Recording 2026-11-30 062356.mp4",
+      "duration": 28.6,
+      "width": 864,
+      "height": 832,
+      "samples": "24 overview frames plus 36 frames at 30 Hz from 6.0 to 7.167 seconds",
+      "observation": "Zane jumping among platforms. Reviewed artwork remains present; fighter and camera movement require prediction/animation timeline correlation."
+    },
+    {
+      "file": "Recording 2026-11-30 062631.mp4",
+      "duration": 19.8333,
+      "width": 1624,
+      "height": 626,
+      "samples": "24 overview frames plus 36 frames at 30 Hz from 3.0 to 4.167 seconds",
+      "observation": "All-Rounder running across Zanda Infinity with Swift. Fighter motion and camera framing step through direction changes; video has no input or server timestamps to isolate the cause."
+    }
+  ]
+}

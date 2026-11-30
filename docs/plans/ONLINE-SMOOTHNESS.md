@@ -2,7 +2,7 @@
 
 ## November 30 local checkpoint
 
-The user reports delayed controls and requests direct testing. The first measured fix reduces server scheduler contention. This work is local on branch `fix/online-smoothness-audit`; it has not been deployed. Online smoothness is not fully signed off.
+The user reports delayed controls and requests direct testing. The first measured fix reduces server scheduler contention. The scheduler fix was released as `ea339fe` on November 30; the original local branch was `fix/online-smoothness-audit`. Both production revision markers match. Online smoothness is not fully signed off. See the hosted checkpoint below.
 
 ### Confirmed bottleneck and correction
 
@@ -54,3 +54,25 @@ The dedicated browser config starts Vite on port 5197 and fails if another proce
 ### Validation
 
 Targeted MatchSession regression: 16 passed. Server type check passed. Initial and revised two/four-client delay audits: two cases passed each, four profiles per case. Expanded two/four-client live refresh, paused refresh and resume regression: 2 passed (44.1 s). Full server suite: 756 passed, 16 existing skips, zero failures; its production-entry check also ran the workspace build. Workspace type check passed. The committed dedicated browser config also passed both cases (51.5 s), including starting and stopping its own Vite process. Documentation check: 1,483 links checked, zero broken.
+
+## November 30 deployed checkpoint
+
+Pushed main and completed the [coordinated release](https://github.com/MarcHowardGCE/smash-bros-clone/actions/runs/46412949058). CI passed 3,194 tests with 14 existing skips. Render healthz and Bluehost eth-release both report ea339fe97d1a215f033b172e8b5566002408ad39. The documentation-only follow-up records the results without redeploying unchanged runtime files.
+
+### Hosted checks
+
+- A direct, unmodified two-client Stage 10 room used Zane and Velvet. Movement reached both clients. Live refresh restored the same seat in 886 ms; paused refresh took 997 ms and kept the simulation paused. Guest resume advanced both clients; confirmed Leave cleared the guest identity and returned the host to results. Zero page errors.
+- A separate two-client room and a four-client room each completed normal delivery, added 40 ms per direction, ordered variable delay and an ordered 250 ms stall. Keyboard movement and jump were exercised. Zane/Velvet were used in the two-seat room; All-Rounder/Swift/Zane/Velvet in the four-seat room.
+- After resetting delivery, those rooms passed live refresh (1,095 / 1,520 ms), paused refresh (977 / 987 ms), resume and confirmed Leave. No page errors or failed fighter/atlas image responses were observed. No parse errors or unexpected transport-close logs appeared in the final run.
+
+Faults were injected through a browser-only WebSocket subclass, delaying outgoing sends and incoming message callbacks with FIFO queues. This is application-layer delay on a real hosted connection, not a measured geographic RTT or a loss test. An initial interception harness allowed queued binary-event fragments to be overtaken while switching profiles, causing invalid parse-error results. Those trials were discarded; final queues preserve order while changing profiles. No game code was changed to accommodate that harness.
+
+### Smoothness result remains open
+
+The hosted stress runs used multiple 1280×720 headless browsers with video recording on one Windows computer. Two-client rAF gap p95 was approximately 50–83 ms; four-client values were 133–200 ms. Snapshot-change gaps were measured by a rAF sampler and therefore include that sampling delay. These figures are not representative of four players on four computers, and are not comparable with the earlier smaller, unrecorded browser baseline. They do not establish that the video-reported jitter is fixed.
+
+The supplied recordings were reviewed using overview frames and consecutive 30 Hz excerpts. The first shows Zane jumping among platforms; the second shows All-Rounder running past Swift on Zanda Infinity. Artwork stays visible in reviewed frames. Motion and camera framing are the relevant symptoms; the recordings contain no input, acknowledgement or server timing trace, so they cannot identify which correction caused a particular jerk. No costume or sprite change is justified from this evidence alone.
+
+Next priority remains a deterministic prediction/reconciliation reproduction and rendered-position trace, particularly during jumps and low-frame-rate input batching. Then validate on separate machines against this deployed revision. The server contention fix is deployed; the broader jitter issue is **not closed**.
+
+[Hosted measurements, revision checks and recording-review metadata](../assets/reviews/online-hosted-ea339fe-2026-11-30.json). Raw videos and browser traces remain local and excluded from Git.

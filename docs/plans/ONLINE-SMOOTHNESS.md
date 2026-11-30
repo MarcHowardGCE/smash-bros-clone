@@ -134,4 +134,14 @@ The server's existing selectMoveId and controller-flick logic were extracted int
 
 Run the focused attack browser checks with `pnpm exec playwright test --config playwright.attacks.config.ts --output test-results-online-attacks`. That config uses the dedicated port 5197 and an ephemeral test server, like the movement audit. [Recorded measurements](../assets/reviews/attack-response-2026-11-30.json). Raw traces and screenshots remain in ignored test folders.
 
-This correction is awaiting coordinated deployment and hosted visual/input checks. Actual cross-machine hit-confirm latency, long stalls and physical controller feel remain separate.
+This correction is deployed as 1ac7448 and passed the hosted checks below. Actual cross-machine hit-confirm latency, long stalls and physical controller feel remain separate.
+
+### Attack correction release and hosted check
+
+Released 1ac7448821e7cf5f14e9878c972f56182ea9dfdd through [the coordinated workflow](https://github.com/MarcHowardGCE/smash-bros-clone/actions/runs/46428101325). Clean CI passed 3,545 tests with 14 existing skips, including all 1,571 client tests. Both Render healthz and Bluehost eth-release report this revision. Documentation-only follow-up commits do not redeploy unchanged runtime files.
+
+In a fresh hosted Zane/Velvet Stage 10 room, keyboard movement approached to a recorded 55.355-unit gap. A ground strike changed the defender from 0 to 8.82 percent through authoritative snapshots; a subsequent jump and attack confirmed NEUTRAL_AIR. The sampled screenshot showed the fighter artwork and airborne punch. Live refresh restored the same seat in 973 ms; paused refresh took 1,001 ms and held the paused tick. Resume advanced both clients; confirmed Leave cleared the guest identity and returned the host to results. No uncaught page errors.
+
+The first hosted ground-hit attempt timed out and did not capture pre-strike telemetry. It is retained as a failed trial, not claimed as a pass or attributed to a specific cause. The fresh diagnostic run recorded positions and passed the hit check; no game code was changed between these trials. The hosted sampler verifies real moves, damage and room behavior, not the production render-start milliseconds. Those latency comparisons come from the local instrumented baseline/responsive/jitter trials above.
+
+[Release and hosted evidence](../assets/reviews/attack-hosted-1ac7448-2026-11-30.json). Existing game pages must reload to receive the new client. This closes the identified snapshot-bound local-art response defect; real network round trip, remote interpolation, paired-action timing and separate-machine feel are not claimed solved.

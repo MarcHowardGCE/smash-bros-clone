@@ -1,0 +1,40 @@
+{
+  "revision": "1ac7448821e7cf5f14e9878c972f56182ea9dfdd",
+  "date": "2026-11-30",
+  "workflow": "https://github.com/MarcHowardGCE/smash-bros-clone/actions/runs/46428101325",
+  "ci": {
+    "passed": 3545,
+    "skipped": 14,
+    "conclusion": "success"
+  },
+  "healthz": "1ac7448821e7cf5f14e9878c972f56182ea9dfdd",
+  "clientMeta": "1ac7448821e7cf5f14e9878c972f56182ea9dfdd",
+  "smoke": {
+    "expected": "1ac7448821e7cf5f14e9878c972f56182ea9dfdd",
+    "host": "https://play.zandarecords.com",
+    "fighters": [
+      "zane-corvo",
+      "velvet-reply"
+    ],
+    "stageId": "stage10",
+    "groundHit": {
+      "gap": 55.35521903721906,
+      "before": 0,
+      "after": 8.82
+    },
+    "aerialMove": "NEUTRAL_AIR",
+    "aerialConfirmed": true,
+    "liveReconnectMs": 973,
+    "pausedReconnectMs": 1001,
+    "pauseTick": 351,
+    "resume": true,
+    "confirmedLeave": true,
+    "pageErrors": []
+  },
+  "notes": [
+    "The first ground-hit attempt timed out before pre-strike telemetry was captured; not counted as a pass and not attributed to a specific cause.",
+    "A fresh diagnostic run recorded a 55.355-unit pre-strike gap, confirmed a real 0 to 8.82 percent hit, and confirmed NEUTRAL_AIR.",
+    "Hosted test uses real keyboard input and read-only authoritative snapshots, not production force-position hooks.",
+    "The hosted screenshot was visually reviewed for the two fighter skins and airborne strike pose. It does not quantify production visual-start latency."
+  ]
+}

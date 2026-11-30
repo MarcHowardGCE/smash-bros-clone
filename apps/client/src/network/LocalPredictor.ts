@@ -10,8 +10,8 @@
  *
  * See the class-level JSDoc for the full reconciliation algorithm.
  */
-import { applyMovementInput, startJump, updateGroundIntent, horizontalMovementInput, predictedGroundState } from '@smash/engine';
-import { getStageLayout, INPUT_BITS, PlayerStateEnum, type InputEvent, type PlayerId, type PlayerState, type StateSnapshot } from '@smash/shared';
+import { applyMovementInput, startJump, FSMController, horizontalMovementInput, withMovementArt, prepareActionInput } from '@smash/engine';
+import { getStageLayout, getCharacterStats, PHYSICS, INPUT_BITS, PlayerStateEnum, type InputEvent, type PlayerId, type PlayerState, type StateSnapshot } from '@smash/shared';
 
 // activeHitbox is a nested object; a plain spread of `player` would copy only the
 // reference, meaning two cloned states would share the same hitbox object. Any mutation
@@ -48,16 +48,15 @@ function clonePlayerState(player: PlayerState): PlayerState {
  *   exactly the right subset in O(n) without relying on wall-clock time or round-trip
  *   estimates.
  *
- * WHY applyLocalMovement is a simplified physics approximation:
- *   Running the full server FSM (AttackState, HitstunState, hitbox detection, etc.) on
- *   the client would require keeping all server-side combat state in sync, drastically
- *   increasing complexity and the risk of divergence. Instead, only movement physics are
- *   predicted — position, velocity, facing, and a coarse visual state. The server is
- *   solely authoritative on combat outcomes; any misprediction is corrected on the next
- *   snapshot.
+ * Locomotion runs the shared FSM, action handoff and movement physics, including
+ * jump squat, short/full hop and double jump. Combat/defensive states and results
+ * remain server authoritative. Small reconciliation errors are blended separately
+ * by PredictionPresentation for rendering; this class always keeps the corrected
+ * simulation position. Wall/ledge and paired interactions still come from snapshots.
  */
 export class LocalPredictor {
   private stage=getStageLayout();
+  private movementFSM = new FSMController();
   private confirmedState: PlayerState | null = null;
   private pendingInputs: InputEvent[] = [];
   private predictedState: PlayerState | null = null;
@@ -124,6 +123,7 @@ export class LocalPredictor {
     this.confirmedState = clonePlayerState(playerState);
     this.predictedState = clonePlayerState(playerState);
     this.pendingInputs = [];
+    this.movementFSM = new FSMController();
   }
 
   /**
@@ -145,6 +145,7 @@ export class LocalPredictor {
     // state) before layering on unacknowledged inputs. This keeps the prediction
     // visually consistent with the server's version of reality while preserving the
     // responsiveness of inputs the server hasn't seen yet.
+    this.movementFSM = new FSMController();
     let state = clonePlayerState(baseState);
     for (const input of this.pendingInputs) {
       state = this.applyLocalMovement(state, input);
@@ -154,39 +155,36 @@ export class LocalPredictor {
   }
 
   private applyLocalMovement(player: PlayerState, input: InputEvent): PlayerState {
-    const movementStates: string[] = [
-      PlayerStateEnum.IDLE, PlayerStateEnum.WALK, PlayerStateEnum.DASH,
-      PlayerStateEnum.RUN, PlayerStateEnum.RUN_BRAKE, PlayerStateEnum.RUN_TURN, PlayerStateEnum.AIRBORNE, PlayerStateEnum.DOUBLE_JUMP,
-    ];
-    if (player.isKnockedOut || player.hitlagFramesRemaining > 0 || player.hitstunFramesRemaining > 0
-      || !movementStates.includes(player.state)) return clonePlayerState(player);
-		let nextPlayer = updateGroundIntent(clonePlayerState(player),input);
-    let freshTakeoff = false;
-		if ((input.pressed & INPUT_BITS.JUMP) !== 0) {
-			const wasGrounded = nextPlayer.isGrounded;
-      nextPlayer = startJump(nextPlayer, false);
-      freshTakeoff = wasGrounded && !nextPlayer.isGrounded;
-		}
-		if(input.stickX!==undefined&&nextPlayer.isGrounded)nextPlayer={...nextPlayer,state:predictedGroundState(nextPlayer,input)};
-		const moved = applyMovementInput(nextPlayer, input,this.stage);
-    const facing = this.getFacing(player.facing, input, moved.isGrounded);
-    const nextState = input.stickX!==undefined&&moved.isGrounded?moved.state:this.getVisualState(moved, input);
-    const stateFrame = player.state === nextState ? player.stateFrame + 1 : 0;
-
-    return {
-      ...moved,
-      facing,
-      state: nextState,
-      stateFrame,
-      // A local takeoff must win over a throw event arriving after recovery.
-      ...(freshTakeoff ? {
-        artCue: Math.abs(moved.vx) < .5 ? 'takeoff_neutral' : moved.vx * facing > 0 ? 'takeoff_forward' : 'takeoff_backward',
-        artCueFrame: 0,
-      } : player.artCue?.startsWith('takeoff_') ? {
-        artCue: moved.isGrounded ? undefined : player.artCue,
-        artCueFrame: moved.isGrounded ? undefined : (player.artCueFrame ?? 0) + 1,
-      } : {}),
-    };
+    const states: string[] = [PlayerStateEnum.IDLE, PlayerStateEnum.WALK, PlayerStateEnum.DASH,
+      PlayerStateEnum.RUN, PlayerStateEnum.RUN_BRAKE, PlayerStateEnum.RUN_TURN,
+      PlayerStateEnum.JUMPSQUAT, PlayerStateEnum.AIRBORNE, PlayerStateEnum.DOUBLE_JUMP, PlayerStateEnum.CROUCH];
+    if (player.isKnockedOut || player.hitlagFramesRemaining > 0 || player.hitstunFramesRemaining > 0 ||
+        player.isGrabbing || player.grabbedPlayerId || !states.includes(player.state)) return clonePlayerState(player);
+    // Predict only locomotion. Combat outcomes and defensive states remain authoritative.
+    const movementBits = INPUT_BITS.LEFT | INPUT_BITS.RIGHT | INPUT_BITS.UP | INPUT_BITS.DOWN | INPUT_BITS.JUMP;
+    const movementInput = {...input, held: input.held & movementBits, pressed: input.pressed & movementBits,
+      released: input.released & movementBits};
+    const prepared = prepareActionInput(clonePlayerState(player), movementInput);
+    const command = {...(prepared.input ?? movementInput), held: (prepared.input?.held ?? 0) & movementBits, pressed: (prepared.input?.pressed ?? 0) & movementBits, released: (prepared.input?.released ?? 0) & movementBits};
+    let next = this.movementFSM.tick(prepared.player, command);
+    const startingSquat = player.state !== PlayerStateEnum.JUMPSQUAT && next.state === PlayerStateEnum.JUMPSQUAT;
+    if (startingSquat) next = {...next, queuedShortHop: input.jumpButtons === 3};
+    if (player.state === PlayerStateEnum.JUMPSQUAT && next.state === PlayerStateEnum.AIRBORNE) {
+      const shortHop = player.queuedShortHop === true || input.jumpButtons === 3 || !(input.held & INPUT_BITS.JUMP);
+      next = {...startJump(next, shortHop), shortHop};
+    } else if (next.state === PlayerStateEnum.DOUBLE_JUMP && player.state !== PlayerStateEnum.DOUBLE_JUMP) {
+      next = {...startJump(next, false), shortHop: false};
+    }
+    if (next.state === PlayerStateEnum.JUMPSQUAT) next = {...next, vx: next.vx * PHYSICS.GROUND_FRICTION};
+    else if (next.state === PlayerStateEnum.CROUCH) {
+      const feet=next.y+getCharacterStats(next.characterId).hurtboxRadius;
+      const dropping=(command.held & INPUT_BITS.DOWN) && this.stage.platforms.some(p=>next.x>=p.x&&next.x<=p.x+p.width&&Math.abs(feet-p.y)<2);
+      if(dropping){next=applyMovementInput(next,command,this.stage);if(!next.isGrounded)next={...next,state:PlayerStateEnum.AIRBORNE,stateFrame:0};}
+      else next={...next,vx:0,vy:0};
+    }
+    else next = applyMovementInput(next, command, this.stage);
+    next = {...next, facing: this.getFacing(player.facing, movementInput, next.isGrounded)};
+    return withMovementArt(player, next, movementInput, this.stage);
   }
 
   private getFacing(currentFacing: 1 | -1, input: InputEvent, grounded: boolean): 1 | -1 {
@@ -205,31 +203,4 @@ export class LocalPredictor {
     return currentFacing;
   }
 
-  // CLIENT-ONLY visual approximation — infers a display state from movement physics
-  // and raw input bits. This is NOT a faithful FSM run: ATTACK lasts only one predicted
-  // frame, jumpsquat duration is not tracked, and hitlag/hitstun entry is simplified.
-  // The server's FSM result, delivered via snapshot, is always the authoritative state.
-  private getVisualState(player: PlayerState, input: InputEvent): PlayerState['state'] {
-		if (player.hitstunFramesRemaining > 0) {
-			return PlayerStateEnum.HITSTUN;
-		}
-
-		if (
-			(input.pressed & (INPUT_BITS.ATTACK | INPUT_BITS.SPECIAL | INPUT_BITS.GRAB)) !== 0
-		) {
-			return player.isGrounded ? PlayerStateEnum.ATTACK : PlayerStateEnum.AIR_ATTACK;
-		}
-
-		if ((input.pressed & INPUT_BITS.JUMP) !== 0 && player.isGrounded) {
-			return PlayerStateEnum.JUMPSQUAT;
-		}
-
-    if (!player.isGrounded) {
-      return PlayerStateEnum.AIRBORNE;
-    }
-
-    const movingLeft = (input.held & INPUT_BITS.LEFT) !== 0;
-    const movingRight = (input.held & INPUT_BITS.RIGHT) !== 0;
-    return input.stickX!==undefined?predictedGroundState(player,input):movingLeft !== movingRight ? PlayerStateEnum.WALK : PlayerStateEnum.IDLE;
-  }
 }

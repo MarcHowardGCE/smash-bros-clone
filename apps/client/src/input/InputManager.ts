@@ -29,6 +29,8 @@ export interface InputManagerOptions {
  */
 export class InputManager {
   private currentHeld: InputBitmask = 0;
+  private readonly keyboardPresses = new Map<number,number>();
+  private keyboardReleases = 0;
   private lastHeld: InputBitmask = 0;
   private lastAnalogActive=false;
   private lastJumpButtons=0;
@@ -128,7 +130,7 @@ export class InputManager {
     window.addEventListener('blur', this.resetHeld);
   }
 
-  private readonly resetHeld = (): void => { this.currentHeld = 0;this.pendingTaunts=0; };
+  private readonly resetHeld = (): void => { this.currentHeld = 0;this.pendingTaunts=0;this.keyboardPresses.clear();this.keyboardReleases=0; };
 
   private readonly onKeyDown = (e: KeyboardEvent): void => {
     const target = e.target;
@@ -139,6 +141,7 @@ export class InputManager {
     if (bit !== 0) {
       e.preventDefault();
       if(!(this.currentHeld&bit)&&(bit&(INPUT_BITS.TAUNT_UP|INPUT_BITS.TAUNT_SIDE|INPUT_BITS.TAUNT_DOWN)))this.pendingTaunts|=bit;
+      if (!(this.currentHeld & bit)) this.keyboardPresses.set(bit,this.getCurrentTime());
       this.currentHeld |= bit;
 
       // Track double-tap smash detection
@@ -151,6 +154,7 @@ export class InputManager {
   private readonly onKeyUp = (e: KeyboardEvent): void => {
     const bit = this.keyToBit(e.code);
     if (bit !== 0) {
+      if(this.currentHeld & bit)this.keyboardReleases |= bit;
       this.currentHeld &= ~bit;
     }
   };
@@ -247,11 +251,15 @@ export class InputManager {
     // Merge keyboard and gamepad bits with OR (both active simultaneously)
     const held = this.currentHeld | gamepadBits;
     const prev = this.lastHeld;
+    let keyboardPressed=0;
+    for(const [bit,time] of this.keyboardPresses)if(this.getCurrentTime()-time<=250)keyboardPressed|=bit;
+    const keyboardReleased=this.keyboardReleases;
+    this.keyboardPresses.clear();this.keyboardReleases=0;
 
     const jumpButtons=sticks.jumpButtons??0,newJumpButtons=jumpButtons&~this.lastJumpButtons;this.lastJumpButtons=jumpButtons;
     const faceAttackHeld = gamepadFaceAttackHeld || Boolean(this.currentHeld & INPUT_BITS.ATTACK);
     const rightStickAttackHeld = Math.hypot(sticks.cStickX ?? 0, sticks.cStickY ?? 0) >= .55;
-    const faceAttackPressed = faceAttackHeld && !this.lastFaceAttackHeld;
+    const faceAttackPressed = (faceAttackHeld || Boolean(keyboardPressed & INPUT_BITS.ATTACK)) && !this.lastFaceAttackHeld;
     const rightStickAttackPressed = rightStickAttackHeld && !this.rightStickAttackLatched;
     this.lastFaceAttackHeld = faceAttackHeld;
     // A partial release can end the held bit without rearming a new press.
@@ -267,10 +275,10 @@ export class InputManager {
       sticks.smashAttack = false;
     }
     const attackPressed = faceAttackPressed || rightStickAttackPressed;
-    const pressed = (held & ~prev & ~INPUT_BITS.ATTACK) | this.pendingTaunts |
+    const pressed = ((held | keyboardPressed) & ~prev & ~INPUT_BITS.ATTACK) | this.pendingTaunts |
       (newJumpButtons ? INPUT_BITS.JUMP : 0) | (attackPressed ? INPUT_BITS.ATTACK : 0);
     this.pendingTaunts = 0;
-    const released = prev & ~held;  // newly released this frame
+    const released = (prev | (keyboardReleased & keyboardPressed)) & ~held;  // newly released this frame
 
     // Update with merged value (not keyboard-only) so next frame's diff is correct
     this.lastHeld = held;

@@ -76,3 +76,28 @@ The supplied recordings were reviewed using overview frames and consecutive 30 H
 Next priority remains a deterministic prediction/reconciliation reproduction and rendered-position trace, particularly during jumps and low-frame-rate input batching. Then validate on separate machines against this deployed revision. The server contention fix is deployed; the broader jitter issue is **not closed**.
 
 [Hosted measurements, revision checks and recording-review metadata](../assets/reviews/online-hosted-ea339fe-2026-11-30.json). Raw videos and browser traces remain local and excluded from Git.
+
+## Movement prediction correction — November 30
+
+The user still reported walking, running and jumping jitter after the scheduler release. The next pass found two concrete prediction problems and a dropped-input problem:
+
+- Digital movement was rendered as WALK even after the authoritative FSM entered DASH/RUN. The approximation also rebuilt animation state/frame independently from the server.
+- Predicted jumps launched on the press tick, bypassing the authoritative jump squat and short/full-hop choice. Double-jump and grounded-arrival state frames were approximated too.
+- Keyboard press/release between render polls disappeared because input edges were derived only from the currently held mask. The browser jump fixture reproduced this without an artificial packet fault.
+
+LocalPredictor now runs the shared movement FSM, grounded action handoff, physics and movement-art cues. Jump squat, tap/hold decisions, double jump, direction changes and locomotion frames follow the authoritative timeline. Combat and defensive state changes remain server authoritative; wall/ledge/paired interactions still reconcile from snapshots. No character stats, server input merging, server tick rate or snapshot cadence changed.
+
+PredictionPresentation handles only rendered positions. Small safe locomotion corrections preserve the displayed position at receipt and decay with a 40 ms time constant (about 95% convergence in 120 ms), capped at 64 world units. Simulation positions always reconcile immediately. Hits, grabs, KOs, stock/damage changes, large teleports and grounding changes clear the blend; grounded vertical position is never blended through a floor. The camera receives the same presented positions as the fighter art. This removes correction discontinuities without adding a buffer to initial movement input.
+
+Keyboard taps retain their press/release edges for the next poll, expire after 250 ms and clear on blur/keymap reset. Face Attack remains distinct from right-stick input. This cannot recover a physical gamepad transition that the browser never sampled.
+
+### Verification
+
+- Fifty deterministic scenarios cover all ten fighters: digital run/reversal, analog walk/run, tapped jump, held jump and double jump. Each checks position, velocity, state and animation frame for 65 ticks, including snapshots delayed six ticks and replayed every third tick. All pass against GameEngine.
+- Presentation regressions cover small correction continuity, repeated batched acknowledgements, authoritative interaction snaps, landing and reset. Tap regressions cover Jump, Attack, Shield, expiration and focus loss. Input/network checks: 186 passed. Full client suite: 1,284 passed. Workspace type check passed.
+- Two/four-client browser cases passed all four delivery profiles, actual keyboard jumps seen by every client, live/paused refresh and resume. Small same-ground corrections below 32 units had presentation-discontinuity p95 below 0.002 world units in all eight samples; raw correction p95 remained 6.5–19.5 units. This is continuity at correction receipt, not a claim of zero network error or perfect frame rate.
+- Sampled local input-to-first-motion was 5–24 ms with two clients and 23–48 ms with four. These short same-machine runs are not controlled before/after latency statistics. The earlier uploaded videos remain evidence of the old deployed build, not evidence of the new result.
+
+[Movement and browser measurements](../assets/reviews/predicted-movement-2026-11-30.json). Raw traces and jump screenshots remain in ignored test outputs. The first expanded browser fixture exposed its instantaneous jump tap being dropped; retaining keyboard edges fixed the actual missed input rather than weakening the jump assertion.
+
+This correction is awaiting coordinated deployment and hosted recheck. Long-stall recovery, independent-machine frame rate and geographic internet latency remain open.

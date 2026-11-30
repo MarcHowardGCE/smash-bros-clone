@@ -1,0 +1,511 @@
+{
+  "date": "2026-11-30",
+  "scope": "Local development Chromium, 960x540, same-machine two/four clients; not deployed proof or a geographic latency comparison",
+  "movementParity": {
+    "fighters": 10,
+    "sequencesPerFighter": 5,
+    "ticksPerSequence": 65,
+    "delayedSnapshots": "six-tick delay, every third tick",
+    "casesPassed": 50
+  },
+  "clientTestsPassed": 1284,
+  "inputNetworkTestsPassed": 186,
+  "results": [
+    {
+      "seats": 2,
+      "errors": [],
+      "profiles": [
+        {
+          "scenario": {
+            "name": "loopback",
+            "up": 0,
+            "down": [
+              0
+            ]
+          },
+          "clients": [
+            {
+              "client": 0,
+              "frames": 145,
+              "inputToMotionMs": 13,
+              "frameGapP50": 23,
+              "frameGapP95": 34,
+              "snapshotGapP95": 57,
+              "ackLatencyP50": 14,
+              "ackLatencyP95": 32,
+              "correctionP95": 6.5,
+              "maxCorrection": 8.050000000000011,
+              "presentationSamples": 65,
+              "presentationJumpP95": 0,
+              "maxBufferedBytes": 360,
+              "snapshotBytes": 148991
+            },
+            {
+              "client": 1,
+              "frames": 142,
+              "inputToMotionMs": 85,
+              "frameGapP50": 23,
+              "frameGapP95": 34,
+              "snapshotGapP95": 56,
+              "ackLatencyP50": 15,
+              "ackLatencyP95": 33,
+              "correctionP95": 0,
+              "maxCorrection": 0,
+              "presentationSamples": 67,
+              "presentationJumpP95": 0,
+              "maxBufferedBytes": 48,
+              "snapshotBytes": 148991
+            }
+          ]
+        },
+        {
+          "scenario": {
+            "name": "80ms-round-trip",
+            "up": 40,
+            "down": [
+              40
+            ]
+          },
+          "clients": [
+            {
+              "client": 0,
+              "frames": 143,
+              "inputToMotionMs": 5,
+              "frameGapP50": 23,
+              "frameGapP95": 34,
+              "snapshotGapP95": 57,
+              "ackLatencyP50": 100,
+              "ackLatencyP95": 114,
+              "correctionP95": 6.5,
+              "maxCorrection": 8.850000000000023,
+              "presentationSamples": 64,
+              "presentationJumpP95": 0,
+              "maxBufferedBytes": 158,
+              "snapshotBytes": 149082
+            },
+            {
+              "client": 1,
+              "frames": 143,
+              "inputToMotionMs": 227,
+              "frameGapP50": 23,
+              "frameGapP95": 34,
+              "snapshotGapP95": 61,
+              "ackLatencyP50": 99,
+              "ackLatencyP95": 110,
+              "correctionP95": 0,
+              "maxCorrection": 0,
+              "presentationSamples": 66,
+              "presentationJumpP95": 0,
+              "maxBufferedBytes": 48,
+              "snapshotBytes": 149082
+            }
+          ]
+        },
+        {
+          "scenario": {
+            "name": "jitter",
+            "up": 80,
+            "down": [
+              40,
+              140,
+              70,
+              180
+            ]
+          },
+          "clients": [
+            {
+              "client": 0,
+              "frames": 144,
+              "inputToMotionMs": 14,
+              "frameGapP50": 23,
+              "frameGapP95": 35,
+              "snapshotGapP95": 140,
+              "ackLatencyP50": 225,
+              "ackLatencyP95": 280,
+              "correctionP95": 6.5,
+              "maxCorrection": 12.600000000000023,
+              "presentationSamples": 59,
+              "presentationJumpP95": 0.00020929387414980738,
+              "maxBufferedBytes": 316,
+              "snapshotBytes": 149057
+            },
+            {
+              "client": 1,
+              "frames": 143,
+              "inputToMotionMs": 250,
+              "frameGapP50": 23,
+              "frameGapP95": 35,
+              "snapshotGapP95": 140,
+              "ackLatencyP50": 230,
+              "ackLatencyP95": 282,
+              "correctionP95": 0,
+              "maxCorrection": 0,
+              "presentationSamples": 66,
+              "presentationJumpP95": 0,
+              "maxBufferedBytes": 48,
+              "snapshotBytes": 149057
+            }
+          ]
+        },
+        {
+          "scenario": {
+            "name": "ordered-stall",
+            "up": 40,
+            "down": [
+              40,
+              40,
+              250,
+              40
+            ]
+          },
+          "clients": [
+            {
+              "client": 0,
+              "frames": 144,
+              "inputToMotionMs": 24,
+              "frameGapP50": 23,
+              "frameGapP95": 35,
+              "snapshotGapP95": 198,
+              "ackLatencyP50": 244,
+              "ackLatencyP95": 318,
+              "correctionP95": 6.5,
+              "maxCorrection": 13,
+              "presentationSamples": 59,
+              "presentationJumpP95": 0.0001465057118821278,
+              "maxBufferedBytes": 48,
+              "snapshotBytes": 144596
+            },
+            {
+              "client": 1,
+              "frames": 143,
+              "inputToMotionMs": 289,
+              "frameGapP50": 23,
+              "frameGapP95": 36,
+              "snapshotGapP95": 197,
+              "ackLatencyP50": 244,
+              "ackLatencyP95": 311,
+              "correctionP95": 0,
+              "maxCorrection": 0,
+              "presentationSamples": 64,
+              "presentationJumpP95": 0,
+              "maxBufferedBytes": 48,
+              "snapshotBytes": 144596
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seats": 4,
+      "errors": [],
+      "profiles": [
+        {
+          "scenario": {
+            "name": "loopback",
+            "up": 0,
+            "down": [
+              0
+            ]
+          },
+          "clients": [
+            {
+              "client": 0,
+              "frames": 71,
+              "inputToMotionMs": 48,
+              "frameGapP50": 47,
+              "frameGapP95": 70,
+              "snapshotGapP95": 59,
+              "ackLatencyP50": 28,
+              "ackLatencyP95": 75,
+              "correctionP95": 19.5,
+              "maxCorrection": 20.113199999999892,
+              "presentationSamples": 63,
+              "presentationJumpP95": 1.1368683772161603e-13,
+              "maxBufferedBytes": 48,
+              "snapshotBytes": 291356
+            },
+            {
+              "client": 1,
+              "frames": 71,
+              "inputToMotionMs": 113,
+              "frameGapP50": 46,
+              "frameGapP95": 69,
+              "snapshotGapP95": 54,
+              "ackLatencyP50": 25,
+              "ackLatencyP95": 53,
+              "correctionP95": 0,
+              "maxCorrection": 0,
+              "presentationSamples": 68,
+              "presentationJumpP95": 0,
+              "maxBufferedBytes": 48,
+              "snapshotBytes": 291356
+            },
+            {
+              "client": 2,
+              "frames": 74,
+              "inputToMotionMs": 125,
+              "frameGapP50": 45,
+              "frameGapP95": 70,
+              "snapshotGapP95": 53,
+              "ackLatencyP50": 24,
+              "ackLatencyP95": 55,
+              "correctionP95": 0,
+              "maxCorrection": 0,
+              "presentationSamples": 68,
+              "presentationJumpP95": 0,
+              "maxBufferedBytes": 48,
+              "snapshotBytes": 291356
+            },
+            {
+              "client": 3,
+              "frames": 71,
+              "inputToMotionMs": 137,
+              "frameGapP50": 46,
+              "frameGapP95": 71,
+              "snapshotGapP95": 55,
+              "ackLatencyP50": 29,
+              "ackLatencyP95": 57,
+              "correctionP95": 0,
+              "maxCorrection": 0,
+              "presentationSamples": 68,
+              "presentationJumpP95": 0,
+              "maxBufferedBytes": 48,
+              "snapshotBytes": 291356
+            }
+          ]
+        },
+        {
+          "scenario": {
+            "name": "80ms-round-trip",
+            "up": 40,
+            "down": [
+              40
+            ]
+          },
+          "clients": [
+            {
+              "client": 0,
+              "frames": 74,
+              "inputToMotionMs": 23,
+              "frameGapP50": 46,
+              "frameGapP95": 71,
+              "snapshotGapP95": 64,
+              "ackLatencyP50": 102,
+              "ackLatencyP95": 137,
+              "correctionP95": 10.200000000000045,
+              "maxCorrection": 22.649999999999977,
+              "presentationSamples": 66,
+              "presentationJumpP95": 0.0008716946027789163,
+              "maxBufferedBytes": 48,
+              "snapshotBytes": 306821
+            },
+            {
+              "client": 1,
+              "frames": 72,
+              "inputToMotionMs": 270,
+              "frameGapP50": 46,
+              "frameGapP95": 70,
+              "snapshotGapP95": 57,
+              "ackLatencyP50": 112,
+              "ackLatencyP95": 126,
+              "correctionP95": 0,
+              "maxCorrection": 0,
+              "presentationSamples": 71,
+              "presentationJumpP95": 0,
+              "maxBufferedBytes": 48,
+              "snapshotBytes": 306821
+            },
+            {
+              "client": 2,
+              "frames": 77,
+              "inputToMotionMs": 235,
+              "frameGapP50": 46,
+              "frameGapP95": 69,
+              "snapshotGapP95": 54,
+              "ackLatencyP50": 103,
+              "ackLatencyP95": 136,
+              "correctionP95": 0,
+              "maxCorrection": 0,
+              "presentationSamples": 71,
+              "presentationJumpP95": 0,
+              "maxBufferedBytes": 48,
+              "snapshotBytes": 306821
+            },
+            {
+              "client": 3,
+              "frames": 75,
+              "inputToMotionMs": 258,
+              "frameGapP50": 46,
+              "frameGapP95": 70,
+              "snapshotGapP95": 55,
+              "ackLatencyP50": 102,
+              "ackLatencyP95": 135,
+              "correctionP95": 0,
+              "maxCorrection": 0,
+              "presentationSamples": 71,
+              "presentationJumpP95": 0,
+              "maxBufferedBytes": 48,
+              "snapshotBytes": 306821
+            }
+          ]
+        },
+        {
+          "scenario": {
+            "name": "jitter",
+            "up": 80,
+            "down": [
+              40,
+              140,
+              70,
+              180
+            ]
+          },
+          "clients": [
+            {
+              "client": 0,
+              "frames": 72,
+              "inputToMotionMs": 28,
+              "frameGapP50": 46,
+              "frameGapP95": 69,
+              "snapshotGapP95": 139,
+              "ackLatencyP50": 235,
+              "ackLatencyP95": 299,
+              "correctionP95": 19.5,
+              "maxCorrection": 35.60000000000002,
+              "presentationSamples": 65,
+              "presentationJumpP95": 0,
+              "maxBufferedBytes": 48,
+              "snapshotBytes": 293871
+            },
+            {
+              "client": 1,
+              "frames": 71,
+              "inputToMotionMs": 307,
+              "frameGapP50": 46,
+              "frameGapP95": 70,
+              "snapshotGapP95": 139,
+              "ackLatencyP50": 245,
+              "ackLatencyP95": 303,
+              "correctionP95": 0,
+              "maxCorrection": 0,
+              "presentationSamples": 68,
+              "presentationJumpP95": 0,
+              "maxBufferedBytes": 48,
+              "snapshotBytes": 293871
+            },
+            {
+              "client": 2,
+              "frames": 74,
+              "inputToMotionMs": 283,
+              "frameGapP50": 46,
+              "frameGapP95": 68,
+              "snapshotGapP95": 139,
+              "ackLatencyP50": 246,
+              "ackLatencyP95": 294,
+              "correctionP95": 0,
+              "maxCorrection": 0,
+              "presentationSamples": 68,
+              "presentationJumpP95": 0,
+              "maxBufferedBytes": 48,
+              "snapshotBytes": 293871
+            },
+            {
+              "client": 3,
+              "frames": 80,
+              "inputToMotionMs": 295,
+              "frameGapP50": 36,
+              "frameGapP95": 71,
+              "snapshotGapP95": 140,
+              "ackLatencyP50": 238,
+              "ackLatencyP95": 296,
+              "correctionP95": 0,
+              "maxCorrection": 0,
+              "presentationSamples": 68,
+              "presentationJumpP95": 0,
+              "maxBufferedBytes": 48,
+              "snapshotBytes": 293871
+            }
+          ]
+        },
+        {
+          "scenario": {
+            "name": "ordered-stall",
+            "up": 40,
+            "down": [
+              40,
+              40,
+              250,
+              40
+            ]
+          },
+          "clients": [
+            {
+              "client": 0,
+              "frames": 77,
+              "inputToMotionMs": 42,
+              "frameGapP50": 45,
+              "frameGapP95": 70,
+              "snapshotGapP95": 197,
+              "ackLatencyP50": 255,
+              "ackLatencyP95": 336,
+              "correctionP95": 19.100000000000023,
+              "maxCorrection": 29.200000000000045,
+              "presentationSamples": 60,
+              "presentationJumpP95": 0.001909011180032394,
+              "maxBufferedBytes": 48,
+              "snapshotBytes": 293830
+            },
+            {
+              "client": 1,
+              "frames": 72,
+              "inputToMotionMs": 252,
+              "frameGapP50": 46,
+              "frameGapP95": 68,
+              "snapshotGapP95": 197,
+              "ackLatencyP50": 250,
+              "ackLatencyP95": 324,
+              "correctionP95": 0,
+              "maxCorrection": 0,
+              "presentationSamples": 68,
+              "presentationJumpP95": 0,
+              "maxBufferedBytes": 48,
+              "snapshotBytes": 293830
+            },
+            {
+              "client": 2,
+              "frames": 74,
+              "inputToMotionMs": 265,
+              "frameGapP50": 45,
+              "frameGapP95": 68,
+              "snapshotGapP95": 197,
+              "ackLatencyP50": 243,
+              "ackLatencyP95": 312,
+              "correctionP95": 0,
+              "maxCorrection": 0,
+              "presentationSamples": 68,
+              "presentationJumpP95": 0,
+              "maxBufferedBytes": 48,
+              "snapshotBytes": 293830
+            },
+            {
+              "client": 3,
+              "frames": 74,
+              "inputToMotionMs": 229,
+              "frameGapP50": 45,
+              "frameGapP95": 68,
+              "snapshotGapP95": 197,
+              "ackLatencyP50": 247,
+              "ackLatencyP95": 339,
+              "correctionP95": 0,
+              "maxCorrection": 0,
+              "presentationSamples": 68,
+              "presentationJumpP95": 0,
+              "maxBufferedBytes": 48,
+              "snapshotBytes": 293830
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -37,6 +37,7 @@ import {
   type RenderState,
 } from "./InterpolationBuffer.js";
 import { LocalPredictor } from "./LocalPredictor.js";
+import { PredictionPresentation } from "./PredictionPresentation.js";
 
 const extensionCodec = new ExtensionCodec();
 extensionCodec.register({
@@ -106,6 +107,7 @@ export class GameClient {
   private readonly interpolationBuffer = new InterpolationBuffer();
   private readonly inputManager: InputManager;
   private predictor: LocalPredictor | null = null;
+  private readonly predictionPresentation = new PredictionPresentation();
   private myPlayerId: PlayerId | null = null;
   private myRoomCode: string | null = null;
   private rejoinIdentity: RejoinIdentity | null = null;
@@ -265,6 +267,7 @@ export class GameClient {
     this.stopRenderLoop();
     this.interpolationBuffer.clear();
     this.predictor = null;
+    this.predictionPresentation.clear();
     this.myRoomCode = null;
     this.myPlayerId = null;
     this.paused = false;
@@ -381,6 +384,7 @@ export class GameClient {
       this.stopRenderLoop();
       this.interpolationBuffer.clear();
       this.predictor = null;
+      this.predictionPresentation.clear();
     });
 
     this.socket.on(
@@ -404,6 +408,7 @@ export class GameClient {
       console.log("[client] match started, players:", data.playerIds);
       this.interpolationBuffer.clear();
       this.predictor = null;
+      this.predictionPresentation.clear();
       this.options.onMatchPhaseChange("match");
       this.startRenderLoop();
     });
@@ -431,7 +436,9 @@ export class GameClient {
         }
 
         if (this.predictor) {
+          const before = this.predictor.getPredictedState();
           this.predictor.onServerSnapshot(snapshot);
+          this.predictionPresentation.reconcile(before, this.predictor.getPredictedState(), performance.now());
         } else if (this.myPlayerId) {
           const playerState = snapshot.players[this.myPlayerId];
           if (!playerState) {
@@ -557,7 +564,8 @@ export class GameClient {
       return;
     }
 
-    const predictedLocal = this.predictor?.getPredictedState();
+    const predicted = this.predictor?.getPredictedState();
+    const predictedLocal = predicted ? this.predictionPresentation.present(predicted, now) : null;
     if (predictedLocal) {
       interpolated.players.set(this.myPlayerId, {
         id: predictedLocal.id,

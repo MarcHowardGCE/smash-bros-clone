@@ -50,7 +50,7 @@ for (const seats of [2, 4])
             await Promise.all(pages.map(p => p.evaluate(async () => {
                 const url = performance.getEntriesByType('resource').map(e => e.name).find(u => new URL(u).pathname.endsWith('/network/GameClient.ts')) ?? '/src/network/GameClient.ts';
                 const { GameClient } = await import(/* @vite-ignore */ url);
-                const reset = () => ({ frames: [], events: [], acks: [], receipts: [], pending: [], sent: {}, corrections: [] });
+                const reset = () => ({ frames: [], events: [], acks: [], receipts: [], pending: [], sent: {}, corrections: [], presentation: [] });
                 (window as any).netAudit = reset();
                 window.addEventListener('keydown', e => { if (['ArrowRight', 'ArrowLeft'].includes(e.code))
                     (window as any).netAudit.events.push({ time: Date.now(), key: e.code }); });
@@ -59,6 +59,13 @@ for (const seats of [2, 4])
                 GameClient.prototype.renderTick = function (...args: any[]) {
                     if (!this.netAuditReady) {
                         this.netAuditReady = true;
+                        const view = this.predictionPresentation, reconcile = view.reconcile.bind(view);
+                        view.reconcile = (before: any, after: any, now: number) => {
+                            const previous = before ? view.present(before, now) : null;
+                            reconcile(before, after, now);
+                            const next = after ? view.present(after, now) : null;
+                            if (previous && next) (window as any).netAudit.presentation.push({raw: Math.hypot(after.x-before.x,after.y-before.y), jump:Math.hypot(next.x-previous.x,next.y-previous.y), sameGround:before.isGrounded===after.isGrounded, before:before.state,after:after.state});
+                        };
                         const cb = this.options.onRenderState;
                         this.options.onRenderState = (state: any, id: any) => { (window as any).netAudit.frames.push({ time: Date.now(), id, players: [...state.players.values()].map((p: any) => ({ slot: p.slotIndex, x: p.x, y: p.y, state: p.state, frame: p.stateFrame })) }); cb(state, id); };
                         this.socket.on('game:state', (data: any) => { const a = (window as any).netAudit, s = this.interpolationBuffer.getLatestSnapshot(), seq = s?.lastConfirmedSeq[this.myPlayerId]; a.receipts.push({ time: Date.now(), bytes: data.byteLength }); if (a.sent[seq] !== undefined)
@@ -86,7 +93,7 @@ for (const seats of [2, 4])
                 }
                 session.resume();
                 await host.waitForTimeout(650);
-                await Promise.all(pages.map(p => p.evaluate(() => { (window as any).netAudit = { frames: [], events: [], acks: [], receipts: [], pending: [], sent: {}, corrections: [] }; })));
+                await Promise.all(pages.map(p => p.evaluate(() => { (window as any).netAudit = { frames: [], events: [], acks: [], receipts: [], pending: [], sent: {}, corrections: [], presentation: [] }; })));
                 await host.waitForTimeout(80);
                 for (let i = 0; i < 2; i++) {
                     await host.keyboard.down('ArrowRight');
@@ -97,8 +104,15 @@ for (const seats of [2, 4])
                     await host.keyboard.up('ArrowLeft');
                 }
                 await host.waitForTimeout(500);
+                await host.keyboard.press('Space');
+                await host.waitForTimeout(200);
+                await host.screenshot({path:info.outputPath(scenario.name+'-jump.png')});
+                await host.waitForTimeout(1000);
                 const traces = await Promise.all(pages.map(p => p.evaluate(() => (window as any).netAudit))), inputAt = traces[0].events.find((e: any) => e.key === 'ArrowRight').time;
-                const clients = traces.map((a: any, client: number) => { const initial = a.frames[0]?.players.find((p: any) => p.slot === 0)?.x, motion = a.frames.find((s: any) => s.time >= inputAt && s.players.find((p: any) => p.slot === 0)?.x > initial + 1), gaps = a.frames.slice(1).map((s: any, i: number) => s.time - a.frames[i].time), arrival = a.receipts.slice(1).map((s: any, i: number) => s.time - a.receipts[i].time); return { client, frames: a.frames.length, inputToMotionMs: motion ? motion.time - inputAt : null, frameGapP50: pct(gaps, .5), frameGapP95: pct(gaps, .95), snapshotGapP95: pct(arrival, .95), ackLatencyP50: pct(a.acks, .5), ackLatencyP95: pct(a.acks, .95), correctionP95: pct(a.corrections.map((c: any) => c.distance), .95), maxCorrection: Math.max(0, ...a.corrections.map((c: any) => c.distance)), maxBufferedBytes: Math.max(0, ...a.pending), snapshotBytes: a.receipts.reduce((n: number, r: any) => n + r.bytes, 0) }; });
+                const clients = traces.map((a: any, client: number) => { const initial = a.frames[0]?.players.find((p: any) => p.slot === 0)?.x, motion = a.frames.find((s: any) => s.time >= inputAt && s.players.find((p: any) => p.slot === 0)?.x > initial + 1), gaps = a.frames.slice(1).map((s: any, i: number) => s.time - a.frames[i].time), arrival = a.receipts.slice(1).map((s: any, i: number) => s.time - a.receipts[i].time); return { client, frames: a.frames.length, inputToMotionMs: motion ? motion.time - inputAt : null, frameGapP50: pct(gaps, .5), frameGapP95: pct(gaps, .95), snapshotGapP95: pct(arrival, .95), ackLatencyP50: pct(a.acks, .5), ackLatencyP95: pct(a.acks, .95), correctionP95: pct(a.corrections.map((c: any) => c.distance), .95), maxCorrection: Math.max(0, ...a.corrections.map((c: any) => c.distance)), presentationSamples: a.presentation.filter((c:any)=>c.sameGround&&c.raw<32&&c.jump<1e-6).length, presentationJumpP95:pct(a.presentation.filter((c:any)=>c.sameGround&&c.raw<32).map((c:any)=>c.jump),.95), maxBufferedBytes: Math.max(0, ...a.pending), snapshotBytes: a.receipts.reduce((n: number, r: any) => n + r.bytes, 0) }; });
+                for (const trace of traces) expect(trace.frames.some((f:any)=>f.players.some((p:any)=>p.slot===0&&p.state==='AIRBORNE'&&p.y<450))).toBe(true);
+                expect(clients[0].presentationSamples).toBeGreaterThan(0);
+                expect(clients[0].presentationJumpP95).toBeLessThan(.01);
                 for (const c of clients) {
                     expect(c.frames).toBeGreaterThan(10);
                     expect(c.inputToMotionMs).not.toBeNull();

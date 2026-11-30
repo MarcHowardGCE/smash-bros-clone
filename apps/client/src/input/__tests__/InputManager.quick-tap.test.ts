@@ -1,0 +1,5 @@
+import {it,expect,vi} from 'vitest';
+import {InputManager} from '../InputManager';
+import {INPUT_BITS as B} from '@smash/shared';
+for(const [code,bit]of [['Space',B.JUMP],['KeyZ',B.ATTACK],['ShiftLeft',B.SHIELD]]as const)it('retains '+code+' down/up between render polls exactly once',()=>{const m=new InputManager(undefined,'a');try{window.dispatchEvent(new KeyboardEvent('keydown',{code}));window.dispatchEvent(new KeyboardEvent('keyup',{code}));expect(m.pollInput()).toMatchObject({held:0,pressed:bit,released:bit});expect(m.pollInput()).toBeNull();}finally{m.destroy();}});
+it('expires old menu taps and clears queued edges on focus loss',()=>{const m=new InputManager(undefined,'a');let now=0;vi.spyOn(m as any,'getCurrentTime').mockImplementation(()=>now);try{window.dispatchEvent(new KeyboardEvent('keydown',{code:'Space'}));window.dispatchEvent(new KeyboardEvent('keyup',{code:'Space'}));now=300;expect(m.pollInput()).toBeNull();window.dispatchEvent(new KeyboardEvent('keydown',{code:'Space'}));window.dispatchEvent(new Event('blur'));expect(m.pollInput()).toBeNull();}finally{m.destroy();vi.restoreAllMocks();}});

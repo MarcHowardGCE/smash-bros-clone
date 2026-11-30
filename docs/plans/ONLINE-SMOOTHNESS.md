@@ -100,4 +100,16 @@ Keyboard taps retain their press/release edges for the next poll, expire after 2
 
 [Movement and browser measurements](../assets/reviews/predicted-movement-2026-11-30.json). Raw traces and jump screenshots remain in ignored test outputs. The first expanded browser fixture exposed its instantaneous jump tap being dropped; retaining keyboard edges fixed the actual missed input rather than weakening the jump assertion.
 
-This correction is awaiting coordinated deployment and hosted recheck. Long-stall recovery, independent-machine frame rate and geographic internet latency remain open.
+This correction is deployed as 7d1349b and passed the hosted checks below. Long-stall recovery beyond the sampled 250 ms stall, independent-machine frame rate and geographic internet latency remain open.
+
+### Movement correction release and hosted check
+
+Released 7d1349ba2bbbd9763a05442163b98853bf11534e through [the coordinated workflow](https://github.com/MarcHowardGCE/smash-bros-clone/actions/runs/46420453397). The clean runner passed 3,258 tests with 14 existing skips. Local production build, workspace type check and documentation checks passed. Both host revision markers match.
+
+Fresh two- and four-seat Stage 10 rooms passed walking/running direction changes and an actual keyboard jump in every delivery profile: normal, added 40 ms each way, ordered jitter and ordered 250 ms stalls. Every client observed the jump. Zane/Velvet were used in the two-seat room; All-Rounder/Swift/Zane/Velvet in the four-seat room. Both rooms passed live refresh (1,461 / 1,494 ms), paused refresh (945 / 979 ms), same-seat restoration, resume and confirmed Leave. No page exceptions or failed HTTP asset responses were observed.
+
+Five atlas fallback console warnings appeared during the first four-client quick refresh/leave sequence. A settled four-client repeat waited three seconds after each reload, passed live and paused reconnect (1,011 / 1,167 ms), resume and Leave, emitted no atlas warning, and showed all four fighter skins in the [rejoined frame](../assets/reviews/movement-hosted-four-seat-rejoin-2026-11-30.png). These checks do not claim that every interrupted asset fetch is eliminated.
+
+Reviewed sampled hosted Zane/Velvet playback frames and the settled four-seat rejoin image. They establish present artwork and sampled poses, not perfect gameplay-speed smoothness on independent machines. The correction-continuity numbers above come from local instrumented rendering; the hosted sampler only observes authoritative snapshots and browser frame cadence. Do not describe its snapshot gaps as pure server/network gaps.
+
+[Hosted evidence and measurements](../assets/reviews/movement-hosted-7d1349b-2026-11-30.json). The documentation-only follow-up does not redeploy unchanged runtime files. The previous scheduler checkpoint and supplied pre-fix recordings remain preserved. Next signoff is real separate-machine play, with a rendered-position/input trace if jitter persists; high-latency combat, long stalls and remote interpolation still need their own measurements.

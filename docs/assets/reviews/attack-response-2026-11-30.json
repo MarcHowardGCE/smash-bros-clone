@@ -1,0 +1,94 @@
+{
+  "date": "2026-11-30",
+  "scope": "Local same-machine headless Chromium, fixed and ordered-jitter application delay; short paired samples, not a geographic latency benchmark.",
+  "trials": {
+    "fixedDelay": [
+      {
+        "seats": 2,
+        "upstreamMs": 80,
+        "downstreamMs": 120,
+        "errors": [],
+        "results": [
+          {
+            "mode": "baseline",
+            "inputToAnimationMs": 249,
+            "inputToConfirmationMs": 249
+          },
+          {
+            "mode": "responsive",
+            "inputToAnimationMs": 9,
+            "inputToConfirmationMs": 258
+          }
+        ]
+      },
+      {
+        "seats": 4,
+        "upstreamMs": 80,
+        "downstreamMs": 120,
+        "errors": [],
+        "results": [
+          {
+            "mode": "baseline",
+            "inputToAnimationMs": 314,
+            "inputToConfirmationMs": 314
+          },
+          {
+            "mode": "responsive",
+            "inputToAnimationMs": 25,
+            "inputToConfirmationMs": 283
+          }
+        ]
+      }
+    ],
+    "orderedJitter": [
+      {
+        "seats": 2,
+        "upstreamMs": 80,
+        "downstreamMs": 120,
+        "errors": [],
+        "results": [
+          {
+            "mode": "baseline",
+            "inputToAnimationMs": 245,
+            "inputToConfirmationMs": 245
+          },
+          {
+            "mode": "responsive",
+            "inputToAnimationMs": 39,
+            "inputToConfirmationMs": 300
+          },
+          {
+            "mode": "jitter",
+            "inputToAnimationMs": 17,
+            "inputToConfirmationMs": 302
+          }
+        ]
+      },
+      {
+        "seats": 4,
+        "upstreamMs": 80,
+        "downstreamMs": 120,
+        "errors": [],
+        "results": [
+          {
+            "mode": "baseline",
+            "inputToAnimationMs": 269,
+            "inputToConfirmationMs": 269
+          },
+          {
+            "mode": "responsive",
+            "inputToAnimationMs": 9,
+            "inputToConfirmationMs": 244
+          },
+          {
+            "mode": "jitter",
+            "inputToAnimationMs": 33,
+            "inputToConfirmationMs": 347
+          }
+        ]
+      }
+    ]
+  },
+  "unitCases": 287,
+  "movementBrowserCases": 2
+}

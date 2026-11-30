@@ -37,6 +37,7 @@ import {
   type RenderState,
 } from "./InterpolationBuffer.js";
 import { LocalPredictor } from "./LocalPredictor.js";
+import { AttackPresentation } from "./AttackPresentation.js";
 import { PredictionPresentation } from "./PredictionPresentation.js";
 
 const extensionCodec = new ExtensionCodec();
@@ -107,6 +108,7 @@ export class GameClient {
   private readonly interpolationBuffer = new InterpolationBuffer();
   private readonly inputManager: InputManager;
   private predictor: LocalPredictor | null = null;
+  private readonly attackPresentation = new AttackPresentation();
   private readonly predictionPresentation = new PredictionPresentation();
   private myPlayerId: PlayerId | null = null;
   private myRoomCode: string | null = null;
@@ -268,6 +270,7 @@ export class GameClient {
     this.interpolationBuffer.clear();
     this.predictor = null;
     this.predictionPresentation.clear();
+    this.attackPresentation.clear();
     this.myRoomCode = null;
     this.myPlayerId = null;
     this.paused = false;
@@ -311,6 +314,7 @@ export class GameClient {
       released: input.released,
     };
 
+    this.attackPresentation.onInput(this.predictor?.getPredictedState()??null,event,performance.now());
     this.predictor?.onInput(event);
     this.sendInput(event);
   }
@@ -385,6 +389,7 @@ export class GameClient {
       this.interpolationBuffer.clear();
       this.predictor = null;
       this.predictionPresentation.clear();
+      this.attackPresentation.clear();
     });
 
     this.socket.on(
@@ -409,6 +414,7 @@ export class GameClient {
       this.interpolationBuffer.clear();
       this.predictor = null;
       this.predictionPresentation.clear();
+      this.attackPresentation.clear();
       this.options.onMatchPhaseChange("match");
       this.startRenderLoop();
     });
@@ -435,6 +441,7 @@ export class GameClient {
           );
         }
 
+        if(this.myPlayerId)this.attackPresentation.onSnapshot(snapshot,this.myPlayerId,performance.now());
         if (this.predictor) {
           const before = this.predictor.getPredictedState();
           this.predictor.onServerSnapshot(snapshot);
@@ -456,12 +463,14 @@ export class GameClient {
     this.socket.on("game:paused", () => {
       console.log("[client] game paused by server");
       this.paused = true;
+      this.attackPresentation.setPaused(true,performance.now());
       this.options.onPaused?.();
     });
 
     this.socket.on("game:resumed", () => {
       console.log("[client] game resumed by server");
       this.paused = false;
+      this.attackPresentation.setPaused(false,performance.now());
       this.options.onResumed?.();
     });
 
@@ -549,6 +558,7 @@ export class GameClient {
       while (this.inputAccumulator + 1e-7 >= stepMs) {
         const inputEvent = this.inputManager.pollInput(true);
         if (inputEvent) {
+          this.attackPresentation.onInput(this.predictor?.getPredictedState()??null,inputEvent,now);
           this.predictor?.onInput(inputEvent);
           this.sendInput(inputEvent);
         }
@@ -565,7 +575,7 @@ export class GameClient {
     }
 
     const predicted = this.predictor?.getPredictedState();
-    const predictedLocal = predicted ? this.predictionPresentation.present(predicted, now) : null;
+    const predictedLocal = predicted ? this.attackPresentation.present(this.predictionPresentation.present(predicted, now),now) : null;
     if (predictedLocal) {
       interpolated.players.set(this.myPlayerId, {
         id: predictedLocal.id,

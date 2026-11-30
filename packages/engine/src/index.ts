@@ -71,3 +71,5 @@ export{airDodgeLandingLag}from'./physics/airDodgeLanding.js';
 export{canHitContact,recordHitContact,contactStaleMultiplier}from'./hitbox/contactHistory.js';
 
 export {airDodgeTravelScale,airDodgeTravelSpeed,airDodgeAllowsLedge} from './physics/airDodgeMotion.js';
+
+export {selectAttackMove,resolveAttackFlick,type AttackFlickMemory} from './moves/inputSelection.js';

@@ -77,7 +77,7 @@ Breaking this breaks the client-side prediction/reconciliation loop. Any diverge
 
 ### 2. Server authority
 
-All game state lives on the server. `GameEngine.ts` (in `apps/server`) is the single source of truth. The client predicts **movement only** via `LocalPredictor`. It never predicts attacks, damage, hitstun, KOs, or grab state. Combat results always arrive from the server snapshot. Never put hit detection, knockback calculation, or stock-loss logic in the client.
+All game state lives on the server. `GameEngine.ts` (in `apps/server`) is the single source of truth. The client predicts **movement only** via `LocalPredictor`. It never simulates speculative hit detection, damage, hitstun, KOs, or grab outcomes. AttackPresentation may show a bounded local windup and advance confirmed clip artwork between snapshots; its visual state is never fed into physics, input eligibility, or combat. Combat results always arrive from the server snapshot. Never put hit detection, knockback calculation, or stock-loss logic in the client.
 
 ### 3. Binary protocol
 

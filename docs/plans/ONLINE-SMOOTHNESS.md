@@ -113,3 +113,25 @@ Five atlas fallback console warnings appeared during the first four-client quick
 Reviewed sampled hosted Zane/Velvet playback frames and the settled four-seat rejoin image. They establish present artwork and sampled poses, not perfect gameplay-speed smoothness on independent machines. The correction-continuity numbers above come from local instrumented rendering; the hosted sampler only observes authoritative snapshots and browser frame cadence. Do not describe its snapshot gaps as pure server/network gaps.
 
 [Hosted evidence and measurements](../assets/reviews/movement-hosted-7d1349b-2026-11-30.json). The documentation-only follow-up does not redeploy unchanged runtime files. The previous scheduler checkpoint and supplied pre-fix recordings remain preserved. Next signoff is real separate-machine play, with a rendered-position/input trace if jitter persists; high-latency combat, long stalls and remote interpolation still need their own measurements.
+
+## Attack responsiveness — November 30
+
+After movement improved, the user reported delayed attacks. Two separate causes were confirmed in GameClient/LocalPredictor: local art waited for authoritative attack snapshots before starting, and the movement predictor deliberately froze combat stateFrame between 20 Hz snapshots. The rendered local attack therefore also advanced at 20 Hz.
+
+AttackPresentation is a render-only layer. Eligible fresh normal/special inputs show their windup immediately, using the shared move-selection and controller-flick rules. Unacknowledged visuals stop before the first active frame, expire at 500 ms, and cancel on acknowledgement/rejection, interruption, stock/damage change, pause or room reset. The confirmed handoff preserves the windup frame to avoid rewinding. It does not create hitboxes, hits, damage, resource consumption, movement or earlier action unlocks.
+
+Once a normal attack is confirmed, its art clock advances at 60 Hz between snapshots, bounded to six extrapolated ticks and the last move frame. Hitlag freezes immediately. Smash charge stays authoritative; confirmed release/recovery art can advance. Grab/throw/pummel pairing and unavailable-action states remain on authoritative timing. Jump+attack shortcuts and buffered follow-ups are not speculatively started. This reduces visual response delay; it does not remove real round-trip delay from confirmed hits.
+
+The server's existing selectMoveId and controller-flick logic were extracted into pure engine helpers and delegated unchanged, rather than writing a competing visual move table. Existing engine/server input-priority tests passed. Neither 60 Hz simulation nor 20 Hz snapshot cadence changed.
+
+### Local validation
+
+- 287 presentation checks: all ten fighters, both facings, jabs, tilts, four specials, aerials, right-stick tilt/smash and left-stick flick intent; immediate windup matches the authoritative move choice. Additional guards cover rejection, expiry, hit/KO interruption, recovery, grab/charge/hitlag/pause, confirmed clock advancement, room reset and non-rewinding handoff.
+- Focused input/network suite passed 472 checks before the final identical-move restart guard; the final presentation suite contains 287 cases. Full client run before the final two handoff/released-smash checks: 1,568 passed. The final 287 presentation checks passed in the focused rerun. Full server: 756 passed, 16 existing skips. Engine: 1,106 passed, one existing skip. Workspace type check passed.
+- Browser tests used two/four actual clients and keyboard jabs at close spacing. The baseline disables only the new art layer while preserving the same movement/netcode. With added 80 ms outbound + 120 ms inbound delay, two sampled runs measured 245–249 ms baseline versus 9–39 ms responsive for two clients, and 269–314 ms versus 9–25 ms for four. An ordered-jitter trial measured 17 / 33 ms responsive visual startup, while confirmation still took 302 / 347 ms. These are short single-machine samples, not latency guarantees.
+- Each responsive browser trial showed windup before confirmation, stayed in startup frames while unconfirmed, and received real damage only through later server snapshots. An initial fixture had incorrect victim spacing/facing and whiffed; the corrected close-range fixture passed rather than dropping the confirmed-damage check.
+- The existing two/four-client walking, direction-change, jump, delay/jitter, live/paused refresh and resume suite also passed.
+
+Run the focused attack browser checks with `pnpm exec playwright test --config playwright.attacks.config.ts --output test-results-online-attacks`. That config uses the dedicated port 5197 and an ephemeral test server, like the movement audit. [Recorded measurements](../assets/reviews/attack-response-2026-11-30.json). Raw traces and screenshots remain in ignored test folders.
+
+This correction is awaiting coordinated deployment and hosted visual/input checks. Actual cross-machine hit-confirm latency, long stalls and physical controller feel remain separate.

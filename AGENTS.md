@@ -85,7 +85,7 @@ All game state is encoded with `@msgpack/msgpack`. The server sends binary `game
 
 ### 4. 60 Hz server / 20 Hz broadcast
 
-The server ticks at 60 Hz (`TICK_MS = 1000 / 60`) using a `setImmediate` + `performance.now()` accumulator loop. It broadcasts a full snapshot every third tick (`BROADCAST_EVERY = 3`), giving a 20 Hz update stream. The client's `InterpolationBuffer` stores the last 3 snapshots and lerps remote player positions between them, producing visually smooth 60 fps rendering from the 20 Hz stream. Do not change `BROADCAST_EVERY` without also adjusting the interpolation buffer depth.
+The server ticks at 60 Hz (`TICK_MS = 1000 / 60`) using a deadline scheduler (`setTimeout` outside a platform-specific precision window, `setImmediate` inside it) and a `performance.now()` accumulator. It broadcasts a full snapshot every third tick (`BROADCAST_EVERY = 3`), giving a 20 Hz update stream. The client's `InterpolationBuffer` stores up to 12 snapshots and lerps remote player positions between them, producing visually smooth 60 fps rendering from the 20 Hz stream. Do not change `BROADCAST_EVERY` without also adjusting the interpolation buffer depth.
 
 ---
 
@@ -101,7 +101,7 @@ The server ticks at 60 Hz (`TICK_MS = 1000 / 60`) using a `setImmediate` + `perf
 
 5. **`apps/server/src/GameEngine.ts`** — authoritative server-side game loop. Runs the full 17-step pipeline per tick: FSM, physics, hitbox, grab sync, KO detection, win condition. Also defines `EMPTY_INPUT` used when no input arrives for a player.
 
-6. **`apps/server/src/MatchSession.ts`** — owns the `setImmediate` tick loop, drives `GameEngine`, and broadcasts msgpack snapshots at 20 Hz. Read the inline comments explaining why `setImmediate` beats `setInterval` and why `BROADCAST_EVERY = 3`.
+6. **`apps/server/src/MatchSession.ts`** — owns the deadline-driven tick loop, drives `GameEngine`, and broadcasts msgpack snapshots at 20 Hz. Read the scheduling comments and preserve `BROADCAST_EVERY = 3`.
 
 7. **`apps/client/src/network/GameClient.ts`** — top-level network facade. Orchestrates input encoding, prediction, snapshot reconciliation, interpolation, and the render-state assembly passed to PixiJS. Lines 9-21 show the msgpack `Set` extension codec.
 
@@ -173,7 +173,7 @@ When a local player presses a key, `InputManager` encodes the input as a binary 
 
 Every ~50 ms the server sends a `game:state` snapshot. When `LocalPredictor` receives it, it checks the sequence number of the last confirmed input. It discards all pending inputs older than that, resets position to the server's authoritative value, then replays the remaining unconfirmed inputs forward from that point. If the re-simulated position matches the local prediction closely, nothing visible happens. If there's a divergence (packet loss, lag spike), the local player snaps to the correct position.
 
-Remote players don't get prediction. Their positions come only from server snapshots. `InterpolationBuffer` stores the last 3 snapshots and lerps between them, so a 20 Hz update stream renders as smooth 60 fps motion with roughly 50 ms of added latency on remote players. That's the correct trade-off: remote positions are deliberately delayed; jitter, interpolation and prediction still require measured validation.
+Remote players don't get prediction. Their positions come only from server snapshots. `InterpolationBuffer` stores the last 3 snapshots and lerps between them, so a 20 Hz update stream renders as smooth 60 fps motion with a 100 ms playback delay on remote players. That's the correct trade-off: remote positions are deliberately delayed; jitter, interpolation and prediction still require measured validation.
 
 ---
 

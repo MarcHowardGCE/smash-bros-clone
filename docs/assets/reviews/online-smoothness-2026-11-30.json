@@ -1,0 +1,1032 @@
+{
+  "date": "2026-11-30",
+  "scope": "Local Windows Node 24.13.0, single short samples; not deployed or geographic measurements",
+  "before": {
+    "platform": "win32",
+    "node": "v24.13.0",
+    "results": [
+      {
+        "name": "one-room",
+        "rooms": 1,
+        "seats": 2,
+        "paused": false,
+        "elapsedMs": 1499.8944999999999,
+        "cpuPercent": 101.00710416632637,
+        "eventLoopUtilization": 1,
+        "loopCallbacks": 1790352,
+        "ticks": [
+          89
+        ],
+        "tickGapP50": 16.666600000000017,
+        "tickGapP95": 16.67029999999977,
+        "tickGapMax": 16.683200000000056,
+        "broadcasts": 29,
+        "bytes": 59237
+      },
+      {
+        "name": "paused-room",
+        "rooms": 1,
+        "seats": 2,
+        "paused": true,
+        "elapsedMs": 1499.4619000000002,
+        "cpuPercent": 100.10257679771655,
+        "eventLoopUtilization": 1,
+        "loopCallbacks": 1941622,
+        "ticks": [
+          0
+        ],
+        "tickGapP50": 0,
+        "tickGapP95": 0,
+        "tickGapMax": 0,
+        "broadcasts": 0,
+        "bytes": 0
+      },
+      {
+        "name": "four-rooms",
+        "rooms": 4,
+        "seats": 4,
+        "paused": false,
+        "elapsedMs": 1499.3107000000005,
+        "cpuPercent": 102.18028858194631,
+        "eventLoopUtilization": 1,
+        "loopCallbacks": 5479000,
+        "ticks": [
+          89,
+          89,
+          89,
+          89
+        ],
+        "tickGapP50": 16.666699999999764,
+        "tickGapP95": 16.796499999999924,
+        "tickGapMax": 17.246299999999792,
+        "broadcasts": 116,
+        "bytes": 459260
+      }
+    ]
+  },
+  "after": {
+    "platform": "win32",
+    "node": "v24.13.0",
+    "results": [
+      {
+        "name": "one-room",
+        "rooms": 1,
+        "seats": 2,
+        "paused": false,
+        "elapsedMs": 1499.1206000000002,
+        "cpuPercent": 43.7589877692295,
+        "eventLoopUtilization": 0.5114718390804316,
+        "loopCallbacks": 800795,
+        "ticks": [
+          89
+        ],
+        "tickGapP50": 16.666600000000017,
+        "tickGapP95": 16.669699999999978,
+        "tickGapMax": 16.76369999999997,
+        "broadcasts": 29,
+        "bytes": 59237
+      },
+      {
+        "name": "paused-room",
+        "rooms": 1,
+        "seats": 2,
+        "paused": true,
+        "elapsedMs": 1506.7938000000001,
+        "cpuPercent": 0,
+        "eventLoopUtilization": 0.006022139486663829,
+        "loopCallbacks": 95,
+        "ticks": [
+          0
+        ],
+        "tickGapP50": 0,
+        "tickGapP95": 0,
+        "tickGapMax": 0,
+        "broadcasts": 0,
+        "bytes": 0
+      },
+      {
+        "name": "four-rooms",
+        "rooms": 4,
+        "seats": 4,
+        "paused": false,
+        "elapsedMs": 1499.5756000000001,
+        "cpuPercent": 72.95397444450282,
+        "eventLoopUtilization": 0.5811291718258527,
+        "loopCallbacks": 2504173,
+        "ticks": [
+          89,
+          89,
+          89,
+          89
+        ],
+        "tickGapP50": 16.666599999999562,
+        "tickGapP95": 16.97980000000007,
+        "tickGapMax": 17.728099999999813,
+        "broadcasts": 116,
+        "bytes": 459260
+      }
+    ]
+  },
+  "browser": {
+    "before": [
+      {
+        "seats": 2,
+        "errors": [],
+        "results": [
+          {
+            "scenario": {
+              "name": "loopback",
+              "up": 0,
+              "down": [
+                0
+              ]
+            },
+            "clients": [
+              {
+                "client": 0,
+                "frames": 74,
+                "inputToMotionMs": 23,
+                "frameGapP50": 27,
+                "frameGapP95": 37,
+                "snapshotGapP95": 58,
+                "ackLatencyP50": 14,
+                "ackLatencyP95": 34,
+                "correctionP95": 13,
+                "maxCorrection": 13,
+                "maxBufferedBytes": 154,
+                "snapshotBytes": 88124
+              },
+              {
+                "client": 1,
+                "frames": 74,
+                "inputToMotionMs": 102,
+                "frameGapP50": 27,
+                "frameGapP95": 38,
+                "snapshotGapP95": 60,
+                "ackLatencyP50": 16,
+                "ackLatencyP95": 35,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 88124
+              }
+            ]
+          },
+          {
+            "scenario": {
+              "name": "80ms-round-trip",
+              "up": 40,
+              "down": [
+                40
+              ]
+            },
+            "clients": [
+              {
+                "client": 0,
+                "frames": 74,
+                "inputToMotionMs": 35,
+                "frameGapP50": 27,
+                "frameGapP95": 29,
+                "snapshotGapP95": 63,
+                "ackLatencyP50": 94,
+                "ackLatencyP95": 118,
+                "correctionP95": 6.5,
+                "maxCorrection": 8.700000000000045,
+                "maxBufferedBytes": 364,
+                "snapshotBytes": 88298
+              },
+              {
+                "client": 1,
+                "frames": 74,
+                "inputToMotionMs": 196,
+                "frameGapP50": 27,
+                "frameGapP95": 31,
+                "snapshotGapP95": 54,
+                "ackLatencyP50": 95,
+                "ackLatencyP95": 120,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 88298
+              }
+            ]
+          },
+          {
+            "scenario": {
+              "name": "jitter",
+              "up": 80,
+              "down": [
+                40,
+                140,
+                70,
+                180
+              ]
+            },
+            "clients": [
+              {
+                "client": 0,
+                "frames": 73,
+                "inputToMotionMs": 12,
+                "frameGapP50": 27,
+                "frameGapP95": 29,
+                "snapshotGapP95": 140,
+                "ackLatencyP50": 234,
+                "ackLatencyP95": 283,
+                "correctionP95": 6.5,
+                "maxCorrection": 10.5,
+                "maxBufferedBytes": 364,
+                "snapshotBytes": 88332
+              },
+              {
+                "client": 1,
+                "frames": 73,
+                "inputToMotionMs": 265,
+                "frameGapP50": 27,
+                "frameGapP95": 29,
+                "snapshotGapP95": 143,
+                "ackLatencyP50": 234,
+                "ackLatencyP95": 287,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 88332
+              }
+            ]
+          },
+          {
+            "scenario": {
+              "name": "ordered-stall",
+              "up": 40,
+              "down": [
+                40,
+                40,
+                250,
+                40
+              ]
+            },
+            "clients": [
+              {
+                "client": 0,
+                "frames": 80,
+                "inputToMotionMs": 17,
+                "frameGapP50": 26,
+                "frameGapP95": 37,
+                "snapshotGapP95": 199,
+                "ackLatencyP50": 216,
+                "ackLatencyP95": 310,
+                "correctionP95": 13,
+                "maxCorrection": 13,
+                "maxBufferedBytes": 474,
+                "snapshotBytes": 88323
+              },
+              {
+                "client": 1,
+                "frames": 81,
+                "inputToMotionMs": 271,
+                "frameGapP50": 26,
+                "frameGapP95": 37,
+                "snapshotGapP95": 200,
+                "ackLatencyP50": 226,
+                "ackLatencyP95": 314,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 88323
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "seats": 4,
+        "errors": [],
+        "results": [
+          {
+            "scenario": {
+              "name": "loopback",
+              "up": 0,
+              "down": [
+                0
+              ]
+            },
+            "clients": [
+              {
+                "client": 0,
+                "frames": 37,
+                "inputToMotionMs": 56,
+                "frameGapP50": 54,
+                "frameGapP95": 81,
+                "snapshotGapP95": 78,
+                "ackLatencyP50": 33,
+                "ackLatencyP95": 80,
+                "correctionP95": 21.100000000000023,
+                "maxCorrection": 26,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 170474
+              },
+              {
+                "client": 1,
+                "frames": 39,
+                "inputToMotionMs": 169,
+                "frameGapP50": 50,
+                "frameGapP95": 79,
+                "snapshotGapP95": 71,
+                "ackLatencyP50": 24,
+                "ackLatencyP95": 70,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 170474
+              },
+              {
+                "client": 2,
+                "frames": 38,
+                "inputToMotionMs": 169,
+                "frameGapP50": 52,
+                "frameGapP95": 80,
+                "snapshotGapP95": 53,
+                "ackLatencyP50": 24,
+                "ackLatencyP95": 53,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 174737
+              },
+              {
+                "client": 3,
+                "frames": 38,
+                "inputToMotionMs": 132,
+                "frameGapP50": 51,
+                "frameGapP95": 81,
+                "snapshotGapP95": 54,
+                "ackLatencyP50": 23,
+                "ackLatencyP95": 71,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 170474
+              }
+            ]
+          },
+          {
+            "scenario": {
+              "name": "80ms-round-trip",
+              "up": 40,
+              "down": [
+                40
+              ]
+            },
+            "clients": [
+              {
+                "client": 0,
+                "frames": 39,
+                "inputToMotionMs": 49,
+                "frameGapP50": 51,
+                "frameGapP95": 81,
+                "snapshotGapP95": 63,
+                "ackLatencyP50": 116,
+                "ackLatencyP95": 150,
+                "correctionP95": 22.399999999999977,
+                "maxCorrection": 26,
+                "maxBufferedBytes": 680,
+                "snapshotBytes": 170750
+              },
+              {
+                "client": 1,
+                "frames": 39,
+                "inputToMotionMs": 239,
+                "frameGapP50": 51,
+                "frameGapP95": 80,
+                "snapshotGapP95": 55,
+                "ackLatencyP50": 108,
+                "ackLatencyP95": 127,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 170750
+              },
+              {
+                "client": 2,
+                "frames": 36,
+                "inputToMotionMs": 265,
+                "frameGapP50": 55,
+                "frameGapP95": 84,
+                "snapshotGapP95": 55,
+                "ackLatencyP50": 115,
+                "ackLatencyP95": 150,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 170750
+              },
+              {
+                "client": 3,
+                "frames": 39,
+                "inputToMotionMs": 279,
+                "frameGapP50": 50,
+                "frameGapP95": 81,
+                "snapshotGapP95": 53,
+                "ackLatencyP50": 115,
+                "ackLatencyP95": 146,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 170750
+              }
+            ]
+          },
+          {
+            "scenario": {
+              "name": "jitter",
+              "up": 80,
+              "down": [
+                40,
+                140,
+                70,
+                180
+              ]
+            },
+            "clients": [
+              {
+                "client": 0,
+                "frames": 39,
+                "inputToMotionMs": 1,
+                "frameGapP50": 51,
+                "frameGapP95": 56,
+                "snapshotGapP95": 151,
+                "ackLatencyP50": 259,
+                "ackLatencyP95": 319,
+                "correctionP95": 11.200000000000045,
+                "maxCorrection": 19.5,
+                "maxBufferedBytes": 522,
+                "snapshotBytes": 170811
+              },
+              {
+                "client": 1,
+                "frames": 39,
+                "inputToMotionMs": 271,
+                "frameGapP50": 51,
+                "frameGapP95": 56,
+                "snapshotGapP95": 145,
+                "ackLatencyP50": 259,
+                "ackLatencyP95": 309,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 170811
+              },
+              {
+                "client": 2,
+                "frames": 39,
+                "inputToMotionMs": 271,
+                "frameGapP50": 51,
+                "frameGapP95": 56,
+                "snapshotGapP95": 146,
+                "ackLatencyP50": 261,
+                "ackLatencyP95": 315,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 170811
+              },
+              {
+                "client": 3,
+                "frames": 39,
+                "inputToMotionMs": 271,
+                "frameGapP50": 51,
+                "frameGapP95": 56,
+                "snapshotGapP95": 148,
+                "ackLatencyP50": 260,
+                "ackLatencyP95": 314,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 170811
+              }
+            ]
+          },
+          {
+            "scenario": {
+              "name": "ordered-stall",
+              "up": 40,
+              "down": [
+                40,
+                40,
+                250,
+                40
+              ]
+            },
+            "clients": [
+              {
+                "client": 0,
+                "frames": 39,
+                "inputToMotionMs": 25,
+                "frameGapP50": 51,
+                "frameGapP95": 78,
+                "snapshotGapP95": 197,
+                "ackLatencyP50": 247,
+                "ackLatencyP95": 340,
+                "correctionP95": 19.5,
+                "maxCorrection": 26,
+                "maxBufferedBytes": 680,
+                "snapshotBytes": 170812
+              },
+              {
+                "client": 1,
+                "frames": 41,
+                "inputToMotionMs": 280,
+                "frameGapP50": 51,
+                "frameGapP95": 78,
+                "snapshotGapP95": 197,
+                "ackLatencyP50": 241,
+                "ackLatencyP95": 340,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 170812
+              },
+              {
+                "client": 2,
+                "frames": 39,
+                "inputToMotionMs": 280,
+                "frameGapP50": 51,
+                "frameGapP95": 79,
+                "snapshotGapP95": 197,
+                "ackLatencyP50": 245,
+                "ackLatencyP95": 340,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 170812
+              },
+              {
+                "client": 3,
+                "frames": 40,
+                "inputToMotionMs": 280,
+                "frameGapP50": 51,
+                "frameGapP95": 76,
+                "snapshotGapP95": 197,
+                "ackLatencyP50": 254,
+                "ackLatencyP95": 336,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 170812
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "after": [
+      {
+        "seats": 2,
+        "errors": [],
+        "results": [
+          {
+            "scenario": {
+              "name": "loopback",
+              "up": 0,
+              "down": [
+                0
+              ]
+            },
+            "clients": [
+              {
+                "client": 0,
+                "frames": 77,
+                "inputToMotionMs": 43,
+                "frameGapP50": 27,
+                "frameGapP95": 30,
+                "snapshotGapP95": 68,
+                "ackLatencyP50": 13,
+                "ackLatencyP95": 36,
+                "correctionP95": 6.5,
+                "maxCorrection": 6.5,
+                "maxBufferedBytes": 356,
+                "snapshotBytes": 90322
+              },
+              {
+                "client": 1,
+                "frames": 77,
+                "inputToMotionMs": 121,
+                "frameGapP50": 27,
+                "frameGapP95": 30,
+                "snapshotGapP95": 59,
+                "ackLatencyP50": 13,
+                "ackLatencyP95": 31,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 90322
+              }
+            ]
+          },
+          {
+            "scenario": {
+              "name": "80ms-round-trip",
+              "up": 40,
+              "down": [
+                40
+              ]
+            },
+            "clients": [
+              {
+                "client": 0,
+                "frames": 76,
+                "inputToMotionMs": 21,
+                "frameGapP50": 27,
+                "frameGapP95": 29,
+                "snapshotGapP95": 67,
+                "ackLatencyP50": 94,
+                "ackLatencyP95": 124,
+                "correctionP95": 6.5,
+                "maxCorrection": 6.5,
+                "maxBufferedBytes": 316,
+                "snapshotBytes": 90477
+              },
+              {
+                "client": 1,
+                "frames": 76,
+                "inputToMotionMs": 217,
+                "frameGapP50": 27,
+                "frameGapP95": 29,
+                "snapshotGapP95": 62,
+                "ackLatencyP50": 92,
+                "ackLatencyP95": 120,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 90477
+              }
+            ]
+          },
+          {
+            "scenario": {
+              "name": "jitter",
+              "up": 80,
+              "down": [
+                40,
+                140,
+                70,
+                180
+              ]
+            },
+            "clients": [
+              {
+                "client": 0,
+                "frames": 74,
+                "inputToMotionMs": 14,
+                "frameGapP50": 27,
+                "frameGapP95": 29,
+                "snapshotGapP95": 139,
+                "ackLatencyP50": 235,
+                "ackLatencyP95": 285,
+                "correctionP95": 15.810000000000173,
+                "maxCorrection": 22.860000000000127,
+                "maxBufferedBytes": 316,
+                "snapshotBytes": 88383
+              },
+              {
+                "client": 1,
+                "frames": 74,
+                "inputToMotionMs": 328,
+                "frameGapP50": 27,
+                "frameGapP95": 29,
+                "snapshotGapP95": 139,
+                "ackLatencyP50": 232,
+                "ackLatencyP95": 281,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 88383
+              }
+            ]
+          },
+          {
+            "scenario": {
+              "name": "ordered-stall",
+              "up": 40,
+              "down": [
+                40,
+                40,
+                250,
+                40
+              ]
+            },
+            "clients": [
+              {
+                "client": 0,
+                "frames": 75,
+                "inputToMotionMs": 16,
+                "frameGapP50": 27,
+                "frameGapP95": 41,
+                "snapshotGapP95": 198,
+                "ackLatencyP50": 234,
+                "ackLatencyP95": 323,
+                "correctionP95": 7.1131999999998925,
+                "maxCorrection": 7.427003251320002,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 88316
+              },
+              {
+                "client": 1,
+                "frames": 75,
+                "inputToMotionMs": 233,
+                "frameGapP50": 27,
+                "frameGapP95": 40,
+                "snapshotGapP95": 198,
+                "ackLatencyP50": 241,
+                "ackLatencyP95": 319,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 88316
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "seats": 4,
+        "errors": [],
+        "results": [
+          {
+            "scenario": {
+              "name": "loopback",
+              "up": 0,
+              "down": [
+                0
+              ]
+            },
+            "clients": [
+              {
+                "client": 0,
+                "frames": 40,
+                "inputToMotionMs": 46,
+                "frameGapP50": 52,
+                "frameGapP95": 79,
+                "snapshotGapP95": 90,
+                "ackLatencyP50": 25,
+                "ackLatencyP95": 76,
+                "correctionP95": 19.5,
+                "maxCorrection": 19.5,
+                "maxBufferedBytes": 510,
+                "snapshotBytes": 170508
+              },
+              {
+                "client": 1,
+                "frames": 39,
+                "inputToMotionMs": 167,
+                "frameGapP50": 53,
+                "frameGapP95": 77,
+                "snapshotGapP95": 57,
+                "ackLatencyP50": 31,
+                "ackLatencyP95": 65,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 170508
+              },
+              {
+                "client": 2,
+                "frames": 37,
+                "inputToMotionMs": 119,
+                "frameGapP50": 53,
+                "frameGapP95": 83,
+                "snapshotGapP95": 54,
+                "ackLatencyP50": 27,
+                "ackLatencyP95": 56,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 170508
+              },
+              {
+                "client": 3,
+                "frames": 38,
+                "inputToMotionMs": 127,
+                "frameGapP50": 51,
+                "frameGapP95": 79,
+                "snapshotGapP95": 62,
+                "ackLatencyP50": 22,
+                "ackLatencyP95": 70,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 170508
+              }
+            ]
+          },
+          {
+            "scenario": {
+              "name": "80ms-round-trip",
+              "up": 40,
+              "down": [
+                40
+              ]
+            },
+            "clients": [
+              {
+                "client": 0,
+                "frames": 40,
+                "inputToMotionMs": 19,
+                "frameGapP50": 51,
+                "frameGapP95": 70,
+                "snapshotGapP95": 84,
+                "ackLatencyP50": 107,
+                "ackLatencyP95": 151,
+                "correctionP95": 19.5,
+                "maxCorrection": 28,
+                "maxBufferedBytes": 516,
+                "snapshotBytes": 170747
+              },
+              {
+                "client": 1,
+                "frames": 41,
+                "inputToMotionMs": 239,
+                "frameGapP50": 49,
+                "frameGapP95": 64,
+                "snapshotGapP95": 58,
+                "ackLatencyP50": 102,
+                "ackLatencyP95": 136,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 170747
+              },
+              {
+                "client": 2,
+                "frames": 39,
+                "inputToMotionMs": 254,
+                "frameGapP50": 49,
+                "frameGapP95": 83,
+                "snapshotGapP95": 59,
+                "ackLatencyP50": 109,
+                "ackLatencyP95": 145,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 170747
+              },
+              {
+                "client": 3,
+                "frames": 39,
+                "inputToMotionMs": 226,
+                "frameGapP50": 51,
+                "frameGapP95": 78,
+                "snapshotGapP95": 60,
+                "ackLatencyP50": 106,
+                "ackLatencyP95": 147,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 170747
+              }
+            ]
+          },
+          {
+            "scenario": {
+              "name": "jitter",
+              "up": 80,
+              "down": [
+                40,
+                140,
+                70,
+                180
+              ]
+            },
+            "clients": [
+              {
+                "client": 0,
+                "frames": 37,
+                "inputToMotionMs": 7,
+                "frameGapP50": 54,
+                "frameGapP95": 86,
+                "snapshotGapP95": 142,
+                "ackLatencyP50": 236,
+                "ackLatencyP95": 310,
+                "correctionP95": 30.799999999999955,
+                "maxCorrection": 39.60000000000002,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 170806
+              },
+              {
+                "client": 1,
+                "frames": 35,
+                "inputToMotionMs": 285,
+                "frameGapP50": 55,
+                "frameGapP95": 83,
+                "snapshotGapP95": 141,
+                "ackLatencyP50": 238,
+                "ackLatencyP95": 298,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 170806
+              },
+              {
+                "client": 2,
+                "frames": 38,
+                "inputToMotionMs": 410,
+                "frameGapP50": 55,
+                "frameGapP95": 82,
+                "snapshotGapP95": 141,
+                "ackLatencyP50": 245,
+                "ackLatencyP95": 292,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 170806
+              },
+              {
+                "client": 3,
+                "frames": 38,
+                "inputToMotionMs": 382,
+                "frameGapP50": 55,
+                "frameGapP95": 70,
+                "snapshotGapP95": 141,
+                "ackLatencyP50": 240,
+                "ackLatencyP95": 314,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 170806
+              }
+            ]
+          },
+          {
+            "scenario": {
+              "name": "ordered-stall",
+              "up": 40,
+              "down": [
+                40,
+                40,
+                250,
+                40
+              ]
+            },
+            "clients": [
+              {
+                "client": 0,
+                "frames": 37,
+                "inputToMotionMs": 49,
+                "frameGapP50": 53,
+                "frameGapP95": 72,
+                "snapshotGapP95": 201,
+                "ackLatencyP50": 259,
+                "ackLatencyP95": 339,
+                "correctionP95": 20.899999999999977,
+                "maxCorrection": 34.19157999999993,
+                "maxBufferedBytes": 522,
+                "snapshotBytes": 170789
+              },
+              {
+                "client": 1,
+                "frames": 38,
+                "inputToMotionMs": 299,
+                "frameGapP50": 52,
+                "frameGapP95": 85,
+                "snapshotGapP95": 198,
+                "ackLatencyP50": 247,
+                "ackLatencyP95": 348,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 170789
+              },
+              {
+                "client": 2,
+                "frames": 39,
+                "inputToMotionMs": 287,
+                "frameGapP50": 52,
+                "frameGapP95": 81,
+                "snapshotGapP95": 198,
+                "ackLatencyP50": 251,
+                "ackLatencyP95": 336,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 170789
+              },
+              {
+                "client": 3,
+                "frames": 38,
+                "inputToMotionMs": 299,
+                "frameGapP50": 52,
+                "frameGapP95": 83,
+                "snapshotGapP95": 198,
+                "ackLatencyP50": 255,
+                "ackLatencyP95": 336,
+                "correctionP95": 0,
+                "maxCorrection": 0,
+                "maxBufferedBytes": 48,
+                "snapshotBytes": 170789
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

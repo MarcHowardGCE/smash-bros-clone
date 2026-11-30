@@ -2,7 +2,7 @@ import{INPUT_BITS,validStickInput}from'@smash/shared';
 /**
  * @fileoverview Authoritative fixed-timestep game loop for a single match.
  *
- * Runs a 60 Hz tick loop driven by `setImmediate` + a `performance.now()` accumulator.
+ * Runs a 60 Hz tick loop driven by deadline timers and `setImmediate` + a `performance.now()` accumulator.
  * Every third tick (20 Hz) the full game snapshot is msgpack-encoded and broadcast
  * to all players in the room as a binary `game:state` event.
  */
@@ -64,7 +64,8 @@ export class MatchSession {
   private paused = false;
   private accumulator = 0;
   private lastTime = 0;
-  private loopHandle: ReturnType<typeof setImmediate> | null = null;
+  private loopHandle: ReturnType<typeof setTimeout> | null = null;
+  private precisionHandle: ReturnType<typeof setImmediate> | null = null;
 
   /**
    * Creates a new MatchSession.
@@ -97,13 +98,17 @@ export class MatchSession {
   }
 
   /**
-   * Stops the tick loop immediately, cancelling any pending `setImmediate` handle.
+   * Stops the tick loop immediately, cancelling both pending scheduler handles.
    * Safe to call from within a tick callback.
    */
   stop(): void {
     this.isRunning = false;
+    if (this.precisionHandle) {
+      clearImmediate(this.precisionHandle);
+      this.precisionHandle = null;
+    }
     if (this.loopHandle) {
-      clearImmediate(this.loopHandle);
+      clearTimeout(this.loopHandle);
       this.loopHandle = null;
     }
   }
@@ -111,7 +116,7 @@ export class MatchSession {
   /**
    * Pauses simulation without stopping the loop scheduler.
    *
-   * While paused the accumulator continues draining each `setImmediate` call
+   * While paused the accumulator continues draining each scheduler callback
    * (preventing a spike on resume), but no game ticks are processed and no
    * snapshots are broadcast. A `game:paused` control notification is emitted to all
    * clients immediately.
@@ -184,7 +189,7 @@ export class MatchSession {
   }
 
   /**
-   * Core `setImmediate` callback — advances the accumulator, runs as many
+   * Core scheduler callback — advances the accumulator, runs as many
    * fixed-size ticks as needed, optionally broadcasts, then reschedules itself.
    *
    * @remarks
@@ -236,9 +241,22 @@ export class MatchSession {
       this.broadcastState();
     }
 
-    // Yield to the event loop via setImmediate so I/O callbacks (incoming socket messages)
-    // can be processed between ticks. Direct recursion would starve I/O entirely.
-    this.loopHandle = setImmediate(() => this.loop());
+    // Sleep outside the precision window, then poll only until the tick deadline.
+    // Windows timers were measured at roughly 15.6 ms resolution; a short timer
+    // near the deadline can otherwise bunch ticks into 30 ms gaps. Linux uses a
+    // smaller window. Paused sessions always sleep.
+    // Unconditional setImmediate polling keeps
+    // an entire CPU core busy even when no tick is due (including paused rooms).
+    // Deduct work already spent in this callback so processing time cannot drift
+    // the fixed 60 Hz clock; the existing accumulator still handles late timers.
+    const workMs = performance.now() - this.lastTime;
+    const remainingMs = TICK_MS - this.accumulator - workMs;
+    const precisionWindowMs = process.platform === 'win32' ? 16 : 2;
+    if (!this.paused && remainingMs <= precisionWindowMs) {
+      this.precisionHandle = setImmediate(() => this.loop());
+    } else {
+      this.loopHandle = setTimeout(() => this.loop(), Math.max(1, remainingMs - (this.paused ? 0 : precisionWindowMs)));
+    }
   }
 
   /**

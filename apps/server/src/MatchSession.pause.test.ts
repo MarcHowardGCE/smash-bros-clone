@@ -6,7 +6,7 @@ import { MatchSession } from './MatchSession.js';
  * MatchSession pause/resume integration tests
  *
  * Key invariants:
- * 1. pause() sets internal flag, broadcast count freezes, setImmediate loop stays alive
+ * 1. pause() sets internal flag, broadcast count freezes, deadline scheduler stays alive
  * 2. Inputs received while paused are dropped (not queued)
  * 3. resume() clears flag, ticking resumes without accumulator spike
  */

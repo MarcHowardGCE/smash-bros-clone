@@ -51,10 +51,18 @@ test("online pause, browser-refresh rejoin, resume and deliberate leave", async 
     await guest.locator("#main-menu-btn").click();
     await expect(guest.getByRole("heading", { name: "Leave match?" })).toBeVisible();
     await expect(host.locator("#resume-btn")).toBeVisible();
+    // Rejoining the paused room gives the host the exact tick the forfeit will finalize.
+    await host.reload();
+    await expect(host.locator("#resume-btn")).toBeVisible();
+    await expect.poll(async () => (await snapshot(host))?.matchPhase).toBe("match");
+    const frozenTick = (await snapshot(host)).tick;
     await guest.locator("#confirm-leave-match-btn").click();
     await expect(guest).not.toHaveURL(/room=/);
     await expect(guest.locator("#online-play-btn")).toBeVisible();
     await expect(host.locator("#play-again-btn")).toBeVisible();
+    expect(await snapshot(host)).toMatchObject({ tick: frozenTick, matchPhase: "result" });
+    await expect(host.locator(".result-seat td")).toHaveText(Array(6).fill("0"));
+    await expect(host.locator('.result-seat[data-slot="1"]')).toContainText("0 stocks left");
     expect(await guest.evaluate(() => sessionStorage.getItem("smash:rejoin"))).toBeNull();
     expect(errors).toEqual([]);
   } finally { await Promise.allSettled([a.close(), b.close()]); }

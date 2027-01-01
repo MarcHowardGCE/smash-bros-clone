@@ -316,7 +316,7 @@ export class GameEngine {
 	 */
 	constructor(options: GameEngineOptions) {
     this.practice=options.practice===true;
-    this.stage=getStageLayout(options.stageId);
+    this.stage = getStageLayout(options.stageId, options.playerIds.length);
         this.matchPlayerCount=options.playerIds.length;
 		let players = Object.fromEntries(
 			options.playerIds.map((id, index) => {

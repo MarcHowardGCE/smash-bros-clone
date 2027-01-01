@@ -280,6 +280,19 @@ Pass when every flagged animation has a disposition, every confirmed gameplay bl
 
 **Next — R3.5.** Review camera extremes in all ten worlds and all three Zanda backgrounds. Check ledge regrabs, overlapping markers, simultaneous KOs and eliminated fighters. Exercise the first and an advanced lesson per fighter alongside all 410 automated checks. Add a short first-fight path using existing lessons.
 
+### Four-player starts and branch verification
+
+**1 January 2027 · Local checkpoint on `audit/live-online-parity`.** In a packaged World 1 match, P3 and P4 both landed at X 640. One fighter could hide the other even though both markers appeared. The old controller test compared their positions after giving them opposite inputs. The [new engine test](../../packages/engine/src/simulation/spawnPositions.test.ts) reproduced zero separation with no input on World 1 alone.
+
+Four-seat matches on the Neighborhood now use the same horizontal fractions as Worlds 2–10. The starting and respawn X positions in seat order are 415, 865, 532 and 748. Two- and three-player starts are unchanged. The [layout lookup](../../packages/shared/src/constants/stageLayouts.ts) needs the original seat count when used for spawn placement. The [engine](../../packages/engine/src/simulation/GameEngine.ts) selects it once per match, so eliminations cannot move the remaining seats.
+
+[Before](../assets/reviews/world1-four-2027-01-01/before.jpg) · [After](../assets/reviews/world1-four-2027-01-01/after.jpg) · [Replay the full-stock audit](../guides/TESTING.md#full-stock-cpu-review)
+
+- The corrected engine completed 3,300 three-stock matches. None hit the 600-tick inactivity limit or lost an untouched stock. The longest quiet interval was 301 ticks. Compared with the December verification log, 3,297 rows were identical. Only the three four-player World 1 rows changed, one per difficulty (2701, 2721, 2741).
+- A clean export of the staged game passed the frozen install, typecheck, quality-96 build and client packaging on Windows with Node 24 and pnpm 11.20.0. The existing large-chunk warning remains. All 152 benchmark tests passed. The final workspace run passed 4,325 tests with 17 configured skips. The three static response checks skipped on Windows passed separately on the compiled server. The remaining skips were one engine and 13 server gameplay cases.
+- Chrome passed 22 development checks before the fix and all 13 affected checks again afterward. The rebuilt package passed 13 local checks, including the three Zanda backgrounds, selection, and interrupted artwork in local and private matches. The test server substituted a loopback socket URL in the HTTP response only. Four tests normally query development-only art diagnostics. The temporary package checks instead required blocked startup, a successful second atlas request, 30 frames with the expected lineup and advancing match ticks, and screenshots. All four clients agreed on the corrected positions.
+- The branch keeps the standard server path enabled. Linux CI, independent-machine WAN play, human review and release rehearsal are separate from this checkpoint. Continue with R3.5.
+
 ## R4 • Finish the whole player journey
 
 - Apply the approved presentation to Home, setup, private invite and reconnect, both selection paths, all worlds, HUD, pause, controls, sound, visual settings, Dojo library/lab, loading, retry, results and rematch. Give every error a recovery action. Keep the full lab one action away. Validate empty, ready, waiting, interrupted and returning states.

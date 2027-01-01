@@ -4,6 +4,8 @@ This index records where each workstream stands and what to do next. Detailed de
 
 **Current priority · December 18, 2026** — [Game completion plan](GAME-COMPLETION.md) · [Full audit and screenshots](GAME-AUDIT-2026-12-18.md) · [Dated evidence](../assets/reviews/game-audit-2026-12-18.json)
 
+**1 January 2027 · [Local branch verification](GAME-COMPLETION.md#four-player-starts-and-branch-verification).** Fixed overlapping four-player starts on World 1. The online pilot remains opt-in. Release approval and deployment are separate.
+
 **Next — [R3.5 worlds and training](GAME-COMPLETION.md#r3--finish-the-roster-and-gameplay).** Review camera extremes and first and advanced lessons, then add a short first-fight path. [R3.4 CPU review](BALANCE-CPU-2026-12-18.md) finished 3,300 local matches. Human sets and move timing decisions remain open. [R3.3 paired contact](PAIRED-CONTACT-2026-12-18.md) passed all 1,600 local cases. [R3.2 movement review](ROSTER-MOTION-2026-12-18.md) classified all 57 single-crop entries and verified local fixes in both facings. The [R3.1 audit](GAME-COMPLETION.md#r31-fighter-identity-review--18-december-2026) delivered [ten fighter briefs](../guides/FIGHTER-IDENTITY.md). Reach labels and profile copy still need correction. [R2 listening and new-player sessions](GAME-COMPLETION.md#r2-gameplay-review--18-december-2026) remain deferred. Hold broader art rollout until that review. Production remains unchanged.
 
 | Workstream | Current evidence | Next action |

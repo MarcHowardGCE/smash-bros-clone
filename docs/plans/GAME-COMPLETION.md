@@ -2,7 +2,7 @@
 
 **18 December 2026 · Proposed release scope · [Audit and screenshots](GAME-AUDIT-2026-12-18.md) · [Active work](ACTIVE-WORK.md)**
 
-**Next action.** [R3.4 CPU matches](BALANCE-CPU-2026-12-18.md) finished locally. Begin R3.5 worlds and training. Human sets remain open. R3.1 timing and selection follow-ups remain open. The [R2 hardware and new-player review](#r2-gameplay-review--18-december-2026) remains deferred. Production remains unchanged.
+**Next action.** [R3.4 CPU matches](BALANCE-CPU-2026-12-18.md) finished locally. Begin R3.5 worlds and training. Human sets remain open. R3.1 timing and selection follow-ups remain open. The [R2 hardware and new-player review](#r2-gameplay-review--18-december-2026) remains deferred. See the [production smoke and paused forfeits](#production-smoke-and-paused-forfeits) update.
 
 ## What finished means
 
@@ -292,6 +292,16 @@ Four-seat matches on the Neighborhood now use the same horizontal fractions as W
 - A clean export of the staged game passed the frozen install, typecheck, quality-96 build and client packaging on Windows with Node 24 and pnpm 11.20.0. The existing large-chunk warning remains. All 152 benchmark tests passed. The final workspace run passed 4,325 tests with 17 configured skips. The three static response checks skipped on Windows passed separately on the compiled server. The remaining skips were one engine and 13 server gameplay cases.
 - Chrome passed 22 development checks before the fix and all 13 affected checks again afterward. The rebuilt package passed 13 local checks, including the three Zanda backgrounds, selection, and interrupted artwork in local and private matches. The test server substituted a loopback socket URL in the HTTP response only. Four tests normally query development-only art diagnostics. The temporary package checks instead required blocked startup, a successful second atlas request, 30 frames with the expected lineup and advancing match ticks, and screenshots. All four clients agreed on the corrected positions.
 - The branch keeps the standard server path enabled. Linux CI, independent-machine WAN play, human review and release rehearsal are separate from this checkpoint. Continue with R3.5.
+
+### Production smoke and paused forfeits
+
+**1 January 2027.** [PR #8](https://github.com/MarcHowardGCE/smash-bros-clone/pull/8) passed [Linux CI](https://github.com/MarcHowardGCE/smash-bros-clone/actions/runs/53212093229) before merge. The [release workflow](https://github.com/MarcHowardGCE/smash-bros-clone/actions/runs/53213039815) passed 4,328 tests with 14 configured skips. Both public revision markers matched `73e1095`. Render reported the new revision before the publish job began. Check the [Render auto-deploy setting](../guides/DEPLOYMENT.md) before a protocol change.
+
+Hosted Chrome checks used separate browser contexts on one Windows machine. All ten Dojo fighters loaded. World 1 showed four distinct starts. The interrupted atlas recovered with the same lineup. Zanda retained the correct variant and seats through refresh, resume and rematch. Both players sent standard inputs and received snapshots with no experimental messages. These checks do not cover independent machines or controllers.
+
+- The guided jab lesson counted three presses after a neutral input tick. In the hosted two-player test, the loopback approach overshot Velvet. Releasing Right earlier landed the hit, preserved the score checks and started the rematch.
+- Confirmed leave during the paused rematch produced six dashes. A second hosted test with a refreshed guest captured match and result at tick 48. The server sent stocks 0 and 3 with six zero counts. The client discarded the result as a duplicate.
+- The [buffer regression](../../apps/client/src/network/__tests__/refinement.test.ts) failed before the fix. Only a final result may replace a match snapshot at the same tick. The local replay at tick 27 showed six zeros. Both departure directions, two-player rematch and four-player result recovery passed in Chrome. Repeat the [paused departure check](../guides/TESTING.md#final-ko-and-rematch) against matching live revisions after publishing.
 
 ## R4 • Finish the whole player journey
 

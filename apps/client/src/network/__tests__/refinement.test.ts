@@ -75,6 +75,32 @@ describe("interpolation receipt clock", () => {
     expect(remoteAt(299)).toMatchObject({ x: 40, state: PlayerStateEnum.GRAB_HOLDING });
     expect(remoteAt(300)).toMatchObject({ x: 75, state: PlayerStateEnum.IDLE });
   });
+  it("accepts only a terminal result at the paused tick and never replays the hit", () => {
+    const buffer = new InterpolationBuffer();
+    const match = snap(48, 800, 20);
+    match.hitEvents = [{
+      attackerId: "local", defenderId: "remote", moveId: MoveId.JAB,
+      damage: 3, knockbackMagnitude: 2, worldX: 20, worldY: 0,
+    }];
+    buffer.pushSnapshot(match, 100);
+    const result: StateSnapshot = {
+      ...match, matchPhase: "result", winnerId: "local",
+      players: { remote: { ...match.players.remote!, stocks: 0 } },
+    };
+    buffer.pushSnapshot({ ...result, tick: 47 }, 120);
+    buffer.pushSnapshot(snap(48, 801, 90), 130);
+    expect(buffer.getLatestSnapshot()).toBe(match);
+
+    buffer.pushSnapshot(result, 2100);
+    buffer.pushSnapshot(match, 2110);
+    buffer.pushSnapshot({ ...result, winnerId: null }, 2120);
+    expect(buffer.getLatestSnapshot()).toBe(result);
+    const rendered = buffer.getInterpolatedState(2130, "local");
+    expect(rendered).toMatchObject({ matchPhase: "result", winnerId: "local" });
+    expect(rendered?.players.get("remote")?.stocks).toBe(0);
+    expect(buffer.drainPresentedHits(2130)).toEqual(match.hitEvents);
+    expect(buffer.drainPresentedHits(2140)).toEqual([]);
+  });
   it("ignores old snapshots and resets on a new match", () => {
     const buffer = new InterpolationBuffer();
     buffer.pushSnapshot(snap(4, 50, 100), 150); buffer.pushSnapshot(snap(1, 0, 0), 160);

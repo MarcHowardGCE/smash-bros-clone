@@ -82,7 +82,14 @@ export class InterpolationBuffer {
 
   pushSnapshot(snapshot: StateSnapshot, receivedAt = performance.now()): void {
     const previous = this.snapshots.at(-1);
-    if (previous && snapshot.tick <= previous.tick) return;
+    if (previous && snapshot.tick <= previous.tick) {
+      // A paused forfeit finalizes the current tick. Replace its state without
+      // advancing the playback clock or queuing the same hit events twice.
+      if (snapshot.tick === previous.tick && previous.matchPhase === "match" && snapshot.matchPhase === "result") {
+        this.snapshots[this.snapshots.length - 1] = snapshot;
+      }
+      return;
+    }
     const offset = receivedAt - snapshot.tick * InterpolationBuffer.tickMs;
     // Re-anchor after a pause or long stall. Normal packet jitter leaves the clock alone.
     if (this.clockOffset === undefined || offset - this.clockOffset > 500) {

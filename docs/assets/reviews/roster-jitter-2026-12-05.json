@@ -1,0 +1,1947 @@
+{
+  "date": "2026-12-05",
+  "qualificationPassed": true,
+  "releaseReady": false,
+  "productionChanged": false,
+  "scope": "Ten fighters; 2/3/4 seats; Move/Attack/Shield/Jump in both facings; full-strength ordered jitter with asymmetric server-owned upstream delays. Response harness excludes main-menu/camera/HUD/audio; sustained/startup fixtures exercise the full application. DOM input to predicted render submission is not server-contact confirmation, GPU execution or physical scanout.",
+  "total": {
+    "responseRooms": 120,
+    "responseActions": 2720,
+    "onlineActions": 2176,
+    "workloadChecks": 264,
+    "terminalSequences": 64,
+    "startupPauseReconnectChecks": 30,
+    "responseEdges": 11016,
+    "sustainedControls": 5584
+  },
+  "platforms": {
+    "native": {
+      "responsePassed": true,
+      "rooms": 72,
+      "actions": 1632,
+      "seeds": [
+        17,
+        83,
+        84,
+        86,
+        211
+      ],
+      "onset": {
+        "n": 1360,
+        "median": 7,
+        "p95": 15.099999904632568,
+        "max": 16.90000009536743
+      },
+      "presentationGap": {
+        "n": 1360,
+        "median": 17.200000047683716,
+        "p95": 21.59999990463257,
+        "max": 29.59999990463257
+      },
+      "completionGap": {
+        "n": 1360,
+        "median": 20,
+        "p95": 23.399999856948853,
+        "max": 33.299999952316284
+      },
+      "actionWindowRendererMax": {
+        "n": 1360,
+        "median": 0.20000004768371582,
+        "p95": 0.5999999046325684,
+        "max": 1.2999999523162842
+      },
+      "wholeCaptureRenderer": {
+        "n": 160197,
+        "median": 0.10000014305114746,
+        "p95": 0.20000004768371582,
+        "max": 25.800000190734863
+      },
+      "wholeCaptureRendererScope": "Includes startup/positioning; not an action-only metric or GPU duration.",
+      "gpus": [
+        "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      ],
+      "actionWindowsOver35ms": 0,
+      "responseOver50ms": 0,
+      "orderingViolations": 0,
+      "missingCells": 0,
+      "responseEdges": {
+        "checked": 7060,
+        "initiallyRejected": 0,
+        "unaccepted": 0
+      },
+      "responseGroups": [
+        {
+          "mode": "local",
+          "action": "Move",
+          "n": 68,
+          "median": 6,
+          "p95": 15.400000095367432,
+          "max": 30.59999990463257
+        },
+        {
+          "mode": "local",
+          "action": "Attack",
+          "n": 68,
+          "median": 8.699999809265137,
+          "p95": 17.100000143051147,
+          "max": 17.300000190734863
+        },
+        {
+          "mode": "local",
+          "action": "Shield",
+          "n": 68,
+          "median": 11,
+          "p95": 14.299999952316284,
+          "max": 15.299999952316284
+        },
+        {
+          "mode": "local",
+          "action": "Jump",
+          "n": 68,
+          "median": 9.599999904632568,
+          "p95": 13.599999904632568,
+          "max": 15.900000095367432
+        },
+        {
+          "mode": "online",
+          "action": "Move",
+          "n": 340,
+          "median": 6.5,
+          "p95": 14.100000143051147,
+          "max": 16.5
+        },
+        {
+          "mode": "online",
+          "action": "Attack",
+          "n": 340,
+          "median": 6.5,
+          "p95": 15.100000143051147,
+          "max": 16.90000009536743
+        },
+        {
+          "mode": "online",
+          "action": "Shield",
+          "n": 340,
+          "median": 7.299999952316284,
+          "p95": 15.5,
+          "max": 16.90000009536743
+        },
+        {
+          "mode": "online",
+          "action": "Jump",
+          "n": 340,
+          "median": 7.5,
+          "p95": 15.300000190734863,
+          "max": 16.800000190734863
+        }
+      ],
+      "reliability": {
+        "cases": [
+          {
+            "name": "3p-211",
+            "seats": 3,
+            "seed": 211,
+            "characters": [
+              "moonshine",
+              "hulk-hoagie",
+              "swift"
+            ],
+            "uplinks": [
+              80,
+              20,
+              50
+            ],
+            "passed": true,
+            "checks": 32,
+            "controls": {
+              "passed": true,
+              "total": 645,
+              "unaccepted": []
+            },
+            "visual": true,
+            "payloadVisual": true,
+            "terminal": {
+              "passed": true,
+              "expected": 8,
+              "completed": 8,
+              "arms": [
+                {
+                  "id": "r0-s0-heavy0-actor0",
+                  "seat": 0,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r0-s1-heavy0-actor1",
+                  "seat": 0,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r0-s0-heavy0-actor1",
+                  "seat": 1,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r0-s1-heavy0-actor0",
+                  "seat": 1,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r1-s1-heavy0-actor0",
+                  "seat": 1,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r1-s2-heavy0-actor1",
+                  "seat": 1,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r1-s1-heavy0-actor1",
+                  "seat": 2,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r1-s2-heavy0-actor0",
+                  "seat": 2,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                }
+              ]
+            },
+            "convergence": {
+              "passed": true,
+              "tick": 14554,
+              "clients": 3,
+              "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+            },
+            "source": "test-results-roster-jitter-2026-12-05/native-reliability/combat-3p-211/report.json"
+          },
+          {
+            "name": "2p-17",
+            "seats": 2,
+            "seed": 17,
+            "characters": [
+              "mr-wrong",
+              "mrs-tasselbottom"
+            ],
+            "uplinks": [
+              20,
+              80
+            ],
+            "passed": true,
+            "checks": 32,
+            "controls": {
+              "passed": true,
+              "total": 648,
+              "unaccepted": []
+            },
+            "visual": true,
+            "payloadVisual": true,
+            "terminal": {
+              "passed": true,
+              "expected": 8,
+              "completed": 8,
+              "arms": [
+                {
+                  "id": "r0-s0-heavy0-actor0",
+                  "seat": 0,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r0-s1-heavy0-actor1",
+                  "seat": 0,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r1-s0-heavy0-actor0",
+                  "seat": 0,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r1-s1-heavy0-actor1",
+                  "seat": 0,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r0-s0-heavy0-actor1",
+                  "seat": 1,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r0-s1-heavy0-actor0",
+                  "seat": 1,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r1-s0-heavy0-actor1",
+                  "seat": 1,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r1-s1-heavy0-actor0",
+                  "seat": 1,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                }
+              ]
+            },
+            "convergence": {
+              "passed": true,
+              "tick": 12583,
+              "clients": 2,
+              "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+            },
+            "source": "test-results-roster-jitter-2026-12-05/native-reliability/combat-2p-17/report.json"
+          },
+          {
+            "name": "4p-84",
+            "seats": 4,
+            "seed": 84,
+            "characters": [
+              "abe-lincoln",
+              "all-rounder",
+              "zane-corvo",
+              "velvet-reply"
+            ],
+            "uplinks": [
+              20,
+              80,
+              20,
+              60
+            ],
+            "passed": true,
+            "checks": 36,
+            "controls": {
+              "passed": true,
+              "total": 871,
+              "unaccepted": []
+            },
+            "visual": true,
+            "payloadVisual": true,
+            "terminal": {
+              "passed": true,
+              "expected": 8,
+              "completed": 8,
+              "arms": [
+                {
+                  "id": "r1-s0-heavy0-actor0",
+                  "seat": 0,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r1-s1-heavy0-actor1",
+                  "seat": 0,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r1-s0-heavy0-actor1",
+                  "seat": 1,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r1-s1-heavy0-actor0",
+                  "seat": 1,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r0-s2-heavy0-actor0",
+                  "seat": 2,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r0-s3-heavy0-actor1",
+                  "seat": 2,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r0-s2-heavy0-actor1",
+                  "seat": 3,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r0-s3-heavy0-actor0",
+                  "seat": 3,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                }
+              ]
+            },
+            "convergence": {
+              "passed": true,
+              "tick": 20613,
+              "clients": 4,
+              "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+            },
+            "source": "test-results-roster-jitter-2026-12-05/native-reliability/combat-4p-84/report.json"
+          },
+          {
+            "name": "2p-83",
+            "seats": 2,
+            "seed": 83,
+            "characters": [
+              "loopy",
+              "all-rounder"
+            ],
+            "uplinks": [
+              80,
+              20
+            ],
+            "passed": true,
+            "checks": 32,
+            "controls": {
+              "passed": true,
+              "total": 572,
+              "unaccepted": []
+            },
+            "visual": true,
+            "payloadVisual": true,
+            "terminal": {
+              "passed": true,
+              "expected": 8,
+              "completed": 8,
+              "arms": [
+                {
+                  "id": "r0-s0-heavy0-actor0",
+                  "seat": 0,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r0-s1-heavy0-actor1",
+                  "seat": 0,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r1-s0-heavy0-actor0",
+                  "seat": 0,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r1-s1-heavy0-actor1",
+                  "seat": 0,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r0-s0-heavy0-actor1",
+                  "seat": 1,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r0-s1-heavy0-actor0",
+                  "seat": 1,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r1-s0-heavy0-actor1",
+                  "seat": 1,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r1-s1-heavy0-actor0",
+                  "seat": 1,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                }
+              ]
+            },
+            "convergence": {
+              "passed": true,
+              "tick": 11668,
+              "clients": 2,
+              "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+            },
+            "source": "test-results-roster-jitter-2026-12-05/native-reliability/combat-2p-83/report.json"
+          }
+        ],
+        "flags": [],
+        "fighters": [
+          "moonshine",
+          "hulk-hoagie",
+          "swift",
+          "mr-wrong",
+          "mrs-tasselbottom",
+          "abe-lincoln",
+          "all-rounder",
+          "zane-corvo",
+          "velvet-reply",
+          "loopy"
+        ],
+        "terminalCompleted": 32,
+        "controls": 2736,
+        "startup": {
+          "passed": true,
+          "checks": 15
+        },
+        "passed": true
+      },
+      "sustainedRenderAudit": [
+        {
+          "case": "3p-211",
+          "seat": 0,
+          "dropped": 0,
+          "render": {
+            "n": 10573,
+            "p95": 0.20000004768371582,
+            "max": 0.7999999523162842
+          }
+        },
+        {
+          "case": "3p-211",
+          "seat": 1,
+          "dropped": 0,
+          "render": {
+            "n": 10626,
+            "p95": 0.20000004768371582,
+            "max": 0.8999998569488525
+          }
+        },
+        {
+          "case": "3p-211",
+          "seat": 2,
+          "dropped": 0,
+          "render": {
+            "n": 10583,
+            "p95": 0.20000004768371582,
+            "max": 0.8000001907348633
+          }
+        },
+        {
+          "case": "2p-17",
+          "seat": 0,
+          "dropped": 0,
+          "render": {
+            "n": 10396,
+            "p95": 0.20000004768371582,
+            "max": 0.7000000476837158
+          }
+        },
+        {
+          "case": "2p-17",
+          "seat": 1,
+          "dropped": 0,
+          "render": {
+            "n": 10379,
+            "p95": 0.20000004768371582,
+            "max": 0.7000000476837158
+          }
+        },
+        {
+          "case": "4p-84",
+          "seat": 0,
+          "dropped": 0,
+          "render": {
+            "n": 12720,
+            "p95": 0.20000004768371582,
+            "max": 0.7999999523162842
+          }
+        },
+        {
+          "case": "4p-84",
+          "seat": 1,
+          "dropped": 0,
+          "render": {
+            "n": 12710,
+            "p95": 0.20000004768371582,
+            "max": 0.7999999523162842
+          }
+        },
+        {
+          "case": "4p-84",
+          "seat": 2,
+          "dropped": 0,
+          "render": {
+            "n": 12709,
+            "p95": 0.20000004768371582,
+            "max": 1.1999998092651367
+          }
+        },
+        {
+          "case": "4p-84",
+          "seat": 3,
+          "dropped": 0,
+          "render": {
+            "n": 12697,
+            "p95": 0.20000004768371582,
+            "max": 1
+          }
+        },
+        {
+          "case": "2p-83",
+          "seat": 0,
+          "dropped": 0,
+          "render": {
+            "n": 9611,
+            "p95": 0.20000004768371582,
+            "max": 0.7999999523162842
+          }
+        },
+        {
+          "case": "2p-83",
+          "seat": 1,
+          "dropped": 0,
+          "render": {
+            "n": 9604,
+            "p95": 0.20000004768371582,
+            "max": 0.7000000476837158
+          }
+        }
+      ],
+      "sourceReports": [
+        {
+          "path": "test-results-roster-jitter-2026-12-05/native/completed-response-snapshot.json",
+          "bytes": 485407661,
+          "cases": 39,
+          "partialImport": true,
+          "sha256": "2c6a3ffed3de1b4a7a06b751cc02c11cccc27fca34191b3ee78428c5681f9a3f"
+        },
+        {
+          "path": "test-results-roster-jitter-2026-12-05/native-bounded/response-online-84-2p/report.json",
+          "bytes": 25153345,
+          "cases": 2,
+          "partialImport": false,
+          "passed": true,
+          "sha256": "25afec29ec45241194bddd6e3ff284449c0b25fafc3b4ce74d089d37b448b493"
+        },
+        {
+          "path": "test-results-roster-jitter-2026-12-05/native-bounded/response-online-84-3p/report.json",
+          "bytes": 76813547,
+          "cases": 4,
+          "partialImport": false,
+          "passed": true,
+          "sha256": "57cf748a36b4785e2063d937127187aae08b9ccc75bd4fa3c7c450cf1320f29f"
+        },
+        {
+          "path": "test-results-roster-jitter-2026-12-05/native-bounded/response-online-84-4p/report.json",
+          "bytes": 84490821,
+          "cases": 3,
+          "partialImport": false,
+          "passed": true,
+          "sha256": "c1ebbc5ceb5764b305a78b9018f45e58f378b587447e944bf2b95a28cb170ea8"
+        },
+        {
+          "path": "test-results-roster-jitter-2026-12-05/native-bounded/response-online-86-2p/report.json",
+          "bytes": 59537669,
+          "cases": 5,
+          "partialImport": false,
+          "passed": true,
+          "sha256": "1a78264670efa69bc35fda911cd6419b66578faa34540a241ab2f530e48832af"
+        },
+        {
+          "path": "test-results-roster-jitter-2026-12-05/native-bounded/response-online-86-3p/report.json",
+          "bytes": 75039204,
+          "cases": 4,
+          "partialImport": false,
+          "passed": true,
+          "sha256": "8c61ad24fe7e2d90909df4f9c0670c6093ab41e434070b7766ac18d5ffa4d06c"
+        },
+        {
+          "path": "test-results-roster-jitter-2026-12-05/native-bounded/response-online-86-4p/report.json",
+          "bytes": 86577919,
+          "cases": 3,
+          "partialImport": false,
+          "passed": true,
+          "sha256": "4b8412ace22afe2b293d8aed882c9e8b02ba3a52a9403ba2c18aaf921118cd38"
+        },
+        {
+          "path": "test-results-roster-jitter-2026-12-05/native-bounded/response-online-211-2p/report.json",
+          "bytes": 64017192,
+          "cases": 5,
+          "partialImport": false,
+          "passed": true,
+          "sha256": "e9cee5af1df675bd8d36a090527f716f8278b2e08e53a64755e46d0119e09db4"
+        },
+        {
+          "path": "test-results-roster-jitter-2026-12-05/native-bounded/response-online-211-3p/report.json",
+          "bytes": 80411703,
+          "cases": 4,
+          "partialImport": false,
+          "passed": true,
+          "sha256": "10e12899b42fee01eb76c5c8986e8ded7bf5850d7bae5e2c5ea2e0926e630113"
+        },
+        {
+          "path": "test-results-roster-jitter-2026-12-05/native-bounded/response-online-211-4p/report.json",
+          "bytes": 85003313,
+          "cases": 3,
+          "partialImport": false,
+          "passed": true,
+          "sha256": "fd19035660128f7e6176b16051810c4de73d91fb203575385e8d27343b0be758"
+        }
+      ]
+    },
+    "linux": {
+      "responsePassed": true,
+      "rooms": 48,
+      "actions": 1088,
+      "seeds": [
+        17,
+        84,
+        211
+      ],
+      "onset": {
+        "n": 816,
+        "median": 1.8000000000465661,
+        "p95": 4.800000000046566,
+        "max": 10.70000000006985
+      },
+      "presentationGap": {
+        "n": 816,
+        "median": 25.899999999965075,
+        "p95": 43.5,
+        "max": 70.59999999997672
+      },
+      "completionGap": {
+        "n": 816,
+        "median": 26.699999999953434,
+        "p95": 45.300000000046566,
+        "max": 73
+      },
+      "actionWindowRendererMax": {
+        "n": 816,
+        "median": 0.2000000000698492,
+        "p95": 0.7000000000698492,
+        "max": 2.300000000046566
+      },
+      "wholeCaptureRenderer": {
+        "n": 85804,
+        "median": 0.1000000000349246,
+        "p95": 0.2999999999301508,
+        "max": 150.80000000004657
+      },
+      "wholeCaptureRendererScope": "Includes startup/positioning; not an action-only metric or GPU duration.",
+      "gpus": [
+        "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+      ],
+      "actionWindowsOver35ms": 144,
+      "responseOver50ms": 0,
+      "orderingViolations": 0,
+      "missingCells": 0,
+      "responseEdges": {
+        "checked": 3956,
+        "initiallyRejected": 0,
+        "unaccepted": 0
+      },
+      "responseGroups": [
+        {
+          "mode": "local",
+          "action": "Move",
+          "n": 68,
+          "median": 0.6000000000058208,
+          "p95": 3.6000000000058208,
+          "max": 10.39999999999418
+        },
+        {
+          "mode": "local",
+          "action": "Attack",
+          "n": 68,
+          "median": 1.400000000023283,
+          "p95": 4,
+          "max": 7.7999999999883585
+        },
+        {
+          "mode": "local",
+          "action": "Shield",
+          "n": 68,
+          "median": 1.3999999999941792,
+          "p95": 9.69999999999709,
+          "max": 18.5
+        },
+        {
+          "mode": "local",
+          "action": "Jump",
+          "n": 68,
+          "median": 0.8000000000174623,
+          "p95": 8.60000000000582,
+          "max": 18.90000000000873
+        },
+        {
+          "mode": "online",
+          "action": "Move",
+          "n": 204,
+          "median": 1.5,
+          "p95": 4.5,
+          "max": 10.299999999988358
+        },
+        {
+          "mode": "online",
+          "action": "Attack",
+          "n": 204,
+          "median": 2.099999999976717,
+          "p95": 4.099999999976717,
+          "max": 10.400000000023283
+        },
+        {
+          "mode": "online",
+          "action": "Shield",
+          "n": 204,
+          "median": 2.1000000000931323,
+          "p95": 5.5,
+          "max": 10.70000000006985
+        },
+        {
+          "mode": "online",
+          "action": "Jump",
+          "n": 204,
+          "median": 1.7999999999301508,
+          "p95": 4.300000000046566,
+          "max": 10.400000000023283
+        }
+      ],
+      "reliability": {
+        "cases": [
+          {
+            "name": "2p-17",
+            "seats": 2,
+            "seed": 17,
+            "characters": [
+              "mr-wrong",
+              "mrs-tasselbottom"
+            ],
+            "uplinks": [
+              20,
+              80
+            ],
+            "passed": true,
+            "checks": 32,
+            "controls": {
+              "passed": true,
+              "total": 654,
+              "unaccepted": []
+            },
+            "visual": true,
+            "payloadVisual": true,
+            "terminal": {
+              "passed": true,
+              "expected": 8,
+              "completed": 8,
+              "arms": [
+                {
+                  "id": "r0-s0-heavy0-actor0",
+                  "seat": 0,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r0-s1-heavy0-actor1",
+                  "seat": 0,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r1-s0-heavy0-actor0",
+                  "seat": 0,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r1-s1-heavy0-actor1",
+                  "seat": 0,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r0-s0-heavy0-actor1",
+                  "seat": 1,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r0-s1-heavy0-actor0",
+                  "seat": 1,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r1-s0-heavy0-actor1",
+                  "seat": 1,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r1-s1-heavy0-actor0",
+                  "seat": 1,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                }
+              ]
+            },
+            "convergence": {
+              "passed": true,
+              "tick": 12496,
+              "clients": 2,
+              "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+            },
+            "source": "test-results-roster-jitter-2026-12-05/linux/combat-2p-17/report.json"
+          },
+          {
+            "name": "3p-211",
+            "seats": 3,
+            "seed": 211,
+            "characters": [
+              "moonshine",
+              "hulk-hoagie",
+              "swift"
+            ],
+            "uplinks": [
+              80,
+              20,
+              50
+            ],
+            "passed": true,
+            "checks": 32,
+            "controls": {
+              "passed": true,
+              "total": 724,
+              "unaccepted": []
+            },
+            "visual": true,
+            "payloadVisual": true,
+            "terminal": {
+              "passed": true,
+              "expected": 8,
+              "completed": 8,
+              "arms": [
+                {
+                  "id": "r0-s0-heavy0-actor0",
+                  "seat": 0,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r0-s1-heavy0-actor1",
+                  "seat": 0,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r0-s0-heavy0-actor1",
+                  "seat": 1,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r0-s1-heavy0-actor0",
+                  "seat": 1,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r1-s1-heavy0-actor0",
+                  "seat": 1,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r1-s2-heavy0-actor1",
+                  "seat": 1,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r1-s1-heavy0-actor1",
+                  "seat": 2,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r1-s2-heavy0-actor0",
+                  "seat": 2,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                }
+              ]
+            },
+            "convergence": {
+              "passed": true,
+              "tick": 14156,
+              "clients": 3,
+              "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+            },
+            "source": "test-results-roster-jitter-2026-12-05/linux/combat-3p-211/report.json"
+          },
+          {
+            "name": "4p-84",
+            "seats": 4,
+            "seed": 84,
+            "characters": [
+              "abe-lincoln",
+              "all-rounder",
+              "zane-corvo",
+              "velvet-reply"
+            ],
+            "uplinks": [
+              20,
+              80,
+              20,
+              60
+            ],
+            "passed": true,
+            "checks": 36,
+            "controls": {
+              "passed": true,
+              "total": 879,
+              "unaccepted": []
+            },
+            "visual": true,
+            "payloadVisual": true,
+            "terminal": {
+              "passed": true,
+              "expected": 8,
+              "completed": 8,
+              "arms": [
+                {
+                  "id": "r1-s0-heavy0-actor0",
+                  "seat": 0,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r1-s1-heavy0-actor1",
+                  "seat": 0,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r1-s0-heavy0-actor1",
+                  "seat": 1,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r1-s1-heavy0-actor0",
+                  "seat": 1,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r0-s2-heavy0-actor0",
+                  "seat": 2,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r0-s3-heavy0-actor1",
+                  "seat": 2,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r0-s2-heavy0-actor1",
+                  "seat": 3,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r0-s3-heavy0-actor0",
+                  "seat": 3,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                }
+              ]
+            },
+            "convergence": {
+              "passed": true,
+              "tick": 17465,
+              "clients": 4,
+              "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+            },
+            "source": "test-results-roster-jitter-2026-12-05/linux/combat-4p-84/report.json"
+          },
+          {
+            "name": "2p-83",
+            "seats": 2,
+            "seed": 83,
+            "characters": [
+              "loopy",
+              "all-rounder"
+            ],
+            "uplinks": [
+              80,
+              20
+            ],
+            "passed": true,
+            "checks": 32,
+            "controls": {
+              "passed": true,
+              "total": 591,
+              "unaccepted": []
+            },
+            "visual": true,
+            "payloadVisual": true,
+            "terminal": {
+              "passed": true,
+              "expected": 8,
+              "completed": 8,
+              "arms": [
+                {
+                  "id": "r0-s0-heavy0-actor0",
+                  "seat": 0,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r0-s1-heavy0-actor1",
+                  "seat": 0,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r1-s0-heavy0-actor0",
+                  "seat": 0,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r1-s1-heavy0-actor1",
+                  "seat": 0,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r0-s0-heavy0-actor1",
+                  "seat": 1,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r0-s1-heavy0-actor0",
+                  "seat": 1,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r1-s0-heavy0-actor1",
+                  "seat": 1,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                },
+                {
+                  "id": "r1-s1-heavy0-actor0",
+                  "seat": 1,
+                  "entry": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "passed": true,
+                  "missedStart": false
+                }
+              ]
+            },
+            "convergence": {
+              "passed": true,
+              "tick": 11660,
+              "clients": 2,
+              "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+            },
+            "source": "test-results-roster-jitter-2026-12-05/linux/combat-2p-83/report.json"
+          }
+        ],
+        "flags": [],
+        "fighters": [
+          "mr-wrong",
+          "mrs-tasselbottom",
+          "moonshine",
+          "hulk-hoagie",
+          "swift",
+          "abe-lincoln",
+          "all-rounder",
+          "zane-corvo",
+          "velvet-reply",
+          "loopy"
+        ],
+        "terminalCompleted": 32,
+        "controls": 2848,
+        "startup": {
+          "passed": true,
+          "checks": 15
+        },
+        "passed": true
+      },
+      "sustainedRenderAudit": [
+        {
+          "case": "2p-17",
+          "seat": 0,
+          "dropped": 0,
+          "render": {
+            "n": 3984,
+            "p95": 0.20000000018626451,
+            "max": 1.3999999999068677
+          }
+        },
+        {
+          "case": "2p-17",
+          "seat": 1,
+          "dropped": 0,
+          "render": {
+            "n": 3984,
+            "p95": 0.20000000018626451,
+            "max": 0.8999999999068677
+          }
+        },
+        {
+          "case": "3p-211",
+          "seat": 0,
+          "dropped": 0,
+          "render": {
+            "n": 2795,
+            "p95": 0.20000000018626451,
+            "max": 1
+          }
+        },
+        {
+          "case": "3p-211",
+          "seat": 1,
+          "dropped": 0,
+          "render": {
+            "n": 2964,
+            "p95": 0.20000000018626451,
+            "max": 1.0999999998603016
+          }
+        },
+        {
+          "case": "3p-211",
+          "seat": 2,
+          "dropped": 0,
+          "render": {
+            "n": 2806,
+            "p95": 0.20000000018626451,
+            "max": 0.9000000001396984
+          }
+        },
+        {
+          "case": "4p-84",
+          "seat": 0,
+          "dropped": 0,
+          "render": {
+            "n": 2428,
+            "p95": 0.20000000018626451,
+            "max": 1.8999999999068677
+          }
+        },
+        {
+          "case": "4p-84",
+          "seat": 1,
+          "dropped": 0,
+          "render": {
+            "n": 2333,
+            "p95": 0.20000000018626451,
+            "max": 0.8999999999068677
+          }
+        },
+        {
+          "case": "4p-84",
+          "seat": 2,
+          "dropped": 0,
+          "render": {
+            "n": 2358,
+            "p95": 0.2999999998137355,
+            "max": 1
+          }
+        },
+        {
+          "case": "4p-84",
+          "seat": 3,
+          "dropped": 0,
+          "render": {
+            "n": 2352,
+            "p95": 0.20000000018626451,
+            "max": 1.8999999999068677
+          }
+        },
+        {
+          "case": "2p-83",
+          "seat": 0,
+          "dropped": 0,
+          "render": {
+            "n": 3777,
+            "p95": 0.20000000018626451,
+            "max": 0.7000000001862645
+          }
+        },
+        {
+          "case": "2p-83",
+          "seat": 1,
+          "dropped": 0,
+          "render": {
+            "n": 3756,
+            "p95": 0.20000000018626451,
+            "max": 1
+          }
+        }
+      ],
+      "sourceReports": [
+        {
+          "path": "test-results-roster-jitter-2026-12-05/linux/response-local-0-2p/report.json",
+          "bytes": 1976967,
+          "cases": 5,
+          "partialImport": false,
+          "passed": true,
+          "sha256": "b52ed6668185dcf4eadaad3da5a88e244e003876acba677441207760d3ceb79f"
+        },
+        {
+          "path": "test-results-roster-jitter-2026-12-05/linux/response-local-0-3p/report.json",
+          "bytes": 2570004,
+          "cases": 4,
+          "partialImport": false,
+          "passed": true,
+          "sha256": "bf72f4e8603df06c39ae0202eba3f8cf1434c5ca9328512e8eaa4283258bad6c"
+        },
+        {
+          "path": "test-results-roster-jitter-2026-12-05/linux/response-local-0-4p/report.json",
+          "bytes": 3161353,
+          "cases": 3,
+          "partialImport": false,
+          "passed": true,
+          "sha256": "029314667ac813b1c49a8d78bf7ef3c0111219511935d9118d6ea33121428ae0"
+        },
+        {
+          "path": "test-results-roster-jitter-2026-12-05/linux/response-online-17-2p/report.json",
+          "bytes": 56811356,
+          "cases": 5,
+          "partialImport": false,
+          "passed": true,
+          "sha256": "e19b02fab137a994a0e204cc4745b2946a23464d514c09e7f00304e2f040d8c9"
+        },
+        {
+          "path": "test-results-roster-jitter-2026-12-05/linux/response-online-17-3p/report.json",
+          "bytes": 63272541,
+          "cases": 4,
+          "partialImport": false,
+          "passed": true,
+          "sha256": "0515e26027fb4b02bcf9f45ea562ecf32f24a34369709fb6866eb34b1141162d"
+        },
+        {
+          "path": "test-results-roster-jitter-2026-12-05/linux/response-online-17-4p/report.json",
+          "bytes": 54792268,
+          "cases": 3,
+          "partialImport": false,
+          "passed": true,
+          "sha256": "b5c9f5a0bc9e7e60d87c9a954919d023c5eb3e90f83b8aa673ec4256d17c0a6f"
+        },
+        {
+          "path": "test-results-roster-jitter-2026-12-05/linux/response-online-84-2p/report.json",
+          "bytes": 55446448,
+          "cases": 5,
+          "partialImport": false,
+          "passed": true,
+          "sha256": "de130353ed1c62969090b45ae0f55352a6d03175d582a825ed6b83e09044917b"
+        },
+        {
+          "path": "test-results-roster-jitter-2026-12-05/linux/response-online-84-3p/report.json",
+          "bytes": 61741255,
+          "cases": 4,
+          "partialImport": false,
+          "passed": true,
+          "sha256": "26964db1589c7dde1cd40f54c3e766c448d8e80f574da9a6eb43f46ea2b2984c"
+        },
+        {
+          "path": "test-results-roster-jitter-2026-12-05/linux/response-online-84-4p/report.json",
+          "bytes": 54613010,
+          "cases": 3,
+          "partialImport": false,
+          "passed": true,
+          "sha256": "8ded9354c3861270aaffacfc0f5e23000394566c7990dd6c46c20195ed589117"
+        },
+        {
+          "path": "test-results-roster-jitter-2026-12-05/linux/response-online-211-2p/report.json",
+          "bytes": 57043116,
+          "cases": 5,
+          "partialImport": false,
+          "passed": true,
+          "sha256": "5a1e2d379216af8ad9fed1e9d7f6cfcfdd0fecd0c986a1571da7b38741331189"
+        },
+        {
+          "path": "test-results-roster-jitter-2026-12-05/linux/response-online-211-3p/report.json",
+          "bytes": 61484827,
+          "cases": 4,
+          "partialImport": false,
+          "passed": true,
+          "sha256": "1fb689ea2a6b03b168edb64a7d7e30bad47d40b938786453971e4e60fb6a9f78"
+        },
+        {
+          "path": "test-results-roster-jitter-2026-12-05/linux/response-online-211-4p/report.json",
+          "bytes": 52093631,
+          "cases": 3,
+          "partialImport": false,
+          "passed": true,
+          "sha256": "197a820f26d23364d9b99446e11b610af7029489a9b2d156bdb1fd35471b338e"
+        }
+      ]
+    }
+  },
+  "source": {
+    "runtimeChanges": [],
+    "changed": [
+      "scripts/bench/canonical-main-scene.cjs",
+      "scripts/bench/canonical-sustained-combat.cjs"
+    ],
+    "added": [
+      "scripts/bench/canonical-main-roster.cjs",
+      "scripts/bench/canonical-main-roster.test.cjs",
+      "scripts/bench/canonical-grab-station.cjs",
+      "scripts/bench/canonical-grab-station.test.cjs",
+      "scripts/bench/fixtures/hoagie-swift-grab.json"
+    ],
+    "unchangedWorkloadGate": true,
+    "currentMismatches": [],
+    "productionChanged": false
+  },
+  "negativeControl": {
+    "passed": true,
+    "method": "Original three-player 20-check / six-terminal failure remains rejected by the final aggregate analyzer.",
+    "flags": [
+      {
+        "scope": "qualification",
+        "message": "job/source verification failed"
+      },
+      {
+        "case": "3p-211",
+        "error": "AssertionError [ERR_ASSERTION]: page.waitForFunction: Timeout 2000ms exceeded.\n    at exports.run (<repo>\\scripts\\bench\\canonical-sustained-combat.cjs:34:110)\n    at async <repo>\\scripts\\bench\\canonical-main-scene.cjs:59:29\n\nfalse !== true\n\n    at <repo>\\scripts\\bench\\canonical-main-scene.cjs:69:20\n    at runNextTicks (node:internal/process/task_queues:64:5)\n    at process.processImmediate (node:internal/timers:472:9)",
+        "checks": 20,
+        "expectedChecks": 32,
+        "terminal": {
+          "passed": true,
+          "expected": 6,
+          "completed": 6,
+          "failed": []
+        },
+        "actualRoster": [
+          "moonshine",
+          "hulk-hoagie",
+          "swift"
+        ],
+        "requestedRoster": "moonshine,hulk-hoagie,swift"
+      }
+    ]
+  },
+  "collector": {
+    "preservedCompletedRooms": 39,
+    "snapshotBytes": 485407661,
+    "sha256": "2c6a3ffed3de1b4a7a06b751cc02c11cccc27fca34191b3ee78428c5681f9a3f",
+    "method": "Exact imported completed cases plus bounded remaining batches, globally revalidated. Partial capture alone does not pass."
+  },
+  "fixtureCorrection": {
+    "originalFailurePreserved": true,
+    "originalReport": "native-bounded/combat-3p-211/report.json",
+    "completedChecks": 20,
+    "completedTerminalSequences": 6,
+    "requiredTerminalSequences": 8,
+    "diagnosis": "Generic 23-unit station misses eligible shielding Swift under shipped Hoagie grab geometry. Authored 48/12 becomes world-space 36/9. Fixture now uses engine world coordinates relative to observed holder and a tighter setup tolerance. Collision/gameplay rules unchanged.",
+    "negativeGeometry": "scripts/bench/fixtures/hoagie-swift-grab.json",
+    "tests": "Six roster/geometry tests; original collision miss retained and centered contact tested in both facings."
+  },
+  "cadenceReview": {
+    "status": "Open; retain software-rendered cadence and profiled stress failure before GPU/WAN/staging signoff.",
+    "unprofiledLinux": {
+      "flaggedActionWindows": 144,
+      "onlinePresentationP95Ms": 43.5,
+      "onlinePresentationMaxMs": 70.6,
+      "onlineCompletionMaxMs": 73,
+      "localFourPlayerCompletionP95Ms": 69.8,
+      "localFourPlayerCompletionMaxMs": 75
+    },
+    "profiledCases": [
+      {
+        "seed": 17,
+        "passed": false,
+        "lostEdges": [
+          {
+            "time": 15665.399999999907,
+            "faceAttackHeld": false,
+            "rightStickHeld": false,
+            "held": 0,
+            "pressed": 0,
+            "released": 16,
+            "playerId": "player_1796503199679_omzwck",
+            "tick": 558,
+            "seq": 558
+          }
+        ],
+        "largestGapMs": 57.6999999997206,
+        "readbackEvidence": [
+          {
+            "seat": 0,
+            "name": "GLES2::ReadPixels",
+            "thread": "CrRendererMain",
+            "pid": 478,
+            "tid": 478,
+            "startMs": 6.6799999995231625,
+            "durationMs": 52.794,
+            "args": {}
+          },
+          {
+            "seat": 1,
+            "name": "GLES2::ReadPixels",
+            "thread": "CrRendererMain",
+            "pid": 478,
+            "tid": 478,
+            "startMs": 21.00600000047684,
+            "durationMs": 52.794,
+            "args": {}
+          },
+          {
+            "seat": 3,
+            "name": "GLES2::ReadPixels",
+            "thread": "CrRendererMain",
+            "pid": 478,
+            "tid": 478,
+            "startMs": 1.1359999995231629,
+            "durationMs": 52.794,
+            "args": {}
+          }
+        ]
+      },
+      {
+        "seed": 211,
+        "passed": true,
+        "lostEdges": [],
+        "largestGapMs": 80.09999999962747,
+        "readbackEvidence": [
+          {
+            "seat": 0,
+            "name": "GLES2::ReadPixels",
+            "thread": "CrRendererMain",
+            "pid": 889,
+            "tid": 889,
+            "startMs": -30.866999999523163,
+            "durationMs": 73.239,
+            "args": {}
+          },
+          {
+            "seat": 1,
+            "name": "GLES2::ReadPixels",
+            "thread": "CrRendererMain",
+            "pid": 889,
+            "tid": 889,
+            "startMs": -23.832,
+            "durationMs": 73.239,
+            "args": {}
+          },
+          {
+            "seat": 2,
+            "name": "GLES2::ReadPixels",
+            "thread": "CrRendererMain",
+            "pid": 889,
+            "tid": 889,
+            "startMs": 7.553,
+            "durationMs": 73.239,
+            "args": {}
+          },
+          {
+            "seat": 3,
+            "name": "GLES2::ReadPixels",
+            "thread": "CrRendererMain",
+            "pid": 889,
+            "tid": 889,
+            "startMs": 1.295,
+            "durationMs": 73.239,
+            "args": {}
+          }
+        ]
+      }
+    ],
+    "inference": "Separate profiled windows overlap long Chromium Commit / GLES2::ReadPixels / command-buffer waits, with program/native self-time dominating. This supports a software-compositor bottleneck; it does not uniquely attribute every original unprofiled gap. The failed profiled release is not declared fixed.",
+    "failedProfileRelease": {
+      "tick": 558,
+      "seq": 558,
+      "released": 16,
+      "serverTick": 571,
+      "lateTicks": 13,
+      "unchangedDeadline": 12,
+      "requestedUpstreamMs": 230,
+      "actualUpstreamMs": 230.3926,
+      "retryRequestedMs": 100,
+      "retryFifoWaitMs": 63.9414,
+      "result": "too-old"
+    },
+    "freshUnprofiledConfirmations": [
+      {
+        "trial": 1,
+        "seed": 17,
+        "seats": 4,
+        "actions": 32,
+        "passed": true,
+        "lost": 0,
+        "convergence": true,
+        "source": "linux-cadence-confirm-v2/trial-1/report.json"
+      },
+      {
+        "trial": 2,
+        "seed": 17,
+        "seats": 4,
+        "actions": 32,
+        "passed": true,
+        "lost": 0,
+        "convergence": true,
+        "source": "linux-cadence-confirm-v2/trial-2/report.json"
+      }
+    ],
+    "profileMethod": "CPU/task profiles are separate diagnostic runs. Nested trace durations overlap and are not added; global compositor spans can overlap several client windows."
+  },
+  "next": [
+    "Qualify cadence on GPU-backed Linux and independent client machines; retain the ReadPixels/software-rendering distinction.",
+    "Investigate the profiled late Attack release with clock/headroom diagnostics and original identities/deadlines; unprofiled confirmations do not explain or erase it.",
+    "Complete independent-machine WAN, physical-input/display and controlled staging before enabling production."
+  ],
+  "analysis": {
+    "script": "scripts/bench/roster-jitter-analysis.cjs",
+    "sha256": "0ac97c464a024d84ee85a2f6fc7a8a78342ab70813f664450e10b8bf41d3cdf3",
+    "finalizedAfterTimedCapture": true,
+    "rawRoot": "test-results-roster-jitter-2026-12-05",
+    "command": "node --max-old-space-size=12288 scripts/bench/roster-jitter-analysis.cjs test-results-roster-jitter-2026-12-05"
+  },
+  "validation": {
+    "benchmarkTests": 50,
+    "benchmarkTestsPassed": 50,
+    "documentationLinks": 1699,
+    "markdownFiles": 74,
+    "brokenLinks": 0,
+    "utf8": true,
+    "benchmarkSyntax": true,
+    "negativeControlRejected": true,
+    "taskContainersRemoved": true,
+    "runtimeSourceMismatches": 0
+  }
+}

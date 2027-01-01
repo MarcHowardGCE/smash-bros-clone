@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { renderStageSelectScreen } from '../StageSelectScreen';
-import type { StageConfig } from '../../stages/stageConfig';
+import { STAGES, type StageConfig } from '../../stages/stageConfig';
 
 describe('StageSelectScreen', () => {
   let container: HTMLElement;
@@ -27,6 +27,27 @@ describe('StageSelectScreen', () => {
 
   afterEach(() => {
     document.body.removeChild(container);
+  });
+
+  it('returns through the panorama to the column that entered it', () => {
+    const screen = renderStageSelectScreen(container, STAGES, vi.fn());
+    const highlighted = () => container.querySelector<HTMLElement>('[data-previewed]')?.dataset.stageIdx;
+    const move = (key: string) => window.dispatchEvent(new KeyboardEvent('keydown', {key}));
+    try {
+      for (const start of [6, 7, 8]) {
+        container.querySelector<HTMLElement>('[data-stage-idx="' + start + '"]')!.focus();
+        move('ArrowDown');
+        expect(highlighted()).toBe('9');
+        move('ArrowDown');
+        expect(highlighted()).toBe('10');
+        move('ArrowUp');
+        expect(highlighted()).toBe('9');
+        move('ArrowUp');
+        expect(highlighted()).toBe(String(start));
+      }
+    } finally {
+      screen.destroy();
+    }
   });
 
   it('ignores repeated Enter and still allows a genuine Enter confirmation', () => {

@@ -18,7 +18,7 @@ interface BootResult {
     focusMenuControl: Mock<[string], void>;
   };
   triggerLocalPlaySetupBack: () => void;
-  loadPilot: Mock<[], Promise<null>>;
+  loadPilot: { mock: { calls: unknown[][] } };
   showLocalPlaySetupCalls: Array<{ initial: SetupResult | null }>;
   getShowLobbyCalls: () => number;
   showCharacterSelectCalls: Array<{
@@ -100,7 +100,9 @@ const bootMainWithMocks = async (
     destroy(): void {}
   }
 
-  const loadPilot = vi.fn(async () => null);
+  const loadPilot = vi.fn(async (_extended: boolean, ids: string[]) => ({
+    characters: Object.fromEntries(ids.map(id => [id, { idle: { frames: [{}] } }])),
+  }));
   vi.doMock('../renderer/fullbody/FullBodyPilot.js', () => ({ preloadFullBodyPilot: loadPilot }));
   vi.doMock('../renderer/fullbody/KOPresentation.js',()=>({KOPresentation:class{tick(){}destroy(){}clear(){}spawn(){}update(){}setAssets(){}hasSpecialKO(){return false;}getDiagnostics(){return [];}}}));
 
@@ -114,7 +116,7 @@ const bootMainWithMocks = async (
 
   vi.doMock("../renderer/StageRenderer.js", () => ({
     StageRenderer: class StageRenderer {
-      ready = Promise.resolve();
+      ready = Promise.resolve(true);
     },
     waitForStageAsset: (pending: Promise<unknown>) => pending,
   }));
@@ -304,6 +306,7 @@ const bootMainWithMocks = async (
       hidePauseOverlay(): void {}
       hideRoomCode(): void {}
       showCountdown(): void {}
+      showArtworkLoading(): void {}
       showMatch(): void {}
       showLocalResult(): void {}
       updateHUD(): void {}
@@ -387,6 +390,7 @@ const bootMainWithMocks = async (
 
 describe("main local play flow wiring", () => {
   beforeEach(() => {
+    HTMLImageElement.prototype.decode = async () => {};
     document.body.innerHTML = "";
   });
 
@@ -418,7 +422,7 @@ describe("main local play flow wiring", () => {
 
     runtime.showCharacterSelectCalls[0]?.onSelected([]);
 
-    expect(runtime.localMatchCtorCalls).toHaveLength(1);
+    await vi.waitFor(() => expect(runtime.localMatchCtorCalls).toHaveLength(1));
     const controllers = runtime.localMatchCtorCalls[0]?.controllers ?? [];
     expect(controllers).toHaveLength(2);
 
@@ -445,6 +449,7 @@ describe("main local play flow wiring", () => {
     runtime.uiInstance.onLocalPlay?.();
     await flush();
     runtime.showCharacterSelectCalls[0]?.onSelected([]);
+    await vi.waitFor(() => expect(runtime.localMatchCtorCalls).toHaveLength(1));
 
     const controllers = runtime.localMatchCtorCalls[0]?.controllers ?? [];
     expect(controllers).toHaveLength(2);
@@ -474,12 +479,12 @@ describe("main local play flow wiring", () => {
       { id: 'swift', displayName: 'Swift' },
     ]);
     await flush();
-    expect(runtime.localMatchCtorCalls).toHaveLength(1);
+    await vi.waitFor(() => expect(runtime.localMatchCtorCalls).toHaveLength(1));
     runtime.uiInstance.onLocalPlayAgain?.();
     await flush();
 
     expect(runtime.showLocalPlaySetupCalls).toHaveLength(1);
-    expect(runtime.localMatchCtorCalls).toHaveLength(2);
+    await vi.waitFor(() => expect(runtime.localMatchCtorCalls).toHaveLength(2));
     expect(runtime.localMatchCtorCalls[1]?.characterIds).toEqual(
       runtime.localMatchCtorCalls[0]?.characterIds,
     );
@@ -564,7 +569,7 @@ describe("main local play flow wiring", () => {
       { id: "all-rounder", displayName: "All-Rounder" },
     ]);
 
-    expect(runtime.localMatchCtorCalls).toHaveLength(1);
+    await vi.waitFor(() => expect(runtime.localMatchCtorCalls).toHaveLength(1));
     await vi.waitFor(() => expect(runtime.loadPilot.mock.calls).toEqual([
       [false, []],
       [false, ["abe-lincoln"], false, true],
@@ -592,7 +597,7 @@ describe("main local play flow wiring", () => {
       { id: "abe-lincoln", displayName: "Abe Lincoln" },
     ]);
 
-    expect(runtime.localMatchCtorCalls).toHaveLength(1);
+    await vi.waitFor(() => expect(runtime.localMatchCtorCalls).toHaveLength(1));
     const call = runtime.localMatchCtorCalls[0];
     expect(call?.characterIds).toEqual({
       "local-p1": "abe-lincoln",
@@ -615,7 +620,7 @@ describe("main local play flow wiring", () => {
     await flush();
     runtime.showCharacterSelectCalls[0]?.onSelected([]);
 
-    expect(runtime.localMatchCtorCalls).toHaveLength(1);
+    await vi.waitFor(() => expect(runtime.localMatchCtorCalls).toHaveLength(1));
     const controllers = runtime.localMatchCtorCalls[0]?.controllers ?? [];
     expect(controllers).toHaveLength(4);
 
@@ -668,7 +673,7 @@ describe("main local play flow wiring", () => {
     await flush();
     runtime.showCharacterSelectCalls[0]?.onSelected([]);
 
-    expect(runtime.localMatchCtorCalls).toHaveLength(1);
+    await vi.waitFor(() => expect(runtime.localMatchCtorCalls).toHaveLength(1));
     const controllers = runtime.localMatchCtorCalls[0]?.controllers ?? [];
     expect(controllers).toHaveLength(2);
 

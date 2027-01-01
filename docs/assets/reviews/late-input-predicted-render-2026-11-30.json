@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-30",
+  "scope": "Local explicit opt-in pilot; not deployed",
+  "browser": "158.0.8127.37",
+  "method": "Actual GameClient, native keyboard and rAF in two isolated Chrome contexts; no Pixi artwork",
+  "delays": {
+    "upstreamInputMs": 120,
+    "remoteCommandMs": 120,
+    "anchorMs": 200
+  },
+  "passed": true,
+  "checks": [
+    {
+      "name": "canonical movement and acknowledgement",
+      "renderFrames": 97,
+      "hitCallbacks": 0,
+      "modelTick": 101,
+      "resyncs": 0
+    },
+    {
+      "name": "confirmed hit reaches shadow replay",
+      "renderFrames": 230,
+      "hitCallbacks": 1,
+      "modelTick": 234,
+      "resyncs": 0
+    },
+    {
+      "name": "pause/resume rebased",
+      "renderFrames": 232,
+      "hitCallbacks": 1,
+      "modelTick": 232,
+      "resyncs": 0
+    },
+    {
+      "name": "credentialed reconnect",
+      "renderFrames": 234,
+      "hitCallbacks": 1,
+      "modelTick": 231,
+      "resyncs": 0
+    },
+    {
+      "name": "mixed-capability timeout falls back to legacy"
+    }
+  ],
+  "browserErrors": [],
+  "regressions": {
+    "enginePassed": 1229,
+    "engineSkipped": 1,
+    "clientPassed": 1583,
+    "serverPassed": 902,
+    "serverSkipped": 16
+  },
+  "limits": [
+    "Selective packet delay, not whole-connection WAN emulation",
+    "No production or Pixi visual signoff",
+    "Confirmed-only hit effects; speculative effect cancellation not implemented",
+    "12-tick provisional server settlement deadline; later commands rejected",
+    "State-edge audio can miss cues between settled anchors"
+  ]
+}

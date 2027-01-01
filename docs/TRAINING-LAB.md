@@ -50,7 +50,9 @@ Playback options:
 - Repeat delay of 0, 60 or 120 simulation ticks. Positive gaps are neutral inputs, including release edges. Slow motion also slows this delay in real time.
 - Manual arena reset rewinds a playing tape. Repeats themselves retain the live arena state, and an automatic fall reset can occur mid-tape; identical inputs do not promise identical outcomes from different positions.
 
-Slot data is versioned and contains only bounded input frames and source-fighter metadata. Analog values, action masks, jump-button counts and schema version are validated on load. There is no online upload or account synchronization.
+All ten fighters use the same three slots on this device. Existing version-1 recordings, including Zane Corvo and The Velvet Reply, load in place. If a previously saved slot looked empty, reopen Free Practice and check that slot before recording over it. You can keep your lesson progress.
+
+Slots 1–3 use local storage keys `eth:dojo:routine:v1:0` through `eth:dojo:routine:v1:2`. On load the game checks the version, [playable fighter ID](../packages/shared/src/constants/characters.ts), size and every input frame, including controller flags. Invalid slots show as empty with playback disabled. Switching slots leaves the saved bytes intact. Only supported input fields and source-fighter metadata enter playback. There is no online upload or account synchronization. [Verification procedure](guides/TESTING.md#dojo-recording-integrity)
 
 ## Fatigue and input trace
 

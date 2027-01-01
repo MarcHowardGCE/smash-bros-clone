@@ -73,3 +73,13 @@ export{canHitContact,recordHitContact,contactStaleMultiplier}from'./hitbox/conta
 export {airDodgeTravelScale,airDodgeTravelSpeed,airDodgeAllowsLedge} from './physics/airDodgeMotion.js';
 
 export {selectAttackMove,resolveAttackFlick,type AttackFlickMemory} from './moves/inputSelection.js';
+
+export { encodeCheckpoint, decodeCheckpoint, checkpointFingerprint } from './checkpointCodec.js';
+
+export { TickInputHistory, type TickCommand, type CommandResult } from './TickInputHistory.js';
+export { parseTickCommand } from './TickCommandValidation.js';
+export { TickInputScheduler } from './TickInputScheduler.js';
+
+export { CanonicalInputClock, type InputEpochOffer, type TickProbe } from './CanonicalInputClock.js';
+
+export { encodeCheckpointGraph, decodeCheckpointGraph } from './checkpointCodec.js';

@@ -1,0 +1,1833 @@
+{
+  "date": "2026-12-03",
+  "productionChanged": false,
+  "method": "Test-only DOM keyboard events through InputManager, armed by local predicted hitlag; no rewritten commands or checkpoint state; same-machine Chrome",
+  "cases": [
+    {
+      "name": "loopback-2p",
+      "roomPassed": true,
+      "seats": 2,
+      "contacts": 52,
+      "acceptedEdges": 256,
+      "convergence": {
+        "passed": true,
+        "tick": 5003,
+        "clients": 2,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "hitlag": {
+        "passed": true,
+        "completed": 4,
+        "failed": 0,
+        "unavailable": 0,
+        "expectedArms": 4,
+        "views": [
+          {
+            "arms": [
+              {
+                "id": "r0-s0-jab0-actor0",
+                "phase": "r0-s0-jab0",
+                "stage": 3,
+                "completed": true,
+                "unavailable": false,
+                "matched": [
+                  {
+                    "head": 966,
+                    "tick": 966,
+                    "seq": 966,
+                    "hitlag": 7,
+                    "type": "keydown",
+                    "accepted": true
+                  },
+                  {
+                    "head": 967,
+                    "tick": 967,
+                    "seq": 967,
+                    "hitlag": 6,
+                    "type": "keyup",
+                    "accepted": true
+                  },
+                  {
+                    "head": 968,
+                    "tick": 968,
+                    "seq": 968,
+                    "hitlag": 5,
+                    "type": "keydown",
+                    "accepted": true
+                  }
+                ]
+              },
+              {
+                "id": "r0-s1-jab0-actor1",
+                "phase": "r0-s1-jab0",
+                "stage": 3,
+                "completed": true,
+                "unavailable": false,
+                "matched": [
+                  {
+                    "head": 2837,
+                    "tick": 2837,
+                    "seq": 2837,
+                    "hitlag": 7,
+                    "type": "keydown",
+                    "accepted": true
+                  },
+                  {
+                    "head": 2838,
+                    "tick": 2838,
+                    "seq": 2838,
+                    "hitlag": 6,
+                    "type": "keyup",
+                    "accepted": true
+                  },
+                  {
+                    "head": 2839,
+                    "tick": 2839,
+                    "seq": 2839,
+                    "hitlag": 5,
+                    "type": "keydown",
+                    "accepted": true
+                  }
+                ]
+              }
+            ],
+            "completed": 2,
+            "unavailable": 0,
+            "failed": 0
+          },
+          {
+            "arms": [
+              {
+                "id": "r0-s0-jab0-actor1",
+                "phase": "r0-s0-jab0",
+                "stage": 3,
+                "completed": true,
+                "unavailable": false,
+                "matched": [
+                  {
+                    "head": 966,
+                    "tick": 966,
+                    "seq": 966,
+                    "hitlag": 7,
+                    "type": "keydown",
+                    "accepted": true
+                  },
+                  {
+                    "head": 967,
+                    "tick": 967,
+                    "seq": 967,
+                    "hitlag": 6,
+                    "type": "keyup",
+                    "accepted": true
+                  },
+                  {
+                    "head": 968,
+                    "tick": 968,
+                    "seq": 968,
+                    "hitlag": 5,
+                    "type": "keydown",
+                    "accepted": true
+                  }
+                ]
+              },
+              {
+                "id": "r0-s1-jab0-actor0",
+                "phase": "r0-s1-jab0",
+                "stage": 3,
+                "completed": true,
+                "unavailable": false,
+                "matched": [
+                  {
+                    "head": 2837,
+                    "tick": 2837,
+                    "seq": 2837,
+                    "hitlag": 7,
+                    "type": "keydown",
+                    "accepted": true
+                  },
+                  {
+                    "head": 2838,
+                    "tick": 2838,
+                    "seq": 2838,
+                    "hitlag": 6,
+                    "type": "keyup",
+                    "accepted": true
+                  },
+                  {
+                    "head": 2839,
+                    "tick": 2839,
+                    "seq": 2839,
+                    "hitlag": 5,
+                    "type": "keydown",
+                    "accepted": true
+                  }
+                ]
+              }
+            ],
+            "completed": 2,
+            "unavailable": 0,
+            "failed": 0
+          }
+        ]
+      },
+      "audits": [
+        {
+          "uniqueContacts": 26,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 337,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 0,
+          "overlapFrames": 0,
+          "passed": true
+        },
+        {
+          "uniqueContacts": 26,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 337,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 0,
+          "overlapFrames": 0,
+          "passed": true
+        }
+      ],
+      "workloadStatus": [
+        {
+          "commands": 4592,
+          "inputReplays": 4058,
+          "authorities": 743,
+          "authorityReuses": 226,
+          "predictedMatches": 0,
+          "predictedMismatches": 0,
+          "anchorBytes": 5768975,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "pacingWaits": 69,
+          "unissuedSlots": 65,
+          "remoteRecovery": {
+            "drops": 0,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 0,
+            "historicalProximityAborts": 0,
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 0,
+            "tick": 4635
+          },
+          "defensivePlayback": {
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 0,
+            "aborts": 0,
+            "maxLag": 0,
+            "active": []
+          },
+          "presentationHistory": {
+            "verifiedAnchors": 0,
+            "archivedFrames": 0,
+            "reads": 0,
+            "frames": 0
+          },
+          "inputTransit": {
+            "lead": 6,
+            "observations": 4566,
+            "adjustments": 0,
+            "maxLead": 8,
+            "activeLead": 6,
+            "adaptive": true
+          },
+          "checkpointDiagnostics": false,
+          "commandRetry": {
+            "retried": 8,
+            "hedged": 0,
+            "exhausted": 0,
+            "expired": 0,
+            "untracked": 0,
+            "pending": 0
+          },
+          "mismatches": [],
+          "tick": 4635,
+          "needsResync": false,
+          "percents": {
+            "player_1796308691295_npdowp": 57.74238,
+            "player_1796308691300_psq45z": 57.74238
+          },
+          "positions": {
+            "player_1796308691295_npdowp": {
+              "x": 603.4973358712814,
+              "y": 472
+            },
+            "player_1796308691300_psq45z": {
+              "x": 657.0753215558569,
+              "y": 472
+            }
+          }
+        },
+        {
+          "commands": 4570,
+          "inputReplays": 4022,
+          "authorities": 743,
+          "authorityReuses": 218,
+          "predictedMatches": 0,
+          "predictedMismatches": 0,
+          "anchorBytes": 5768975,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "pacingWaits": 47,
+          "unissuedSlots": 43,
+          "remoteRecovery": {
+            "drops": 0,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 0,
+            "historicalProximityAborts": 0,
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 0,
+            "tick": 4635
+          },
+          "defensivePlayback": {
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 0,
+            "aborts": 0,
+            "maxLag": 0,
+            "active": []
+          },
+          "presentationHistory": {
+            "verifiedAnchors": 0,
+            "archivedFrames": 0,
+            "reads": 0,
+            "frames": 0
+          },
+          "inputTransit": {
+            "lead": 6,
+            "observations": 4588,
+            "adjustments": 0,
+            "maxLead": 8,
+            "activeLead": 6,
+            "adaptive": true
+          },
+          "checkpointDiagnostics": false,
+          "commandRetry": {
+            "retried": 10,
+            "hedged": 0,
+            "exhausted": 0,
+            "expired": 0,
+            "untracked": 0,
+            "pending": 0
+          },
+          "mismatches": [],
+          "tick": 4635,
+          "needsResync": false,
+          "percents": {
+            "player_1796308691295_npdowp": 57.74238,
+            "player_1796308691300_psq45z": 57.74238
+          },
+          "positions": {
+            "player_1796308691295_npdowp": {
+              "x": 603.4973358712814,
+              "y": 472
+            },
+            "player_1796308691300_psq45z": {
+              "x": 657.0753215558569,
+              "y": 472
+            }
+          }
+        }
+      ],
+      "postExport": [
+        {
+          "commands": 4874,
+          "inputReplays": 4359,
+          "authorities": 786,
+          "authorityReuses": 247,
+          "predictedMatches": 0,
+          "predictedMismatches": 0,
+          "anchorBytes": 6122179,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "pacingWaits": 148,
+          "unissuedSlots": 164,
+          "remoteRecovery": {
+            "drops": 0,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 0,
+            "historicalProximityAborts": 0,
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 0,
+            "tick": 5019
+          },
+          "defensivePlayback": {
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 0,
+            "aborts": 0,
+            "maxLag": 0,
+            "active": []
+          },
+          "presentationHistory": {
+            "verifiedAnchors": 0,
+            "archivedFrames": 0,
+            "reads": 0,
+            "frames": 0
+          },
+          "inputTransit": {
+            "lead": 6,
+            "observations": 4851,
+            "adjustments": 0,
+            "maxLead": 8,
+            "activeLead": 6,
+            "adaptive": true
+          },
+          "checkpointDiagnostics": false,
+          "commandRetry": {
+            "retried": 66,
+            "hedged": 0,
+            "exhausted": 0,
+            "expired": 0,
+            "untracked": 0,
+            "pending": 1
+          },
+          "mismatches": [],
+          "tick": 5019,
+          "needsResync": false,
+          "percents": {
+            "player_1796308691295_npdowp": 57.74238,
+            "player_1796308691300_psq45z": 57.74238
+          },
+          "positions": {
+            "player_1796308691295_npdowp": {
+              "x": 603.4973358712814,
+              "y": 472
+            },
+            "player_1796308691300_psq45z": {
+              "x": 657.0753215558569,
+              "y": 472
+            }
+          }
+        },
+        {
+          "commands": 4854,
+          "inputReplays": 4367,
+          "authorities": 786,
+          "authorityReuses": 237,
+          "predictedMatches": 0,
+          "predictedMismatches": 0,
+          "anchorBytes": 6122179,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "pacingWaits": 111,
+          "unissuedSlots": 144,
+          "remoteRecovery": {
+            "drops": 0,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 0,
+            "historicalProximityAborts": 0,
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 0,
+            "tick": 5019
+          },
+          "defensivePlayback": {
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 0,
+            "aborts": 0,
+            "maxLag": 0,
+            "active": []
+          },
+          "presentationHistory": {
+            "verifiedAnchors": 0,
+            "archivedFrames": 0,
+            "reads": 0,
+            "frames": 0
+          },
+          "inputTransit": {
+            "lead": 6,
+            "observations": 4871,
+            "adjustments": 0,
+            "maxLead": 8,
+            "activeLead": 6,
+            "adaptive": true
+          },
+          "checkpointDiagnostics": false,
+          "commandRetry": {
+            "retried": 91,
+            "hedged": 0,
+            "exhausted": 0,
+            "expired": 0,
+            "untracked": 0,
+            "pending": 1
+          },
+          "mismatches": [],
+          "tick": 5019,
+          "needsResync": false,
+          "percents": {
+            "player_1796308691295_npdowp": 57.74238,
+            "player_1796308691300_psq45z": 57.74238
+          },
+          "positions": {
+            "player_1796308691295_npdowp": {
+              "x": 603.4973358712814,
+              "y": 472
+            },
+            "player_1796308691300_psq45z": {
+              "x": 657.0753215558569,
+              "y": 472
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "jitter-2p",
+      "roomPassed": true,
+      "seats": 2,
+      "contacts": 52,
+      "acceptedEdges": 246,
+      "convergence": {
+        "passed": true,
+        "tick": 5179,
+        "clients": 2,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "hitlag": {
+        "passed": true,
+        "completed": 2,
+        "failed": 0,
+        "unavailable": 2,
+        "expectedArms": 4,
+        "views": [
+          {
+            "arms": [
+              {
+                "id": "r0-s0-jab0-actor0",
+                "phase": "r0-s0-jab0",
+                "stage": 3,
+                "completed": true,
+                "unavailable": false,
+                "matched": [
+                  {
+                    "head": 973,
+                    "tick": 973,
+                    "seq": 973,
+                    "hitlag": 7,
+                    "type": "keydown",
+                    "accepted": true
+                  },
+                  {
+                    "head": 974,
+                    "tick": 974,
+                    "seq": 974,
+                    "hitlag": 6,
+                    "type": "keyup",
+                    "accepted": true
+                  },
+                  {
+                    "head": 975,
+                    "tick": 975,
+                    "seq": 975,
+                    "hitlag": 5,
+                    "type": "keydown",
+                    "accepted": true
+                  }
+                ]
+              },
+              {
+                "id": "r0-s1-jab0-actor1",
+                "phase": "r0-s1-jab0",
+                "stage": 0,
+                "completed": false,
+                "unavailable": true,
+                "matched": []
+              }
+            ],
+            "completed": 1,
+            "unavailable": 1,
+            "failed": 0
+          },
+          {
+            "arms": [
+              {
+                "id": "r0-s0-jab0-actor1",
+                "phase": "r0-s0-jab0",
+                "stage": 0,
+                "completed": false,
+                "unavailable": true,
+                "matched": []
+              },
+              {
+                "id": "r0-s1-jab0-actor0",
+                "phase": "r0-s1-jab0",
+                "stage": 3,
+                "completed": true,
+                "unavailable": false,
+                "matched": [
+                  {
+                    "head": 2945,
+                    "tick": 2945,
+                    "seq": 2945,
+                    "hitlag": 7,
+                    "type": "keydown",
+                    "accepted": true
+                  },
+                  {
+                    "head": 2946,
+                    "tick": 2946,
+                    "seq": 2946,
+                    "hitlag": 6,
+                    "type": "keyup",
+                    "accepted": true
+                  },
+                  {
+                    "head": 2947,
+                    "tick": 2947,
+                    "seq": 2947,
+                    "hitlag": 5,
+                    "type": "keydown",
+                    "accepted": true
+                  }
+                ]
+              }
+            ],
+            "completed": 1,
+            "unavailable": 1,
+            "failed": 0
+          }
+        ]
+      },
+      "audits": [
+        {
+          "uniqueContacts": 26,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 309,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 0,
+          "overlapFrames": 0,
+          "passed": true
+        },
+        {
+          "uniqueContacts": 26,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 312,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 41,
+          "overlapFrames": 0,
+          "passed": true
+        }
+      ],
+      "workloadStatus": [
+        {
+          "commands": 4697,
+          "inputReplays": 20988,
+          "authorities": 663,
+          "authorityReuses": 378,
+          "predictedMatches": 0,
+          "predictedMismatches": 0,
+          "anchorBytes": 5148795,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "pacingWaits": 74,
+          "unissuedSlots": 74,
+          "remoteRecovery": {
+            "drops": 0,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 0,
+            "historicalProximityAborts": 0,
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 1,
+            "tick": 4813
+          },
+          "defensivePlayback": {
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 1,
+            "aborts": 0,
+            "maxLag": 0,
+            "lastSkip": {
+              "id": "player_1796308868659_wm9vud",
+              "tick": 1174,
+              "head": 1198,
+              "reason": "proximity",
+              "peer": "player_1796308868654_d2cgum",
+              "distance": 39.047759406234036
+            },
+            "active": []
+          },
+          "presentationHistory": {
+            "verifiedAnchors": 0,
+            "archivedFrames": 0,
+            "reads": 0,
+            "frames": 0
+          },
+          "inputTransit": {
+            "lead": 8,
+            "observations": 4720,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          },
+          "checkpointDiagnostics": false,
+          "commandRetry": {
+            "retried": 168,
+            "hedged": 132,
+            "exhausted": 0,
+            "expired": 30,
+            "untracked": 0,
+            "pending": 15
+          },
+          "mismatches": [],
+          "tick": 4813,
+          "needsResync": false,
+          "percents": {
+            "player_1796308868654_d2cgum": 57.74238,
+            "player_1796308868659_wm9vud": 57.74238
+          },
+          "positions": {
+            "player_1796308868654_d2cgum": {
+              "x": 607.0306475395856,
+              "y": 472
+            },
+            "player_1796308868659_wm9vud": {
+              "x": 660.6086332241612,
+              "y": 472
+            }
+          }
+        },
+        {
+          "commands": 4716,
+          "inputReplays": 24774,
+          "authorities": 663,
+          "authorityReuses": 404,
+          "predictedMatches": 0,
+          "predictedMismatches": 0,
+          "anchorBytes": 5148795,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "pacingWaits": 88,
+          "unissuedSlots": 91,
+          "remoteRecovery": {
+            "drops": 1,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 19,
+            "historicalProximityAborts": 0,
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 2,
+            "tick": 4816
+          },
+          "defensivePlayback": {
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 2,
+            "aborts": 0,
+            "maxLag": 0,
+            "lastSkip": {
+              "id": "player_1796308868654_d2cgum",
+              "tick": 4303,
+              "head": 4327,
+              "reason": "proximity",
+              "peer": "player_1796308868659_wm9vud",
+              "distance": 21.876235176395653
+            },
+            "active": []
+          },
+          "presentationHistory": {
+            "verifiedAnchors": 1,
+            "archivedFrames": 2,
+            "reads": 1,
+            "frames": 0
+          },
+          "inputTransit": {
+            "lead": 8,
+            "observations": 4703,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          },
+          "checkpointDiagnostics": false,
+          "commandRetry": {
+            "retried": 147,
+            "hedged": 128,
+            "exhausted": 0,
+            "expired": 19,
+            "untracked": 0,
+            "pending": 18
+          },
+          "mismatches": [],
+          "tick": 4816,
+          "needsResync": false,
+          "percents": {
+            "player_1796308868654_d2cgum": 57.74238,
+            "player_1796308868659_wm9vud": 57.74238
+          },
+          "positions": {
+            "player_1796308868654_d2cgum": {
+              "x": 607.0306475395856,
+              "y": 472
+            },
+            "player_1796308868659_wm9vud": {
+              "x": 660.6086332241612,
+              "y": 472
+            }
+          }
+        }
+      ],
+      "postExport": [
+        {
+          "commands": 4997,
+          "inputReplays": 22163,
+          "authorities": 703,
+          "authorityReuses": 397,
+          "predictedMatches": 0,
+          "predictedMismatches": 0,
+          "anchorBytes": 5477282,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "pacingWaits": 110,
+          "unissuedSlots": 143,
+          "remoteRecovery": {
+            "drops": 0,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 0,
+            "historicalProximityAborts": 0,
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 1,
+            "tick": 5190
+          },
+          "defensivePlayback": {
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 1,
+            "aborts": 0,
+            "maxLag": 0,
+            "lastSkip": {
+              "id": "player_1796308868659_wm9vud",
+              "tick": 1174,
+              "head": 1198,
+              "reason": "proximity",
+              "peer": "player_1796308868654_d2cgum",
+              "distance": 39.047759406234036
+            },
+            "active": []
+          },
+          "presentationHistory": {
+            "verifiedAnchors": 0,
+            "archivedFrames": 0,
+            "reads": 0,
+            "frames": 0
+          },
+          "inputTransit": {
+            "lead": 8,
+            "observations": 5023,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          },
+          "checkpointDiagnostics": false,
+          "commandRetry": {
+            "retried": 182,
+            "hedged": 132,
+            "exhausted": 0,
+            "expired": 46,
+            "untracked": 0,
+            "pending": 18
+          },
+          "mismatches": [],
+          "tick": 5190,
+          "needsResync": false,
+          "percents": {
+            "player_1796308868654_d2cgum": 57.74238,
+            "player_1796308868659_wm9vud": 57.74238
+          },
+          "positions": {
+            "player_1796308868654_d2cgum": {
+              "x": 607.0306475395856,
+              "y": 472
+            },
+            "player_1796308868659_wm9vud": {
+              "x": 660.6086332241612,
+              "y": 472
+            }
+          }
+        },
+        {
+          "commands": 5012,
+          "inputReplays": 26239,
+          "authorities": 703,
+          "authorityReuses": 423,
+          "predictedMatches": 0,
+          "predictedMismatches": 0,
+          "anchorBytes": 5477282,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "pacingWaits": 127,
+          "unissuedSlots": 163,
+          "remoteRecovery": {
+            "drops": 1,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 19,
+            "historicalProximityAborts": 0,
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 2,
+            "tick": 5192
+          },
+          "defensivePlayback": {
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 2,
+            "aborts": 0,
+            "maxLag": 0,
+            "lastSkip": {
+              "id": "player_1796308868654_d2cgum",
+              "tick": 4303,
+              "head": 4327,
+              "reason": "proximity",
+              "peer": "player_1796308868659_wm9vud",
+              "distance": 21.876235176395653
+            },
+            "active": []
+          },
+          "presentationHistory": {
+            "verifiedAnchors": 1,
+            "archivedFrames": 2,
+            "reads": 1,
+            "frames": 0
+          },
+          "inputTransit": {
+            "lead": 8,
+            "observations": 5000,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          },
+          "checkpointDiagnostics": false,
+          "commandRetry": {
+            "retried": 158,
+            "hedged": 128,
+            "exhausted": 0,
+            "expired": 37,
+            "untracked": 0,
+            "pending": 18
+          },
+          "mismatches": [],
+          "tick": 5192,
+          "needsResync": false,
+          "percents": {
+            "player_1796308868654_d2cgum": 57.74238,
+            "player_1796308868659_wm9vud": 57.74238
+          },
+          "positions": {
+            "player_1796308868654_d2cgum": {
+              "x": 607.0306475395856,
+              "y": 472
+            },
+            "player_1796308868659_wm9vud": {
+              "x": 660.6086332241612,
+              "y": 472
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "jitter-4p",
+      "roomPassed": true,
+      "seats": 4,
+      "contacts": 104,
+      "acceptedEdges": 308,
+      "convergence": {
+        "passed": true,
+        "tick": 7078,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "hitlag": {
+        "passed": true,
+        "completed": 2,
+        "failed": 0,
+        "unavailable": 2,
+        "expectedArms": 4,
+        "views": [
+          {
+            "arms": [
+              {
+                "id": "r0-s0-jab0-actor0",
+                "phase": "r0-s0-jab0",
+                "stage": 3,
+                "completed": true,
+                "unavailable": false,
+                "matched": [
+                  {
+                    "head": 1708,
+                    "tick": 1708,
+                    "seq": 1708,
+                    "hitlag": 6,
+                    "type": "keydown",
+                    "accepted": true
+                  },
+                  {
+                    "head": 1710,
+                    "tick": 1710,
+                    "seq": 1710,
+                    "hitlag": 4,
+                    "type": "keyup",
+                    "accepted": true
+                  },
+                  {
+                    "head": 1711,
+                    "tick": 1711,
+                    "seq": 1711,
+                    "hitlag": 3,
+                    "type": "keydown",
+                    "accepted": true
+                  }
+                ]
+              },
+              {
+                "id": "r0-s1-jab0-actor1",
+                "phase": "r0-s1-jab0",
+                "stage": 0,
+                "completed": false,
+                "unavailable": true,
+                "matched": []
+              }
+            ],
+            "completed": 1,
+            "unavailable": 1,
+            "failed": 0
+          },
+          {
+            "arms": [
+              {
+                "id": "r0-s0-jab0-actor1",
+                "phase": "r0-s0-jab0",
+                "stage": 0,
+                "completed": false,
+                "unavailable": true,
+                "matched": []
+              },
+              {
+                "id": "r0-s1-jab0-actor0",
+                "phase": "r0-s1-jab0",
+                "stage": 3,
+                "completed": true,
+                "unavailable": false,
+                "matched": [
+                  {
+                    "head": 3830,
+                    "tick": 3830,
+                    "seq": 3830,
+                    "hitlag": 6,
+                    "type": "keydown",
+                    "accepted": true
+                  },
+                  {
+                    "head": 3831,
+                    "tick": 3831,
+                    "seq": 3831,
+                    "hitlag": 5,
+                    "type": "keyup",
+                    "accepted": true
+                  },
+                  {
+                    "head": 3832,
+                    "tick": 3832,
+                    "seq": 3832,
+                    "hitlag": 4,
+                    "type": "keydown",
+                    "accepted": true
+                  }
+                ]
+              }
+            ],
+            "completed": 1,
+            "unavailable": 1,
+            "failed": 0
+          },
+          {
+            "arms": [],
+            "completed": 0,
+            "unavailable": 0,
+            "failed": 0
+          },
+          {
+            "arms": [],
+            "completed": 0,
+            "unavailable": 0,
+            "failed": 0
+          }
+        ]
+      },
+      "audits": [
+        {
+          "uniqueContacts": 26,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 295,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 0,
+          "overlapFrames": 0,
+          "passed": true
+        },
+        {
+          "uniqueContacts": 26,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 313,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 29,
+          "overlapFrames": 0,
+          "passed": true
+        },
+        {
+          "uniqueContacts": 26,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 300,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 620,
+          "overlapFrames": 0,
+          "passed": true
+        },
+        {
+          "uniqueContacts": 26,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 303,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 578,
+          "overlapFrames": 0,
+          "passed": true
+        }
+      ],
+      "workloadStatus": [
+        {
+          "commands": 16385,
+          "inputReplays": 50524,
+          "authorities": 678,
+          "authorityReuses": 279,
+          "predictedMatches": 0,
+          "predictedMismatches": 0,
+          "anchorBytes": 9215500,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "pacingWaits": 200,
+          "unissuedSlots": 211,
+          "remoteRecovery": {
+            "drops": 0,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 0,
+            "historicalProximityAborts": 0,
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 4,
+            "tick": 5663
+          },
+          "defensivePlayback": {
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 4,
+            "aborts": 0,
+            "maxLag": 0,
+            "lastSkip": {
+              "id": "player_1796308972222_sq7mbt",
+              "tick": 3146,
+              "head": 3169,
+              "reason": "proximity",
+              "peer": "player_1796308972216_9c8jfn",
+              "distance": 8.184728162818487
+            },
+            "active": []
+          },
+          "presentationHistory": {
+            "verifiedAnchors": 0,
+            "archivedFrames": 0,
+            "reads": 0,
+            "frames": 0
+          },
+          "inputTransit": {
+            "lead": 8,
+            "observations": 5429,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          },
+          "checkpointDiagnostics": false,
+          "commandRetry": {
+            "retried": 164,
+            "hedged": 136,
+            "exhausted": 0,
+            "expired": 30,
+            "untracked": 0,
+            "pending": 17
+          },
+          "mismatches": [],
+          "tick": 5663,
+          "needsResync": false,
+          "percents": {
+            "player_1796308972216_9c8jfn": 48.11865,
+            "player_1796308972222_sq7mbt": 48.11865,
+            "player_1796308972224_7myb91": 0,
+            "player_1796308972231_ig1p5g": 0
+          },
+          "positions": {
+            "player_1796308972216_9c8jfn": {
+              "x": 605.5483136523329,
+              "y": 472
+            },
+            "player_1796308972222_sq7mbt": {
+              "x": 657.0852561432783,
+              "y": 472
+            },
+            "player_1796308972224_7myb91": {
+              "x": 234.9393852637497,
+              "y": 472
+            },
+            "player_1796308972231_ig1p5g": {
+              "x": 1046.9592860350747,
+              "y": 472
+            }
+          }
+        },
+        {
+          "commands": 16267,
+          "inputReplays": 39800,
+          "authorities": 678,
+          "authorityReuses": 248,
+          "predictedMatches": 0,
+          "predictedMismatches": 0,
+          "anchorBytes": 9215500,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "pacingWaits": 111,
+          "unissuedSlots": 115,
+          "remoteRecovery": {
+            "drops": 1,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 13,
+            "historicalProximityAborts": 0,
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 0,
+            "tick": 5658
+          },
+          "defensivePlayback": {
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 0,
+            "aborts": 0,
+            "maxLag": 0,
+            "active": []
+          },
+          "presentationHistory": {
+            "verifiedAnchors": 0,
+            "archivedFrames": 0,
+            "reads": 0,
+            "frames": 0
+          },
+          "inputTransit": {
+            "lead": 8,
+            "observations": 5524,
+            "adjustments": 2,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          },
+          "checkpointDiagnostics": false,
+          "commandRetry": {
+            "retried": 135,
+            "hedged": 128,
+            "exhausted": 0,
+            "expired": 5,
+            "untracked": 0,
+            "pending": 15
+          },
+          "mismatches": [],
+          "tick": 5658,
+          "needsResync": false,
+          "percents": {
+            "player_1796308972216_9c8jfn": 48.11865,
+            "player_1796308972222_sq7mbt": 48.11865,
+            "player_1796308972224_7myb91": 0,
+            "player_1796308972231_ig1p5g": 0
+          },
+          "positions": {
+            "player_1796308972216_9c8jfn": {
+              "x": 605.5483136523329,
+              "y": 472
+            },
+            "player_1796308972222_sq7mbt": {
+              "x": 657.0852561432783,
+              "y": 472
+            },
+            "player_1796308972224_7myb91": {
+              "x": 234.9393852637497,
+              "y": 472
+            },
+            "player_1796308972231_ig1p5g": {
+              "x": 1046.9592860350747,
+              "y": 472
+            }
+          }
+        },
+        {
+          "commands": 16376,
+          "inputReplays": 41663,
+          "authorities": 678,
+          "authorityReuses": 246,
+          "predictedMatches": 0,
+          "predictedMismatches": 0,
+          "anchorBytes": 9215500,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "pacingWaits": 203,
+          "unissuedSlots": 209,
+          "remoteRecovery": {
+            "drops": 1,
+            "contacts": 18,
+            "aborts": 0,
+            "maxLag": 18,
+            "historicalProximityAborts": 0,
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 0,
+            "tick": 5658
+          },
+          "defensivePlayback": {
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 0,
+            "aborts": 0,
+            "maxLag": 0,
+            "active": []
+          },
+          "presentationHistory": {
+            "verifiedAnchors": 0,
+            "archivedFrames": 0,
+            "reads": 0,
+            "frames": 0
+          },
+          "inputTransit": {
+            "lead": 8,
+            "observations": 5431,
+            "adjustments": 2,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          },
+          "checkpointDiagnostics": false,
+          "commandRetry": {
+            "retried": 63,
+            "hedged": 30,
+            "exhausted": 0,
+            "expired": 30,
+            "untracked": 0,
+            "pending": 14
+          },
+          "mismatches": [],
+          "tick": 5658,
+          "needsResync": false,
+          "percents": {
+            "player_1796308972216_9c8jfn": 48.11865,
+            "player_1796308972222_sq7mbt": 48.11865,
+            "player_1796308972224_7myb91": 0,
+            "player_1796308972231_ig1p5g": 0
+          },
+          "positions": {
+            "player_1796308972216_9c8jfn": {
+              "x": 605.5483136523329,
+              "y": 472
+            },
+            "player_1796308972222_sq7mbt": {
+              "x": 657.0852561432783,
+              "y": 472
+            },
+            "player_1796308972224_7myb91": {
+              "x": 234.9393852637497,
+              "y": 472
+            },
+            "player_1796308972231_ig1p5g": {
+              "x": 1046.9592860350747,
+              "y": 472
+            }
+          }
+        },
+        {
+          "commands": 16359,
+          "inputReplays": 39922,
+          "authorities": 678,
+          "authorityReuses": 271,
+          "predictedMatches": 0,
+          "predictedMismatches": 0,
+          "anchorBytes": 9215500,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "pacingWaits": 191,
+          "unissuedSlots": 195,
+          "remoteRecovery": {
+            "drops": 1,
+            "contacts": 18,
+            "aborts": 0,
+            "maxLag": 17,
+            "historicalProximityAborts": 0,
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 0,
+            "tick": 5658
+          },
+          "defensivePlayback": {
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 0,
+            "aborts": 0,
+            "maxLag": 0,
+            "active": []
+          },
+          "presentationHistory": {
+            "verifiedAnchors": 1,
+            "archivedFrames": 1,
+            "reads": 0,
+            "frames": 0
+          },
+          "inputTransit": {
+            "lead": 8,
+            "observations": 5442,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          },
+          "checkpointDiagnostics": false,
+          "commandRetry": {
+            "retried": 64,
+            "hedged": 28,
+            "exhausted": 0,
+            "expired": 34,
+            "untracked": 0,
+            "pending": 17
+          },
+          "mismatches": [],
+          "tick": 5658,
+          "needsResync": false,
+          "percents": {
+            "player_1796308972216_9c8jfn": 48.11865,
+            "player_1796308972222_sq7mbt": 48.11865,
+            "player_1796308972224_7myb91": 0,
+            "player_1796308972231_ig1p5g": 0
+          },
+          "positions": {
+            "player_1796308972216_9c8jfn": {
+              "x": 605.5483136523329,
+              "y": 472
+            },
+            "player_1796308972222_sq7mbt": {
+              "x": 657.0852561432783,
+              "y": 472
+            },
+            "player_1796308972224_7myb91": {
+              "x": 234.9393852637497,
+              "y": 472
+            },
+            "player_1796308972231_ig1p5g": {
+              "x": 1046.9592860350747,
+              "y": 472
+            }
+          }
+        }
+      ],
+      "postExport": [
+        {
+          "commands": 19516,
+          "inputReplays": 63371,
+          "authorities": 868,
+          "authorityReuses": 341,
+          "predictedMatches": 0,
+          "predictedMismatches": 0,
+          "anchorBytes": 11914596,
+          "resyncs": 0,
+          "hardRecoveries": 1,
+          "pacingWaits": 732,
+          "unissuedSlots": 444,
+          "remoteRecovery": {
+            "drops": 0,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 0,
+            "historicalProximityAborts": 0,
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 4,
+            "tick": 7110
+          },
+          "defensivePlayback": {
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 4,
+            "aborts": 0,
+            "maxLag": 0,
+            "active": []
+          },
+          "presentationHistory": {
+            "verifiedAnchors": 0,
+            "archivedFrames": 0,
+            "reads": 0,
+            "frames": 0
+          },
+          "inputTransit": {
+            "lead": 8,
+            "observations": 6525,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          },
+          "checkpointDiagnostics": false,
+          "commandRetry": {
+            "retried": 856,
+            "hedged": 136,
+            "exhausted": 0,
+            "expired": 941,
+            "untracked": 0,
+            "pending": 27
+          },
+          "mismatches": [],
+          "tick": 7110,
+          "needsResync": false,
+          "percents": {
+            "player_1796308972216_9c8jfn": 48.11865,
+            "player_1796308972222_sq7mbt": 48.11865,
+            "player_1796308972224_7myb91": 0,
+            "player_1796308972231_ig1p5g": 0
+          },
+          "positions": {
+            "player_1796308972216_9c8jfn": {
+              "x": 605.5483136523329,
+              "y": 472
+            },
+            "player_1796308972222_sq7mbt": {
+              "x": 657.0852561432783,
+              "y": 472
+            },
+            "player_1796308972224_7myb91": {
+              "x": 234.9393852637497,
+              "y": 472
+            },
+            "player_1796308972231_ig1p5g": {
+              "x": 1046.9592860350747,
+              "y": 472
+            }
+          }
+        },
+        {
+          "commands": 19317,
+          "inputReplays": 50804,
+          "authorities": 868,
+          "authorityReuses": 326,
+          "predictedMatches": 0,
+          "predictedMismatches": 0,
+          "anchorBytes": 11914596,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "pacingWaits": 614,
+          "unissuedSlots": 352,
+          "remoteRecovery": {
+            "drops": 1,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 13,
+            "historicalProximityAborts": 0,
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 0,
+            "tick": 7110
+          },
+          "defensivePlayback": {
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 0,
+            "aborts": 0,
+            "maxLag": 0,
+            "active": []
+          },
+          "presentationHistory": {
+            "verifiedAnchors": 0,
+            "archivedFrames": 0,
+            "reads": 0,
+            "frames": 0
+          },
+          "inputTransit": {
+            "lead": 8,
+            "observations": 6670,
+            "adjustments": 2,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          },
+          "checkpointDiagnostics": false,
+          "commandRetry": {
+            "retried": 990,
+            "hedged": 128,
+            "exhausted": 0,
+            "expired": 969,
+            "untracked": 0,
+            "pending": 23
+          },
+          "mismatches": [],
+          "tick": 7110,
+          "needsResync": false,
+          "percents": {
+            "player_1796308972216_9c8jfn": 48.11865,
+            "player_1796308972222_sq7mbt": 48.11865,
+            "player_1796308972224_7myb91": 0,
+            "player_1796308972231_ig1p5g": 0
+          },
+          "positions": {
+            "player_1796308972216_9c8jfn": {
+              "x": 605.5483136523329,
+              "y": 472
+            },
+            "player_1796308972222_sq7mbt": {
+              "x": 657.0852561432783,
+              "y": 472
+            },
+            "player_1796308972224_7myb91": {
+              "x": 234.9393852637497,
+              "y": 472
+            },
+            "player_1796308972231_ig1p5g": {
+              "x": 1046.9592860350747,
+              "y": 472
+            }
+          }
+        },
+        {
+          "commands": 19456,
+          "inputReplays": 53323,
+          "authorities": 868,
+          "authorityReuses": 325,
+          "predictedMatches": 0,
+          "predictedMismatches": 0,
+          "anchorBytes": 11914596,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "pacingWaits": 751,
+          "unissuedSlots": 479,
+          "remoteRecovery": {
+            "drops": 1,
+            "contacts": 18,
+            "aborts": 0,
+            "maxLag": 18,
+            "historicalProximityAborts": 0,
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 0,
+            "tick": 7112
+          },
+          "defensivePlayback": {
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 0,
+            "aborts": 0,
+            "maxLag": 0,
+            "active": []
+          },
+          "presentationHistory": {
+            "verifiedAnchors": 0,
+            "archivedFrames": 0,
+            "reads": 0,
+            "frames": 0
+          },
+          "inputTransit": {
+            "lead": 8,
+            "observations": 6560,
+            "adjustments": 2,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          },
+          "checkpointDiagnostics": false,
+          "commandRetry": {
+            "retried": 916,
+            "hedged": 30,
+            "exhausted": 0,
+            "expired": 971,
+            "untracked": 0,
+            "pending": 23
+          },
+          "mismatches": [],
+          "tick": 7112,
+          "needsResync": false,
+          "percents": {
+            "player_1796308972216_9c8jfn": 48.11865,
+            "player_1796308972222_sq7mbt": 48.11865,
+            "player_1796308972224_7myb91": 0,
+            "player_1796308972231_ig1p5g": 0
+          },
+          "positions": {
+            "player_1796308972216_9c8jfn": {
+              "x": 605.5483136523329,
+              "y": 472
+            },
+            "player_1796308972222_sq7mbt": {
+              "x": 657.0852561432783,
+              "y": 472
+            },
+            "player_1796308972224_7myb91": {
+              "x": 234.9393852637497,
+              "y": 472
+            },
+            "player_1796308972231_ig1p5g": {
+              "x": 1046.9592860350747,
+              "y": 472
+            }
+          }
+        },
+        {
+          "commands": 19435,
+          "inputReplays": 51767,
+          "authorities": 868,
+          "authorityReuses": 343,
+          "predictedMatches": 0,
+          "predictedMismatches": 0,
+          "anchorBytes": 11914596,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "pacingWaits": 714,
+          "unissuedSlots": 469,
+          "remoteRecovery": {
+            "drops": 1,
+            "contacts": 18,
+            "aborts": 0,
+            "maxLag": 17,
+            "historicalProximityAborts": 0,
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 0,
+            "tick": 7107
+          },
+          "defensivePlayback": {
+            "guards": 0,
+            "guardHistoryMisses": 0,
+            "guardSafetySkips": 0,
+            "aborts": 0,
+            "maxLag": 0,
+            "active": []
+          },
+          "presentationHistory": {
+            "verifiedAnchors": 1,
+            "archivedFrames": 1,
+            "reads": 0,
+            "frames": 0
+          },
+          "inputTransit": {
+            "lead": 8,
+            "observations": 6547,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          },
+          "checkpointDiagnostics": false,
+          "commandRetry": {
+            "retried": 932,
+            "hedged": 28,
+            "exhausted": 0,
+            "expired": 1024,
+            "untracked": 0,
+            "pending": 18
+          },
+          "mismatches": [],
+          "tick": 7107,
+          "needsResync": false,
+          "percents": {
+            "player_1796308972216_9c8jfn": 48.11865,
+            "player_1796308972222_sq7mbt": 48.11865,
+            "player_1796308972224_7myb91": 0,
+            "player_1796308972231_ig1p5g": 0
+          },
+          "positions": {
+            "player_1796308972216_9c8jfn": {
+              "x": 605.5483136523329,
+              "y": 472
+            },
+            "player_1796308972222_sq7mbt": {
+              "x": 657.0852561432783,
+              "y": 472
+            },
+            "player_1796308972224_7myb91": {
+              "x": 234.9393852637497,
+              "y": 472
+            },
+            "player_1796308972231_ig1p5g": {
+              "x": 1046.9592860350747,
+              "y": 472
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

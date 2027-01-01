@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-01",
+  "productionChanged": false,
+  "transportChanged": false,
+  "passed": true,
+  "cases": [
+    {
+      "delivery": "shared",
+      "views": [
+        {
+          "seat": 0,
+          "commandQueueMs": {
+            "count": 2577,
+            "min": 50.800000071525574,
+            "p50": 149.40000009536743,
+            "p95": 190.40000009536743,
+            "max": 263.8000000715256
+          },
+          "remoteThrowReceiptAge": {
+            "count": 2,
+            "min": 15,
+            "p50": 16,
+            "p95": 16,
+            "max": 16
+          },
+          "heldToHitstunCorrection": {
+            "count": 2,
+            "min": 1.5682167241435028,
+            "p50": 3.124412783192227,
+            "p95": 3.124412783192227,
+            "max": 3.124412783192227
+          },
+          "allDisplayedCorrection": {
+            "count": 78,
+            "min": 0,
+            "p50": 1.5682167241435028,
+            "p95": 34.79502013561728,
+            "max": 57.26178187066557
+          },
+          "rejectedCommands": [],
+          "confirmedEvents": 8,
+          "uniqueEvents": 8,
+          "resyncs": 0,
+          "expiredRestarts": 0
+        },
+        {
+          "seat": 1,
+          "commandQueueMs": {
+            "count": 2570,
+            "min": 46.299999952316284,
+            "p50": 149.69999992847443,
+            "p95": 190.70000004768372,
+            "max": 279.89999997615814
+          },
+          "remoteThrowReceiptAge": {
+            "count": 2,
+            "min": 13,
+            "p50": 14,
+            "p95": 14,
+            "max": 14
+          },
+          "heldToHitstunCorrection": {
+            "count": 1,
+            "min": 2.046230225935612,
+            "p50": 2.046230225935612,
+            "p95": 2.046230225935612,
+            "max": 2.046230225935612
+          },
+          "allDisplayedCorrection": {
+            "count": 66,
+            "min": 0,
+            "p50": 2.046230225935612,
+            "p95": 39.40287260796788,
+            "max": 58.89030969321374
+          },
+          "rejectedCommands": [],
+          "confirmedEvents": 8,
+          "uniqueEvents": 8,
+          "resyncs": 0,
+          "expiredRestarts": 0
+        }
+      ]
+    },
+    {
+      "delivery": "split",
+      "views": [
+        {
+          "seat": 0,
+          "commandQueueMs": {
+            "count": 2566,
+            "min": 40.300000071525574,
+            "p50": 141.20000004768372,
+            "p95": 169.60000002384186,
+            "max": 247.5
+          },
+          "remoteThrowReceiptAge": {
+            "count": 2,
+            "min": 13,
+            "p50": 14,
+            "p95": 14,
+            "max": 14
+          },
+          "heldToHitstunCorrection": {
+            "count": 1,
+            "min": 2.046230225935612,
+            "p50": 2.046230225935612,
+            "p95": 2.046230225935612,
+            "max": 2.046230225935612
+          },
+          "allDisplayedCorrection": {
+            "count": 62,
+            "min": 0,
+            "p50": 2.046230225935612,
+            "p95": 37.22694885644967,
+            "max": 71.7349999999999
+          },
+          "rejectedCommands": [],
+          "confirmedEvents": 8,
+          "uniqueEvents": 8,
+          "resyncs": 0,
+          "expiredRestarts": 0
+        },
+        {
+          "seat": 1,
+          "commandQueueMs": {
+            "count": 2565,
+            "min": 48.90000009536743,
+            "p50": 147.10000002384186,
+            "p95": 178.89999997615814,
+            "max": 253.20000004768372
+          },
+          "remoteThrowReceiptAge": {
+            "count": 2,
+            "min": 14,
+            "p50": 19,
+            "p95": 19,
+            "max": 19
+          },
+          "heldToHitstunCorrection": {
+            "count": 1,
+            "min": 1.287360647397577,
+            "p50": 1.287360647397577,
+            "p95": 1.287360647397577,
+            "max": 1.287360647397577
+          },
+          "allDisplayedCorrection": {
+            "count": 70,
+            "min": 0,
+            "p50": 1.287360647397577,
+            "p95": 39.20096879620115,
+            "max": 52.73824587234998
+          },
+          "rejectedCommands": [],
+          "confirmedEvents": 8,
+          "uniqueEvents": 8,
+          "resyncs": 0,
+          "expiredRestarts": 0
+        }
+      ]
+    },
+    {
+      "delivery": "fast-command",
+      "views": [
+        {
+          "seat": 0,
+          "commandQueueMs": {
+            "count": 2595,
+            "min": 0,
+            "p50": 0,
+            "p95": 0.20000004768371582,
+            "max": 13.399999976158142
+          },
+          "remoteThrowReceiptAge": {
+            "count": 2,
+            "min": 6,
+            "p50": 9,
+            "p95": 9,
+            "max": 9
+          },
+          "heldToHitstunCorrection": null,
+          "allDisplayedCorrection": {
+            "count": 74,
+            "min": 0,
+            "p50": 2.144172406975713,
+            "p95": 29.918348022899977,
+            "max": 36.019191241775616
+          },
+          "rejectedCommands": [],
+          "confirmedEvents": 8,
+          "uniqueEvents": 8,
+          "resyncs": 0,
+          "expiredRestarts": 0
+        },
+        {
+          "seat": 1,
+          "commandQueueMs": {
+            "count": 2595,
+            "min": 0,
+            "p50": 0,
+            "p95": 0.20000004768371582,
+            "max": 5.200000047683716
+          },
+          "remoteThrowReceiptAge": {
+            "count": 2,
+            "min": 6,
+            "p50": 9,
+            "p95": 9,
+            "max": 9
+          },
+          "heldToHitstunCorrection": null,
+          "allDisplayedCorrection": {
+            "count": 56,
+            "min": 0,
+            "p50": 2.173077701700038,
+            "p95": 31.59932259441223,
+            "max": 36.212407762304224
+          },
+          "rejectedCommands": [],
+          "confirmedEvents": 8,
+          "uniqueEvents": 8,
+          "resyncs": 0,
+          "expiredRestarts": 0
+        }
+      ]
+    }
+  ],
+  "serverBoundaryTests": 24,
+  "limits": [
+    "Two-client focused four up/down throws and four pummels per condition, not the full 26-contact test.",
+    "Split synthetic queues relax cross-event ordering as a counterfactual; production still uses Socket.IO.",
+    "Only downstream canonical-command injection is removed in fast-command; upstream jitter remains.",
+    "Sequential variable-timing runs, not bit-identical replays or WAN measurements.",
+    "Control probes and acknowledgements are not given the injected data-path delays."
+  ]
+}

@@ -1,0 +1,1223 @@
+{
+  "date": "2026-12-09",
+  "productionChanged": false,
+  "hardwareQualificationPassed": true,
+  "cadenceSignoffPassed": false,
+  "releaseReady": false,
+  "method": "Single Windows host: WSL2 Mesa D3D12 hardware WebGL and GPU compositing on Xvfb, native Chrome controls, full-strength ordered loopback jitter. Not physical scanout or independent-machine WAN. Software comparison is a same-day headed SwiftShader diagnostic control; historical headless timing is not a matched causal comparison.",
+  "graphics": {
+    "mode": "wsl-d3d12",
+    "webgl2": true,
+    "renderer": "ANGLE (Microsoft Corporation, D3D12 (NVIDIA GeForce RTX 5080), OpenGL ES 3.1)",
+    "devices": [
+      {
+        "vendorId": 0,
+        "deviceId": 0,
+        "vendorString": "Google Inc. (Microsoft Corporation)",
+        "deviceString": "ANGLE (Microsoft Corporation, D3D12 (NVIDIA GeForce RTX 5080), OpenGL ES 3.1 Mesa 22.3.6)",
+        "driverVendor": "Mesa",
+        "driverVersion": "22.3.6"
+      }
+    ],
+    "features": {
+      "2d_canvas": "enabled",
+      "direct_rendering_display_compositor": "disabled_off_ok",
+      "gpu_compositing": "enabled",
+      "multiple_raster_threads": "enabled_on",
+      "opengl": "enabled_on",
+      "rasterization": "enabled",
+      "skia_graphite": "disabled_off",
+      "trees_in_viz": "disabled_off",
+      "video_decode": "enabled",
+      "video_encode": "disabled_software",
+      "vulkan": "disabled_off",
+      "webgl": "enabled",
+      "webgpu": "enabled",
+      "webgpu_on_vk_via_gl_interop": "enabled",
+      "webnn": "disabled_off"
+    },
+    "display": "ANGLE_OPENGL_EGL",
+    "browser": "158.0.8127.107",
+    "platform": "linux",
+    "scanoutMeasured": false
+  },
+  "source": {
+    "date": "2026-12-09",
+    "productionChanged": false,
+    "changed": [
+      "scripts/bench/canonical-main-scene.cjs",
+      "scripts/bench/canonical-negotiation.cjs",
+      "scripts/bench/roster-response.cjs"
+    ],
+    "added": [
+      "scripts/bench/browser-graphics.cjs",
+      "scripts/bench/browser-graphics.test.cjs"
+    ],
+    "mismatches": [],
+    "applicationChanges": [],
+    "analysisSourceSha256": "478b5aed311a67359ca95fcbc367d0b678d98febb8dc1ba053d7a4add89fff12",
+    "traceMarkersBeforeMatchOnly": true,
+    "policyUnchanged": true,
+    "benchmarkChanges": {
+      "roster-response.cjs": {
+        "onlyLaunchMetadataAndPreMatchTraceMarkers": true
+      },
+      "canonical-main-scene.cjs": {
+        "onlyLaunchMetadataAndPreMatchTraceMarkers": true
+      },
+      "canonical-negotiation.cjs": {
+        "onlyLaunchMetadataAndPreMatchTraceMarkers": true
+      }
+    }
+  },
+  "sourcePhases": {
+    "qualificationManifest": "307d236665a6fd31ae60ee9673dbe79f08c91ef3ac1d97970e8a94522a4e67b1",
+    "traceMarkedManifest": "c5528beeda7820f43e00644f4c3b1e23cdd41a6968f5667a608bc7e59b6d72d0",
+    "originalProof": {
+      "mismatches": []
+    },
+    "markedProof": {
+      "mismatches": []
+    }
+  },
+  "qualification": {
+    "linuxGpuResponseRooms": 7,
+    "linuxGpuUnprofiledActions": 168,
+    "nativeResponseRooms": 2,
+    "nativeUnprofiledActions": 48,
+    "gpuDiagnosticProfiles": 4,
+    "gpuProfiledActions": 128,
+    "networkAttackReleasesAccepted": 74,
+    "checkedResponseAndProfileEdges": 1560,
+    "combat": [
+      {
+        "passed": true,
+        "characters": [
+          "swift",
+          "abe-lincoln"
+        ],
+        "checks": 32,
+        "controls": 610,
+        "terminal": 8,
+        "visual": true,
+        "payloadVisual": true,
+        "convergence": true
+      },
+      {
+        "passed": true,
+        "characters": [
+          "zane-corvo",
+          "velvet-reply",
+          "all-rounder",
+          "loopy"
+        ],
+        "checks": 36,
+        "controls": 820,
+        "terminal": 8,
+        "visual": true,
+        "payloadVisual": true,
+        "convergence": true
+      }
+    ],
+    "checkedCombatControls": 1430,
+    "startup": {
+      "passed": true,
+      "checks": 15
+    },
+    "builds": [
+      "native Windows",
+      "GPU-backed Linux"
+    ],
+    "testsPerPlatform": {
+      "graphics": 11,
+      "strictBenchmark": 50
+    },
+    "scope": "Ten fighters in the union of response and sustained fixtures, not every fighter-by-room-by-seed cell. Seven Linux GPU response rooms: local 2/4p; online seeds 17/211 at 2/4p, plus seed 17 at 3p. Native controls: online seed 17 at 2/4p. Both facings, Move/Attack/Shield/Jump. Full-strength ordered jitter, server-owned upstream delay and asymmetric uplinks."
+  },
+  "timing": {
+    "linuxGpuOnline": {
+      "actions": 120,
+      "onset": {
+        "n": 120,
+        "p95": 24.70000000006985,
+        "max": 27.400000000023283
+      },
+      "presentation": {
+        "n": 120,
+        "p95": 37.70000000006985,
+        "max": 59.90000000002328
+      },
+      "completion": {
+        "n": 120,
+        "p95": 40.5,
+        "max": 60
+      }
+    },
+    "linuxGpuLocal": {
+      "actions": 48,
+      "onset": {
+        "n": 48,
+        "p95": 29,
+        "max": 35.60000000009313
+      },
+      "presentation": {
+        "n": 0,
+        "p95": null,
+        "max": null
+      },
+      "completion": {
+        "n": 48,
+        "p95": 59.09999999997672,
+        "max": 73.90000000002328
+      }
+    },
+    "nativeOnline": {
+      "actions": 48,
+      "onset": {
+        "n": 48,
+        "p95": 15.400000095367432,
+        "max": 16.600000143051147
+      },
+      "presentation": {
+        "n": 48,
+        "p95": 21.700000047683716,
+        "max": 22.600000143051147
+      },
+      "completion": {
+        "n": 48,
+        "p95": 24,
+        "max": 24.59999990463257
+      }
+    },
+    "definition": "Onset is DOM key to predicted draw submission, not physical input or scanout. Presentation/completion p95 aggregates the maximum gap within 200ms after each action, not every-frame p95. Local captures have completion rows but no equivalent present rows."
+  },
+  "profiles": [
+    {
+      "seed": 17,
+      "marked": false,
+      "passed": true,
+      "events": {
+        "GLES2::ReadPixels": {
+          "count": 0,
+          "n": 0,
+          "p95": null,
+          "max": null,
+          "over20ms": 0
+        },
+        "LayerTreeHost::DoUpdateLayers": {
+          "count": 204,
+          "n": 204,
+          "p95": 0.046,
+          "max": 0.062,
+          "over20ms": 0
+        },
+        "Commit": {
+          "count": 204,
+          "n": 204,
+          "p95": 0.219,
+          "max": 0.362,
+          "over20ms": 0
+        },
+        "ImplementationBase::WaitForCmd": {
+          "count": 0,
+          "n": 0,
+          "p95": null,
+          "max": null,
+          "over20ms": 0
+        },
+        "CommandBufferHelper::Finish": {
+          "count": 0,
+          "n": 0,
+          "p95": null,
+          "max": null,
+          "over20ms": 0
+        },
+        "CommandBufferProxyImpl::WaitForGetOffset": {
+          "count": 0,
+          "n": 0,
+          "p95": null,
+          "max": null,
+          "over20ms": 0
+        },
+        "ProxyMain::BeginMainFrame": {
+          "count": 205,
+          "n": 205,
+          "p95": 4.935,
+          "max": 7.239,
+          "over20ms": 0
+        }
+      }
+    },
+    {
+      "seed": 211,
+      "marked": false,
+      "passed": true,
+      "events": {
+        "GLES2::ReadPixels": {
+          "count": 0,
+          "n": 0,
+          "p95": null,
+          "max": null,
+          "over20ms": 0
+        },
+        "LayerTreeHost::DoUpdateLayers": {
+          "count": 207,
+          "n": 207,
+          "p95": 0.049,
+          "max": 0.208,
+          "over20ms": 0
+        },
+        "Commit": {
+          "count": 207,
+          "n": 207,
+          "p95": 0.214,
+          "max": 0.305,
+          "over20ms": 0
+        },
+        "ImplementationBase::WaitForCmd": {
+          "count": 0,
+          "n": 0,
+          "p95": null,
+          "max": null,
+          "over20ms": 0
+        },
+        "CommandBufferHelper::Finish": {
+          "count": 0,
+          "n": 0,
+          "p95": null,
+          "max": null,
+          "over20ms": 0
+        },
+        "CommandBufferProxyImpl::WaitForGetOffset": {
+          "count": 0,
+          "n": 0,
+          "p95": null,
+          "max": null,
+          "over20ms": 0
+        },
+        "ProxyMain::BeginMainFrame": {
+          "count": 208,
+          "n": 208,
+          "p95": 4.855,
+          "max": 7.069,
+          "over20ms": 0
+        }
+      }
+    },
+    {
+      "seed": 17,
+      "marked": true,
+      "passed": true,
+      "events": {
+        "GLES2::ReadPixels": {
+          "count": 0,
+          "n": 0,
+          "p95": null,
+          "max": null,
+          "over20ms": 0
+        },
+        "LayerTreeHost::DoUpdateLayers": {
+          "count": 272,
+          "n": 272,
+          "p95": 0.046,
+          "max": 0.159,
+          "over20ms": 0
+        },
+        "Commit": {
+          "count": 273,
+          "n": 273,
+          "p95": 0.195,
+          "max": 0.324,
+          "over20ms": 0
+        },
+        "ImplementationBase::WaitForCmd": {
+          "count": 0,
+          "n": 0,
+          "p95": null,
+          "max": null,
+          "over20ms": 0
+        },
+        "CommandBufferHelper::Finish": {
+          "count": 0,
+          "n": 0,
+          "p95": null,
+          "max": null,
+          "over20ms": 0
+        },
+        "CommandBufferProxyImpl::WaitForGetOffset": {
+          "count": 0,
+          "n": 0,
+          "p95": null,
+          "max": null,
+          "over20ms": 0
+        },
+        "ProxyMain::BeginMainFrame": {
+          "count": 277,
+          "n": 277,
+          "p95": 5.361,
+          "max": 7.851,
+          "over20ms": 0
+        }
+      },
+      "seatGaps": [
+        {
+          "seat": 0,
+          "pid": 5719,
+          "gap": {
+            "from": 21191.199999999953,
+            "to": 21228,
+            "ms": 36.800000000046566,
+            "action": "Jump",
+            "facing": -1
+          },
+          "longestRendererTaskMs": 4.773,
+          "tasks": [
+            {
+              "name": "RunTask",
+              "ms": 4.773,
+              "relativeStartMs": 28.33
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "ms": 4.7,
+              "relativeStartMs": 28.338
+            },
+            {
+              "name": "TimerFire",
+              "ms": 4.679,
+              "relativeStartMs": 28.357
+            },
+            {
+              "name": "v8.callFunction",
+              "ms": 4.653,
+              "relativeStartMs": 28.379
+            },
+            {
+              "name": "RunTask",
+              "ms": 4.521,
+              "relativeStartMs": -0.068
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "ms": 4.495,
+              "relativeStartMs": -0.055
+            },
+            {
+              "name": "ProxyMain::BeginMainFrame",
+              "ms": 4.49,
+              "relativeStartMs": -0.052
+            },
+            {
+              "name": "FireAnimationFrame",
+              "ms": 4.14,
+              "relativeStartMs": 0.062
+            }
+          ],
+          "attribution": "Exact pre-match seat marker PID. Nested durations overlap; longest CPU task does not explain untraced scheduling or scanout time."
+        },
+        {
+          "seat": 1,
+          "pid": 5775,
+          "gap": {
+            "from": 18555.199999999953,
+            "to": 18593.399999999907,
+            "ms": 38.199999999953434,
+            "action": "Attack",
+            "facing": -1
+          },
+          "longestRendererTaskMs": 8.573,
+          "tasks": [
+            {
+              "name": "RunTask",
+              "ms": 8.573,
+              "relativeStartMs": 21.294
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "ms": 8.558,
+              "relativeStartMs": 21.295
+            },
+            {
+              "name": "RunTask",
+              "ms": 6.767,
+              "relativeStartMs": 30.308
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "ms": 6.709,
+              "relativeStartMs": 30.309
+            },
+            {
+              "name": "TimerFire",
+              "ms": 6.701,
+              "relativeStartMs": 30.316
+            },
+            {
+              "name": "v8.callFunction",
+              "ms": 6.685,
+              "relativeStartMs": 30.322
+            },
+            {
+              "name": "v8.callFunction",
+              "ms": 6.159,
+              "relativeStartMs": 30.837
+            },
+            {
+              "name": "FunctionCall",
+              "ms": 6.132,
+              "relativeStartMs": 30.845
+            }
+          ],
+          "attribution": "Exact pre-match seat marker PID. Nested durations overlap; longest CPU task does not explain untraced scheduling or scanout time."
+        },
+        {
+          "seat": 2,
+          "pid": 5832,
+          "gap": {
+            "from": 19655.100000000093,
+            "to": 19688.300000000047,
+            "ms": 33.199999999953434,
+            "action": "Jump",
+            "facing": -1
+          },
+          "longestRendererTaskMs": 7.873,
+          "tasks": [
+            {
+              "name": "RunTask",
+              "ms": 7.873,
+              "relativeStartMs": -0.207
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "ms": 7.856,
+              "relativeStartMs": -0.205
+            },
+            {
+              "name": "ProxyMain::BeginMainFrame",
+              "ms": 7.851,
+              "relativeStartMs": -0.202
+            },
+            {
+              "name": "FireAnimationFrame",
+              "ms": 7.586,
+              "relativeStartMs": -0.09
+            },
+            {
+              "name": "v8.callFunction",
+              "ms": 7.578,
+              "relativeStartMs": -0.088
+            },
+            {
+              "name": "FunctionCall",
+              "ms": 7.566,
+              "relativeStartMs": -0.084
+            },
+            {
+              "name": "RunTask",
+              "ms": 5.752,
+              "relativeStartMs": 11.802
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "ms": 5.694,
+              "relativeStartMs": 11.81
+            }
+          ],
+          "attribution": "Exact pre-match seat marker PID. Nested durations overlap; longest CPU task does not explain untraced scheduling or scanout time."
+        },
+        {
+          "seat": 3,
+          "pid": 5888,
+          "gap": {
+            "from": 18928.5,
+            "to": 18964.800000000047,
+            "ms": 36.300000000046566,
+            "action": "Jump",
+            "facing": -1
+          },
+          "longestRendererTaskMs": 6.863,
+          "tasks": [
+            {
+              "name": "RunTask",
+              "ms": 6.863,
+              "relativeStartMs": 36.188
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "ms": 6.839,
+              "relativeStartMs": 36.19
+            },
+            {
+              "name": "ProxyMain::BeginMainFrame",
+              "ms": 6.833,
+              "relativeStartMs": 36.193
+            },
+            {
+              "name": "FireAnimationFrame",
+              "ms": 6.556,
+              "relativeStartMs": 36.292
+            },
+            {
+              "name": "v8.callFunction",
+              "ms": 6.548,
+              "relativeStartMs": 36.293
+            },
+            {
+              "name": "FunctionCall",
+              "ms": 6.534,
+              "relativeStartMs": 36.295
+            },
+            {
+              "name": "RunTask",
+              "ms": 5.027,
+              "relativeStartMs": -0.042
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "ms": 5.011,
+              "relativeStartMs": -0.04
+            }
+          ],
+          "attribution": "Exact pre-match seat marker PID. Nested durations overlap; longest CPU task does not explain untraced scheduling or scanout time."
+        }
+      ]
+    },
+    {
+      "seed": 211,
+      "marked": true,
+      "passed": true,
+      "events": {
+        "GLES2::ReadPixels": {
+          "count": 0,
+          "n": 0,
+          "p95": null,
+          "max": null,
+          "over20ms": 0
+        },
+        "LayerTreeHost::DoUpdateLayers": {
+          "count": 307,
+          "n": 307,
+          "p95": 0.044,
+          "max": 0.173,
+          "over20ms": 0
+        },
+        "Commit": {
+          "count": 307,
+          "n": 307,
+          "p95": 0.191,
+          "max": 0.495,
+          "over20ms": 0
+        },
+        "ImplementationBase::WaitForCmd": {
+          "count": 0,
+          "n": 0,
+          "p95": null,
+          "max": null,
+          "over20ms": 0
+        },
+        "CommandBufferHelper::Finish": {
+          "count": 0,
+          "n": 0,
+          "p95": null,
+          "max": null,
+          "over20ms": 0
+        },
+        "CommandBufferProxyImpl::WaitForGetOffset": {
+          "count": 0,
+          "n": 0,
+          "p95": null,
+          "max": null,
+          "over20ms": 0
+        },
+        "ProxyMain::BeginMainFrame": {
+          "count": 309,
+          "n": 309,
+          "p95": 4.556,
+          "max": 5.82,
+          "over20ms": 0
+        }
+      },
+      "seatGaps": [
+        {
+          "seat": 0,
+          "pid": 6171,
+          "gap": {
+            "from": 15324,
+            "to": 15349.299999999814,
+            "ms": 25.299999999813735,
+            "action": "Shield",
+            "facing": 1
+          },
+          "longestRendererTaskMs": 4.939,
+          "tasks": [
+            {
+              "name": "RunTask",
+              "ms": 4.939,
+              "relativeStartMs": 20.023
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "ms": 4.894,
+              "relativeStartMs": 20.027
+            },
+            {
+              "name": "TimerFire",
+              "ms": 4.883,
+              "relativeStartMs": 20.037
+            },
+            {
+              "name": "v8.callFunction",
+              "ms": 4.862,
+              "relativeStartMs": 20.055
+            },
+            {
+              "name": "v8.callFunction",
+              "ms": 4.358,
+              "relativeStartMs": 20.55
+            },
+            {
+              "name": "FunctionCall",
+              "ms": 4.335,
+              "relativeStartMs": 20.562
+            },
+            {
+              "name": "RunTask",
+              "ms": 0.948,
+              "relativeStartMs": -0.119
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "ms": 0.935,
+              "relativeStartMs": -0.115
+            }
+          ],
+          "attribution": "Exact pre-match seat marker PID. Nested durations overlap; longest CPU task does not explain untraced scheduling or scanout time."
+        },
+        {
+          "seat": 1,
+          "pid": 6227,
+          "gap": {
+            "from": 19100.40000000014,
+            "to": 19126.800000000047,
+            "ms": 26.399999999906868,
+            "action": "Shield",
+            "facing": -1
+          },
+          "longestRendererTaskMs": 6.546,
+          "tasks": [
+            {
+              "name": "RunTask",
+              "ms": 6.546,
+              "relativeStartMs": 19.77099999976158
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "ms": 6.536,
+              "relativeStartMs": 19.771999999761583
+            },
+            {
+              "name": "TimerFire",
+              "ms": 6.535,
+              "relativeStartMs": 19.771999999761583
+            },
+            {
+              "name": "v8.callFunction",
+              "ms": 6.527,
+              "relativeStartMs": 19.773999999761582
+            },
+            {
+              "name": "FunctionCall",
+              "ms": 6.513,
+              "relativeStartMs": 19.77599999976158
+            },
+            {
+              "name": "RunTask",
+              "ms": 4.023,
+              "relativeStartMs": 15.656999999761581
+            },
+            {
+              "name": "RunTask",
+              "ms": 3.996,
+              "relativeStartMs": -0.10800000023841858
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "ms": 3.985,
+              "relativeStartMs": -0.10700000023841857
+            }
+          ],
+          "attribution": "Exact pre-match seat marker PID. Nested durations overlap; longest CPU task does not explain untraced scheduling or scanout time."
+        },
+        {
+          "seat": 2,
+          "pid": 6289,
+          "gap": {
+            "from": 14638.5,
+            "to": 14664.600000000093,
+            "ms": 26.100000000093132,
+            "action": "Jump",
+            "facing": 1
+          },
+          "longestRendererTaskMs": 7.632,
+          "tasks": [
+            {
+              "name": "RunTask",
+              "ms": 7.632,
+              "relativeStartMs": 9.766
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "ms": 7.617,
+              "relativeStartMs": 9.766
+            },
+            {
+              "name": "RunTask",
+              "ms": 5.114,
+              "relativeStartMs": -0.068
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "ms": 5.1,
+              "relativeStartMs": -0.066
+            },
+            {
+              "name": "ProxyMain::BeginMainFrame",
+              "ms": 5.096,
+              "relativeStartMs": -0.064
+            },
+            {
+              "name": "RunTask",
+              "ms": 5.028,
+              "relativeStartMs": 18.583
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "ms": 5.014,
+              "relativeStartMs": 18.584
+            },
+            {
+              "name": "FireAnimationFrame",
+              "ms": 4.835,
+              "relativeStartMs": 0.003
+            }
+          ],
+          "attribution": "Exact pre-match seat marker PID. Nested durations overlap; longest CPU task does not explain untraced scheduling or scanout time."
+        },
+        {
+          "seat": 3,
+          "pid": 6347,
+          "gap": {
+            "from": 13994,
+            "to": 14020.40000000014,
+            "ms": 26.4000000001397,
+            "action": "Jump",
+            "facing": 1
+          },
+          "longestRendererTaskMs": 1.161,
+          "tasks": [
+            {
+              "name": "RunTask",
+              "ms": 1.161,
+              "relativeStartMs": 4.867
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "ms": 1.095,
+              "relativeStartMs": 4.872
+            },
+            {
+              "name": "TimerFire",
+              "ms": 1.083,
+              "relativeStartMs": 4.883
+            },
+            {
+              "name": "v8.callFunction",
+              "ms": 1.059,
+              "relativeStartMs": 4.902
+            },
+            {
+              "name": "FunctionCall",
+              "ms": 0.983,
+              "relativeStartMs": 4.922
+            },
+            {
+              "name": "RunTask",
+              "ms": 0.971,
+              "relativeStartMs": -0.108
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "ms": 0.961,
+              "relativeStartMs": -0.107
+            },
+            {
+              "name": "ProxyMain::BeginMainFrame",
+              "ms": 0.958,
+              "relativeStartMs": -0.105
+            }
+          ],
+          "attribution": "Exact pre-match seat marker PID. Nested durations overlap; longest CPU task does not explain untraced scheduling or scanout time."
+        }
+      ]
+    }
+  ],
+  "softwareControl": {
+    "strictResponsePassed": false,
+    "latencyAlerts": [
+      {
+        "mode": "online",
+        "seed": 211,
+        "seats": 4,
+        "seat": 0,
+        "character": "hulk-hoagie",
+        "action": "Shield",
+        "facing": 1,
+        "onset": 56.699999999953434,
+        "presentationGap": 56.199999999953434,
+        "completionGap": 59.4000000001397
+      },
+      {
+        "mode": "online",
+        "seed": 211,
+        "seats": 4,
+        "seat": 3,
+        "character": "mrs-tasselbottom",
+        "action": "Jump",
+        "facing": 1,
+        "onset": 53.200000000186265,
+        "presentationGap": 54.60000000009313,
+        "completionGap": 59.89999999990687
+      }
+    ],
+    "profilePassed": true,
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "compositing": "enabled",
+    "profileEvents": {
+      "GLES2::ReadPixels": {
+        "count": 0,
+        "n": 0,
+        "p95": null,
+        "max": null,
+        "over20ms": 0
+      },
+      "LayerTreeHost::DoUpdateLayers": {
+        "count": 113,
+        "n": 113,
+        "p95": 0.052,
+        "max": 0.377,
+        "over20ms": 0
+      },
+      "Commit": {
+        "count": 113,
+        "n": 113,
+        "p95": 0.475,
+        "max": 2.067,
+        "over20ms": 0
+      },
+      "ImplementationBase::WaitForCmd": {
+        "count": 0,
+        "n": 0,
+        "p95": null,
+        "max": null,
+        "over20ms": 0
+      },
+      "CommandBufferHelper::Finish": {
+        "count": 0,
+        "n": 0,
+        "p95": null,
+        "max": null,
+        "over20ms": 0
+      },
+      "CommandBufferProxyImpl::WaitForGetOffset": {
+        "count": 0,
+        "n": 0,
+        "p95": null,
+        "max": null,
+        "over20ms": 0
+      },
+      "ProxyMain::BeginMainFrame": {
+        "count": 117,
+        "n": 117,
+        "p95": 6.747,
+        "max": 8.201,
+        "over20ms": 0
+      }
+    },
+    "seatGaps": [
+      {
+        "seat": 0,
+        "pid": 7066,
+        "gap": {
+          "from": 20686.800000000047,
+          "to": 20747.100000000093,
+          "ms": 60.300000000046566,
+          "action": "Jump",
+          "facing": -1
+        },
+        "longestRendererTaskMs": 5.732,
+        "tasks": [
+          {
+            "name": "RunTask",
+            "ms": 5.732,
+            "relativeStartMs": 54.432
+          },
+          {
+            "name": "RunTask",
+            "ms": 5.731,
+            "relativeStartMs": 2.679
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "ms": 5.718,
+            "relativeStartMs": 2.679
+          },
+          {
+            "name": "TimerFire",
+            "ms": 5.715,
+            "relativeStartMs": 2.68
+          },
+          {
+            "name": "v8.callFunction",
+            "ms": 5.705,
+            "relativeStartMs": 2.682
+          },
+          {
+            "name": "FunctionCall",
+            "ms": 5.687,
+            "relativeStartMs": 2.685
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "ms": 5.68,
+            "relativeStartMs": 54.437
+          },
+          {
+            "name": "TimerFire",
+            "ms": 5.668,
+            "relativeStartMs": 54.447
+          }
+        ],
+        "attribution": "Exact pre-match seat marker PID. Nested durations overlap; longest CPU task does not explain untraced scheduling or scanout time."
+      },
+      {
+        "seat": 1,
+        "pid": 7123,
+        "gap": {
+          "from": 19753.40000000014,
+          "to": 19812,
+          "ms": 58.5999999998603,
+          "action": "Jump",
+          "facing": -1
+        },
+        "longestRendererTaskMs": 1.344,
+        "tasks": [
+          {
+            "name": "RunTask",
+            "ms": 1.344,
+            "relativeStartMs": -0.15100000023841859
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "ms": 1.334,
+            "relativeStartMs": -0.15000000023841858
+          },
+          {
+            "name": "ProxyMain::BeginMainFrame",
+            "ms": 1.33,
+            "relativeStartMs": -0.14700000023841858
+          },
+          {
+            "name": "RunTask",
+            "ms": 1.107,
+            "relativeStartMs": 58.50199999976158
+          },
+          {
+            "name": "FireAnimationFrame",
+            "ms": 1.092,
+            "relativeStartMs": -0.06400000023841858
+          },
+          {
+            "name": "v8.callFunction",
+            "ms": 1.088,
+            "relativeStartMs": -0.062000000238418576
+          },
+          {
+            "name": "FunctionCall",
+            "ms": 1.082,
+            "relativeStartMs": -0.06000000023841858
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "ms": 1.062,
+            "relativeStartMs": 58.50499999976158
+          }
+        ],
+        "attribution": "Exact pre-match seat marker PID. Nested durations overlap; longest CPU task does not explain untraced scheduling or scanout time."
+      },
+      {
+        "seat": 2,
+        "pid": 7181,
+        "gap": {
+          "from": 18958.799999999814,
+          "to": 19018.899999999907,
+          "ms": 60.10000000009313,
+          "action": "Jump",
+          "facing": -1
+        },
+        "longestRendererTaskMs": 6.704,
+        "tasks": [
+          {
+            "name": "RunTask",
+            "ms": 6.704,
+            "relativeStartMs": 54.65600000023842
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "ms": 6.467,
+            "relativeStartMs": 54.65700000023842
+          },
+          {
+            "name": "EventDispatch",
+            "ms": 6.41,
+            "relativeStartMs": 54.69000000023842
+          },
+          {
+            "name": "v8.callFunction",
+            "ms": 6.369,
+            "relativeStartMs": 54.72400000023842
+          },
+          {
+            "name": "RunTask",
+            "ms": 5.155,
+            "relativeStartMs": -0.13199999976158142
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "ms": 5.141,
+            "relativeStartMs": -0.12999999976158141
+          },
+          {
+            "name": "ProxyMain::BeginMainFrame",
+            "ms": 5.137,
+            "relativeStartMs": -0.1269999997615814
+          },
+          {
+            "name": "v8.callFunction",
+            "ms": 4.985,
+            "relativeStartMs": 55.01000000023842
+          }
+        ],
+        "attribution": "Exact pre-match seat marker PID. Nested durations overlap; longest CPU task does not explain untraced scheduling or scanout time."
+      },
+      {
+        "seat": 3,
+        "pid": 7239,
+        "gap": {
+          "from": 12215.399999999907,
+          "to": 12285.300000000047,
+          "ms": 69.9000000001397,
+          "action": "Attack",
+          "facing": 1
+        },
+        "longestRendererTaskMs": 6.299,
+        "tasks": [
+          {
+            "name": "RunTask",
+            "ms": 6.299,
+            "relativeStartMs": 15.363
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "ms": 6.285,
+            "relativeStartMs": 15.363
+          },
+          {
+            "name": "RunTask",
+            "ms": 6.142,
+            "relativeStartMs": 8.599
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "ms": 6.124,
+            "relativeStartMs": 8.6
+          },
+          {
+            "name": "RunTask",
+            "ms": 3.651,
+            "relativeStartMs": 22.852
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "ms": 3.638,
+            "relativeStartMs": 22.852
+          },
+          {
+            "name": "RunTask",
+            "ms": 3.421,
+            "relativeStartMs": -0.007
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "ms": 3.411,
+            "relativeStartMs": -0.006
+          }
+        ],
+        "attribution": "Exact pre-match seat marker PID. Nested durations overlap; longest CPU task does not explain untraced scheduling or scanout time."
+      }
+    ],
+    "scope": "Same-day headed SwiftShader control. Both control runs preserved input acceptance, but two unprofiled actions exceeded the unchanged 50ms alert. Not a hardware qualification pass."
+  },
+  "negativeControls": {
+    "baseline": true,
+    "controls": [
+      {
+        "name": "software",
+        "rejected": true,
+        "flags": [
+          "hardware proof"
+        ]
+      },
+      {
+        "name": "missing-action",
+        "rejected": true,
+        "flags": [
+          "art/telemetry"
+        ]
+      },
+      {
+        "name": "lost-release",
+        "rejected": true,
+        "flags": [
+          "edge/release acceptance"
+        ]
+      },
+      {
+        "name": "reduced-jitter",
+        "rejected": true,
+        "flags": [
+          "report/settings"
+        ]
+      },
+      {
+        "name": "missing-seat",
+        "rejected": true,
+        "flags": [
+          "seat coverage"
+        ]
+      }
+    ],
+    "originalFailure": {
+      "sha256": "fb4daca7558f9562962554bdf42f8adbb264242f90b19f4795fd8e4e37cc1e73",
+      "rejected": true
+    },
+    "passed": true
+  },
+  "raw": "test-results-compositor-2026-12-09",
+  "limitations": [
+    "WSL2 D3D12 on Xvfb, eight CPUs/eight GB/one GB shm, one RTX host; not native Linux display scanout or independent-machine WAN.",
+    "Historic headless software-compositor profiles are not matched before/after hardware timings. Headed SwiftShader with compositing enabled also removes ReadPixels waits.",
+    "Hardware cadence remains open: unprofiled online presentation max 59.9ms, local completion max 73.9ms. Renderer task durations do not explain all unscheduled time.",
+    "No confirmed application-side compositor defect was found; no app/engine/transport/input policy was changed. Complete prior client/engine/server regression gates were not rerun for benchmark-only instrumentation."
+  ],
+  "next": "Trace per-client callback/timer deadlines against BeginFrame/compositor scheduling, with local four-player controls and independent GPU-backed Linux/client machines. Keep strict response, identity, hitlag, visual and convergence gates; then WAN/physical input-display verification and controlled staging."
+}

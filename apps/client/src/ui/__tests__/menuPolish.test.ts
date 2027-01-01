@@ -124,10 +124,18 @@ it('shows the full guest story and preserves focus when the host changes worlds'
 it('retains the match intro and its images between loading, countdown and GO', () => {
   const { root, ui } = setup();
   const intro = { stage: STAGES[4]!, fighters: [{ id:'swift', displayName:'Swift', slotIndex:0 }] };
-  ui.showCountdown(null, intro);
+  const back = vi.fn();
+  ui.showArtworkLoading(back, intro);
+  expect(root.querySelector('#artwork-back')).toBe(document.activeElement);
   const panel = root.querySelector('.match-intro')!;
   expect(panel.textContent).toContain('Loading arena');
+  const portrait = panel.querySelector('img');
   ui.showCountdown(3, intro);
+  expect(root.querySelector('#artwork-back')).toBeNull();
+  expect(root.querySelector('.match-intro img')).toBe(portrait);
+  expect(panel.getAttribute('style')).toContain('/backgrounds/stage5.webp');
+  expect(panel.querySelector('.match-intro-count')?.textContent).toBe('3');
+  expect(back).not.toHaveBeenCalled();
   ui.showCountdown(0, intro);
   expect(root.querySelector('.match-intro')).toBe(panel);
   expect(panel.textContent).toContain('Swift');
@@ -169,3 +177,22 @@ it('shows the winner portrait and marks the actual seat in the result lineup', (
   ui.showMatch();
 });
 
+
+it('keeps a draw neutral and keeps keyboard focus when the room vote changes', () => {
+  const { root, ui } = setup();
+  ui.showResult(null, 'a', { stage: STAGES[0]!, fighters: [
+    { playerId:'a', slotIndex:0, id:'swift', displayName:'Swift', stocks:0 },
+    { playerId:'b', slotIndex:1, id:'swift', displayName:'Swift', stocks:0 },
+  ] });
+  const primary = root.querySelector('#play-again-btn');
+  expect(root.querySelector('#match-result-title')?.textContent).toBe('Draw!');
+  expect(root.querySelector('.result-pose')).toBeNull();
+  expect(root.querySelector('[data-winner="true"]')).toBeNull();
+  expect(root.querySelector('tbody td')?.textContent).toBe('—');
+  ui.updateRematch(2, 1, true);
+  expect(document.activeElement).toBe(primary);
+  expect(root.querySelector('[role="status"]')?.textContent).toContain('1 / 2 ready');
+  ui.updateRematch(1, 0, false);
+  expect(primary?.textContent).toBe('Online Play');
+  ui.showMatch();
+});

@@ -1,9 +1,7 @@
 /**
  * @fileoverview Character stat definitions and registry.
- * Exports concrete `CharacterStats` objects for every playable fighter,
- * the `CHARACTER_REGISTRY` map for engine lookups, the `CHARACTER_IDS`
- * list for runtime validation, and two helper functions (`isCharacterId`,
- * `getCharacterStats`) used by both the server and the client.
+ * Use isPlayableCharacterId for gameplay and saved data. The older
+ * isCharacterId guard is scoped to the original three fighters.
  */
 
 import { PHYSICS } from './physics.js';
@@ -117,17 +115,15 @@ export const CHARACTER_REGISTRY: Record<CharacterId, CharacterStats> = {
   },
 };
 
-/**
- * Runtime-checkable list of fighters enabled for regular matches.
- */
+/** Validate against the same registry the simulation uses, excluding inherited properties. */
+export function isPlayableCharacterId(value: unknown): value is CharacterId {
+  return typeof value === 'string' && Object.hasOwn(CHARACTER_REGISTRY, value);
+}
+
+/** Original three IDs used by the legacy sprite parts renderer. */
 export const CHARACTER_IDS: readonly MatchCharacterId[] = ['all-rounder', 'abe-lincoln', 'swift'] as const;
 
-/**
- * Type guard to check if a value is a valid CharacterId.
- *
- * @param value - The value to check
- * @returns true if value is a valid CharacterId, false otherwise
- */
+/** Legacy parts compatibility only. Use isPlayableCharacterId for the full roster. */
 export function isCharacterId(value: unknown): value is MatchCharacterId {
   return typeof value === 'string' && (CHARACTER_IDS as readonly string[]).includes(value);
 }
@@ -140,7 +136,7 @@ export function isCharacterId(value: unknown): value is MatchCharacterId {
  * @returns CharacterStats for the requested character, or All-Rounder as fallback
  */
 export function getCharacterStats(characterId?: CharacterId): CharacterStats {
-  if (!characterId || !CHARACTER_REGISTRY[characterId]) {
+  if (!isPlayableCharacterId(characterId)) {
     return ALL_ROUNDER_STATS;
   }
   return CHARACTER_REGISTRY[characterId];

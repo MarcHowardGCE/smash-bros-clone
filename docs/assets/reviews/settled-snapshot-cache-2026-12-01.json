@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-01",
+  "productionChanged": false,
+  "rawSnapshotSuppressed": false,
+  "tests": {
+    "packages": [
+      {
+        "package": "packages/shared",
+        "passed": 33,
+        "skipped": 0
+      },
+      {
+        "package": "packages/gamepad-input",
+        "passed": 76,
+        "skipped": 0
+      },
+      {
+        "package": "packages/engine",
+        "passed": 1257,
+        "skipped": 1
+      },
+      {
+        "package": "apps/server",
+        "passed": 907,
+        "skipped": 16
+      },
+      {
+        "package": "apps/client",
+        "passed": 1622,
+        "skipped": 0
+      }
+    ],
+    "passed": 3895,
+    "skipped": 17
+  },
+  "actualMain": {
+    "passed": true,
+    "resultCache": {
+      "phase": "result",
+      "winner": "player_1796138230906_4542no",
+      "mode": "legacy",
+      "cachePhase": "result",
+      "canonicalResultAuthorities": 1,
+      "rawCacheEmpty": true
+    }
+  },
+  "delayedLifecycle": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "canonical movement and acknowledgement"
+      },
+      {
+        "name": "confirmed hit reaches shadow replay",
+        "snapshotPhase": "match",
+        "mode": "canonical",
+        "winnerId": null
+      },
+      {
+        "name": "pause/resume rebased",
+        "snapshotPhase": "match",
+        "mode": "canonical",
+        "winnerId": null
+      },
+      {
+        "name": "credentialed reconnect",
+        "snapshotPhase": "match",
+        "mode": "canonical",
+        "winnerId": null
+      },
+      {
+        "name": "settled result survives disposal",
+        "snapshotPhase": "result",
+        "mode": "legacy",
+        "winnerId": "player_1796138024322_zv5bdy"
+      },
+      {
+        "name": "mixed-capability timeout falls back to legacy"
+      }
+    ]
+  },
+  "combat": {
+    "passed": true,
+    "cases": [
+      {
+        "seats": 2,
+        "views": [
+          {
+            "seat": 0,
+            "contacts": 26,
+            "unique": 26,
+            "unmatched": 0,
+            "expiredRestarts": 0,
+            "resyncs": 0
+          },
+          {
+            "seat": 1,
+            "contacts": 26,
+            "unique": 26,
+            "unmatched": 0,
+            "expiredRestarts": 0,
+            "resyncs": 0
+          }
+        ]
+      },
+      {
+        "seats": 4,
+        "views": [
+          {
+            "seat": 0,
+            "contacts": 26,
+            "unique": 26,
+            "unmatched": 0,
+            "expiredRestarts": 0,
+            "resyncs": 0
+          },
+          {
+            "seat": 1,
+            "contacts": 26,
+            "unique": 26,
+            "unmatched": 0,
+            "expiredRestarts": 0,
+            "resyncs": 0
+          },
+          {
+            "seat": 2,
+            "contacts": 26,
+            "unique": 26,
+            "unmatched": 0,
+            "expiredRestarts": 0,
+            "resyncs": 0
+          },
+          {
+            "seat": 3,
+            "contacts": 26,
+            "unique": 26,
+            "unmatched": 0,
+            "expiredRestarts": 0,
+            "resyncs": 0
+          }
+        ]
+      }
+    ]
+  },
+  "limits": [
+    "Stock-loss/Star/Screen metadata covered by validated-authority tests, not new visual cinematic timing signoff.",
+    "Natural final-KO interval bypass covered with real simulation/authority plus a publication unit fixture. Forfeit packet order covered by real sockets and actual main-scene cache use.",
+    "Negotiating/suspended peers may require the retained final raw fallback; duplicate raw delivery has not been removed.",
+    "Initial delayed lifecycle fixed-wait movement check failed because cache now follows delayed canonical authority; final check waits for validated position/sequence advancement.",
+    "No new performance/bandwidth improvement claim for this migration."
+  ]
+}

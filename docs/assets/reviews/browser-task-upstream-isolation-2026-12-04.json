@@ -1,0 +1,5166 @@
+{
+  "date": "2026-12-04",
+  "productionChanged": false,
+  "applicationRuntimeChanged": false,
+  "releaseQualified": false,
+  "native": {
+    "base": "test-results-task-native-final-r2-2026-12-04",
+    "qualification": {
+      "productionChanged": false,
+      "beforeMismatches": [],
+      "jobs": [
+        {
+          "name": "build",
+          "status": 0,
+          "ms": 43894
+        },
+        {
+          "name": "client-tests",
+          "status": 0,
+          "ms": 148132
+        },
+        {
+          "name": "transport-analysis",
+          "status": 0,
+          "ms": 153
+        },
+        {
+          "name": "startup-analysis",
+          "status": 0,
+          "ms": 68
+        },
+        {
+          "name": "startup-poses",
+          "status": 0,
+          "ms": 53
+        },
+        {
+          "name": "response-window",
+          "status": 0,
+          "ms": 52
+        },
+        {
+          "name": "affected-1-84",
+          "status": 0,
+          "ms": 20666
+        },
+        {
+          "name": "affected-1-17",
+          "status": 0,
+          "ms": 18263
+        },
+        {
+          "name": "affected-1-83",
+          "status": 0,
+          "ms": 19254
+        },
+        {
+          "name": "affected-2-84",
+          "status": 0,
+          "ms": 19796
+        },
+        {
+          "name": "affected-2-17",
+          "status": 0,
+          "ms": 19013
+        },
+        {
+          "name": "affected-2-83",
+          "status": 0,
+          "ms": 19344
+        },
+        {
+          "name": "zero-control",
+          "status": 0,
+          "ms": 18871
+        },
+        {
+          "name": "main-response",
+          "status": 0,
+          "ms": 41664
+        }
+      ],
+      "afterMismatches": [],
+      "functionalPassed": true
+    },
+    "rooms": [
+      {
+        "repeat": 1,
+        "seed": 84,
+        "passed": true,
+        "convergence": {
+          "passed": true,
+          "tick": 207
+        },
+        "transport": {
+          "passed": true,
+          "serverOwned": true,
+          "browserUpstreamPackets": 689,
+          "serverUpstreamPackets": 710,
+          "errors": []
+        },
+        "lost": [],
+        "views": [
+          {
+            "seat": 0,
+            "character": "all-rounder",
+            "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "action": "Jump",
+            "responseMs": 16.59999990463257,
+            "firstFrameToKeyMs": 0.8999998569488525,
+            "keyToIssuanceMs": 8.100000143051147,
+            "edges": [
+              {
+                "time": 10386.400000095367,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 4,
+                "pressed": 4,
+                "released": 0,
+                "playerId": "player_1796405985343_v7wt5c",
+                "tick": 59,
+                "seq": 59
+              },
+              {
+                "time": 10487.100000143051,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 4,
+                "playerId": "player_1796405985343_v7wt5c",
+                "tick": 66,
+                "seq": 66
+              }
+            ]
+          },
+          {
+            "seat": 1,
+            "character": "abe-lincoln",
+            "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "action": "Move",
+            "responseMs": 16.100000143051147,
+            "firstFrameToKeyMs": 0.8999998569488525,
+            "keyToIssuanceMs": 7.1000001430511475,
+            "edges": [
+              {
+                "time": 8386.800000190735,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 1,
+                "pressed": 1,
+                "released": 0,
+                "playerId": "player_1796405985346_3yzbgn",
+                "tick": 37,
+                "seq": 37
+              },
+              {
+                "time": 8483.300000190735,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 1,
+                "playerId": "player_1796405985346_3yzbgn",
+                "tick": 43,
+                "seq": 43
+              }
+            ]
+          },
+          {
+            "seat": 2,
+            "character": "swift",
+            "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "action": "Attack",
+            "responseMs": 17,
+            "firstFrameToKeyMs": 0.7000000476837158,
+            "keyToIssuanceMs": 7.299999952316284,
+            "edges": [
+              {
+                "time": 6789.099999904633,
+                "faceAttackHeld": true,
+                "faceAttackPressed": true,
+                "rightStickHeld": false,
+                "held": 16,
+                "pressed": 16,
+                "released": 0,
+                "playerId": "player_1796405985348_oret39",
+                "tick": 35,
+                "seq": 35
+              },
+              {
+                "time": 6887.599999904633,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 16,
+                "playerId": "player_1796405985348_oret39",
+                "tick": 41,
+                "seq": 41
+              }
+            ]
+          },
+          {
+            "seat": 3,
+            "character": "moonshine",
+            "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "action": "Shield",
+            "responseMs": 15.700000047683716,
+            "firstFrameToKeyMs": 0.8999998569488525,
+            "keyToIssuanceMs": 6.900000095367432,
+            "edges": [
+              {
+                "time": 5122.799999952316,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 64,
+                "pressed": 64,
+                "released": 0,
+                "playerId": "player_1796405985349_83918v",
+                "tick": 32,
+                "seq": 32
+              },
+              {
+                "time": 5221.399999856949,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 64,
+                "playerId": "player_1796405985349_83918v",
+                "tick": 39,
+                "seq": 39
+              }
+            ]
+          }
+        ],
+        "moveEvidence": [
+          {
+            "seat": 1,
+            "edge": {
+              "time": 8386.800000190735,
+              "faceAttackHeld": false,
+              "rightStickHeld": false,
+              "held": 1,
+              "pressed": 1,
+              "released": 0,
+              "playerId": "player_1796405985346_3yzbgn",
+              "tick": 37,
+              "seq": 37
+            },
+            "packets": [
+              {
+                "seat": 1,
+                "event": "canonical:input",
+                "queuedWallMs": 1796405988900.2876,
+                "readyWallMs": 1796405988935.0693,
+                "deliveredWallMs": 1796405988935.0808,
+                "requestedMs": 35,
+                "timerLatenessMs": -0.21826171875,
+                "fifoWaitMs": 0.011474609375,
+                "epoch": "bbdfafea-18cf-4c5a-a3fb-f04299568bc4",
+                "playerId": "player_1796405985346_3yzbgn",
+                "tick": 37,
+                "seq": 37,
+                "pressed": 1,
+                "released": 0
+              },
+              {
+                "seat": 1,
+                "event": "canonical:input",
+                "queuedWallMs": 1796405988964.2383,
+                "readyWallMs": 1796405989019.8044,
+                "deliveredWallMs": 1796405989088.091,
+                "requestedMs": 55,
+                "timerLatenessMs": 0.566162109375,
+                "fifoWaitMs": 68.28662109375,
+                "epoch": "bbdfafea-18cf-4c5a-a3fb-f04299568bc4",
+                "playerId": "player_1796405985346_3yzbgn",
+                "tick": 37,
+                "seq": 37,
+                "pressed": 1,
+                "released": 0
+              }
+            ],
+            "receipts": [
+              {
+                "receivedWallMs": 1796405988935.0808,
+                "queuedWallMs": 1796405988900.2876,
+                "receivedLogical": 31,
+                "ackWallMs": 1796405988935.5173,
+                "epoch": "bbdfafea-18cf-4c5a-a3fb-f04299568bc4",
+                "owner": "player_1796405985346_3yzbgn",
+                "tick": 37,
+                "seq": 37,
+                "pressed": 1,
+                "released": 0,
+                "ok": true,
+                "result": "accepted",
+                "serverTick": 32
+              },
+              {
+                "receivedWallMs": 1796405989088.091,
+                "queuedWallMs": 1796405988964.2383,
+                "receivedLogical": 40,
+                "ackWallMs": 1796405989088.5627,
+                "epoch": "bbdfafea-18cf-4c5a-a3fb-f04299568bc4",
+                "owner": "player_1796405985346_3yzbgn",
+                "tick": 37,
+                "seq": 37,
+                "pressed": 1,
+                "released": 0,
+                "ok": true,
+                "result": "duplicate",
+                "serverTick": 41
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "repeat": 1,
+        "seed": 17,
+        "passed": true,
+        "convergence": {
+          "passed": true,
+          "tick": 183
+        },
+        "transport": {
+          "passed": true,
+          "serverOwned": true,
+          "browserUpstreamPackets": 623,
+          "serverUpstreamPackets": 661,
+          "errors": []
+        },
+        "lost": [],
+        "views": [
+          {
+            "seat": 0,
+            "character": "zane-corvo",
+            "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "action": "Move",
+            "responseMs": 17,
+            "firstFrameToKeyMs": 0.8000001907348633,
+            "keyToIssuanceMs": 4.699999809265137,
+            "edges": [
+              {
+                "time": 9591.5,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 2,
+                "pressed": 2,
+                "released": 0,
+                "playerId": "player_1796406004069_66wv7k",
+                "tick": 23,
+                "seq": 23
+              },
+              {
+                "time": 9684.5,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 2,
+                "playerId": "player_1796406004069_66wv7k",
+                "tick": 29,
+                "seq": 29
+              }
+            ]
+          },
+          {
+            "seat": 1,
+            "character": "velvet-reply",
+            "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "action": "Attack",
+            "responseMs": 16,
+            "firstFrameToKeyMs": 0.6999998092651367,
+            "keyToIssuanceMs": 6.6000001430511475,
+            "edges": [
+              {
+                "time": 8118.100000143051,
+                "faceAttackHeld": true,
+                "faceAttackPressed": true,
+                "rightStickHeld": false,
+                "held": 16,
+                "pressed": 16,
+                "released": 0,
+                "playerId": "player_1796406004076_zw0ak5",
+                "tick": 35,
+                "seq": 35
+              },
+              {
+                "time": 8201,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 16,
+                "playerId": "player_1796406004076_zw0ak5",
+                "tick": 40,
+                "seq": 40
+              }
+            ]
+          },
+          {
+            "seat": 2,
+            "character": "all-rounder",
+            "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "action": "Shield",
+            "responseMs": 16.299999952316284,
+            "firstFrameToKeyMs": 0.7999999523162842,
+            "keyToIssuanceMs": 6.700000047683716,
+            "edges": [
+              {
+                "time": 6547.399999856949,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 64,
+                "pressed": 64,
+                "released": 0,
+                "playerId": "player_1796406004077_ecwxqb",
+                "tick": 36,
+                "seq": 36
+              },
+              {
+                "time": 6634.299999952316,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 64,
+                "playerId": "player_1796406004077_ecwxqb",
+                "tick": 41,
+                "seq": 41
+              }
+            ]
+          },
+          {
+            "seat": 3,
+            "character": "abe-lincoln",
+            "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "action": "Jump",
+            "responseMs": 5.800000190734863,
+            "firstFrameToKeyMs": 0.7999999523162842,
+            "keyToIssuanceMs": 0.5,
+            "edges": [
+              {
+                "time": 5005.700000047684,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 4,
+                "pressed": 4,
+                "released": 0,
+                "playerId": "player_1796406004079_agcwar",
+                "tick": 35,
+                "seq": 35
+              },
+              {
+                "time": 5105.099999904633,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 4,
+                "playerId": "player_1796406004079_agcwar",
+                "tick": 41,
+                "seq": 41
+              }
+            ]
+          }
+        ],
+        "moveEvidence": [
+          {
+            "seat": 0,
+            "edge": {
+              "time": 9591.5,
+              "faceAttackHeld": false,
+              "rightStickHeld": false,
+              "held": 2,
+              "pressed": 2,
+              "released": 0,
+              "playerId": "player_1796406004069_66wv7k",
+              "tick": 23,
+              "seq": 23
+            },
+            "packets": [
+              {
+                "seat": 0,
+                "event": "canonical:input",
+                "queuedWallMs": 1796406007487.7605,
+                "readyWallMs": 1796406007507.3254,
+                "deliveredWallMs": 1796406007507.3313,
+                "requestedMs": 20,
+                "timerLatenessMs": -0.43505859375,
+                "fifoWaitMs": 0.005859375,
+                "epoch": "064d2f4c-39c5-4aba-a136-42993eea17e1",
+                "playerId": "player_1796406004069_66wv7k",
+                "tick": 23,
+                "seq": 23,
+                "pressed": 2,
+                "released": 0
+              },
+              {
+                "seat": 0,
+                "event": "canonical:input",
+                "queuedWallMs": 1796406007549.3884,
+                "readyWallMs": 1796406007569.3257,
+                "deliveredWallMs": 1796406007570.3655,
+                "requestedMs": 20,
+                "timerLatenessMs": -0.062744140625,
+                "fifoWaitMs": 1.039794921875,
+                "epoch": "064d2f4c-39c5-4aba-a136-42993eea17e1",
+                "playerId": "player_1796406004069_66wv7k",
+                "tick": 23,
+                "seq": 23,
+                "pressed": 2,
+                "released": 0
+              }
+            ],
+            "receipts": [
+              {
+                "receivedWallMs": 1796406007507.3313,
+                "queuedWallMs": 1796406007487.7605,
+                "receivedLogical": 21,
+                "ackWallMs": 1796406007507.794,
+                "epoch": "064d2f4c-39c5-4aba-a136-42993eea17e1",
+                "owner": "player_1796406004069_66wv7k",
+                "tick": 23,
+                "seq": 23,
+                "pressed": 2,
+                "released": 0,
+                "ok": true,
+                "result": "accepted",
+                "serverTick": 22
+              },
+              {
+                "receivedWallMs": 1796406007570.3655,
+                "queuedWallMs": 1796406007549.3884,
+                "receivedLogical": 25,
+                "ackWallMs": 1796406007571.163,
+                "epoch": "064d2f4c-39c5-4aba-a136-42993eea17e1",
+                "owner": "player_1796406004069_66wv7k",
+                "tick": 23,
+                "seq": 23,
+                "pressed": 2,
+                "released": 0,
+                "ok": true,
+                "result": "duplicate",
+                "serverTick": 26
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "repeat": 1,
+        "seed": 83,
+        "passed": true,
+        "convergence": {
+          "passed": true,
+          "tick": 196
+        },
+        "transport": {
+          "passed": true,
+          "serverOwned": true,
+          "browserUpstreamPackets": 620,
+          "serverUpstreamPackets": 651,
+          "errors": []
+        },
+        "lost": [],
+        "views": [
+          {
+            "seat": 0,
+            "character": "all-rounder",
+            "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "action": "Attack",
+            "responseMs": 9.300000190734863,
+            "firstFrameToKeyMs": 1,
+            "keyToIssuanceMs": 0.7000000476837158,
+            "edges": [
+              {
+                "time": 9718.700000047684,
+                "faceAttackHeld": true,
+                "faceAttackPressed": true,
+                "rightStickHeld": false,
+                "held": 16,
+                "pressed": 16,
+                "released": 0,
+                "playerId": "player_1796406023088_zsvcg6",
+                "tick": 28,
+                "seq": 28
+              },
+              {
+                "time": 9819.700000047684,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 16,
+                "playerId": "player_1796406023088_zsvcg6",
+                "tick": 34,
+                "seq": 34
+              }
+            ]
+          },
+          {
+            "seat": 1,
+            "character": "abe-lincoln",
+            "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "action": "Shield",
+            "responseMs": 16.40000009536743,
+            "firstFrameToKeyMs": 1.2999999523162842,
+            "keyToIssuanceMs": 9.100000143051147,
+            "edges": [
+              {
+                "time": 8207.800000190735,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 64,
+                "pressed": 64,
+                "released": 0,
+                "playerId": "player_1796406023092_auwfef",
+                "tick": 37,
+                "seq": 37
+              },
+              {
+                "time": 8303.100000143051,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 64,
+                "playerId": "player_1796406023092_auwfef",
+                "tick": 43,
+                "seq": 43
+              }
+            ]
+          },
+          {
+            "seat": 2,
+            "character": "swift",
+            "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "action": "Jump",
+            "responseMs": 17.299999952316284,
+            "firstFrameToKeyMs": 0.8000001907348633,
+            "keyToIssuanceMs": 7.099999904632568,
+            "edges": [
+              {
+                "time": 6528,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 4,
+                "pressed": 4,
+                "released": 0,
+                "playerId": "player_1796406023093_1kbj2h",
+                "tick": 30,
+                "seq": 30
+              },
+              {
+                "time": 6613.900000095367,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 4,
+                "playerId": "player_1796406023093_1kbj2h",
+                "tick": 35,
+                "seq": 35
+              }
+            ]
+          },
+          {
+            "seat": 3,
+            "character": "moonshine",
+            "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "action": "Move",
+            "responseMs": 16.09999990463257,
+            "firstFrameToKeyMs": 0.8999998569488525,
+            "keyToIssuanceMs": 7.6000001430511475,
+            "edges": [
+              {
+                "time": 5215,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 1,
+                "pressed": 1,
+                "released": 0,
+                "playerId": "player_1796406023094_482xyy",
+                "tick": 50,
+                "seq": 50
+              },
+              {
+                "time": 5306,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 1,
+                "playerId": "player_1796406023094_482xyy",
+                "tick": 56,
+                "seq": 56
+              }
+            ]
+          }
+        ],
+        "moveEvidence": [
+          {
+            "seat": 3,
+            "edge": {
+              "time": 5215,
+              "faceAttackHeld": false,
+              "rightStickHeld": false,
+              "held": 1,
+              "pressed": 1,
+              "released": 0,
+              "playerId": "player_1796406023094_482xyy",
+              "tick": 50,
+              "seq": 50
+            },
+            "packets": [
+              {
+                "seat": 3,
+                "event": "canonical:input",
+                "queuedWallMs": 1796406026800.3933,
+                "readyWallMs": 1796406027089.4875,
+                "deliveredWallMs": 1796406027089.4917,
+                "requestedMs": 290,
+                "timerLatenessMs": -0.90576171875,
+                "fifoWaitMs": 0.004150390625,
+                "epoch": "ded980e6-61f2-4cd1-ad31-5ccbb875c350",
+                "playerId": "player_1796406023094_482xyy",
+                "tick": 50,
+                "seq": 50,
+                "pressed": 1,
+                "released": 0
+              },
+              {
+                "seat": 3,
+                "event": "canonical:input",
+                "queuedWallMs": 1796406026865.0051,
+                "readyWallMs": 1796406027065.7583,
+                "deliveredWallMs": 1796406027089.5398,
+                "requestedMs": 200,
+                "timerLatenessMs": 0.753173828125,
+                "fifoWaitMs": 23.781494140625,
+                "epoch": "ded980e6-61f2-4cd1-ad31-5ccbb875c350",
+                "playerId": "player_1796406023094_482xyy",
+                "tick": 50,
+                "seq": 50,
+                "pressed": 1,
+                "released": 0
+              }
+            ],
+            "receipts": [
+              {
+                "receivedWallMs": 1796406027089.4917,
+                "queuedWallMs": 1796406026800.3933,
+                "receivedLogical": 55,
+                "ackWallMs": 1796406027090.0198,
+                "epoch": "ded980e6-61f2-4cd1-ad31-5ccbb875c350",
+                "owner": "player_1796406023094_482xyy",
+                "tick": 50,
+                "seq": 50,
+                "pressed": 1,
+                "released": 0,
+                "ok": true,
+                "result": "accepted",
+                "serverTick": 56
+              },
+              {
+                "receivedWallMs": 1796406027089.5398,
+                "queuedWallMs": 1796406026865.0051,
+                "receivedLogical": 55,
+                "ackWallMs": 1796406027090.4143,
+                "epoch": "ded980e6-61f2-4cd1-ad31-5ccbb875c350",
+                "owner": "player_1796406023094_482xyy",
+                "tick": 50,
+                "seq": 50,
+                "pressed": 1,
+                "released": 0,
+                "ok": true,
+                "result": "duplicate",
+                "serverTick": 56
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "repeat": 2,
+        "seed": 84,
+        "passed": true,
+        "convergence": {
+          "passed": true,
+          "tick": 205
+        },
+        "transport": {
+          "passed": true,
+          "serverOwned": true,
+          "browserUpstreamPackets": 645,
+          "serverUpstreamPackets": 670,
+          "errors": []
+        },
+        "lost": [],
+        "views": [
+          {
+            "seat": 0,
+            "character": "all-rounder",
+            "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "action": "Jump",
+            "responseMs": 16.600000143051147,
+            "firstFrameToKeyMs": 1.0999999046325684,
+            "keyToIssuanceMs": 8,
+            "edges": [
+              {
+                "time": 10315.5,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 4,
+                "pressed": 4,
+                "released": 0,
+                "playerId": "player_1796406042740_csqrk1",
+                "tick": 59,
+                "seq": 59
+              },
+              {
+                "time": 10406.099999904633,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 4,
+                "playerId": "player_1796406042740_csqrk1",
+                "tick": 65,
+                "seq": 65
+              }
+            ]
+          },
+          {
+            "seat": 1,
+            "character": "abe-lincoln",
+            "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "action": "Move",
+            "responseMs": 17.90000009536743,
+            "firstFrameToKeyMs": 0.7000000476837158,
+            "keyToIssuanceMs": 6.1000001430511475,
+            "edges": [
+              {
+                "time": 8446.600000143051,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 1,
+                "pressed": 1,
+                "released": 0,
+                "playerId": "player_1796406042745_cfr885",
+                "tick": 41,
+                "seq": 41
+              },
+              {
+                "time": 8530,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 1,
+                "playerId": "player_1796406042745_cfr885",
+                "tick": 47,
+                "seq": 47
+              }
+            ]
+          },
+          {
+            "seat": 2,
+            "character": "swift",
+            "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "action": "Attack",
+            "responseMs": 16.800000190734863,
+            "firstFrameToKeyMs": 0.6999998092651367,
+            "keyToIssuanceMs": 6.900000095367432,
+            "edges": [
+              {
+                "time": 6756.400000095367,
+                "faceAttackHeld": true,
+                "faceAttackPressed": true,
+                "rightStickHeld": false,
+                "held": 16,
+                "pressed": 16,
+                "released": 0,
+                "playerId": "player_1796406042747_16xbjy",
+                "tick": 35,
+                "seq": 35
+              },
+              {
+                "time": 6842.800000190735,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 16,
+                "playerId": "player_1796406042747_16xbjy",
+                "tick": 41,
+                "seq": 41
+              }
+            ]
+          },
+          {
+            "seat": 3,
+            "character": "moonshine",
+            "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "action": "Shield",
+            "responseMs": 8.700000047683716,
+            "firstFrameToKeyMs": 0.5999999046325684,
+            "keyToIssuanceMs": 0.5999999046325684,
+            "edges": [
+              {
+                "time": 5135.899999856949,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 64,
+                "pressed": 64,
+                "released": 0,
+                "playerId": "player_1796406042751_q49ee0",
+                "tick": 34,
+                "seq": 34
+              },
+              {
+                "time": 5238.299999952316,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 64,
+                "playerId": "player_1796406042751_q49ee0",
+                "tick": 40,
+                "seq": 40
+              }
+            ]
+          }
+        ],
+        "moveEvidence": [
+          {
+            "seat": 1,
+            "edge": {
+              "time": 8446.600000143051,
+              "faceAttackHeld": false,
+              "rightStickHeld": false,
+              "held": 1,
+              "pressed": 1,
+              "released": 0,
+              "playerId": "player_1796406042745_cfr885",
+              "tick": 41,
+              "seq": 41
+            },
+            "packets": [
+              {
+                "seat": 1,
+                "event": "canonical:input",
+                "queuedWallMs": 1796406046407.4026,
+                "readyWallMs": 1796406046441.9575,
+                "deliveredWallMs": 1796406046441.9592,
+                "requestedMs": 35,
+                "timerLatenessMs": -0.445068359375,
+                "fifoWaitMs": 0.001708984375,
+                "epoch": "82fd3ae1-2d39-4a6c-b826-14c065760c81",
+                "playerId": "player_1796406042745_cfr885",
+                "tick": 41,
+                "seq": 41,
+                "pressed": 1,
+                "released": 0
+              },
+              {
+                "seat": 1,
+                "event": "canonical:input",
+                "queuedWallMs": 1796406046467.5051,
+                "readyWallMs": 1796406046521.951,
+                "deliveredWallMs": 1796406046607.2568,
+                "requestedMs": 55,
+                "timerLatenessMs": -0.55419921875,
+                "fifoWaitMs": 85.305908203125,
+                "epoch": "82fd3ae1-2d39-4a6c-b826-14c065760c81",
+                "playerId": "player_1796406042745_cfr885",
+                "tick": 41,
+                "seq": 41,
+                "pressed": 1,
+                "released": 0
+              }
+            ],
+            "receipts": [
+              {
+                "receivedWallMs": 1796406046441.9592,
+                "queuedWallMs": 1796406046407.4026,
+                "receivedLogical": 36,
+                "ackWallMs": 1796406046442.3284,
+                "epoch": "82fd3ae1-2d39-4a6c-b826-14c065760c81",
+                "owner": "player_1796406042745_cfr885",
+                "tick": 41,
+                "seq": 41,
+                "pressed": 1,
+                "released": 0,
+                "ok": true,
+                "result": "accepted",
+                "serverTick": 37
+              },
+              {
+                "receivedWallMs": 1796406046607.2568,
+                "queuedWallMs": 1796406046467.5051,
+                "receivedLogical": 46,
+                "ackWallMs": 1796406046607.8281,
+                "epoch": "82fd3ae1-2d39-4a6c-b826-14c065760c81",
+                "owner": "player_1796406042745_cfr885",
+                "tick": 41,
+                "seq": 41,
+                "pressed": 1,
+                "released": 0,
+                "ok": true,
+                "result": "duplicate",
+                "serverTick": 47
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "repeat": 2,
+        "seed": 17,
+        "passed": true,
+        "convergence": {
+          "passed": true,
+          "tick": 184
+        },
+        "transport": {
+          "passed": true,
+          "serverOwned": true,
+          "browserUpstreamPackets": 602,
+          "serverUpstreamPackets": 638,
+          "errors": []
+        },
+        "lost": [],
+        "views": [
+          {
+            "seat": 0,
+            "character": "zane-corvo",
+            "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "action": "Move",
+            "responseMs": 16.700000047683716,
+            "firstFrameToKeyMs": 1.3000001907348633,
+            "keyToIssuanceMs": 6.3999998569488525,
+            "edges": [
+              {
+                "time": 9613.399999856949,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 2,
+                "pressed": 2,
+                "released": 0,
+                "playerId": "player_1796406062070_pc0eqw",
+                "tick": 23,
+                "seq": 23
+              },
+              {
+                "time": 9699.199999809265,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 2,
+                "playerId": "player_1796406062070_pc0eqw",
+                "tick": 29,
+                "seq": 29
+              }
+            ]
+          },
+          {
+            "seat": 1,
+            "character": "velvet-reply",
+            "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "action": "Attack",
+            "responseMs": 16.5,
+            "firstFrameToKeyMs": 0.8000001907348633,
+            "keyToIssuanceMs": 6.699999809265137,
+            "edges": [
+              {
+                "time": 8085,
+                "faceAttackHeld": true,
+                "faceAttackPressed": true,
+                "rightStickHeld": false,
+                "held": 16,
+                "pressed": 16,
+                "released": 0,
+                "playerId": "player_1796406062075_w10opg",
+                "tick": 34,
+                "seq": 34
+              },
+              {
+                "time": 8171,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 16,
+                "playerId": "player_1796406062075_w10opg",
+                "tick": 40,
+                "seq": 40
+              }
+            ]
+          },
+          {
+            "seat": 2,
+            "character": "all-rounder",
+            "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "action": "Shield",
+            "responseMs": 21,
+            "firstFrameToKeyMs": 0.9000000953674316,
+            "keyToIssuanceMs": 8.899999856948853,
+            "edges": [
+              {
+                "time": 6549.700000047684,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 64,
+                "pressed": 64,
+                "released": 0,
+                "playerId": "player_1796406062077_s3i21w",
+                "tick": 35,
+                "seq": 35
+              },
+              {
+                "time": 6647.600000143051,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 64,
+                "playerId": "player_1796406062077_s3i21w",
+                "tick": 42,
+                "seq": 42
+              }
+            ]
+          },
+          {
+            "seat": 3,
+            "character": "abe-lincoln",
+            "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "action": "Jump",
+            "responseMs": 21.800000190734863,
+            "firstFrameToKeyMs": 0.6999998092651367,
+            "keyToIssuanceMs": 7.400000095367432,
+            "edges": [
+              {
+                "time": 4970.900000095367,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 4,
+                "pressed": 4,
+                "released": 0,
+                "playerId": "player_1796406062078_pb5ps9",
+                "tick": 34,
+                "seq": 34
+              },
+              {
+                "time": 5069.300000190735,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 4,
+                "playerId": "player_1796406062078_pb5ps9",
+                "tick": 40,
+                "seq": 40
+              }
+            ]
+          }
+        ],
+        "moveEvidence": [
+          {
+            "seat": 0,
+            "edge": {
+              "time": 9613.399999856949,
+              "faceAttackHeld": false,
+              "rightStickHeld": false,
+              "held": 2,
+              "pressed": 2,
+              "released": 0,
+              "playerId": "player_1796406062070_pc0eqw",
+              "tick": 23,
+              "seq": 23
+            },
+            "packets": [
+              {
+                "seat": 0,
+                "event": "canonical:input",
+                "queuedWallMs": 1796406065483.892,
+                "readyWallMs": 1796406065503.917,
+                "deliveredWallMs": 1796406065503.9216,
+                "requestedMs": 20,
+                "timerLatenessMs": 0.02490234375,
+                "fifoWaitMs": 0.004638671875,
+                "epoch": "8b183a9c-1dfa-4310-af28-d7e6c3d4d660",
+                "playerId": "player_1796406062070_pc0eqw",
+                "tick": 23,
+                "seq": 23,
+                "pressed": 2,
+                "released": 0
+              },
+              {
+                "seat": 0,
+                "event": "canonical:input",
+                "queuedWallMs": 1796406065551.289,
+                "readyWallMs": 1796406065570.9182,
+                "deliveredWallMs": 1796406065572.9377,
+                "requestedMs": 20,
+                "timerLatenessMs": -0.370849609375,
+                "fifoWaitMs": 2.01953125,
+                "epoch": "8b183a9c-1dfa-4310-af28-d7e6c3d4d660",
+                "playerId": "player_1796406062070_pc0eqw",
+                "tick": 23,
+                "seq": 23,
+                "pressed": 2,
+                "released": 0
+              }
+            ],
+            "receipts": [
+              {
+                "receivedWallMs": 1796406065503.9216,
+                "queuedWallMs": 1796406065483.892,
+                "receivedLogical": 21,
+                "ackWallMs": 1796406065504.532,
+                "epoch": "8b183a9c-1dfa-4310-af28-d7e6c3d4d660",
+                "owner": "player_1796406062070_pc0eqw",
+                "tick": 23,
+                "seq": 23,
+                "pressed": 2,
+                "released": 0,
+                "ok": true,
+                "result": "accepted",
+                "serverTick": 22
+              },
+              {
+                "receivedWallMs": 1796406065572.9377,
+                "queuedWallMs": 1796406065551.289,
+                "receivedLogical": 25,
+                "ackWallMs": 1796406065573.7456,
+                "epoch": "8b183a9c-1dfa-4310-af28-d7e6c3d4d660",
+                "owner": "player_1796406062070_pc0eqw",
+                "tick": 23,
+                "seq": 23,
+                "pressed": 2,
+                "released": 0,
+                "ok": true,
+                "result": "duplicate",
+                "serverTick": 26
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "repeat": 2,
+        "seed": 83,
+        "passed": true,
+        "convergence": {
+          "passed": true,
+          "tick": 193
+        },
+        "transport": {
+          "passed": true,
+          "serverOwned": true,
+          "browserUpstreamPackets": 637,
+          "serverUpstreamPackets": 667,
+          "errors": []
+        },
+        "lost": [],
+        "views": [
+          {
+            "seat": 0,
+            "character": "all-rounder",
+            "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "action": "Attack",
+            "responseMs": 16.800000190734863,
+            "firstFrameToKeyMs": 0.7999999523162842,
+            "keyToIssuanceMs": 7.1000001430511475,
+            "edges": [
+              {
+                "time": 9798.600000143051,
+                "faceAttackHeld": true,
+                "faceAttackPressed": true,
+                "rightStickHeld": false,
+                "held": 16,
+                "pressed": 16,
+                "released": 0,
+                "playerId": "player_1796406081316_x98z8p",
+                "tick": 29,
+                "seq": 29
+              },
+              {
+                "time": 9875,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 16,
+                "playerId": "player_1796406081316_x98z8p",
+                "tick": 34,
+                "seq": 34
+              }
+            ]
+          },
+          {
+            "seat": 1,
+            "character": "abe-lincoln",
+            "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "action": "Shield",
+            "responseMs": 16.899999856948853,
+            "firstFrameToKeyMs": 0.8999998569488525,
+            "keyToIssuanceMs": 7,
+            "edges": [
+              {
+                "time": 8246.599999904633,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 64,
+                "pressed": 64,
+                "released": 0,
+                "playerId": "player_1796406081320_w7o59c",
+                "tick": 38,
+                "seq": 38
+              },
+              {
+                "time": 8335.5,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 64,
+                "playerId": "player_1796406081320_w7o59c",
+                "tick": 44,
+                "seq": 44
+              }
+            ]
+          },
+          {
+            "seat": 2,
+            "character": "swift",
+            "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "action": "Jump",
+            "responseMs": 16.600000143051147,
+            "firstFrameToKeyMs": 0.7000000476837158,
+            "keyToIssuanceMs": 6.5,
+            "edges": [
+              {
+                "time": 6603.5,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 4,
+                "pressed": 4,
+                "released": 0,
+                "playerId": "player_1796406081321_66tpje",
+                "tick": 34,
+                "seq": 34
+              },
+              {
+                "time": 6696.299999952316,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 4,
+                "playerId": "player_1796406081321_66tpje",
+                "tick": 40,
+                "seq": 40
+              }
+            ]
+          },
+          {
+            "seat": 3,
+            "character": "moonshine",
+            "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "action": "Move",
+            "responseMs": 13.599999904632568,
+            "firstFrameToKeyMs": 1,
+            "keyToIssuanceMs": 6.299999952316284,
+            "edges": [
+              {
+                "time": 5192.699999809265,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 1,
+                "pressed": 1,
+                "released": 0,
+                "playerId": "player_1796406081322_0crr0y",
+                "tick": 49,
+                "seq": 49
+              },
+              {
+                "time": 5291.399999856949,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 1,
+                "playerId": "player_1796406081322_0crr0y",
+                "tick": 55,
+                "seq": 55
+              }
+            ]
+          }
+        ],
+        "moveEvidence": [
+          {
+            "seat": 3,
+            "edge": {
+              "time": 5192.699999809265,
+              "faceAttackHeld": false,
+              "rightStickHeld": false,
+              "held": 1,
+              "pressed": 1,
+              "released": 0,
+              "playerId": "player_1796406081322_0crr0y",
+              "tick": 49,
+              "seq": 49
+            },
+            "packets": [
+              {
+                "seat": 3,
+                "event": "canonical:input",
+                "queuedWallMs": 1796406084995.1038,
+                "readyWallMs": 1796406085286.6572,
+                "deliveredWallMs": 1796406085286.6594,
+                "requestedMs": 290,
+                "timerLatenessMs": 1.553466796875,
+                "fifoWaitMs": 0.002197265625,
+                "epoch": "19714205-5fac-4663-8967-3d165b554f5c",
+                "playerId": "player_1796406081322_0crr0y",
+                "tick": 49,
+                "seq": 49,
+                "pressed": 1,
+                "released": 0
+              },
+              {
+                "seat": 3,
+                "event": "canonical:input",
+                "queuedWallMs": 1796406085046.6409,
+                "readyWallMs": 1796406085206.5662,
+                "deliveredWallMs": 1796406085286.6697,
+                "requestedMs": 160,
+                "timerLatenessMs": -0.07470703125,
+                "fifoWaitMs": 80.103515625,
+                "epoch": "19714205-5fac-4663-8967-3d165b554f5c",
+                "playerId": "player_1796406081322_0crr0y",
+                "tick": 49,
+                "seq": 49,
+                "pressed": 1,
+                "released": 0
+              }
+            ],
+            "receipts": [
+              {
+                "receivedWallMs": 1796406085286.6594,
+                "queuedWallMs": 1796406084995.1038,
+                "receivedLogical": 54,
+                "ackWallMs": 1796406085286.8438,
+                "epoch": "19714205-5fac-4663-8967-3d165b554f5c",
+                "owner": "player_1796406081322_0crr0y",
+                "tick": 49,
+                "seq": 49,
+                "pressed": 1,
+                "released": 0,
+                "ok": true,
+                "result": "accepted",
+                "serverTick": 55
+              },
+              {
+                "receivedWallMs": 1796406085286.6697,
+                "queuedWallMs": 1796406085046.6409,
+                "receivedLogical": 54,
+                "ackWallMs": 1796406085287.1853,
+                "epoch": "19714205-5fac-4663-8967-3d165b554f5c",
+                "owner": "player_1796406081322_0crr0y",
+                "tick": 49,
+                "seq": 49,
+                "pressed": 1,
+                "released": 0,
+                "ok": true,
+                "result": "duplicate",
+                "serverTick": 55
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "zero": {
+      "passed": true,
+      "convergence": {
+        "passed": true,
+        "tick": 169
+      },
+      "transport": {
+        "passed": true,
+        "serverOwned": true,
+        "browserUpstreamPackets": 663,
+        "serverUpstreamPackets": 719,
+        "errors": []
+      },
+      "lost": [],
+      "views": [
+        {
+          "seat": 0,
+          "character": "all-rounder",
+          "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "action": "Attack",
+          "responseMs": 22.40000009536743,
+          "firstFrameToKeyMs": 0.7000000476837158,
+          "keyToIssuanceMs": 1.9000000953674316,
+          "edges": [
+            {
+              "time": 9456.299999952316,
+              "faceAttackHeld": true,
+              "faceAttackPressed": true,
+              "rightStickHeld": false,
+              "held": 16,
+              "pressed": 16,
+              "released": 0,
+              "playerId": "player_1796406100547_lbu1tt",
+              "tick": 9,
+              "seq": 9
+            },
+            {
+              "time": 9553.799999952316,
+              "faceAttackHeld": false,
+              "rightStickHeld": false,
+              "held": 0,
+              "pressed": 0,
+              "released": 16,
+              "playerId": "player_1796406100547_lbu1tt",
+              "tick": 15,
+              "seq": 15
+            }
+          ]
+        },
+        {
+          "seat": 1,
+          "character": "abe-lincoln",
+          "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "action": "Shield",
+          "responseMs": 20.5,
+          "firstFrameToKeyMs": 0.7999999523162842,
+          "keyToIssuanceMs": 2.299999952316284,
+          "edges": [
+            {
+              "time": 7820.599999904633,
+              "faceAttackHeld": false,
+              "rightStickHeld": false,
+              "held": 64,
+              "pressed": 64,
+              "released": 0,
+              "playerId": "player_1796406100555_zma51c",
+              "tick": 9,
+              "seq": 9
+            },
+            {
+              "time": 7919.799999952316,
+              "faceAttackHeld": false,
+              "rightStickHeld": false,
+              "held": 0,
+              "pressed": 0,
+              "released": 64,
+              "playerId": "player_1796406100555_zma51c",
+              "tick": 15,
+              "seq": 15
+            }
+          ]
+        },
+        {
+          "seat": 2,
+          "character": "swift",
+          "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "action": "Jump",
+          "responseMs": 20.200000047683716,
+          "firstFrameToKeyMs": 0.7000000476837158,
+          "keyToIssuanceMs": 1.7999999523162842,
+          "edges": [
+            {
+              "time": 6239.199999809265,
+              "faceAttackHeld": false,
+              "rightStickHeld": false,
+              "held": 4,
+              "pressed": 4,
+              "released": 0,
+              "playerId": "player_1796406100557_ldcy6x",
+              "tick": 9,
+              "seq": 9
+            },
+            {
+              "time": 6339.099999904633,
+              "faceAttackHeld": false,
+              "rightStickHeld": false,
+              "held": 0,
+              "pressed": 0,
+              "released": 4,
+              "playerId": "player_1796406100557_ldcy6x",
+              "tick": 15,
+              "seq": 15
+            }
+          ]
+        },
+        {
+          "seat": 3,
+          "character": "moonshine",
+          "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "action": "Move",
+          "responseMs": 12.799999952316284,
+          "firstFrameToKeyMs": 1.0999999046325684,
+          "keyToIssuanceMs": 10.900000095367432,
+          "edges": [
+            {
+              "time": 4764.600000143051,
+              "faceAttackHeld": false,
+              "rightStickHeld": false,
+              "held": 1,
+              "pressed": 1,
+              "released": 0,
+              "playerId": "player_1796406100558_cw2nzl",
+              "tick": 18,
+              "seq": 18
+            },
+            {
+              "time": 4861.200000047684,
+              "faceAttackHeld": false,
+              "rightStickHeld": false,
+              "held": 0,
+              "pressed": 0,
+              "released": 1,
+              "playerId": "player_1796406100558_cw2nzl",
+              "tick": 24,
+              "seq": 24
+            }
+          ]
+        }
+      ],
+      "moveEvidence": [
+        {
+          "seat": 3,
+          "edge": {
+            "time": 4764.600000143051,
+            "faceAttackHeld": false,
+            "rightStickHeld": false,
+            "held": 1,
+            "pressed": 1,
+            "released": 0,
+            "playerId": "player_1796406100558_cw2nzl",
+            "tick": 18,
+            "seq": 18
+          },
+          "packets": [
+            {
+              "seat": 3,
+              "event": "canonical:input",
+              "queuedWallMs": 1796406103812.5364,
+              "readyWallMs": 1796406103813.0652,
+              "deliveredWallMs": 1796406103813.0654,
+              "requestedMs": 0,
+              "timerLatenessMs": 0.52880859375,
+              "fifoWaitMs": 0.000244140625,
+              "epoch": "56a99143-180c-48db-9f2a-ec438bb339c3",
+              "playerId": "player_1796406100558_cw2nzl",
+              "tick": 18,
+              "seq": 18,
+              "pressed": 1,
+              "released": 0
+            }
+          ],
+          "receipts": [
+            {
+              "receivedWallMs": 1796406103813.0654,
+              "queuedWallMs": 1796406103812.5364,
+              "receivedLogical": 11,
+              "ackWallMs": 1796406103813.1885,
+              "epoch": "56a99143-180c-48db-9f2a-ec438bb339c3",
+              "owner": "player_1796406100558_cw2nzl",
+              "tick": 18,
+              "seq": 18,
+              "pressed": 1,
+              "released": 0,
+              "ok": true,
+              "result": "accepted",
+              "serverTick": 12
+            }
+          ]
+        }
+      ]
+    },
+    "main": {
+      "passed": true,
+      "results": [
+        {
+          "seat": 0,
+          "phase": "startup",
+          "action": "Move",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "activatedAt": 16638.200000047684,
+          "activationToFirstInputMs": 1.7000000476837158,
+          "activationToResponseMs": 2.9000000953674316,
+          "activationToDrawEndMs": 3.200000047683716,
+          "canonicalAt": 16641.10000014305,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 358.90000009536743,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 0,
+          "phase": "resume",
+          "action": "Attack",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "activatedAt": 19360.60000014305,
+          "activationToFirstInputMs": 2,
+          "activationToResponseMs": 16.200000047683716,
+          "activationToDrawEndMs": 16.399999856948853,
+          "canonicalAt": 19376.800000190735,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 359.60000014305115,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "startup",
+          "action": "Jump",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "activatedAt": 11190.100000143051,
+          "activationToFirstInputMs": 1.1999998092651367,
+          "activationToResponseMs": 2.6999998092651367,
+          "activationToDrawEndMs": 3,
+          "canonicalAt": 11192.799999952316,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 357.19999980926514,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "resume",
+          "action": "Shield",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "activatedAt": 13913.400000095367,
+          "activationToFirstInputMs": 0.8999998569488525,
+          "activationToResponseMs": 31.399999856948853,
+          "activationToDrawEndMs": 31.59999990463257,
+          "canonicalAt": 13928.400000095367,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 368.7999999523163,
+          "responseAfterCanonicalMs": 16.399999856948853,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-Move",
+          "action": "Move",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "activatedAt": 16456.299999952316,
+          "activationToFirstInputMs": 0.9000000953674316,
+          "activationToResponseMs": 5,
+          "activationToDrawEndMs": 5.1000001430511475,
+          "canonicalAt": 16461.299999952316,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 330.69999980926514,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-Jump",
+          "action": "Jump",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "activatedAt": 19001.900000095367,
+          "activationToFirstInputMs": 0.8999998569488525,
+          "activationToResponseMs": 10.599999904632568,
+          "activationToDrawEndMs": 10.700000047683716,
+          "canonicalAt": 19012.5,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 352.2000000476837,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-Attack",
+          "action": "Attack",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "activatedAt": 21593.700000047684,
+          "activationToFirstInputMs": 1.0999999046325684,
+          "activationToResponseMs": 3.4000000953674316,
+          "activationToDrawEndMs": 3.5,
+          "canonicalAt": 21597.10000014305,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 335.5,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-Shield",
+          "action": "Shield",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "activatedAt": 24186.700000047684,
+          "activationToFirstInputMs": 1,
+          "activationToResponseMs": 13.099999904632568,
+          "activationToDrawEndMs": 13.400000095367432,
+          "canonicalAt": 24199.799999952316,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 348.89999985694885,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "paused-reconnect-resume",
+          "action": "Shield",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "activatedAt": 26869.10000014305,
+          "activationToFirstInputMs": 1.1999998092651367,
+          "activationToResponseMs": 30.59999990463257,
+          "activationToDrawEndMs": 30.799999952316284,
+          "canonicalAt": 26884.299999952316,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 367,
+          "responseAfterCanonicalMs": 15.400000095367432,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-held-Move",
+          "action": "Move",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "activatedAt": 29402.700000047684,
+          "activationToFirstInputMs": 0.9000000953674316,
+          "activationToResponseMs": 14.599999904632568,
+          "activationToDrawEndMs": 14.700000047683716,
+          "canonicalAt": 29417.299999952316,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 347.59999990463257,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 2,
+          "phase": "startup",
+          "action": "Attack",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "activatedAt": 9082.699999809265,
+          "activationToFirstInputMs": 2.1000001430511475,
+          "activationToResponseMs": 14,
+          "activationToDrawEndMs": 14.300000190734863,
+          "canonicalAt": 9096.699999809265,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 378.19999980926514,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 2,
+          "phase": "resume",
+          "action": "Move",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "activatedAt": 11798.699999809265,
+          "activationToFirstInputMs": 0.9000000953674316,
+          "activationToResponseMs": 15.400000095367432,
+          "activationToDrawEndMs": 15.600000143051147,
+          "canonicalAt": 11814.099999904633,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 360.7000000476837,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 3,
+          "phase": "startup",
+          "action": "Shield",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "activatedAt": 7272.900000095367,
+          "activationToFirstInputMs": 8.5,
+          "activationToResponseMs": 10.200000047683716,
+          "activationToDrawEndMs": 10.599999904632568,
+          "canonicalAt": 7283.100000143051,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 727.9000000953674,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 3,
+          "phase": "resume",
+          "action": "Jump",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "activatedAt": 9993.800000190735,
+          "activationToFirstInputMs": 7.199999809265137,
+          "activationToResponseMs": 8.099999904632568,
+          "activationToDrawEndMs": 8.199999809265137,
+          "canonicalAt": 10001.900000095367,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 712.7000000476837,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-held-live-Attack",
+          "action": "Attack",
+          "modeAtKey": "canonical",
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 14.899999856948853,
+          "responseAfterCanonicalMs": 14.899999856948853,
+          "passed": true
+        }
+      ],
+      "convergence": {
+        "passed": true,
+        "tick": 991
+      },
+      "pausedTapLeaked": false
+    }
+  },
+  "linux": {
+    "base": "test-results-task-linux-final-2026-12-04",
+    "qualification": {
+      "productionChanged": false,
+      "beforeMismatches": [],
+      "jobs": [
+        {
+          "name": "transport-analysis",
+          "status": 0,
+          "ms": 85
+        },
+        {
+          "name": "startup-analysis",
+          "status": 0,
+          "ms": 33
+        },
+        {
+          "name": "startup-poses",
+          "status": 0,
+          "ms": 23
+        },
+        {
+          "name": "response-window",
+          "status": 0,
+          "ms": 20
+        },
+        {
+          "name": "affected-1-84",
+          "status": 0,
+          "ms": 14575
+        },
+        {
+          "name": "affected-1-17",
+          "status": 0,
+          "ms": 13786
+        },
+        {
+          "name": "affected-1-83",
+          "status": 1,
+          "ms": 22554
+        },
+        {
+          "name": "zero-control",
+          "status": 0,
+          "ms": 13724
+        },
+        {
+          "name": "startup-matrix",
+          "status": 0,
+          "ms": 98039
+        },
+        {
+          "name": "main-response",
+          "status": 0,
+          "ms": 36690
+        }
+      ],
+      "reusedBuildAndClientSuite": "test-results-task-final-2026-12-04",
+      "reuseMismatches": [],
+      "afterMismatches": [],
+      "functionalPassed": false
+    },
+    "rooms": [
+      {
+        "repeat": 1,
+        "seed": 84,
+        "passed": true,
+        "convergence": {
+          "passed": true,
+          "tick": 244
+        },
+        "transport": {
+          "passed": true,
+          "serverOwned": true,
+          "browserUpstreamPackets": 434,
+          "serverUpstreamPackets": 451,
+          "errors": []
+        },
+        "lost": [],
+        "views": [
+          {
+            "seat": 0,
+            "character": "all-rounder",
+            "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+            "action": "Jump",
+            "responseMs": 11.099999999998545,
+            "firstFrameToKeyMs": 21.899999999997817,
+            "keyToIssuanceMs": 9.80000000000291,
+            "edges": [
+              {
+                "time": 7731.500000000002,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 4,
+                "pressed": 4,
+                "released": 0,
+                "playerId": "player_1796406202129_ek6i2p",
+                "tick": 86,
+                "seq": 86
+              },
+              {
+                "time": 7808.300000000001,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 4,
+                "playerId": "player_1796406202129_ek6i2p",
+                "tick": 91,
+                "seq": 91
+              }
+            ]
+          },
+          {
+            "seat": 1,
+            "character": "abe-lincoln",
+            "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+            "action": "Move",
+            "responseMs": 9.700000000000728,
+            "firstFrameToKeyMs": 39.20000000000073,
+            "keyToIssuanceMs": 8.299999999999272,
+            "edges": [
+              {
+                "time": 6541.299999999999,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 1,
+                "pressed": 1,
+                "released": 0,
+                "playerId": "player_1796406202135_mjz09c",
+                "tick": 61,
+                "seq": 61
+              },
+              {
+                "time": 6690.200000000001,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 1,
+                "playerId": "player_1796406202135_mjz09c",
+                "tick": 71,
+                "seq": 71
+              }
+            ]
+          },
+          {
+            "seat": 2,
+            "character": "swift",
+            "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+            "action": "Attack",
+            "responseMs": 10.200000000000728,
+            "firstFrameToKeyMs": 28.80000000000291,
+            "keyToIssuanceMs": 8.5,
+            "edges": [
+              {
+                "time": 5662.9000000000015,
+                "faceAttackHeld": true,
+                "faceAttackPressed": true,
+                "rightStickHeld": false,
+                "held": 16,
+                "pressed": 16,
+                "released": 0,
+                "playerId": "player_1796406202137_t3wbqz",
+                "tick": 61,
+                "seq": 61
+              },
+              {
+                "time": 5817.299999999999,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 16,
+                "playerId": "player_1796406202137_t3wbqz",
+                "tick": 71,
+                "seq": 71
+              }
+            ]
+          },
+          {
+            "seat": 3,
+            "character": "moonshine",
+            "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+            "action": "Shield",
+            "responseMs": 11.80000000000291,
+            "firstFrameToKeyMs": 41,
+            "keyToIssuanceMs": 9.799999999999272,
+            "edges": [
+              {
+                "time": 4797.799999999999,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 64,
+                "pressed": 64,
+                "released": 0,
+                "playerId": "player_1796406202138_0o5s76",
+                "tick": 59,
+                "seq": 59
+              },
+              {
+                "time": 4968.299999999999,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 64,
+                "playerId": "player_1796406202138_0o5s76",
+                "tick": 70,
+                "seq": 70
+              }
+            ]
+          }
+        ],
+        "moveEvidence": [
+          {
+            "seat": 1,
+            "edge": {
+              "time": 6541.299999999999,
+              "faceAttackHeld": false,
+              "rightStickHeld": false,
+              "held": 1,
+              "pressed": 1,
+              "released": 0,
+              "playerId": "player_1796406202135_mjz09c",
+              "tick": 61,
+              "seq": 61
+            },
+            "packets": [
+              {
+                "seat": 1,
+                "event": "canonical:input",
+                "queuedWallMs": 1796406206104.078,
+                "readyWallMs": 1796406206139.5952,
+                "deliveredWallMs": 1796406206139.6008,
+                "requestedMs": 35,
+                "timerLatenessMs": 0.517333984375,
+                "fifoWaitMs": 0.005615234375,
+                "epoch": "40584c57-2fe1-4775-a90b-6c5958974dfa",
+                "playerId": "player_1796406202135_mjz09c",
+                "tick": 61,
+                "seq": 61,
+                "pressed": 1,
+                "released": 0
+              },
+              {
+                "seat": 1,
+                "event": "canonical:input",
+                "queuedWallMs": 1796406206193.065,
+                "readyWallMs": 1796406206333.2734,
+                "deliveredWallMs": 1796406206333.2769,
+                "requestedMs": 140,
+                "timerLatenessMs": 0.20849609375,
+                "fifoWaitMs": 0.00341796875,
+                "epoch": "40584c57-2fe1-4775-a90b-6c5958974dfa",
+                "playerId": "player_1796406202135_mjz09c",
+                "tick": 61,
+                "seq": 61,
+                "pressed": 1,
+                "released": 0
+              }
+            ],
+            "receipts": [
+              {
+                "receivedWallMs": 1796406206139.6008,
+                "queuedWallMs": 1796406206104.078,
+                "receivedLogical": 56,
+                "ackWallMs": 1796406206140.1006,
+                "epoch": "40584c57-2fe1-4775-a90b-6c5958974dfa",
+                "owner": "player_1796406202135_mjz09c",
+                "tick": 61,
+                "seq": 61,
+                "pressed": 1,
+                "released": 0,
+                "ok": true,
+                "result": "accepted",
+                "serverTick": 57
+              },
+              {
+                "receivedWallMs": 1796406206333.2769,
+                "queuedWallMs": 1796406206193.065,
+                "receivedLogical": 67,
+                "ackWallMs": 1796406206333.4822,
+                "epoch": "40584c57-2fe1-4775-a90b-6c5958974dfa",
+                "owner": "player_1796406202135_mjz09c",
+                "tick": 61,
+                "seq": 61,
+                "pressed": 1,
+                "released": 0,
+                "ok": true,
+                "result": "duplicate",
+                "serverTick": 68
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "repeat": 1,
+        "seed": 17,
+        "passed": true,
+        "convergence": {
+          "passed": true,
+          "tick": 255
+        },
+        "transport": {
+          "passed": true,
+          "serverOwned": true,
+          "browserUpstreamPackets": 380,
+          "serverUpstreamPackets": 405,
+          "errors": []
+        },
+        "lost": [],
+        "views": [
+          {
+            "seat": 0,
+            "character": "zane-corvo",
+            "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+            "action": "Move",
+            "responseMs": 10.5,
+            "firstFrameToKeyMs": 48.599999999998545,
+            "keyToIssuanceMs": 8.100000000002183,
+            "edges": [
+              {
+                "time": 6553.600000000002,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 2,
+                "pressed": 2,
+                "released": 0,
+                "playerId": "player_1796406215343_zgmoaf",
+                "tick": 51,
+                "seq": 51
+              },
+              {
+                "time": 6684.799999999999,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 2,
+                "playerId": "player_1796406215343_zgmoaf",
+                "tick": 59,
+                "seq": 59
+              }
+            ]
+          },
+          {
+            "seat": 1,
+            "character": "velvet-reply",
+            "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+            "action": "Attack",
+            "responseMs": 2.7999999999992724,
+            "firstFrameToKeyMs": 68.09999999999854,
+            "keyToIssuanceMs": 0.9000000000014552,
+            "edges": [
+              {
+                "time": 5936.299999999999,
+                "faceAttackHeld": true,
+                "faceAttackPressed": true,
+                "rightStickHeld": false,
+                "held": 16,
+                "pressed": 16,
+                "released": 0,
+                "playerId": "player_1796406215348_87brjy",
+                "tick": 66,
+                "seq": 66
+              },
+              {
+                "time": 6074.0999999999985,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 16,
+                "playerId": "player_1796406215348_87brjy",
+                "tick": 74,
+                "seq": 74
+              }
+            ]
+          },
+          {
+            "seat": 2,
+            "character": "all-rounder",
+            "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+            "action": "Shield",
+            "responseMs": 2.900000000001455,
+            "firstFrameToKeyMs": 107,
+            "keyToIssuanceMs": 0.8999999999978172,
+            "edges": [
+              {
+                "time": 5321.799999999999,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 64,
+                "pressed": 64,
+                "released": 0,
+                "playerId": "player_1796406215349_kgqwlc",
+                "tick": 69,
+                "seq": 69
+              },
+              {
+                "time": 5443.9000000000015,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 64,
+                "playerId": "player_1796406215349_kgqwlc",
+                "tick": 76,
+                "seq": 76
+              }
+            ]
+          },
+          {
+            "seat": 3,
+            "character": "abe-lincoln",
+            "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+            "action": "Jump",
+            "responseMs": 14.299999999999272,
+            "firstFrameToKeyMs": 73.09999999999854,
+            "keyToIssuanceMs": 11.600000000002183,
+            "edges": [
+              {
+                "time": 4677.200000000001,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 4,
+                "pressed": 4,
+                "released": 0,
+                "playerId": "player_1796406215351_nbc0ae",
+                "tick": 66,
+                "seq": 66
+              },
+              {
+                "time": 4808.700000000001,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 4,
+                "playerId": "player_1796406215351_nbc0ae",
+                "tick": 75,
+                "seq": 75
+              }
+            ]
+          }
+        ],
+        "moveEvidence": [
+          {
+            "seat": 0,
+            "edge": {
+              "time": 6553.600000000002,
+              "faceAttackHeld": false,
+              "rightStickHeld": false,
+              "held": 2,
+              "pressed": 2,
+              "released": 0,
+              "playerId": "player_1796406215343_zgmoaf",
+              "tick": 51,
+              "seq": 51
+            },
+            "packets": [
+              {
+                "seat": 0,
+                "event": "canonical:input",
+                "queuedWallMs": 1796406219245.5435,
+                "readyWallMs": 1796406219266.4475,
+                "deliveredWallMs": 1796406219266.4644,
+                "requestedMs": 20,
+                "timerLatenessMs": 0.904052734375,
+                "fifoWaitMs": 0.016845703125,
+                "epoch": "b45998f5-dd89-4038-8b53-a4d6987971cf",
+                "playerId": "player_1796406215343_zgmoaf",
+                "tick": 51,
+                "seq": 51,
+                "pressed": 2,
+                "released": 0
+              },
+              {
+                "seat": 0,
+                "event": "canonical:input",
+                "queuedWallMs": 1796406219375.1907,
+                "readyWallMs": 1796406219430.3403,
+                "deliveredWallMs": 1796406219430.3433,
+                "requestedMs": 55,
+                "timerLatenessMs": 0.149658203125,
+                "fifoWaitMs": 0.0029296875,
+                "epoch": "b45998f5-dd89-4038-8b53-a4d6987971cf",
+                "playerId": "player_1796406215343_zgmoaf",
+                "tick": 51,
+                "seq": 51,
+                "pressed": 2,
+                "released": 0
+              }
+            ],
+            "receipts": [
+              {
+                "receivedWallMs": 1796406219266.4644,
+                "queuedWallMs": 1796406219245.5435,
+                "receivedLogical": 50,
+                "ackWallMs": 1796406219267.2502,
+                "epoch": "b45998f5-dd89-4038-8b53-a4d6987971cf",
+                "owner": "player_1796406215343_zgmoaf",
+                "tick": 51,
+                "seq": 51,
+                "pressed": 2,
+                "released": 0,
+                "ok": true,
+                "result": "accepted",
+                "serverTick": 51
+              },
+              {
+                "receivedWallMs": 1796406219430.3433,
+                "queuedWallMs": 1796406219375.1907,
+                "receivedLogical": 60,
+                "ackWallMs": 1796406219430.657,
+                "epoch": "b45998f5-dd89-4038-8b53-a4d6987971cf",
+                "owner": "player_1796406215343_zgmoaf",
+                "tick": 51,
+                "seq": 51,
+                "pressed": 2,
+                "released": 0,
+                "ok": true,
+                "result": "duplicate",
+                "serverTick": 61
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "repeat": 1,
+        "seed": 83,
+        "passed": false,
+        "convergence": {
+          "passed": true,
+          "tick": 440
+        },
+        "transport": {
+          "passed": true,
+          "serverOwned": true,
+          "browserUpstreamPackets": 232,
+          "serverUpstreamPackets": 259,
+          "errors": []
+        },
+        "lost": [
+          {
+            "time": 11607.699999999997,
+            "faceAttackHeld": true,
+            "faceAttackPressed": true,
+            "rightStickHeld": false,
+            "held": 16,
+            "pressed": 16,
+            "released": 0,
+            "playerId": "player_1796406234721_wfem5z",
+            "tick": 162,
+            "seq": 163
+          },
+          {
+            "time": 11766.099999999999,
+            "faceAttackHeld": false,
+            "rightStickHeld": false,
+            "held": 0,
+            "pressed": 0,
+            "released": 16,
+            "playerId": "player_1796406234721_wfem5z",
+            "tick": 172,
+            "seq": 173
+          },
+          {
+            "time": 8748.300000000003,
+            "faceAttackHeld": false,
+            "rightStickHeld": false,
+            "held": 4,
+            "pressed": 4,
+            "released": 0,
+            "playerId": "player_1796406234728_kwqs4i",
+            "tick": 177,
+            "seq": 178
+          },
+          {
+            "time": 8959.700000000004,
+            "faceAttackHeld": false,
+            "rightStickHeld": false,
+            "held": 0,
+            "pressed": 0,
+            "released": 4,
+            "playerId": "player_1796406234728_kwqs4i",
+            "tick": 190,
+            "seq": 191
+          },
+          {
+            "time": 7316.5,
+            "faceAttackHeld": false,
+            "rightStickHeld": false,
+            "held": 1,
+            "pressed": 1,
+            "released": 0,
+            "playerId": "player_1796406234730_mgm4gl",
+            "tick": 161,
+            "seq": 162
+          }
+        ],
+        "views": [
+          {
+            "seat": 0,
+            "character": "all-rounder",
+            "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+            "action": "Attack",
+            "responseMs": 3.5,
+            "firstFrameToKeyMs": 79.90000000000146,
+            "keyToIssuanceMs": 1.9000000000014552,
+            "edges": [
+              {
+                "time": 11607.699999999997,
+                "faceAttackHeld": true,
+                "faceAttackPressed": true,
+                "rightStickHeld": false,
+                "held": 16,
+                "pressed": 16,
+                "released": 0,
+                "playerId": "player_1796406234721_wfem5z",
+                "tick": 162,
+                "seq": 163
+              },
+              {
+                "time": 11766.099999999999,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 16,
+                "playerId": "player_1796406234721_wfem5z",
+                "tick": 172,
+                "seq": 173
+              }
+            ]
+          },
+          {
+            "seat": 1,
+            "character": "abe-lincoln",
+            "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+            "action": "Shield",
+            "responseMs": 28.30000000000291,
+            "firstFrameToKeyMs": 36.19999999999709,
+            "keyToIssuanceMs": 24.900000000001455,
+            "edges": [
+              {
+                "time": 10273.599999999999,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 64,
+                "pressed": 64,
+                "released": 0,
+                "playerId": "player_1796406234726_eaklhj",
+                "tick": 190,
+                "seq": 191
+              },
+              {
+                "time": 10478.599999999999,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 64,
+                "playerId": "player_1796406234726_eaklhj",
+                "tick": 202,
+                "seq": 203
+              }
+            ]
+          },
+          {
+            "seat": 2,
+            "character": "swift",
+            "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+            "action": "Jump",
+            "responseMs": 3.099999999998545,
+            "firstFrameToKeyMs": 60.599999999998545,
+            "keyToIssuanceMs": 1.3000000000029104,
+            "edges": [
+              {
+                "time": 8748.300000000003,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 4,
+                "pressed": 4,
+                "released": 0,
+                "playerId": "player_1796406234728_kwqs4i",
+                "tick": 177,
+                "seq": 178
+              },
+              {
+                "time": 8959.700000000004,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 4,
+                "playerId": "player_1796406234728_kwqs4i",
+                "tick": 190,
+                "seq": 191
+              }
+            ]
+          },
+          {
+            "seat": 3,
+            "character": "moonshine",
+            "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+            "action": "Move",
+            "responseMs": 177.3000000000029,
+            "firstFrameToKeyMs": 592.4000000000015,
+            "keyToIssuanceMs": 174.09999999999854,
+            "edges": [
+              {
+                "time": 7316.5,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 1,
+                "pressed": 1,
+                "released": 0,
+                "playerId": "player_1796406234730_mgm4gl",
+                "tick": 161,
+                "seq": 162
+              },
+              {
+                "time": 7909.5,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 1,
+                "playerId": "player_1796406234730_mgm4gl",
+                "tick": 212,
+                "seq": 213
+              }
+            ]
+          }
+        ],
+        "moveEvidence": [
+          {
+            "seat": 3,
+            "edge": {
+              "time": 7316.5,
+              "faceAttackHeld": false,
+              "rightStickHeld": false,
+              "held": 1,
+              "pressed": 1,
+              "released": 0,
+              "playerId": "player_1796406234730_mgm4gl",
+              "tick": 161,
+              "seq": 162
+            },
+            "packets": [
+              {
+                "seat": 3,
+                "event": "canonical:input",
+                "queuedWallMs": 1796406240821.377,
+                "readyWallMs": 1796406241032.9084,
+                "deliveredWallMs": 1796406241032.9119,
+                "requestedMs": 200,
+                "timerLatenessMs": 11.531494140625,
+                "fifoWaitMs": 0.00341796875,
+                "epoch": "c4d224bf-b4a0-484b-9508-c93cefa6e448",
+                "playerId": "player_1796406234730_mgm4gl",
+                "tick": 161,
+                "seq": 162,
+                "pressed": 1,
+                "released": 0
+              },
+              {
+                "seat": 3,
+                "event": "canonical:input",
+                "queuedWallMs": 1796406241181.1965,
+                "readyWallMs": 1796406241300.2698,
+                "deliveredWallMs": 1796406241300.2776,
+                "requestedMs": 120,
+                "timerLatenessMs": -0.9267578125,
+                "fifoWaitMs": 0.0078125,
+                "epoch": "c4d224bf-b4a0-484b-9508-c93cefa6e448",
+                "playerId": "player_1796406234730_mgm4gl",
+                "tick": 161,
+                "seq": 162,
+                "pressed": 1,
+                "released": 0
+              }
+            ],
+            "receipts": [
+              {
+                "receivedWallMs": 1796406241032.9119,
+                "queuedWallMs": 1796406240821.377,
+                "receivedLogical": 186,
+                "ackWallMs": 1796406241033.0962,
+                "epoch": "c4d224bf-b4a0-484b-9508-c93cefa6e448",
+                "owner": "player_1796406234730_mgm4gl",
+                "tick": 161,
+                "seq": 162,
+                "pressed": 1,
+                "released": 0,
+                "ok": false,
+                "result": "too-old",
+                "serverTick": 187
+              },
+              {
+                "receivedWallMs": 1796406241300.2776,
+                "queuedWallMs": 1796406241181.1965,
+                "receivedLogical": 204,
+                "ackWallMs": 1796406241300.5444,
+                "epoch": "c4d224bf-b4a0-484b-9508-c93cefa6e448",
+                "owner": "player_1796406234730_mgm4gl",
+                "tick": 161,
+                "seq": 162,
+                "pressed": 1,
+                "released": 0,
+                "ok": false,
+                "result": "too-old",
+                "serverTick": 205
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "zero": {
+      "passed": true,
+      "convergence": {
+        "passed": true,
+        "tick": 211
+      },
+      "transport": {
+        "passed": true,
+        "serverOwned": true,
+        "browserUpstreamPackets": 401,
+        "serverUpstreamPackets": 424,
+        "errors": []
+      },
+      "lost": [],
+      "views": [
+        {
+          "seat": 0,
+          "character": "all-rounder",
+          "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+          "action": "Attack",
+          "responseMs": 50.90000000000873,
+          "firstFrameToKeyMs": 65.59999999999127,
+          "keyToIssuanceMs": 49.60000000000582,
+          "edges": [
+            {
+              "time": 6899,
+              "faceAttackHeld": true,
+              "faceAttackPressed": true,
+              "rightStickHeld": false,
+              "held": 16,
+              "pressed": 16,
+              "released": 0,
+              "playerId": "player_1796406252717_g6j9a8",
+              "tick": 41,
+              "seq": 41
+            },
+            {
+              "time": 6983.199999999997,
+              "faceAttackHeld": false,
+              "rightStickHeld": false,
+              "held": 0,
+              "pressed": 0,
+              "released": 16,
+              "playerId": "player_1796406252717_g6j9a8",
+              "tick": 46,
+              "seq": 46
+            }
+          ]
+        },
+        {
+          "seat": 1,
+          "character": "abe-lincoln",
+          "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+          "action": "Shield",
+          "responseMs": 4.69999999999709,
+          "firstFrameToKeyMs": 84.39999999999418,
+          "keyToIssuanceMs": 3,
+          "edges": [
+            {
+              "time": 6041.399999999994,
+              "faceAttackHeld": false,
+              "rightStickHeld": false,
+              "held": 64,
+              "pressed": 64,
+              "released": 0,
+              "playerId": "player_1796406252724_32ljwg",
+              "tick": 39,
+              "seq": 39
+            },
+            {
+              "time": 6151,
+              "faceAttackHeld": false,
+              "rightStickHeld": false,
+              "held": 0,
+              "pressed": 0,
+              "released": 64,
+              "playerId": "player_1796406252724_32ljwg",
+              "tick": 46,
+              "seq": 46
+            }
+          ]
+        },
+        {
+          "seat": 2,
+          "character": "swift",
+          "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+          "action": "Jump",
+          "responseMs": 29.39999999999418,
+          "firstFrameToKeyMs": 37.29999999998836,
+          "keyToIssuanceMs": 27.90000000000873,
+          "edges": [
+            {
+              "time": 5155.9000000000015,
+              "faceAttackHeld": false,
+              "rightStickHeld": false,
+              "held": 4,
+              "pressed": 4,
+              "released": 0,
+              "playerId": "player_1796406252726_ok1kzl",
+              "tick": 34,
+              "seq": 34
+            },
+            {
+              "time": 5345.5999999999985,
+              "faceAttackHeld": false,
+              "rightStickHeld": false,
+              "held": 0,
+              "pressed": 0,
+              "released": 4,
+              "playerId": "player_1796406252726_ok1kzl",
+              "tick": 46,
+              "seq": 46
+            }
+          ]
+        },
+        {
+          "seat": 3,
+          "character": "moonshine",
+          "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+          "action": "Move",
+          "responseMs": 4,
+          "firstFrameToKeyMs": 47.10000000000582,
+          "keyToIssuanceMs": 2.6999999999970896,
+          "edges": [
+            {
+              "time": 4430.199999999997,
+              "faceAttackHeld": false,
+              "rightStickHeld": false,
+              "held": 1,
+              "pressed": 1,
+              "released": 0,
+              "playerId": "player_1796406252727_v86qqh",
+              "tick": 36,
+              "seq": 36
+            },
+            {
+              "time": 4566.399999999994,
+              "faceAttackHeld": false,
+              "rightStickHeld": false,
+              "held": 0,
+              "pressed": 0,
+              "released": 1,
+              "playerId": "player_1796406252727_v86qqh",
+              "tick": 44,
+              "seq": 44
+            }
+          ]
+        }
+      ],
+      "moveEvidence": [
+        {
+          "seat": 3,
+          "edge": {
+            "time": 4430.199999999997,
+            "faceAttackHeld": false,
+            "rightStickHeld": false,
+            "held": 1,
+            "pressed": 1,
+            "released": 0,
+            "playerId": "player_1796406252727_v86qqh",
+            "tick": 36,
+            "seq": 36
+          },
+          "packets": [
+            {
+              "seat": 3,
+              "event": "canonical:input",
+              "queuedWallMs": 1796406256332.31,
+              "readyWallMs": 1796406256333.549,
+              "deliveredWallMs": 1796406256333.5503,
+              "requestedMs": 0,
+              "timerLatenessMs": 1.239013671875,
+              "fifoWaitMs": 0.001220703125,
+              "epoch": "38c9d1ff-5aa4-4f0d-b657-b7c3c10d5a9f",
+              "playerId": "player_1796406252727_v86qqh",
+              "tick": 36,
+              "seq": 36,
+              "pressed": 1,
+              "released": 0
+            },
+            {
+              "seat": 3,
+              "event": "canonical:input",
+              "queuedWallMs": 1796406256402.6,
+              "readyWallMs": 1796406256404.0752,
+              "deliveredWallMs": 1796406256404.0776,
+              "requestedMs": 0,
+              "timerLatenessMs": 1.47509765625,
+              "fifoWaitMs": 0.00244140625,
+              "epoch": "38c9d1ff-5aa4-4f0d-b657-b7c3c10d5a9f",
+              "playerId": "player_1796406252727_v86qqh",
+              "tick": 36,
+              "seq": 36,
+              "pressed": 1,
+              "released": 0
+            }
+          ],
+          "receipts": [
+            {
+              "receivedWallMs": 1796406256333.5503,
+              "queuedWallMs": 1796406256332.31,
+              "receivedLogical": 32,
+              "ackWallMs": 1796406256333.8723,
+              "epoch": "38c9d1ff-5aa4-4f0d-b657-b7c3c10d5a9f",
+              "owner": "player_1796406252727_v86qqh",
+              "tick": 36,
+              "seq": 36,
+              "pressed": 1,
+              "released": 0,
+              "ok": true,
+              "result": "accepted",
+              "serverTick": 33
+            },
+            {
+              "receivedWallMs": 1796406256404.0776,
+              "queuedWallMs": 1796406256402.6,
+              "receivedLogical": 36,
+              "ackWallMs": 1796406256404.2498,
+              "epoch": "38c9d1ff-5aa4-4f0d-b657-b7c3c10d5a9f",
+              "owner": "player_1796406252727_v86qqh",
+              "tick": 36,
+              "seq": 36,
+              "pressed": 1,
+              "released": 0,
+              "ok": true,
+              "result": "duplicate",
+              "serverTick": 37
+            }
+          ]
+        }
+      ]
+    },
+    "main": {
+      "passed": true,
+      "results": [
+        {
+          "seat": 0,
+          "phase": "startup",
+          "action": "Move",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "activatedAt": 12933,
+          "activationToFirstInputMs": 2.400000000023283,
+          "activationToResponseMs": 3.6000000000058208,
+          "activationToDrawEndMs": 4.100000000005821,
+          "canonicalAt": 12936.600000000006,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 360.8999999999942,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 0,
+          "phase": "resume",
+          "action": "Attack",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "activatedAt": 16504.100000000006,
+          "activationToFirstInputMs": 6,
+          "activationToResponseMs": 7.2000000000116415,
+          "activationToDrawEndMs": 7.399999999994179,
+          "canonicalAt": 16511.300000000017,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 733.2000000000116,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "startup",
+          "action": "Jump",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "activatedAt": 11366.400000000023,
+          "activationToFirstInputMs": 6.899999999994179,
+          "activationToResponseMs": 8.5,
+          "activationToDrawEndMs": 8.89999999999418,
+          "canonicalAt": 11374.900000000023,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 618.3000000000175,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "resume",
+          "action": "Shield",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "activatedAt": 14230.400000000023,
+          "activationToFirstInputMs": 1.5,
+          "activationToResponseMs": 41.5,
+          "activationToDrawEndMs": 41.69999999998254,
+          "canonicalAt": 14232.700000000012,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 366.70000000001164,
+          "responseAfterCanonicalMs": 39.20000000001164,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-Move",
+          "action": "Move",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "activatedAt": 16836.900000000023,
+          "activationToFirstInputMs": 1.5,
+          "activationToResponseMs": 2.099999999976717,
+          "activationToDrawEndMs": 2.2999999999883585,
+          "canonicalAt": 16839,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 337.69999999998254,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-Jump",
+          "action": "Jump",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "activatedAt": 19480.400000000023,
+          "activationToFirstInputMs": 1.1999999999825377,
+          "activationToResponseMs": 1.7999999999883585,
+          "activationToDrawEndMs": 2,
+          "canonicalAt": 19482.20000000001,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 334.1000000000058,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-Attack",
+          "action": "Attack",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "activatedAt": 22133.400000000023,
+          "activationToFirstInputMs": 1,
+          "activationToResponseMs": 1.7999999999883585,
+          "activationToDrawEndMs": 2,
+          "canonicalAt": 22135.20000000001,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 326.6000000000058,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-Shield",
+          "action": "Shield",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "activatedAt": 24727.20000000001,
+          "activationToFirstInputMs": 1,
+          "activationToResponseMs": 1.5,
+          "activationToDrawEndMs": 1.8999999999941792,
+          "canonicalAt": 24728.70000000001,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 332.8999999999942,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "paused-reconnect-resume",
+          "action": "Shield",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "activatedAt": 27454.5,
+          "activationToFirstInputMs": 1.900000000023283,
+          "activationToResponseMs": 51.10000000000582,
+          "activationToDrawEndMs": 51.40000000002328,
+          "canonicalAt": 27457,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 365.6000000000058,
+          "responseAfterCanonicalMs": 48.60000000000582,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-held-Move",
+          "action": "Move",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "activatedAt": 29961.800000000017,
+          "activationToFirstInputMs": 0.8999999999941792,
+          "activationToResponseMs": 1.5,
+          "activationToDrawEndMs": 1.6000000000058208,
+          "canonicalAt": 29963.300000000017,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 332.70000000001164,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 2,
+          "phase": "startup",
+          "action": "Attack",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "activatedAt": 9372.199999999983,
+          "activationToFirstInputMs": 1.7000000000116415,
+          "activationToResponseMs": 2.7000000000116415,
+          "activationToDrawEndMs": 3,
+          "canonicalAt": 9374.899999999994,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 189.5,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 2,
+          "phase": "resume",
+          "action": "Move",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "activatedAt": 12976.600000000006,
+          "activationToFirstInputMs": 5.399999999994179,
+          "activationToResponseMs": 6.199999999982538,
+          "activationToDrawEndMs": 6.2999999999883585,
+          "canonicalAt": 12982.799999999988,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 732,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 3,
+          "phase": "startup",
+          "action": "Shield",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "activatedAt": 8061.3000000000175,
+          "activationToFirstInputMs": 8.39999999999418,
+          "activationToResponseMs": 9.5,
+          "activationToDrawEndMs": 9.89999999999418,
+          "canonicalAt": 8070.8000000000175,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 621.5,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 3,
+          "phase": "resume",
+          "action": "Jump",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "activatedAt": 11279.100000000006,
+          "activationToFirstInputMs": 5.100000000005821,
+          "activationToResponseMs": 5.7999999999883585,
+          "activationToDrawEndMs": 5.899999999994179,
+          "canonicalAt": 11284.899999999994,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 690.3999999999942,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-held-live-Attack",
+          "action": "Attack",
+          "modeAtKey": "canonical",
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 2,
+          "responseAfterCanonicalMs": 2,
+          "passed": true
+        }
+      ],
+      "convergence": {
+        "passed": true,
+        "tick": 1021
+      },
+      "pausedTapLeaked": false
+    },
+    "startupMatrix": {
+      "passed": true,
+      "cases": [
+        {
+          "name": "online-84-2p-0",
+          "roomPassed": true,
+          "convergence": {
+            "passed": true,
+            "tick": 209
+          },
+          "views": [
+            {
+              "seat": 0,
+              "character": "all-rounder",
+              "action": "Move",
+              "code": "ArrowRight",
+              "firstState": "IDLE",
+              "grounded": true,
+              "clockEstimate": 55,
+              "keyDelayMs": 7.30000000000291,
+              "responseMs": 10,
+              "functionalPassed": true,
+              "responseOver50ms": false,
+              "lost": [],
+              "lostReceipts": [],
+              "presses": 1,
+              "releases": 1
+            },
+            {
+              "seat": 1,
+              "character": "abe-lincoln",
+              "action": "Jump",
+              "code": "Space",
+              "firstState": "IDLE",
+              "grounded": true,
+              "clockEstimate": 39,
+              "keyDelayMs": 13.89999999999418,
+              "responseMs": 8.200000000011642,
+              "functionalPassed": true,
+              "responseOver50ms": false,
+              "lost": [],
+              "lostReceipts": [],
+              "presses": 1,
+              "releases": 1
+            }
+          ],
+          "passed": true
+        },
+        {
+          "name": "online-86-2p-8",
+          "roomPassed": true,
+          "convergence": {
+            "passed": true,
+            "tick": 194
+          },
+          "views": [
+            {
+              "seat": 0,
+              "character": "zane-corvo",
+              "action": "Attack",
+              "code": "KeyZ",
+              "firstState": "IDLE",
+              "grounded": true,
+              "clockEstimate": 42,
+              "keyDelayMs": 34.29999999998836,
+              "responseMs": 2.1999999999970896,
+              "functionalPassed": true,
+              "responseOver50ms": false,
+              "lost": [],
+              "lostReceipts": [],
+              "presses": 1,
+              "releases": 1
+            },
+            {
+              "seat": 1,
+              "character": "velvet-reply",
+              "action": "Shield",
+              "code": "ShiftLeft",
+              "firstState": "AIRBORNE",
+              "grounded": false,
+              "clockEstimate": 24,
+              "keyDelayMs": 12.30000000000291,
+              "responseMs": 6.099999999991269,
+              "functionalPassed": true,
+              "responseOver50ms": false,
+              "lost": [],
+              "lostReceipts": [],
+              "presses": 1,
+              "releases": 1
+            }
+          ],
+          "passed": true
+        },
+        {
+          "name": "online-84-3p-3",
+          "roomPassed": true,
+          "convergence": {
+            "passed": true,
+            "tick": 221
+          },
+          "views": [
+            {
+              "seat": 0,
+              "character": "moonshine",
+              "action": "Shield",
+              "code": "ShiftLeft",
+              "firstState": "IDLE",
+              "grounded": true,
+              "clockEstimate": 61,
+              "keyDelayMs": 14.900000000008731,
+              "responseMs": 18.5,
+              "functionalPassed": true,
+              "responseOver50ms": false,
+              "lost": [],
+              "lostReceipts": [],
+              "presses": 1,
+              "releases": 1
+            },
+            {
+              "seat": 1,
+              "character": "hulk-hoagie",
+              "action": "Jump",
+              "code": "Space",
+              "firstState": "IDLE",
+              "grounded": true,
+              "clockEstimate": 52,
+              "keyDelayMs": 16.5,
+              "responseMs": 18.90000000000873,
+              "functionalPassed": true,
+              "responseOver50ms": false,
+              "lost": [],
+              "lostReceipts": [],
+              "presses": 1,
+              "releases": 1
+            },
+            {
+              "seat": 2,
+              "character": "mr-wrong",
+              "action": "Move",
+              "code": "ArrowLeft",
+              "firstState": "IDLE",
+              "grounded": true,
+              "clockEstimate": 48,
+              "keyDelayMs": 14.89999999999418,
+              "responseMs": 1.8000000000029104,
+              "functionalPassed": true,
+              "responseOver50ms": false,
+              "lost": [],
+              "lostReceipts": [],
+              "presses": 1,
+              "releases": 1
+            }
+          ],
+          "passed": true
+        },
+        {
+          "name": "online-86-3p-6",
+          "roomPassed": true,
+          "convergence": {
+            "passed": true,
+            "tick": 203
+          },
+          "views": [
+            {
+              "seat": 0,
+              "character": "loopy",
+              "action": "Attack",
+              "code": "KeyZ",
+              "firstState": "IDLE",
+              "grounded": true,
+              "clockEstimate": 41,
+              "keyDelayMs": 27.59999999999127,
+              "responseMs": 8,
+              "functionalPassed": true,
+              "responseOver50ms": false,
+              "lost": [],
+              "lostReceipts": [],
+              "presses": 1,
+              "releases": 1
+            },
+            {
+              "seat": 1,
+              "character": "mrs-tasselbottom",
+              "action": "Move",
+              "code": "ArrowLeft",
+              "firstState": "AIRBORNE",
+              "grounded": false,
+              "clockEstimate": 30,
+              "keyDelayMs": 14,
+              "responseMs": 7.099999999991269,
+              "functionalPassed": true,
+              "responseOver50ms": false,
+              "lost": [],
+              "lostReceipts": [],
+              "presses": 1,
+              "releases": 1
+            },
+            {
+              "seat": 2,
+              "character": "zane-corvo",
+              "action": "Shield",
+              "code": "ShiftLeft",
+              "firstState": "AIRBORNE",
+              "grounded": false,
+              "clockEstimate": 36,
+              "keyDelayMs": 15.099999999991269,
+              "responseMs": 7.80000000000291,
+              "functionalPassed": true,
+              "responseOver50ms": false,
+              "lost": [],
+              "lostReceipts": [],
+              "presses": 1,
+              "releases": 1
+            }
+          ],
+          "passed": true
+        },
+        {
+          "name": "online-84-4p-0",
+          "roomPassed": true,
+          "convergence": {
+            "passed": true,
+            "tick": 252
+          },
+          "views": [
+            {
+              "seat": 0,
+              "character": "all-rounder",
+              "action": "Jump",
+              "code": "Space",
+              "firstState": "IDLE",
+              "grounded": true,
+              "clockEstimate": 73,
+              "keyDelayMs": 34.69999999999709,
+              "responseMs": 38.39999999999418,
+              "functionalPassed": true,
+              "responseOver50ms": false,
+              "lost": [],
+              "lostReceipts": [],
+              "presses": 1,
+              "releases": 1
+            },
+            {
+              "seat": 1,
+              "character": "abe-lincoln",
+              "action": "Move",
+              "code": "ArrowLeft",
+              "firstState": "IDLE",
+              "grounded": true,
+              "clockEstimate": 53,
+              "keyDelayMs": 58.79999999998836,
+              "responseMs": 3.599999999991269,
+              "functionalPassed": true,
+              "responseOver50ms": false,
+              "lost": [],
+              "lostReceipts": [],
+              "presses": 1,
+              "releases": 1
+            },
+            {
+              "seat": 2,
+              "character": "swift",
+              "action": "Attack",
+              "code": "KeyZ",
+              "firstState": "IDLE",
+              "grounded": true,
+              "clockEstimate": 52,
+              "keyDelayMs": 54.60000000000582,
+              "responseMs": 12.400000000008731,
+              "functionalPassed": true,
+              "responseOver50ms": false,
+              "lost": [],
+              "lostReceipts": [],
+              "presses": 1,
+              "releases": 1
+            },
+            {
+              "seat": 3,
+              "character": "moonshine",
+              "action": "Shield",
+              "code": "ShiftLeft",
+              "firstState": "IDLE",
+              "grounded": true,
+              "clockEstimate": 50,
+              "keyDelayMs": 35.5,
+              "responseMs": 12.80000000000291,
+              "functionalPassed": true,
+              "responseOver50ms": false,
+              "lost": [],
+              "lostReceipts": [],
+              "presses": 1,
+              "releases": 1
+            }
+          ],
+          "passed": true
+        },
+        {
+          "name": "online-86-4p-4",
+          "roomPassed": true,
+          "convergence": {
+            "passed": true,
+            "tick": 214
+          },
+          "views": [
+            {
+              "seat": 0,
+              "character": "hulk-hoagie",
+              "action": "Shield",
+              "code": "ShiftLeft",
+              "firstState": "IDLE",
+              "grounded": true,
+              "clockEstimate": 41,
+              "keyDelayMs": 22,
+              "responseMs": 11.199999999982538,
+              "functionalPassed": true,
+              "responseOver50ms": false,
+              "lost": [],
+              "lostReceipts": [],
+              "presses": 1,
+              "releases": 1
+            },
+            {
+              "seat": 1,
+              "character": "mr-wrong",
+              "action": "Jump",
+              "code": "Space",
+              "firstState": "IDLE",
+              "grounded": true,
+              "clockEstimate": 39,
+              "keyDelayMs": 30.70000000001164,
+              "responseMs": 1.8999999999941792,
+              "functionalPassed": true,
+              "responseOver50ms": false,
+              "lost": [],
+              "lostReceipts": [],
+              "presses": 1,
+              "releases": 1
+            },
+            {
+              "seat": 2,
+              "character": "loopy",
+              "action": "Move",
+              "code": "ArrowLeft",
+              "firstState": "IDLE",
+              "grounded": true,
+              "clockEstimate": 49,
+              "keyDelayMs": 34.5,
+              "responseMs": 10.799999999988358,
+              "functionalPassed": true,
+              "responseOver50ms": false,
+              "lost": [],
+              "lostReceipts": [],
+              "presses": 1,
+              "releases": 1
+            },
+            {
+              "seat": 3,
+              "character": "mrs-tasselbottom",
+              "action": "Attack",
+              "code": "KeyZ",
+              "firstState": "IDLE",
+              "grounded": true,
+              "clockEstimate": 44,
+              "keyDelayMs": 22.29999999998836,
+              "responseMs": 10,
+              "functionalPassed": true,
+              "responseOver50ms": false,
+              "lost": [],
+              "lostReceipts": [],
+              "presses": 1,
+              "releases": 1
+            }
+          ],
+          "passed": true
+        },
+        {
+          "name": "online-17-4p-8",
+          "roomPassed": true,
+          "convergence": {
+            "passed": true,
+            "tick": 230
+          },
+          "views": [
+            {
+              "seat": 0,
+              "character": "zane-corvo",
+              "action": "Move",
+              "code": "ArrowRight",
+              "firstState": "IDLE",
+              "grounded": true,
+              "clockEstimate": 41,
+              "keyDelayMs": 58,
+              "responseMs": 8,
+              "functionalPassed": true,
+              "responseOver50ms": false,
+              "lost": [],
+              "lostReceipts": [],
+              "presses": 1,
+              "releases": 1
+            },
+            {
+              "seat": 1,
+              "character": "velvet-reply",
+              "action": "Attack",
+              "code": "KeyZ",
+              "firstState": "IDLE",
+              "grounded": true,
+              "clockEstimate": 47,
+              "keyDelayMs": 70.5,
+              "responseMs": 131.09999999997672,
+              "functionalPassed": true,
+              "responseOver50ms": true,
+              "lost": [],
+              "lostReceipts": [],
+              "presses": 1,
+              "releases": 1
+            },
+            {
+              "seat": 2,
+              "character": "all-rounder",
+              "action": "Shield",
+              "code": "ShiftLeft",
+              "firstState": "IDLE",
+              "grounded": true,
+              "clockEstimate": 56,
+              "keyDelayMs": 86.70000000001164,
+              "responseMs": 11,
+              "functionalPassed": true,
+              "responseOver50ms": false,
+              "lost": [],
+              "lostReceipts": [],
+              "presses": 1,
+              "releases": 1
+            },
+            {
+              "seat": 3,
+              "character": "abe-lincoln",
+              "action": "Jump",
+              "code": "Space",
+              "firstState": "IDLE",
+              "grounded": true,
+              "clockEstimate": 51,
+              "keyDelayMs": 76.10000000000582,
+              "responseMs": 8.300000000017462,
+              "functionalPassed": true,
+              "responseOver50ms": false,
+              "lost": [],
+              "lostReceipts": [],
+              "presses": 1,
+              "releases": 1
+            }
+          ],
+          "passed": true
+        },
+        {
+          "name": "online-83-4p-0",
+          "roomPassed": true,
+          "convergence": {
+            "passed": true,
+            "tick": 235
+          },
+          "views": [
+            {
+              "seat": 0,
+              "character": "all-rounder",
+              "action": "Attack",
+              "code": "KeyZ",
+              "firstState": "IDLE",
+              "grounded": true,
+              "clockEstimate": 45,
+              "keyDelayMs": 49.39999999999418,
+              "responseMs": 12,
+              "functionalPassed": true,
+              "responseOver50ms": false,
+              "lost": [],
+              "lostReceipts": [],
+              "presses": 1,
+              "releases": 1
+            },
+            {
+              "seat": 1,
+              "character": "abe-lincoln",
+              "action": "Shield",
+              "code": "ShiftLeft",
+              "firstState": "IDLE",
+              "grounded": true,
+              "clockEstimate": 52,
+              "keyDelayMs": 84.79999999998836,
+              "responseMs": 2.5,
+              "functionalPassed": true,
+              "responseOver50ms": false,
+              "lost": [],
+              "lostReceipts": [],
+              "presses": 1,
+              "releases": 1
+            },
+            {
+              "seat": 2,
+              "character": "swift",
+              "action": "Jump",
+              "code": "Space",
+              "firstState": "AIRBORNE",
+              "grounded": true,
+              "clockEstimate": 47,
+              "keyDelayMs": 35.10000000000582,
+              "responseMs": 11,
+              "functionalPassed": true,
+              "responseOver50ms": false,
+              "lost": [],
+              "lostReceipts": [],
+              "presses": 1,
+              "releases": 1
+            },
+            {
+              "seat": 3,
+              "character": "moonshine",
+              "action": "Move",
+              "code": "ArrowLeft",
+              "firstState": "IDLE",
+              "grounded": true,
+              "clockEstimate": 65,
+              "keyDelayMs": 76,
+              "responseMs": 2.3999999999941792,
+              "functionalPassed": true,
+              "responseOver50ms": false,
+              "lost": [],
+              "lostReceipts": [],
+              "presses": 1,
+              "releases": 1
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "controls": 26,
+      "failed": [],
+      "latencyFlags": [
+        {
+          "seat": 1,
+          "character": "velvet-reply",
+          "action": "Attack",
+          "code": "KeyZ",
+          "firstState": "IDLE",
+          "grounded": true,
+          "clockEstimate": 47,
+          "keyDelayMs": 70.5,
+          "responseMs": 131.09999999997672,
+          "functionalPassed": true,
+          "responseOver50ms": true,
+          "lost": [],
+          "lostReceipts": [],
+          "presses": 1,
+          "releases": 1
+        }
+      ],
+      "expectedCases": 8,
+      "errors": []
+    },
+    "failureDetails": [
+      {
+        "seat": 0,
+        "edge": {
+          "time": 11607.699999999997,
+          "faceAttackHeld": true,
+          "faceAttackPressed": true,
+          "rightStickHeld": false,
+          "held": 16,
+          "pressed": 16,
+          "released": 0,
+          "playerId": "player_1796406234721_wfem5z",
+          "tick": 162,
+          "seq": 163
+        },
+        "sample": {
+          "wallMs": 1796406240824.3,
+          "epoch": "c4d224bf-b4a0-484b-9508-c93cefa6e448",
+          "playerId": "player_1796406234721_wfem5z",
+          "tick": 162,
+          "seq": 163,
+          "pressed": 16,
+          "released": 0,
+          "held": 16,
+          "lead": 8,
+          "serverEstimate": 154,
+          "nextTick": 163,
+          "head": 162
+        },
+        "priorTick": {
+          "beginWallMs": 1796406240817.4944,
+          "endWallMs": 1796406240821.126,
+          "beforeLogical": 175,
+          "afterLogical": 176
+        },
+        "priorTickAgeMs": 3.174072265625,
+        "estimateBehindTicks": 22,
+        "commandAgeAtPriorTick": 14,
+        "sampleToServerQueueMs": 0.840087890625,
+        "transport": [
+          {
+            "seat": 0,
+            "event": "canonical:input",
+            "queuedWallMs": 1796406240825.1401,
+            "readyWallMs": 1796406240847.3115,
+            "deliveredWallMs": 1796406240926.1267,
+            "requestedMs": 20,
+            "timerLatenessMs": 2.17138671875,
+            "fifoWaitMs": 78.815185546875,
+            "epoch": "c4d224bf-b4a0-484b-9508-c93cefa6e448",
+            "playerId": "player_1796406234721_wfem5z",
+            "tick": 162,
+            "seq": 163,
+            "pressed": 16,
+            "released": 0
+          },
+          {
+            "seat": 0,
+            "event": "canonical:input",
+            "queuedWallMs": 1796406240983.3828,
+            "readyWallMs": 1796406241050.945,
+            "deliveredWallMs": 1796406241050.946,
+            "requestedMs": 55,
+            "timerLatenessMs": 12.562255859375,
+            "fifoWaitMs": 0.0009765625,
+            "epoch": "c4d224bf-b4a0-484b-9508-c93cefa6e448",
+            "playerId": "player_1796406234721_wfem5z",
+            "tick": 162,
+            "seq": 163,
+            "pressed": 16,
+            "released": 0
+          }
+        ],
+        "receipts": [
+          {
+            "receivedWallMs": 1796406240926.1267,
+            "queuedWallMs": 1796406240825.1401,
+            "receivedLogical": 182,
+            "ackWallMs": 1796406240926.4539,
+            "epoch": "c4d224bf-b4a0-484b-9508-c93cefa6e448",
+            "owner": "player_1796406234721_wfem5z",
+            "tick": 162,
+            "seq": 163,
+            "pressed": 16,
+            "released": 0,
+            "ok": false,
+            "result": "too-old",
+            "serverTick": 183
+          },
+          {
+            "receivedWallMs": 1796406241050.946,
+            "queuedWallMs": 1796406240983.3828,
+            "receivedLogical": 188,
+            "ackWallMs": 1796406241051.0527,
+            "epoch": "c4d224bf-b4a0-484b-9508-c93cefa6e448",
+            "owner": "player_1796406234721_wfem5z",
+            "tick": 162,
+            "seq": 163,
+            "pressed": 16,
+            "released": 0,
+            "ok": false,
+            "result": "too-old",
+            "serverTick": 189
+          }
+        ]
+      },
+      {
+        "seat": 0,
+        "edge": {
+          "time": 11766.099999999999,
+          "faceAttackHeld": false,
+          "rightStickHeld": false,
+          "held": 0,
+          "pressed": 0,
+          "released": 16,
+          "playerId": "player_1796406234721_wfem5z",
+          "tick": 172,
+          "seq": 173
+        },
+        "sample": {
+          "wallMs": 1796406240982.6,
+          "epoch": "c4d224bf-b4a0-484b-9508-c93cefa6e448",
+          "playerId": "player_1796406234721_wfem5z",
+          "tick": 172,
+          "seq": 173,
+          "pressed": 0,
+          "released": 16,
+          "held": 0,
+          "lead": 8,
+          "serverEstimate": 164,
+          "nextTick": 173,
+          "head": 172
+        },
+        "priorTick": {
+          "beginWallMs": 1796406240971.2239,
+          "endWallMs": 1796406240972.9285,
+          "beforeLogical": 184,
+          "afterLogical": 185
+        },
+        "priorTickAgeMs": 9.671630859375,
+        "estimateBehindTicks": 21,
+        "commandAgeAtPriorTick": 13,
+        "sampleToServerQueueMs": 0.877685546875,
+        "transport": [
+          {
+            "seat": 0,
+            "event": "canonical:input",
+            "queuedWallMs": 1796406240983.4778,
+            "readyWallMs": 1796406241117.321,
+            "deliveredWallMs": 1796406241117.323,
+            "requestedMs": 100,
+            "timerLatenessMs": 33.84326171875,
+            "fifoWaitMs": 0.001953125,
+            "epoch": "c4d224bf-b4a0-484b-9508-c93cefa6e448",
+            "playerId": "player_1796406234721_wfem5z",
+            "tick": 172,
+            "seq": 173,
+            "pressed": 0,
+            "released": 16
+          },
+          {
+            "seat": 0,
+            "event": "canonical:input",
+            "queuedWallMs": 1796406241117.8743,
+            "readyWallMs": 1796406241148.5063,
+            "deliveredWallMs": 1796406241179.8647,
+            "requestedMs": 20,
+            "timerLatenessMs": 10.632080078125,
+            "fifoWaitMs": 31.3583984375,
+            "epoch": "c4d224bf-b4a0-484b-9508-c93cefa6e448",
+            "playerId": "player_1796406234721_wfem5z",
+            "tick": 172,
+            "seq": 173,
+            "pressed": 0,
+            "released": 16
+          }
+        ],
+        "receipts": [
+          {
+            "receivedWallMs": 1796406241117.323,
+            "queuedWallMs": 1796406240983.4778,
+            "receivedLogical": 192,
+            "ackWallMs": 1796406241117.512,
+            "epoch": "c4d224bf-b4a0-484b-9508-c93cefa6e448",
+            "owner": "player_1796406234721_wfem5z",
+            "tick": 172,
+            "seq": 173,
+            "pressed": 0,
+            "released": 16,
+            "ok": false,
+            "result": "too-old",
+            "serverTick": 193
+          },
+          {
+            "receivedWallMs": 1796406241179.8647,
+            "queuedWallMs": 1796406241117.8743,
+            "receivedLogical": 197,
+            "ackWallMs": 1796406241179.9858,
+            "epoch": "c4d224bf-b4a0-484b-9508-c93cefa6e448",
+            "owner": "player_1796406234721_wfem5z",
+            "tick": 172,
+            "seq": 173,
+            "pressed": 0,
+            "released": 16,
+            "ok": false,
+            "result": "too-old",
+            "serverTick": 198
+          }
+        ]
+      },
+      {
+        "seat": 2,
+        "edge": {
+          "time": 8748.300000000003,
+          "faceAttackHeld": false,
+          "rightStickHeld": false,
+          "held": 4,
+          "pressed": 4,
+          "released": 0,
+          "playerId": "player_1796406234728_kwqs4i",
+          "tick": 177,
+          "seq": 178
+        },
+        "sample": {
+          "wallMs": 1796406241113.3,
+          "epoch": "c4d224bf-b4a0-484b-9508-c93cefa6e448",
+          "playerId": "player_1796406234728_kwqs4i",
+          "tick": 177,
+          "seq": 178,
+          "pressed": 4,
+          "released": 0,
+          "held": 4,
+          "lead": 8,
+          "serverEstimate": 169,
+          "nextTick": 178,
+          "head": 177
+        },
+        "priorTick": {
+          "beginWallMs": 1796406241092.528,
+          "endWallMs": 1796406241094.095,
+          "beforeLogical": 190,
+          "afterLogical": 191
+        },
+        "priorTickAgeMs": 19.205078125,
+        "estimateBehindTicks": 22,
+        "commandAgeAtPriorTick": 14,
+        "sampleToServerQueueMs": 5.076171875,
+        "transport": [
+          {
+            "seat": 2,
+            "event": "canonical:input",
+            "queuedWallMs": 1796406241118.3762,
+            "readyWallMs": 1796406241228.6821,
+            "deliveredWallMs": 1796406241368.0369,
+            "requestedMs": 100,
+            "timerLatenessMs": 10.305908203125,
+            "fifoWaitMs": 139.354736328125,
+            "epoch": "c4d224bf-b4a0-484b-9508-c93cefa6e448",
+            "playerId": "player_1796406234728_kwqs4i",
+            "tick": 177,
+            "seq": 178,
+            "pressed": 4,
+            "released": 0
+          },
+          {
+            "seat": 2,
+            "event": "canonical:input",
+            "queuedWallMs": 1796406241323.6926,
+            "readyWallMs": 1796406241398.3738,
+            "deliveredWallMs": 1796406241398.377,
+            "requestedMs": 60,
+            "timerLatenessMs": 14.68115234375,
+            "fifoWaitMs": 0.003173828125,
+            "epoch": "c4d224bf-b4a0-484b-9508-c93cefa6e448",
+            "playerId": "player_1796406234728_kwqs4i",
+            "tick": 177,
+            "seq": 178,
+            "pressed": 4,
+            "released": 0
+          }
+        ],
+        "receipts": [
+          {
+            "receivedWallMs": 1796406241368.0369,
+            "queuedWallMs": 1796406241118.3762,
+            "receivedLogical": 208,
+            "ackWallMs": 1796406241368.438,
+            "epoch": "c4d224bf-b4a0-484b-9508-c93cefa6e448",
+            "owner": "player_1796406234728_kwqs4i",
+            "tick": 177,
+            "seq": 178,
+            "pressed": 4,
+            "released": 0,
+            "ok": false,
+            "result": "too-old",
+            "serverTick": 209
+          },
+          {
+            "receivedWallMs": 1796406241398.377,
+            "queuedWallMs": 1796406241323.6926,
+            "receivedLogical": 210,
+            "ackWallMs": 1796406241398.6282,
+            "epoch": "c4d224bf-b4a0-484b-9508-c93cefa6e448",
+            "owner": "player_1796406234728_kwqs4i",
+            "tick": 177,
+            "seq": 178,
+            "pressed": 4,
+            "released": 0,
+            "ok": false,
+            "result": "too-old",
+            "serverTick": 211
+          }
+        ]
+      },
+      {
+        "seat": 2,
+        "edge": {
+          "time": 8959.700000000004,
+          "faceAttackHeld": false,
+          "rightStickHeld": false,
+          "held": 0,
+          "pressed": 0,
+          "released": 4,
+          "playerId": "player_1796406234728_kwqs4i",
+          "tick": 190,
+          "seq": 191
+        },
+        "sample": {
+          "wallMs": 1796406241324.7,
+          "epoch": "c4d224bf-b4a0-484b-9508-c93cefa6e448",
+          "playerId": "player_1796406234728_kwqs4i",
+          "tick": 190,
+          "seq": 191,
+          "pressed": 0,
+          "released": 4,
+          "held": 0,
+          "lead": 8,
+          "serverEstimate": 182,
+          "nextTick": 191,
+          "head": 190
+        },
+        "priorTick": {
+          "beginWallMs": 1796406241317.489,
+          "endWallMs": 1796406241319.1487,
+          "beforeLogical": 205,
+          "afterLogical": 206
+        },
+        "priorTickAgeMs": 5.55126953125,
+        "estimateBehindTicks": 24,
+        "commandAgeAtPriorTick": 16,
+        "sampleToServerQueueMs": 0.626708984375,
+        "transport": [
+          {
+            "seat": 2,
+            "event": "canonical:input",
+            "queuedWallMs": 1796406241325.3267,
+            "readyWallMs": 1796406241478.3801,
+            "deliveredWallMs": 1796406241478.381,
+            "requestedMs": 140,
+            "timerLatenessMs": 13.053466796875,
+            "fifoWaitMs": 0.0009765625,
+            "epoch": "c4d224bf-b4a0-484b-9508-c93cefa6e448",
+            "playerId": "player_1796406234728_kwqs4i",
+            "tick": 190,
+            "seq": 191,
+            "pressed": 0,
+            "released": 4
+          },
+          {
+            "seat": 2,
+            "event": "canonical:input",
+            "queuedWallMs": 1796406241414.4536,
+            "readyWallMs": 1796406241554.2988,
+            "deliveredWallMs": 1796406241554.3022,
+            "requestedMs": 140,
+            "timerLatenessMs": -0.15478515625,
+            "fifoWaitMs": 0.00341796875,
+            "epoch": "c4d224bf-b4a0-484b-9508-c93cefa6e448",
+            "playerId": "player_1796406234728_kwqs4i",
+            "tick": 190,
+            "seq": 191,
+            "pressed": 0,
+            "released": 4
+          }
+        ],
+        "receipts": [
+          {
+            "receivedWallMs": 1796406241478.381,
+            "queuedWallMs": 1796406241325.3267,
+            "receivedLogical": 214,
+            "ackWallMs": 1796406241478.4773,
+            "epoch": "c4d224bf-b4a0-484b-9508-c93cefa6e448",
+            "owner": "player_1796406234728_kwqs4i",
+            "tick": 190,
+            "seq": 191,
+            "pressed": 0,
+            "released": 4,
+            "ok": false,
+            "result": "too-old",
+            "serverTick": 215
+          },
+          {
+            "receivedWallMs": 1796406241554.3022,
+            "queuedWallMs": 1796406241414.4536,
+            "receivedLogical": 220,
+            "ackWallMs": 1796406241554.4404,
+            "epoch": "c4d224bf-b4a0-484b-9508-c93cefa6e448",
+            "owner": "player_1796406234728_kwqs4i",
+            "tick": 190,
+            "seq": 191,
+            "pressed": 0,
+            "released": 4,
+            "ok": false,
+            "result": "too-old",
+            "serverTick": 221
+          }
+        ]
+      },
+      {
+        "seat": 3,
+        "edge": {
+          "time": 7316.5,
+          "faceAttackHeld": false,
+          "rightStickHeld": false,
+          "held": 1,
+          "pressed": 1,
+          "released": 0,
+          "playerId": "player_1796406234730_mgm4gl",
+          "tick": 161,
+          "seq": 162
+        },
+        "sample": {
+          "wallMs": 1796406240818.9,
+          "epoch": "c4d224bf-b4a0-484b-9508-c93cefa6e448",
+          "playerId": "player_1796406234730_mgm4gl",
+          "tick": 161,
+          "seq": 162,
+          "pressed": 1,
+          "released": 0,
+          "held": 1,
+          "lead": 8,
+          "serverEstimate": 153,
+          "nextTick": 162,
+          "head": 161
+        },
+        "priorTick": {
+          "beginWallMs": 1796406240805.937,
+          "endWallMs": 1796406240807.5923,
+          "beforeLogical": 174,
+          "afterLogical": 175
+        },
+        "priorTickAgeMs": 11.3076171875,
+        "estimateBehindTicks": 22,
+        "commandAgeAtPriorTick": 14,
+        "sampleToServerQueueMs": 2.47705078125,
+        "transport": [
+          {
+            "seat": 3,
+            "event": "canonical:input",
+            "queuedWallMs": 1796406240821.377,
+            "readyWallMs": 1796406241032.9084,
+            "deliveredWallMs": 1796406241032.9119,
+            "requestedMs": 200,
+            "timerLatenessMs": 11.531494140625,
+            "fifoWaitMs": 0.00341796875,
+            "epoch": "c4d224bf-b4a0-484b-9508-c93cefa6e448",
+            "playerId": "player_1796406234730_mgm4gl",
+            "tick": 161,
+            "seq": 162,
+            "pressed": 1,
+            "released": 0
+          },
+          {
+            "seat": 3,
+            "event": "canonical:input",
+            "queuedWallMs": 1796406241181.1965,
+            "readyWallMs": 1796406241300.2698,
+            "deliveredWallMs": 1796406241300.2776,
+            "requestedMs": 120,
+            "timerLatenessMs": -0.9267578125,
+            "fifoWaitMs": 0.0078125,
+            "epoch": "c4d224bf-b4a0-484b-9508-c93cefa6e448",
+            "playerId": "player_1796406234730_mgm4gl",
+            "tick": 161,
+            "seq": 162,
+            "pressed": 1,
+            "released": 0
+          }
+        ],
+        "receipts": [
+          {
+            "receivedWallMs": 1796406241032.9119,
+            "queuedWallMs": 1796406240821.377,
+            "receivedLogical": 186,
+            "ackWallMs": 1796406241033.0962,
+            "epoch": "c4d224bf-b4a0-484b-9508-c93cefa6e448",
+            "owner": "player_1796406234730_mgm4gl",
+            "tick": 161,
+            "seq": 162,
+            "pressed": 1,
+            "released": 0,
+            "ok": false,
+            "result": "too-old",
+            "serverTick": 187
+          },
+          {
+            "receivedWallMs": 1796406241300.2776,
+            "queuedWallMs": 1796406241181.1965,
+            "receivedLogical": 204,
+            "ackWallMs": 1796406241300.5444,
+            "epoch": "c4d224bf-b4a0-484b-9508-c93cefa6e448",
+            "owner": "player_1796406234730_mgm4gl",
+            "tick": 161,
+            "seq": 162,
+            "pressed": 1,
+            "released": 0,
+            "ok": false,
+            "result": "too-old",
+            "serverTick": 205
+          }
+        ]
+      }
+    ]
+  },
+  "taskSummary": [
+    {
+      "seat": 0,
+      "tasks": [
+        {
+          "startAfterKeyMs": 13.066,
+          "taskMs": 64.59,
+          "readPixelsMs": 64.015,
+          "source": {
+            "src_file": "cc/trees/proxy_impl.cc",
+            "src_func": "ScheduledActionSendBeginMainFrame",
+            "src_line": 854
+          }
+        },
+        {
+          "startAfterKeyMs": 192.905,
+          "taskMs": 76.877,
+          "readPixelsMs": 74.217,
+          "source": {
+            "src_file": "cc/trees/proxy_impl.cc",
+            "src_func": "ScheduledActionSendBeginMainFrame",
+            "src_line": 854
+          }
+        }
+      ]
+    },
+    {
+      "seat": 2,
+      "tasks": [
+        {
+          "startAfterKeyMs": 3.312,
+          "taskMs": 89.27,
+          "readPixelsMs": 88.737,
+          "source": {
+            "src_file": "cc/trees/proxy_impl.cc",
+            "src_func": "ScheduledActionSendBeginMainFrame",
+            "src_line": 854
+          }
+        },
+        {
+          "startAfterKeyMs": 169.861,
+          "taskMs": 79.816,
+          "readPixelsMs": 78.556,
+          "source": {
+            "src_file": "cc/trees/proxy_impl.cc",
+            "src_func": "ScheduledActionSendBeginMainFrame",
+            "src_line": 854
+          }
+        }
+      ]
+    },
+    {
+      "seat": 3,
+      "tasks": [
+        {
+          "startAfterKeyMs": 14.285,
+          "taskMs": 72.503,
+          "readPixelsMs": 71.732,
+          "source": {
+            "src_file": "cc/trees/proxy_impl.cc",
+            "src_func": "ScheduledActionSendBeginMainFrame",
+            "src_line": 854
+          }
+        }
+      ]
+    },
+    {
+      "seat": 1,
+      "tasks": []
+    }
+  ],
+  "profile": [
+    {
+      "name": "browser-profile",
+      "seat": 0,
+      "response": 22.69999999999709,
+      "unaccepted": 1,
+      "wait": 20.69999999999709,
+      "longTasks": [],
+      "top": [
+        [
+          "(program) @ :-1",
+          369.69399999999996
+        ],
+        [
+          "createCheckpoint @ startup-response.browser-DW6sMcgC.mjs:28701",
+          8.800999999999998
+        ],
+        [
+          "createCheckpoint @ startup-response.browser-DW6sMcgC.mjs:31152",
+          8.076
+        ],
+        [
+          "structuredClone @ :-1",
+          4.679
+        ],
+        [
+          "(garbage collector) @ :-1",
+          3.246
+        ],
+        [
+          "checkpointAt @ startup-response.browser-DW6sMcgC.mjs:33124",
+          3.2359999999999998
+        ],
+        [
+          "r @ startup-response.browser-DW6sMcgC.mjs:25533",
+          3.2150000000000003
+        ],
+        [
+          "Ds @ startup-response.browser-DW6sMcgC.mjs:30841",
+          2.71
+        ]
+      ],
+      "profileClock": {
+        "origin": 89.176827,
+        "startTime": 94.805635
+      }
+    },
+    {
+      "name": "browser-profile",
+      "seat": 1,
+      "response": 2.8999999999941792,
+      "unaccepted": 0,
+      "wait": 28.89999999999418,
+      "longTasks": [
+        {
+          "start": 3.1000000000058208,
+          "ms": 71
+        }
+      ],
+      "top": [
+        [
+          "(program) @ :-1",
+          364.1790000000002
+        ],
+        [
+          "createCheckpoint @ startup-response.browser-DW6sMcgC.mjs:31152",
+          9.781
+        ],
+        [
+          "structuredClone @ :-1",
+          6.481000000000001
+        ],
+        [
+          "(idle) @ :-1",
+          5.369
+        ],
+        [
+          "r @ startup-response.browser-DW6sMcgC.mjs:25533",
+          5.157
+        ],
+        [
+          "(garbage collector) @ :-1",
+          3.309
+        ],
+        [
+          "createCheckpoint @ startup-response.browser-DW6sMcgC.mjs:28701",
+          3.269
+        ],
+        [
+          " @ startup-response.browser-DW6sMcgC.mjs:25633",
+          2.121
+        ]
+      ],
+      "profileClock": {
+        "origin": 90.468995,
+        "startTime": 94.859596
+      }
+    },
+    {
+      "name": "browser-profile",
+      "seat": 2,
+      "response": 11,
+      "unaccepted": 1,
+      "wait": 21.19999999999709,
+      "longTasks": [
+        {
+          "start": 49.19999999999709,
+          "ms": 78
+        }
+      ],
+      "top": [
+        [
+          "(program) @ :-1",
+          359.8570000000001
+        ],
+        [
+          "createCheckpoint @ startup-response.browser-DW6sMcgC.mjs:31152",
+          8.633000000000001
+        ],
+        [
+          "updatePlayer @ startup-response.browser-DW6sMcgC.mjs:31380",
+          5.755000000000001
+        ],
+        [
+          "createCheckpoint @ startup-response.browser-DW6sMcgC.mjs:28701",
+          5.118
+        ],
+        [
+          "structuredClone @ :-1",
+          4.65
+        ],
+        [
+          "(garbage collector) @ :-1",
+          4.491999999999999
+        ],
+        [
+          "Nm @ startup-response.browser-DW6sMcgC.mjs:30319",
+          2.9050000000000002
+        ],
+        [
+          "Hr @ startup-response.browser-DW6sMcgC.mjs:28977",
+          2.7520000000000002
+        ]
+      ],
+      "profileClock": {
+        "origin": 91.707893,
+        "startTime": 94.915601
+      }
+    },
+    {
+      "name": "browser-profile",
+      "seat": 3,
+      "response": 3,
+      "unaccepted": 0,
+      "wait": 36.29999999998836,
+      "longTasks": [
+        {
+          "start": 140.90000000000873,
+          "ms": 78
+        }
+      ],
+      "top": [
+        [
+          "(program) @ :-1",
+          369.13200000000035
+        ],
+        [
+          "createCheckpoint @ startup-response.browser-DW6sMcgC.mjs:31152",
+          13.715000000000002
+        ],
+        [
+          "structuredClone @ :-1",
+          4.3469999999999995
+        ],
+        [
+          "createCheckpoint @ startup-response.browser-DW6sMcgC.mjs:28701",
+          4.246
+        ],
+        [
+          "(idle) @ :-1",
+          3.214
+        ],
+        [
+          "n @ startup-response.browser-DW6sMcgC.mjs:28019",
+          3.2060000000000004
+        ],
+        [
+          "r @ startup-response.browser-DW6sMcgC.mjs:25533",
+          2.21
+        ],
+        [
+          "(garbage collector) @ :-1",
+          2.182
+        ]
+      ],
+      "profileClock": {
+        "origin": 93.109852,
+        "startTime": 94.95512
+      }
+    },
+    {
+      "name": "server-profile",
+      "seat": 0,
+      "response": 13.30000000000291,
+      "unaccepted": 0,
+      "wait": 38.60000000000582,
+      "longTasks": [
+        {
+          "start": 13.299999999988358,
+          "ms": 51
+        },
+        {
+          "start": 118.79999999998836,
+          "ms": 60
+        },
+        {
+          "start": 179.6999999999971,
+          "ms": 53
+        },
+        {
+          "start": 237.79999999998836,
+          "ms": 64
+        }
+      ],
+      "top": [
+        [
+          "(program) @ :-1",
+          394.62899999999996
+        ],
+        [
+          "createCheckpoint @ startup-response.browser-DW6sMcgC.mjs:31152",
+          6.489000000000001
+        ],
+        [
+          "(garbage collector) @ :-1",
+          5.4879999999999995
+        ],
+        [
+          "createCheckpoint @ startup-response.browser-DW6sMcgC.mjs:28701",
+          4.332
+        ],
+        [
+          "structuredClone @ :-1",
+          2.1310000000000002
+        ],
+        [
+          "lineTo @ startup-response.browser-DW6sMcgC.mjs:17409",
+          1.135
+        ],
+        [
+          "_registerAckCallback @ startup-response.browser-DW6sMcgC.mjs:35588",
+          1.105
+        ],
+        [
+          "Ds @ startup-response.browser-DW6sMcgC.mjs:30841",
+          1.101
+        ]
+      ],
+      "profileClock": {
+        "origin": 107.77535,
+        "startTime": 111.926456
+      }
+    },
+    {
+      "name": "server-profile",
+      "seat": 1,
+      "response": 2.1000000000058208,
+      "unaccepted": 0,
+      "wait": 75,
+      "longTasks": [
+        {
+          "start": 1.8999999999941792,
+          "ms": 96
+        }
+      ],
+      "top": [
+        [
+          "(program) @ :-1",
+          366.0419999999998
+        ],
+        [
+          "createCheckpoint @ startup-response.browser-DW6sMcgC.mjs:31152",
+          10.568000000000001
+        ],
+        [
+          "createCheckpoint @ startup-response.browser-DW6sMcgC.mjs:28701",
+          10.129999999999999
+        ],
+        [
+          "r @ startup-response.browser-DW6sMcgC.mjs:25533",
+          3.627
+        ],
+        [
+          "structuredClone @ :-1",
+          3.263
+        ],
+        [
+          "updatePlayer @ startup-response.browser-DW6sMcgC.mjs:31380",
+          2.19
+        ],
+        [
+          "(idle) @ :-1",
+          2.1639999999999997
+        ],
+        [
+          "fr @ startup-response.browser-DW6sMcgC.mjs:30650",
+          2.151
+        ]
+      ],
+      "profileClock": {
+        "origin": 108.84323,
+        "startTime": 111.956694
+      }
+    },
+    {
+      "name": "server-profile",
+      "seat": 2,
+      "response": 2.099999999991269,
+      "unaccepted": 0,
+      "wait": 59.39999999999418,
+      "longTasks": [
+        {
+          "start": 2.3000000000029104,
+          "ms": 65
+        },
+        {
+          "start": 72.20000000001164,
+          "ms": 64
+        }
+      ],
+      "top": [
+        [
+          "(program) @ :-1",
+          378.501
+        ],
+        [
+          "createCheckpoint @ startup-response.browser-DW6sMcgC.mjs:31152",
+          5.417
+        ],
+        [
+          "n @ startup-response.browser-DW6sMcgC.mjs:28019",
+          5.085000000000001
+        ],
+        [
+          "(garbage collector) @ :-1",
+          4.498
+        ],
+        [
+          "applyHitDetection @ startup-response.browser-DW6sMcgC.mjs:32390",
+          3.2020000000000004
+        ],
+        [
+          "step @ startup-response.browser-DW6sMcgC.mjs:33194",
+          2.177
+        ],
+        [
+          "send @ :-1",
+          2.157
+        ],
+        [
+          " @ :-1",
+          2.154
+        ]
+      ],
+      "profileClock": {
+        "origin": 109.778441,
+        "startTime": 111.98712
+      }
+    },
+    {
+      "name": "server-profile",
+      "seat": 3,
+      "response": 19.5,
+      "unaccepted": 0,
+      "wait": 24.80000000000291,
+      "longTasks": [
+        {
+          "start": 20.40000000000873,
+          "ms": 77
+        },
+        {
+          "start": 97.90000000000873,
+          "ms": 66
+        }
+      ],
+      "top": [
+        [
+          "(program) @ :-1",
+          364.72200000000026
+        ],
+        [
+          "createCheckpoint @ startup-response.browser-DW6sMcgC.mjs:31152",
+          12.263
+        ],
+        [
+          "createCheckpoint @ startup-response.browser-DW6sMcgC.mjs:28701",
+          4.48
+        ],
+        [
+          "structuredClone @ :-1",
+          4.375
+        ],
+        [
+          "(garbage collector) @ :-1",
+          4.332000000000001
+        ],
+        [
+          "Ds @ startup-response.browser-DW6sMcgC.mjs:30841",
+          3.718
+        ],
+        [
+          "updatePlayer @ startup-response.browser-DW6sMcgC.mjs:31380",
+          3.233
+        ],
+        [
+          "tickGame @ startup-response.browser-DW6sMcgC.mjs:31038",
+          3.223
+        ]
+      ],
+      "profileClock": {
+        "origin": 110.836425,
+        "startTime": 112.016822
+      }
+    },
+    {
+      "name": "zero-profile",
+      "seat": 0,
+      "response": 53.80000000000291,
+      "unaccepted": 0,
+      "wait": 74.69999999999709,
+      "longTasks": [
+        {
+          "start": 53.80000000000291,
+          "ms": 88
+        }
+      ],
+      "top": [
+        [
+          "(program) @ :-1",
+          357.21500000000026
+        ],
+        [
+          "createCheckpoint @ startup-response.browser-DW6sMcgC.mjs:31152",
+          13.658
+        ],
+        [
+          "n @ startup-response.browser-DW6sMcgC.mjs:28019",
+          6.968999999999999
+        ],
+        [
+          "createCheckpoint @ startup-response.browser-DW6sMcgC.mjs:28701",
+          6.581
+        ],
+        [
+          "(garbage collector) @ :-1",
+          5.421
+        ],
+        [
+          "structuredClone @ :-1",
+          4.478
+        ],
+        [
+          "r @ startup-response.browser-DW6sMcgC.mjs:25533",
+          4.384
+        ],
+        [
+          "Ds @ startup-response.browser-DW6sMcgC.mjs:30841",
+          3.2539999999999996
+        ]
+      ],
+      "profileClock": {
+        "origin": 122.644195,
+        "startTime": 125.729466
+      }
+    },
+    {
+      "name": "zero-profile",
+      "seat": 1,
+      "response": 2.400000000008731,
+      "unaccepted": 0,
+      "wait": 89.5,
+      "longTasks": [
+        {
+          "start": 2.3999999999941792,
+          "ms": 62
+        },
+        {
+          "start": 72.09999999999127,
+          "ms": 61
+        },
+        {
+          "start": 231.1999999999971,
+          "ms": 90
+        }
+      ],
+      "top": [
+        [
+          "(program) @ :-1",
+          341.40400000000017
+        ],
+        [
+          "createCheckpoint @ startup-response.browser-DW6sMcgC.mjs:28701",
+          11.768
+        ],
+        [
+          "createCheckpoint @ startup-response.browser-DW6sMcgC.mjs:31152",
+          9.775
+        ],
+        [
+          "(garbage collector) @ :-1",
+          6.509999999999999
+        ],
+        [
+          "(idle) @ :-1",
+          4.4990000000000006
+        ],
+        [
+          "Ds @ startup-response.browser-DW6sMcgC.mjs:30841",
+          4.35
+        ],
+        [
+          "r @ startup-response.browser-DW6sMcgC.mjs:25533",
+          4.175000000000001
+        ],
+        [
+          "n @ startup-response.browser-DW6sMcgC.mjs:28019",
+          3.479
+        ]
+      ],
+      "profileClock": {
+        "origin": 123.349982,
+        "startTime": 125.758653
+      }
+    },
+    {
+      "name": "zero-profile",
+      "seat": 2,
+      "response": 10.60000000000582,
+      "unaccepted": 0,
+      "wait": 87.5,
+      "longTasks": [
+        {
+          "start": 61.60000000000582,
+          "ms": 73
+        },
+        {
+          "start": 237,
+          "ms": 63
+        }
+      ],
+      "top": [
+        [
+          "(program) @ :-1",
+          358.328
+        ],
+        [
+          "createCheckpoint @ startup-response.browser-DW6sMcgC.mjs:31152",
+          15.633999999999997
+        ],
+        [
+          "createCheckpoint @ startup-response.browser-DW6sMcgC.mjs:28701",
+          5.721
+        ],
+        [
+          "Ds @ startup-response.browser-DW6sMcgC.mjs:30841",
+          5.425999999999999
+        ],
+        [
+          "n @ startup-response.browser-DW6sMcgC.mjs:28019",
+          5.28
+        ],
+        [
+          "(garbage collector) @ :-1",
+          3.585
+        ],
+        [
+          "structuredClone @ :-1",
+          3.277
+        ],
+        [
+          "tickGame @ startup-response.browser-DW6sMcgC.mjs:31038",
+          3.248
+        ]
+      ],
+      "profileClock": {
+        "origin": 124.123624,
+        "startTime": 125.787882
+      }
+    },
+    {
+      "name": "zero-profile",
+      "seat": 3,
+      "response": 3.8999999999941792,
+      "unaccepted": 0,
+      "wait": 66.89999999999418,
+      "longTasks": [
+        {
+          "start": 3.900000000008731,
+          "ms": 75
+        },
+        {
+          "start": 188.40000000000873,
+          "ms": 54
+        },
+        {
+          "start": 244,
+          "ms": 77
+        }
+      ],
+      "top": [
+        [
+          "(program) @ :-1",
+          365.098
+        ],
+        [
+          "createCheckpoint @ startup-response.browser-DW6sMcgC.mjs:31152",
+          10.552
+        ],
+        [
+          "createCheckpoint @ startup-response.browser-DW6sMcgC.mjs:28701",
+          10.005
+        ],
+        [
+          "n @ startup-response.browser-DW6sMcgC.mjs:28019",
+          4.765999999999999
+        ],
+        [
+          "checkpoint @ startup-response.browser-DW6sMcgC.mjs:33121",
+          3.5220000000000002
+        ],
+        [
+          "(garbage collector) @ :-1",
+          3.2619999999999996
+        ],
+        [
+          "structuredClone @ :-1",
+          3.2359999999999998
+        ],
+        [
+          "updatePlayer @ startup-response.browser-DW6sMcgC.mjs:31380",
+          2.7990000000000004
+        ]
+      ],
+      "profileClock": {
+        "origin": 124.91912,
+        "startTime": 125.81792
+      }
+    }
+  ],
+  "diagnosticMove": [
+    {
+      "seat": 3,
+      "edge": {
+        "time": 5193.700000000012,
+        "faceAttackHeld": false,
+        "rightStickHeld": false,
+        "held": 1,
+        "pressed": 1,
+        "released": 0,
+        "playerId": "player_1796405281218_1coy8t",
+        "tick": 64,
+        "seq": 64
+      },
+      "packets": [
+        {
+          "seat": 3,
+          "event": "canonical:input",
+          "queuedWallMs": 1796405285350.6577,
+          "readyWallMs": 1796405285640.5413,
+          "deliveredWallMs": 1796405285640.545,
+          "requestedMs": 290,
+          "timerLatenessMs": -0.116455078125,
+          "fifoWaitMs": 0.003662109375,
+          "epoch": "3707bc57-d348-4a8a-b15a-d05095811a40",
+          "playerId": "player_1796405281218_1coy8t",
+          "tick": 64,
+          "seq": 64,
+          "pressed": 1,
+          "released": 0
+        },
+        {
+          "seat": 3,
+          "event": "canonical:input",
+          "queuedWallMs": 1796405285499.1838,
+          "readyWallMs": 1796405285619.3152,
+          "deliveredWallMs": 1796405285640.5723,
+          "requestedMs": 120,
+          "timerLatenessMs": 0.13134765625,
+          "fifoWaitMs": 21.257080078125,
+          "epoch": "3707bc57-d348-4a8a-b15a-d05095811a40",
+          "playerId": "player_1796405281218_1coy8t",
+          "tick": 64,
+          "seq": 64,
+          "pressed": 1,
+          "released": 0
+        }
+      ],
+      "receipts": [
+        {
+          "receivedWallMs": 1796405285640.545,
+          "queuedWallMs": 1796405285350.6577,
+          "receivedLogical": 73,
+          "ackWallMs": 1796405285640.9902,
+          "epoch": "3707bc57-d348-4a8a-b15a-d05095811a40",
+          "owner": "player_1796405281218_1coy8t",
+          "tick": 64,
+          "seq": 64,
+          "pressed": 1,
+          "released": 0,
+          "ok": true,
+          "result": "accepted",
+          "serverTick": 74
+        },
+        {
+          "receivedWallMs": 1796405285640.5723,
+          "queuedWallMs": 1796405285499.1838,
+          "receivedLogical": 73,
+          "ackWallMs": 1796405285641.2742,
+          "epoch": "3707bc57-d348-4a8a-b15a-d05095811a40",
+          "owner": "player_1796405281218_1coy8t",
+          "tick": 64,
+          "seq": 64,
+          "pressed": 1,
+          "released": 0,
+          "ok": true,
+          "result": "duplicate",
+          "serverTick": 74
+        }
+      ]
+    }
+  ],
+  "retainedFailures": [
+    "test-results-task-isolation-2026-12-04/browser-profile",
+    "test-results-task-final-2026-12-04 (interrupted after signed-timer checker error; partial rooms are not qualification)",
+    "test-results-task-native-final-2026-12-04 (Windows launcher could not resolve pnpm; no build/tests ran)",
+    "test-results-task-linux-final-2026-12-04/affected-1-83"
+  ],
+  "notes": [
+    "Native GPU is automated headless Chrome/RTX 5080 Direct3D11, not physical input or scanout latency.",
+    "Linux is isolated SwiftShader software rendering with 8 CPU/8 GiB; source overlays, not a clean checkout.",
+    "CPU/task profiling runs are diagnostic and excluded from final unprofiled timing qualification.",
+    "Server-owned upstream timing bypasses browser upstream injection; downstream events/ack jitter remain browser-owned.",
+    "Timer lateness is signed; accounting, original acceptance and 50 ms diagnostic thresholds remain intact.",
+    "Original failed Move 80/80 remains a failure in its own epoch. New replay epochs keep their own original identities, never re-dating the old input.",
+    "Linux source hashes verified unchanged before/after final tests; reused build/client suite has matching runtime source hashes."
+  ]
+}

@@ -1,4 +1,5 @@
 import type { AddressInfo } from "node:net";
+import { CHARACTER_REGISTRY } from "@smash/shared";
 import { decode } from "@msgpack/msgpack";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { io as createClient, type Socket } from "socket.io-client";
@@ -140,6 +141,29 @@ describe("createApp socket integration", () => {
 		await Promise.all(created.map((socket) => waitForConnect(socket)));
 		return created;
 	}
+
+	it("accepts the full playable roster and rejects invalid IDs without replacing the selection", async () => {
+		const [host, guest] = await bootAndConnect(2);
+		const created = await emitWithAck<AckResponse>(host, "room:create");
+		roomCode = String(created.roomCode);
+		await emitWithAck<AckResponse>(guest, "room:join", roomCode);
+		const started = waitForEvent(guest, "room:characterSelectStart");
+		host.emit("player:ready", roomCode);
+		guest.emit("player:ready", roomCode);
+		await started;
+		const select = (id: unknown) => emitWithAck<AckResponse>(host, "character:select", roomCode, id);
+
+		for (const id of Object.keys(CHARACTER_REGISTRY)) {
+			const [update, ack] = await Promise.all([waitForEvent(guest, "character:updated"), select(id)]);
+			expect(ack).toEqual({ ok: true });
+			expect(update).toMatchObject({ playerId: created.playerId, characterId: id });
+		}
+		for (const id of ["unknown", "__proto__", "constructor", ["swift"], null]) {
+			expect(await select(id)).toEqual({ error: "invalid characterId" });
+		}
+		expect(roomManager.getRoomBySocketId(host.id!)?.room.players.get(String(created.playerId))?.characterId)
+			.toBe(Object.keys(CHARACTER_REGISTRY).at(-1));
+	});
 
 	it("runs room:create -> character select -> countdown -> game:start and carries selected characters in game:state", async () => {
 		const connected = await bootAndConnect(2);

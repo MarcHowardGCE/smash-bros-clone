@@ -36,6 +36,9 @@ export function renderStageSelectScreen(
   /** Total navigable items: stages + 1 random button. */
   const totalItems = stages.length + 1;
   const randomIndex = stages.length;
+  // A lone final tile spans the catalog. Remember which column led into it.
+  const panorama = stages.length % GRID_COLS === 1 ? stages.length - 1 : -1;
+  let returnColumn = 0;
 
   let selectedIndex = Math.max(0,stages.findIndex(s=>s.id===initialStageId));
   let keyHandler: ((e: KeyboardEvent) => void) | null = null;
@@ -135,12 +138,15 @@ export function renderStageSelectScreen(
           }
           break;
         case 'up':
-          if (row > 0) selectedIndex -= GRID_COLS;
+          if (row > 0) selectedIndex -= GRID_COLS - (selectedIndex === panorama ? returnColumn : 0);
           break;
         case 'down':
           if (row < rows - 1) {
             const newIdx = selectedIndex + GRID_COLS;
-            if (newIdx < stageCount) {
+            if (panorama >= 0 && row === rows - 2) {
+              returnColumn = col;
+              selectedIndex = panorama;
+            } else if (newIdx < stageCount) {
               selectedIndex = newIdx;
             } else {
               selectedIndex = randomIndex;
@@ -164,7 +170,7 @@ export function renderStageSelectScreen(
         ${onBack ? '<button id="stage-back-btn" class="menu-quiet">← Back</button>' : ''}</header>
       <div class="world-browser">
         <div class="world-catalog">
-          <div class="world-tiles">${stages.map((stage,index) => `<button type="button" class="world-tile menu-quiet" data-stage-idx="${index}" aria-label="${escapeHtml(stage.displayName)}">
+          <div class="world-tiles">${stages.map((stage,index) => `<button type="button" class="world-tile menu-quiet" data-tile-world="${escapeHtml(stage.id)}" data-stage-idx="${index}" aria-label="${escapeHtml(stage.displayName)}">
             <img src="${escapeHtml(worldArtwork(stage))}" alt=""><span><small>${String(index+1).padStart(2,'0')}</small>${escapeHtml(WORLD_STORIES[stage.id]?.short ?? stage.displayName)}</span>
           </button>`).join('')}</div>
           <button type="button" class="menu-quiet world-random-choice" data-stage-idx="${randomIndex}"><span aria-hidden="true">✦</span> Random world</button>
@@ -182,7 +188,11 @@ export function renderStageSelectScreen(
       selectedIndex = Number(btn.dataset.stageIdx);
       updateVisuals(announce);
     };
-    btn.addEventListener('mouseenter', () => preview(true));
+    // A tile can appear under a parked mouse after Ready. Only actual movement
+    // should take over from the keyboard or pad, including within the same tile.
+    btn.addEventListener('mousemove', () => {
+      if (selectedIndex !== Number(btn.dataset.stageIdx)) preview(true);
+    });
     btn.addEventListener('focus', () => preview(false));
     btn.addEventListener('click', () => {
       const idx = Number(btn.dataset['stageIdx']);

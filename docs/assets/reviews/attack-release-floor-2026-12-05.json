@@ -1,0 +1,941 @@
+{
+  "date": "2026-12-05",
+  "status": "Attack-release arrival-floor fix qualified",
+  "productionChanged": false,
+  "releaseReady": false,
+  "rootCause": {
+    "originalEdge": {
+      "time": 15665.399999999907,
+      "faceAttackHeld": false,
+      "rightStickHeld": false,
+      "held": 0,
+      "pressed": 0,
+      "released": 16,
+      "playerId": "player_1796503199679_omzwck",
+      "tick": 558,
+      "seq": 558
+    },
+    "receipts": [
+      {
+        "receivedWallMs": 1796503212383.7632,
+        "queuedWallMs": 1796503212153.3706,
+        "receivedLogical": 570,
+        "ackWallMs": 1796503212383.8945,
+        "epoch": "ff0643ca-813a-45e5-aac8-83125cfbb42c",
+        "owner": "player_1796503199679_omzwck",
+        "tick": 558,
+        "seq": 558,
+        "pressed": 0,
+        "released": 16,
+        "ok": false,
+        "result": "too-old",
+        "serverTick": 571
+      },
+      {
+        "receivedWallMs": 1796503212383.7817,
+        "queuedWallMs": 1796503212219.958,
+        "receivedLogical": 570,
+        "ackWallMs": 1796503212384.5476,
+        "epoch": "ff0643ca-813a-45e5-aac8-83125cfbb42c",
+        "owner": "player_1796503199679_omzwck",
+        "tick": 558,
+        "seq": 558,
+        "pressed": 0,
+        "released": 16,
+        "ok": false,
+        "result": "too-old",
+        "serverTick": 571
+      }
+    ],
+    "serverAtQueue": {
+      "before": {
+        "beginWallMs": 1796503212149.3433,
+        "endWallMs": 1796503212150.5176,
+        "beforeLogical": 555,
+        "afterLogical": 556
+      },
+      "next": {
+        "beginWallMs": 1796503212165.5994,
+        "endWallMs": 1796503212171.6763,
+        "beforeLogical": 556,
+        "afterLogical": 557
+      }
+    },
+    "pacing": {
+      "kind": "pacing",
+      "time": 15665.200000000186,
+      "pendingIntent": true,
+      "ok": true,
+      "before": 558,
+      "after": 558,
+      "server": 552,
+      "head": 557,
+      "committed": 525,
+      "anchorAgeMs": 35.299999999813735,
+      "clockFresh": true,
+      "lead": 6
+    },
+    "startupReserve": {
+      "lead": 8,
+      "observations": 1078,
+      "adjustments": 0,
+      "maxLead": 8,
+      "startupRttMs": 311,
+      "activeLead": 7,
+      "adaptive": true
+    },
+    "serverTransport": [
+      {
+        "seat": 0,
+        "event": "canonical:input",
+        "queuedWallMs": 1796503212153.3706,
+        "readyWallMs": 1796503212383.7588,
+        "deliveredWallMs": 1796503212383.7632,
+        "requestedMs": 230,
+        "timerLatenessMs": 0.38818359375,
+        "fifoWaitMs": 0.00439453125,
+        "epoch": "ff0643ca-813a-45e5-aac8-83125cfbb42c",
+        "playerId": "player_1796503199679_omzwck",
+        "tick": 558,
+        "seq": 558,
+        "pressed": 0,
+        "released": 16
+      },
+      {
+        "seat": 0,
+        "event": "canonical:input",
+        "queuedWallMs": 1796503212219.958,
+        "readyWallMs": 1796503212319.8403,
+        "deliveredWallMs": 1796503212383.7817,
+        "requestedMs": 100,
+        "timerLatenessMs": -0.11767578125,
+        "fifoWaitMs": 63.94140625,
+        "epoch": "ff0643ca-813a-45e5-aac8-83125cfbb42c",
+        "playerId": "player_1796503199679_omzwck",
+        "tick": 558,
+        "seq": 558,
+        "pressed": 0,
+        "released": 16
+      }
+    ],
+    "diagnosis": "Startup RTT 311 ms primed reserve 8; adjustments remained zero. Pending intent reused a six-ahead unissued slot, below the seven-ahead quiet floor. Server clock estimate 552 was behind the actual logical tick at queue; 230 ms upstream burst then arrived thirteen ticks late. Retry preserved identity and FIFO so could not rescue it. Candidate changes only unissued slot retention floor; original failed packet remains unchanged."
+  },
+  "fix": {
+    "runtimeFile": "apps/client/src/network/CanonicalClientPilot.ts",
+    "runtimeMethod": "canSample",
+    "retainedFloorBefore": 6,
+    "retainedFloorAfter": "max(6, reserve - 1)",
+    "recordedReserve": 8,
+    "recordedQuietFloor": 7,
+    "freshTarget": 8,
+    "leadEnvelope": [
+      6,
+      8
+    ],
+    "assignedIdentitiesUnchanged": true,
+    "serverDeadlineTicks": 12,
+    "serverDeadlineUnchanged": true,
+    "description": "Reject a pending unissued slot that has decayed below the current quiet-polling arrival floor. Advance only unissued counters to the existing fresh target, preserving sequence-minus-tick offset. Valid seven-ahead slots remain usable."
+  },
+  "regression": {
+    "passed": true,
+    "method": "New release-floor regression failed on unchanged baseline before patch.",
+    "observedNextTick": 16,
+    "requiredNextTick": 18,
+    "translatedOriginal": {
+      "serverEstimate": 552,
+      "nextUnissued": 558,
+      "reserve": 8,
+      "arrivalServerTick": 571,
+      "originalLateTicks": 13
+    },
+    "deadlineUnchanged": 12
+  },
+  "source": {
+    "changed": [
+      "apps/client/src/network/CanonicalClientPilot.test.ts",
+      "apps/client/src/network/CanonicalClientPilot.ts",
+      "apps/server/vitest.config.ts"
+    ],
+    "currentMismatches": [],
+    "runtimeChangedOnlyCanSample": true,
+    "serverConfigChangedOnlyFileParallelism": true,
+    "unchangedPolicySources": {
+      "packages/engine/src/CanonicalInputClock.ts": true,
+      "packages/engine/src/TickInputHistory.ts": true,
+      "apps/server/src/CanonicalServerAuthority.ts": true,
+      "apps/client/src/network/CanonicalCommandRetry.ts": true
+    },
+    "methodProof": {
+      "changed": [
+        "canSample"
+      ],
+      "unchanged": [
+        "presentationFraction",
+        "presentationTick",
+        "presentationPositionTick",
+        "impactState",
+        "clearPresentation",
+        "renderState",
+        "expiredLocalContact",
+        "drainHits",
+        "effects",
+        "shadowStatus",
+        "reset",
+        "suspend",
+        "request",
+        "adopt",
+        "command",
+        "authority",
+        "resync",
+        "probe",
+        "hasFrozenLocalInput",
+        "nextSampleDelay",
+        "abortBufferedInput",
+        "prepare",
+        "requestContactPresentation",
+        "send"
+      ],
+      "before": {
+        "presentationFraction": "ebb1a344b8e5b2ba7189a43ba8edbba30aea8f188ec40b4b04d9a509cf49fe16",
+        "presentationTick": "5ca86bf0a1895ba87ebf4a3b910bdb0a155c64dbceba574e3483b66857835a91",
+        "presentationPositionTick": "7fe46787474616ebc0f76fb1916e7990c8aeffdcde31c6cca42569ad2ef7e4aa",
+        "impactState": "79025c279d92f0508fc2eb5a3996f88f51d7050a65c34d3c7b241ef49ba48e91",
+        "clearPresentation": "a8e4f2f6a3695280f16e100405c65a94cd407922751f5aa3c87688483bbb640a",
+        "renderState": "20bedff911d2cd15b70e1fbc2e200e5d4897ed890b93582d176a06d3e37d685d",
+        "expiredLocalContact": "974d294043310b27be4e0eda9c52328a92965b929819ffe565ecc3a4f3cd6b40",
+        "drainHits": "01559a422e2f58552cb193fec2fd2c9e24ae84d392a1affa4446e9bb7e2cc450",
+        "effects": "0dcce69a9865e8d223acd72eb592e449fb64f4e18e5ef872bc997bc13c6dee34",
+        "shadowStatus": "3129cdaa033aca97d8588b7563038857c4a6e91cfdc97ce9d071671d8f73bc62",
+        "reset": "d38a48856821ab90a69e89babfa7ad037f28f68ba313716dbb28025653a2c6d6",
+        "suspend": "0c5a55c5649d79727b010897784602faf186cbbdfe1fbcfbf8c811e6dd962c10",
+        "request": "f5aab59dfcace95c29cf1cd619c8342dc5f1b6b537ad7b8506fd4642e2131938",
+        "adopt": "02b746065a4a79762be8836117aae9c51a0c1d1a901eb67a0c28ea7a165b67c0",
+        "command": "e4919768146118befc5053f231da3b3ad048e07d962514411dfa1aaa1d2466b3",
+        "authority": "501180abd88f23dc54e0462d23238acb2be7fa5e0e0b2ac7e59f8d04a0f8d204",
+        "resync": "e6959b2c64e4339378a311150eb9483b848b7f7708a6142a1473f30dffa82e65",
+        "probe": "19dc98b14ee6514ff0feae15331c0047da4ce16ffb5a558d954746af43e08419",
+        "canSample": "6c7cd907f5dbc151d1c9d0b39a0018607f6660ff1151592c868ce08f5106517c",
+        "hasFrozenLocalInput": "2735f9b650311c41e992e83f51d2b4c15950e24983c4fa8fae8bbf9293897689",
+        "nextSampleDelay": "f73a2fafbe312e9de6a76d83cdb8b87e94a0b8459013982122ed3c0d166235e5",
+        "abortBufferedInput": "75ed00e645a0727e1b1a7e33e9dae17f5e95568231dcc5872e76553a79e219b6",
+        "prepare": "68b6f86abe2bb4bd94d8fcdf71ad7ff315afeec4183abb557c0ddc08b1bbac4c",
+        "requestContactPresentation": "0bddef0f3a15b30f343da27c9e34f8f50fa7201a5afd3fcbafb064050e9581ec",
+        "send": "6c6ee09bfc948cc1ea51ef406f906c7c1ae8256a4fc6ef7523a608ba6fa2d14d"
+      },
+      "after": {
+        "presentationFraction": "ebb1a344b8e5b2ba7189a43ba8edbba30aea8f188ec40b4b04d9a509cf49fe16",
+        "presentationTick": "5ca86bf0a1895ba87ebf4a3b910bdb0a155c64dbceba574e3483b66857835a91",
+        "presentationPositionTick": "7fe46787474616ebc0f76fb1916e7990c8aeffdcde31c6cca42569ad2ef7e4aa",
+        "impactState": "79025c279d92f0508fc2eb5a3996f88f51d7050a65c34d3c7b241ef49ba48e91",
+        "clearPresentation": "a8e4f2f6a3695280f16e100405c65a94cd407922751f5aa3c87688483bbb640a",
+        "renderState": "20bedff911d2cd15b70e1fbc2e200e5d4897ed890b93582d176a06d3e37d685d",
+        "expiredLocalContact": "974d294043310b27be4e0eda9c52328a92965b929819ffe565ecc3a4f3cd6b40",
+        "drainHits": "01559a422e2f58552cb193fec2fd2c9e24ae84d392a1affa4446e9bb7e2cc450",
+        "effects": "0dcce69a9865e8d223acd72eb592e449fb64f4e18e5ef872bc997bc13c6dee34",
+        "shadowStatus": "3129cdaa033aca97d8588b7563038857c4a6e91cfdc97ce9d071671d8f73bc62",
+        "reset": "d38a48856821ab90a69e89babfa7ad037f28f68ba313716dbb28025653a2c6d6",
+        "suspend": "0c5a55c5649d79727b010897784602faf186cbbdfe1fbcfbf8c811e6dd962c10",
+        "request": "f5aab59dfcace95c29cf1cd619c8342dc5f1b6b537ad7b8506fd4642e2131938",
+        "adopt": "02b746065a4a79762be8836117aae9c51a0c1d1a901eb67a0c28ea7a165b67c0",
+        "command": "e4919768146118befc5053f231da3b3ad048e07d962514411dfa1aaa1d2466b3",
+        "authority": "501180abd88f23dc54e0462d23238acb2be7fa5e0e0b2ac7e59f8d04a0f8d204",
+        "resync": "e6959b2c64e4339378a311150eb9483b848b7f7708a6142a1473f30dffa82e65",
+        "probe": "19dc98b14ee6514ff0feae15331c0047da4ce16ffb5a558d954746af43e08419",
+        "canSample": "1dd2e3d7c4ee09bc00162522318eefacb33fca4d77d936eeb677fc3abbbbf65c",
+        "hasFrozenLocalInput": "2735f9b650311c41e992e83f51d2b4c15950e24983c4fa8fae8bbf9293897689",
+        "nextSampleDelay": "f73a2fafbe312e9de6a76d83cdb8b87e94a0b8459013982122ed3c0d166235e5",
+        "abortBufferedInput": "75ed00e645a0727e1b1a7e33e9dae17f5e95568231dcc5872e76553a79e219b6",
+        "prepare": "68b6f86abe2bb4bd94d8fcdf71ad7ff315afeec4183abb557c0ddc08b1bbac4c",
+        "requestContactPresentation": "0bddef0f3a15b30f343da27c9e34f8f50fa7201a5afd3fcbafb064050e9581ec",
+        "send": "6c6ee09bfc948cc1ea51ef406f906c7c1ae8256a4fc6ef7523a608ba6fa2d14d"
+      },
+      "productionChanged": false
+    },
+    "originalFailure": {
+      "sha256": "fb4daca7558f9562962554bdf42f8adbb264242f90b19f4795fd8e4e37cc1e73",
+      "lost": [
+        {
+          "time": 15665.399999999907,
+          "faceAttackHeld": false,
+          "rightStickHeld": false,
+          "held": 0,
+          "pressed": 0,
+          "released": 16,
+          "playerId": "player_1796503199679_omzwck",
+          "tick": 558,
+          "seq": 558
+        }
+      ],
+      "passed": false
+    },
+    "productionChanged": false
+  },
+  "profile": {
+    "passed": true,
+    "cases": [
+      {
+        "name": "17a",
+        "passed": true,
+        "samples": 32,
+        "checkedEdges": 154,
+        "unacceptedEdges": 0,
+        "initiallyRejectedEdges": 0,
+        "attackReleases": [
+          {
+            "seat": 0,
+            "tick": 629,
+            "accepted": true,
+            "results": [
+              "accepted",
+              "duplicate"
+            ]
+          },
+          {
+            "seat": 0,
+            "tick": 961,
+            "accepted": true,
+            "results": [
+              "accepted",
+              "duplicate"
+            ]
+          },
+          {
+            "seat": 1,
+            "tick": 630,
+            "accepted": true,
+            "results": [
+              "accepted",
+              "duplicate"
+            ]
+          },
+          {
+            "seat": 1,
+            "tick": 963,
+            "accepted": true,
+            "results": [
+              "accepted",
+              "duplicate"
+            ]
+          },
+          {
+            "seat": 2,
+            "tick": 633,
+            "accepted": true,
+            "results": [
+              "accepted",
+              "duplicate"
+            ]
+          },
+          {
+            "seat": 2,
+            "tick": 965,
+            "accepted": true,
+            "results": [
+              "accepted",
+              "duplicate"
+            ]
+          },
+          {
+            "seat": 3,
+            "tick": 630,
+            "accepted": true,
+            "results": [
+              "accepted",
+              "duplicate"
+            ]
+          },
+          {
+            "seat": 3,
+            "tick": 962,
+            "accepted": true,
+            "results": [
+              "accepted",
+              "duplicate"
+            ]
+          }
+        ],
+        "correctedSixToEight": [
+          {
+            "seat": 0,
+            "kind": "pacing",
+            "time": 24844.4,
+            "pendingIntent": true,
+            "ok": true,
+            "before": 1078,
+            "after": 1080,
+            "server": 1072,
+            "head": 1077,
+            "committed": 1047,
+            "anchorAgeMs": 68.40000000000873,
+            "clockFresh": true,
+            "lead": 8
+          },
+          {
+            "seat": 2,
+            "kind": "pacing",
+            "time": 16814.4,
+            "pendingIntent": true,
+            "ok": true,
+            "before": 694,
+            "after": 696,
+            "server": 688,
+            "head": 693,
+            "committed": 660,
+            "anchorAgeMs": 44.60000000000582,
+            "clockFresh": true,
+            "lead": 8
+          },
+          {
+            "seat": 3,
+            "kind": "pacing",
+            "time": 22302.5,
+            "pendingIntent": true,
+            "ok": true,
+            "before": 1084,
+            "after": 1086,
+            "server": 1078,
+            "head": 1083,
+            "committed": 1053,
+            "anchorAgeMs": 27.60000000000582,
+            "clockFresh": true,
+            "lead": 8
+          }
+        ],
+        "unsafePendingRetentions": [],
+        "source": "linux-profile/online-17a/report.json"
+      },
+      {
+        "name": "17b",
+        "passed": true,
+        "samples": 32,
+        "checkedEdges": 158,
+        "unacceptedEdges": 0,
+        "initiallyRejectedEdges": 0,
+        "attackReleases": [
+          {
+            "seat": 0,
+            "tick": 563,
+            "accepted": true,
+            "results": [
+              "accepted",
+              "duplicate"
+            ]
+          },
+          {
+            "seat": 0,
+            "tick": 897,
+            "accepted": true,
+            "results": [
+              "accepted",
+              "duplicate"
+            ]
+          },
+          {
+            "seat": 1,
+            "tick": 566,
+            "accepted": true,
+            "results": [
+              "accepted",
+              "duplicate"
+            ]
+          },
+          {
+            "seat": 1,
+            "tick": 901,
+            "accepted": true,
+            "results": [
+              "accepted",
+              "duplicate"
+            ]
+          },
+          {
+            "seat": 2,
+            "tick": 566,
+            "accepted": true,
+            "results": [
+              "accepted",
+              "duplicate"
+            ]
+          },
+          {
+            "seat": 2,
+            "tick": 900,
+            "accepted": true,
+            "results": [
+              "accepted",
+              "duplicate"
+            ]
+          },
+          {
+            "seat": 3,
+            "tick": 566,
+            "accepted": true,
+            "results": [
+              "accepted",
+              "duplicate"
+            ]
+          },
+          {
+            "seat": 3,
+            "tick": 902,
+            "accepted": true,
+            "results": [
+              "accepted",
+              "duplicate"
+            ]
+          }
+        ],
+        "correctedSixToEight": [
+          {
+            "seat": 3,
+            "kind": "pacing",
+            "time": 19830,
+            "pendingIntent": true,
+            "ok": true,
+            "before": 961,
+            "after": 963,
+            "server": 955,
+            "head": 960,
+            "committed": 921,
+            "anchorAgeMs": 109.60000000000582,
+            "clockFresh": true,
+            "lead": 8
+          }
+        ],
+        "unsafePendingRetentions": [],
+        "source": "linux-profile/online-17b/report.json"
+      },
+      {
+        "name": "211",
+        "passed": true,
+        "samples": 32,
+        "checkedEdges": 148,
+        "unacceptedEdges": 0,
+        "initiallyRejectedEdges": 0,
+        "attackReleases": [
+          {
+            "seat": 0,
+            "tick": 553,
+            "accepted": true,
+            "results": [
+              "accepted",
+              "duplicate"
+            ]
+          },
+          {
+            "seat": 0,
+            "tick": 890,
+            "accepted": true,
+            "results": [
+              "accepted",
+              "duplicate"
+            ]
+          },
+          {
+            "seat": 1,
+            "tick": 553,
+            "accepted": true,
+            "results": [
+              "accepted",
+              "duplicate"
+            ]
+          },
+          {
+            "seat": 1,
+            "tick": 889,
+            "accepted": true,
+            "results": [
+              "accepted",
+              "duplicate"
+            ]
+          },
+          {
+            "seat": 2,
+            "tick": 553,
+            "accepted": true,
+            "results": [
+              "accepted",
+              "duplicate"
+            ]
+          },
+          {
+            "seat": 2,
+            "tick": 888,
+            "accepted": true,
+            "results": [
+              "accepted",
+              "duplicate"
+            ]
+          },
+          {
+            "seat": 3,
+            "tick": 551,
+            "accepted": true,
+            "results": [
+              "accepted",
+              "duplicate"
+            ]
+          },
+          {
+            "seat": 3,
+            "tick": 889,
+            "accepted": true,
+            "results": [
+              "accepted",
+              "duplicate"
+            ]
+          }
+        ],
+        "correctedSixToEight": [
+          {
+            "seat": 0,
+            "kind": "pacing",
+            "time": 20603.699999999983,
+            "pendingIntent": true,
+            "ok": true,
+            "before": 888,
+            "after": 890,
+            "server": 882,
+            "head": 887,
+            "committed": 852,
+            "anchorAgeMs": 25.5,
+            "clockFresh": true,
+            "lead": 8
+          }
+        ],
+        "unsafePendingRetentions": [],
+        "source": "linux-profile/online-211/report.json"
+      }
+    ],
+    "liveRebaseProof": {
+      "rows": [
+        {
+          "case": "17a",
+          "seat": 0,
+          "before": 1078,
+          "after": 1080,
+          "server": 1072,
+          "prepared": {
+            "tick": 1080,
+            "pressed": 4,
+            "released": 0,
+            "begin": 24844.499999999993,
+            "cost": 1.1000000000058208
+          }
+        },
+        {
+          "case": "17a",
+          "seat": 2,
+          "before": 694,
+          "after": 696,
+          "server": 688,
+          "prepared": {
+            "tick": 696,
+            "pressed": 0,
+            "released": 64,
+            "begin": 16814.500000000007,
+            "cost": 0.8999999999941792
+          }
+        },
+        {
+          "case": "17a",
+          "seat": 3,
+          "before": 1084,
+          "after": 1086,
+          "server": 1078,
+          "prepared": {
+            "tick": 1086,
+            "pressed": 0,
+            "released": 4,
+            "begin": 22302.600000000006,
+            "cost": 1.5999999999912689
+          }
+        },
+        {
+          "case": "17b",
+          "seat": 3,
+          "before": 961,
+          "after": 963,
+          "server": 955,
+          "prepared": {
+            "tick": 963,
+            "pressed": 64,
+            "released": 0,
+            "begin": 19830.09999999999,
+            "cost": 1.5
+          }
+        },
+        {
+          "case": "211",
+          "seat": 0,
+          "before": 888,
+          "after": 890,
+          "server": 882,
+          "prepared": {
+            "tick": 890,
+            "pressed": 0,
+            "released": 16,
+            "begin": 20603.899999999994,
+            "cost": 1.2000000000116415
+          }
+        }
+      ],
+      "attackReleaseRebases": 1
+    }
+  },
+  "platforms": {
+    "native": {
+      "passed": true,
+      "responseRooms": 7,
+      "actions": 168,
+      "fighters": [
+        "loopy",
+        "mrs-tasselbottom",
+        "hulk-hoagie",
+        "mr-wrong",
+        "moonshine",
+        "swift",
+        "abe-lincoln",
+        "zane-corvo",
+        "velvet-reply",
+        "all-rounder"
+      ],
+      "onset": {
+        "n": 120,
+        "median": 7.199999809265137,
+        "p95": 15.299999952316284,
+        "max": 16.799999952316284
+      },
+      "presentationGap": {
+        "n": 120,
+        "median": 17.5,
+        "p95": 21.799999952316284,
+        "max": 29.700000047683716
+      },
+      "completionGap": {
+        "n": 120,
+        "median": 19.799999952316284,
+        "p95": 24.09999990463257,
+        "max": 30.300000190734863
+      },
+      "checkedEdges": 650,
+      "monitoredOnlineAttackReleases": 30,
+      "sustained": [
+        {
+          "name": "2p-211",
+          "passed": true,
+          "characters": [
+            "swift",
+            "abe-lincoln"
+          ],
+          "checks": 32,
+          "controls": 626,
+          "terminal": 8,
+          "visual": true,
+          "payloadVisual": true,
+          "convergence": true
+        },
+        {
+          "name": "4p-17",
+          "passed": true,
+          "characters": [
+            "zane-corvo",
+            "velvet-reply",
+            "all-rounder",
+            "loopy"
+          ],
+          "checks": 36,
+          "controls": 845,
+          "terminal": 8,
+          "visual": true,
+          "payloadVisual": true,
+          "convergence": true
+        }
+      ],
+      "controls": 1471,
+      "terminal": 16,
+      "startup": {
+        "passed": true,
+        "checks": 15
+      },
+      "serverGate": {
+        "initialPassed": true
+      },
+      "tests": {
+        "clientPassed": 1835,
+        "enginePassed": 1314,
+        "engineExistingSkipped": 1,
+        "serverPassed": 916,
+        "serverExistingSkipped": 16,
+        "strictBenchmarkPassed": 50
+      }
+    },
+    "linux": {
+      "passed": true,
+      "responseRooms": 7,
+      "actions": 168,
+      "fighters": [
+        "loopy",
+        "mrs-tasselbottom",
+        "hulk-hoagie",
+        "mr-wrong",
+        "moonshine",
+        "swift",
+        "abe-lincoln",
+        "zane-corvo",
+        "velvet-reply",
+        "all-rounder"
+      ],
+      "onset": {
+        "n": 120,
+        "median": 2,
+        "p95": 6,
+        "max": 10.39999999999418
+      },
+      "presentationGap": {
+        "n": 120,
+        "median": 31.60000000000582,
+        "p95": 67.79999999998836,
+        "max": 86.89999999999418
+      },
+      "completionGap": {
+        "n": 120,
+        "median": 31.70000000001164,
+        "p95": 73.39999999999418,
+        "max": 86.80000000001746
+      },
+      "checkedEdges": 578,
+      "monitoredOnlineAttackReleases": 30,
+      "sustained": [
+        {
+          "name": "2p-211",
+          "passed": true,
+          "characters": [
+            "swift",
+            "abe-lincoln"
+          ],
+          "checks": 32,
+          "controls": 574,
+          "terminal": 8,
+          "visual": true,
+          "payloadVisual": true,
+          "convergence": true
+        },
+        {
+          "name": "4p-17",
+          "passed": true,
+          "characters": [
+            "zane-corvo",
+            "velvet-reply",
+            "all-rounder",
+            "loopy"
+          ],
+          "checks": 36,
+          "controls": 789,
+          "terminal": 8,
+          "visual": true,
+          "payloadVisual": true,
+          "convergence": true
+        }
+      ],
+      "controls": 1363,
+      "terminal": 16,
+      "startup": {
+        "passed": true,
+        "checks": 15
+      },
+      "serverGate": {
+        "initialPassed": false,
+        "originalFailureRetained": true,
+        "serialPassed": true,
+        "identicalRuntimeSources": true,
+        "sourceDiffs": [
+          "apps/server/vitest.config.ts"
+        ],
+        "passedTests": 919,
+        "existingSkippedTests": 13,
+        "source": "linux-server-serial/qualification.json"
+      },
+      "tests": {
+        "clientPassed": 1835,
+        "enginePassed": 1314,
+        "engineExistingSkipped": 1,
+        "serverPassed": 919,
+        "serverExistingSkipped": 13,
+        "strictBenchmarkPassed": 50
+      }
+    }
+  },
+  "totals": {
+    "profiledRooms": 3,
+    "profiledActions": 96,
+    "responseRooms": 14,
+    "responseActions": 336,
+    "combinedResponseProfileActions": 432,
+    "sustainedRooms": 4,
+    "workloadChecks": 136,
+    "terminalSequences": 32,
+    "startupPauseReconnectChecks": 30,
+    "checkedResponseProfileEdges": 1688,
+    "monitoredAttackReleases": 84,
+    "checkedSustainedControls": 2834
+  },
+  "scope": "Targeted arrival-floor qualification, not a rerun of the preceding 120-room full-roster matrix. The combined response/sustained roster union covers all ten fighters on each platform. Profiled evidence is separate from unprofiled response timing. All browser workloads ran serially.",
+  "serverTestIsolation": {
+    "originalFailureRetained": "linux/server-admission-tests.log",
+    "originalCause": "Two Linux production fixtures each invoke pnpm build in parallel against the same client dist tree; one atlas input was removed by the overlapping build.",
+    "fix": "apps/server/vitest.config.ts adds fileParallelism:false without changing include filters, assertions or skip conditions.",
+    "sourceChangedOnlySerialization": true,
+    "nativePassed": true,
+    "linuxPassed": true,
+    "sourceLineage": "Initial browser captures used the old test configuration. The final serial-stage source differs only in apps/server/vitest.config.ts; every gameplay and assertion source is identical. The original failed run remains failed, with the complete default server-suite retest recorded separately."
+  },
+  "remaining": [
+    "Software-compositor cadence / GPU-backed Linux qualification. No rendering change or frame-cadence improvement is claimed.",
+    "Independent-machine WAN and physical input/display validation.",
+    "Controlled staging before production enablement."
+  ],
+  "analysis": {
+    "rawRoot": "test-results-attack-release-2026-12-05",
+    "scripts": [
+      {
+        "path": "scripts/bench/attack-release-profile-analysis.cjs",
+        "sha256": "afbbc787c896487984f3b569ae033cdd269398803ba9c2cd6ea7d77764940926"
+      },
+      {
+        "path": "scripts/bench/attack-release-floor-analysis.cjs",
+        "sha256": "e50f4cb00f577859bd7f5d47dd107fa60bf1721e932ff3d1741d4d321fb7d351"
+      }
+    ],
+    "finalizedAfterTimedCapture": true
+  },
+  "profileNegativeControl": {
+    "passed": true,
+    "negativeControlOnly": true,
+    "originalReportRejected": true,
+    "byteIdenticalOriginal": true,
+    "originalSha256": "fb4daca7558f9562962554bdf42f8adbb264242f90b19f4795fd8e4e37cc1e73",
+    "lostEdges": 1,
+    "rejectedAttackRelease": [
+      {
+        "seat": 0,
+        "tick": 558,
+        "accepted": false,
+        "results": [
+          "too-old"
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "documentationLinks": 1703,
+    "markdownFiles": 74,
+    "brokenLinks": 0,
+    "utf8": true,
+    "analysisSyntax": true,
+    "sourceMismatches": 0,
+    "originalFailureFingerprintPreserved": true,
+    "taskContainersRemoved": true
+  }
+}

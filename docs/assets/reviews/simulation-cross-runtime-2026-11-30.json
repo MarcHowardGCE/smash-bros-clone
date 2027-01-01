@@ -1,0 +1,220 @@
+{
+  "date": "2026-11-30T15:06:33.142Z",
+  "method": "Compiled shared engine, Node versus actual installed Chrome; exact per-tick full checkpoint representation",
+  "node": "v24.13.0",
+  "cases": [
+    {
+      "fighter": "all-rounder",
+      "seats": 2,
+      "ticks": 180,
+      "exact": true,
+      "browserToNodeRestore": true
+    },
+    {
+      "fighter": "all-rounder",
+      "seats": 3,
+      "ticks": 180,
+      "exact": true,
+      "browserToNodeRestore": true
+    },
+    {
+      "fighter": "all-rounder",
+      "seats": 4,
+      "ticks": 180,
+      "exact": true,
+      "browserToNodeRestore": true
+    },
+    {
+      "fighter": "abe-lincoln",
+      "seats": 2,
+      "ticks": 180,
+      "exact": true,
+      "browserToNodeRestore": true
+    },
+    {
+      "fighter": "abe-lincoln",
+      "seats": 3,
+      "ticks": 180,
+      "exact": true,
+      "browserToNodeRestore": true
+    },
+    {
+      "fighter": "abe-lincoln",
+      "seats": 4,
+      "ticks": 180,
+      "exact": true,
+      "browserToNodeRestore": true
+    },
+    {
+      "fighter": "swift",
+      "seats": 2,
+      "ticks": 180,
+      "exact": true,
+      "browserToNodeRestore": true
+    },
+    {
+      "fighter": "swift",
+      "seats": 3,
+      "ticks": 180,
+      "exact": true,
+      "browserToNodeRestore": true
+    },
+    {
+      "fighter": "swift",
+      "seats": 4,
+      "ticks": 180,
+      "exact": true,
+      "browserToNodeRestore": true
+    },
+    {
+      "fighter": "moonshine",
+      "seats": 2,
+      "ticks": 180,
+      "exact": true,
+      "browserToNodeRestore": true
+    },
+    {
+      "fighter": "moonshine",
+      "seats": 3,
+      "ticks": 180,
+      "exact": true,
+      "browserToNodeRestore": true
+    },
+    {
+      "fighter": "moonshine",
+      "seats": 4,
+      "ticks": 180,
+      "exact": true,
+      "browserToNodeRestore": true
+    },
+    {
+      "fighter": "hulk-hoagie",
+      "seats": 2,
+      "ticks": 180,
+      "exact": true,
+      "browserToNodeRestore": true
+    },
+    {
+      "fighter": "hulk-hoagie",
+      "seats": 3,
+      "ticks": 180,
+      "exact": true,
+      "browserToNodeRestore": true
+    },
+    {
+      "fighter": "hulk-hoagie",
+      "seats": 4,
+      "ticks": 180,
+      "exact": true,
+      "browserToNodeRestore": true
+    },
+    {
+      "fighter": "mr-wrong",
+      "seats": 2,
+      "ticks": 180,
+      "exact": true,
+      "browserToNodeRestore": true
+    },
+    {
+      "fighter": "mr-wrong",
+      "seats": 3,
+      "ticks": 180,
+      "exact": true,
+      "browserToNodeRestore": true
+    },
+    {
+      "fighter": "mr-wrong",
+      "seats": 4,
+      "ticks": 180,
+      "exact": true,
+      "browserToNodeRestore": true
+    },
+    {
+      "fighter": "loopy",
+      "seats": 2,
+      "ticks": 180,
+      "exact": true,
+      "browserToNodeRestore": true
+    },
+    {
+      "fighter": "loopy",
+      "seats": 3,
+      "ticks": 180,
+      "exact": true,
+      "browserToNodeRestore": true
+    },
+    {
+      "fighter": "loopy",
+      "seats": 4,
+      "ticks": 180,
+      "exact": true,
+      "browserToNodeRestore": true
+    },
+    {
+      "fighter": "mrs-tasselbottom",
+      "seats": 2,
+      "ticks": 180,
+      "exact": true,
+      "browserToNodeRestore": true
+    },
+    {
+      "fighter": "mrs-tasselbottom",
+      "seats": 3,
+      "ticks": 180,
+      "exact": true,
+      "browserToNodeRestore": true
+    },
+    {
+      "fighter": "mrs-tasselbottom",
+      "seats": 4,
+      "ticks": 180,
+      "exact": true,
+      "browserToNodeRestore": true
+    },
+    {
+      "fighter": "zane-corvo",
+      "seats": 2,
+      "ticks": 180,
+      "exact": true,
+      "browserToNodeRestore": true
+    },
+    {
+      "fighter": "zane-corvo",
+      "seats": 3,
+      "ticks": 180,
+      "exact": true,
+      "browserToNodeRestore": true
+    },
+    {
+      "fighter": "zane-corvo",
+      "seats": 4,
+      "ticks": 180,
+      "exact": true,
+      "browserToNodeRestore": true
+    },
+    {
+      "fighter": "velvet-reply",
+      "seats": 2,
+      "ticks": 180,
+      "exact": true,
+      "browserToNodeRestore": true
+    },
+    {
+      "fighter": "velvet-reply",
+      "seats": 3,
+      "ticks": 180,
+      "exact": true,
+      "browserToNodeRestore": true
+    },
+    {
+      "fighter": "velvet-reply",
+      "seats": 4,
+      "ticks": 180,
+      "exact": true,
+      "browserToNodeRestore": true
+    }
+  ],
+  "errors": [],
+  "browser": "158.0.8127.37",
+  "passed": true
+}

@@ -1,6 +1,6 @@
 # Fighter and World Select redesign
 
-Status: Implemented and deployed. Quality-96 fighter atlases are the verified Bluehost release default. Deployed spoken-output and contrast verification remain open for the redesigned selectors.
+The original redesign shipped with quality-96 fighter atlases on Bluehost. The [December 18 seat visibility update](GAME-COMPLETION.md#r14-seat-visibility--18-december-2026) passed locally and awaits deployment. The [selection checks](../guides/TESTING.md#fighter-and-world-select-fit) cover Back, mirrors, full rosters and complete world stories. Deployed spoken-output and contrast checks remain open.
 
 ## Visual direction
 

@@ -1,0 +1,13 @@
+const assert=require('node:assert/strict');
+(async()=>{const {ContactRetentionProbe}=await import('./contact-retention-probe.ts');
+ const hit={attackerId:'a',defenderId:'b',moveId:'JAB',worldX:10,worldY:20},probe=new ContactRetentionProbe();
+ const model={tick:20,confirmedTick:0,outputs:new Map([[10,{hits:[hit]}]]),checkpoints:new Map([[10,{simulation:{data:{state:{players:{a:{hitlagFramesRemaining:4},b:{hitlagFramesRemaining:4}}}}}}]])};
+ probe.capture(model,'one','before',0);assert.equal(probe.rows[0].checkpoint,true);assert.deepEqual(probe.rows[0].contactHitlag,[4,4]);
+ model.checkpoints.delete(10);probe.capture(model,'one','authority:after',1);assert.equal(probe.rows.at(-1).checkpoint,false);assert.equal(probe.rows.at(-1).event,true);assert.deepEqual(probe.rows[0].contactHitlag,[4,4]);
+ model.outputs.set(10,{hits:[{...hit,attackerId:'other'}]});probe.capture(model,'one','revision',1.5);assert.equal(probe.rows.findLast(r=>r.attackerId==='a').event,false);
+ model.outputs.clear();probe.capture(model,'one','authority:after',2);assert.equal(probe.rows.at(-1).event,false);
+ const n=probe.rows.length;probe.capture(model,'one','render',3);assert.equal(probe.rows.length,n);
+ probe.capture(model,'one','confirmation',4,{tick:10,hits:[hit]});assert.equal(probe.rows.at(-1).phase,'confirmation');assert.equal(probe.rows.at(-1).checkpoint,false);
+ model.tick=100;probe.capture(model,'one','render',5);assert.equal(probe.tracked.size,0);assert.equal(model.outputs.size,0);
+ console.log('Retention probe checks passed: capture before pruning, immutable evidence, confirmation, duplicate suppression and bounded tracking.');
+})().catch(e=>{console.error(e);process.exitCode=1;});

@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest';
-import { PHYSICS, circleOverlap, getCharacterStats } from '@smash/shared';
+import { getMoveDataForCharacter } from '../moves/index.js';
+import { MoveId, PHYSICS, circleOverlap, getCharacterStats } from '@smash/shared';
 import {
   calculateKnockback,
   resolveHit,
@@ -52,6 +53,34 @@ function makePlayer(overrides: Partial<PlayerState> = {}): PlayerState {
     ...overrides,
   };
 }
+
+describe('inside contact on grounded strikes', () => {
+  const samples = [
+    ['abe-lincoln', MoveId.NEUTRAL_SPECIAL, 19],
+    ['mr-wrong', MoveId.FORWARD_TILT, 23],
+    ['velvet-reply', MoveId.JAB, 1],
+    ['velvet-reply', MoveId.JAB_2, 1],
+  ] as const;
+  for (const [characterId, currentMoveId, gap] of samples) {
+    it.each([1, -1] as const)(characterId + ' ' + currentMoveId + ' joins the inside span only (%i)', facing => {
+      const data = getMoveDataForCharacter(characterId, currentMoveId);
+      const hit = data.hitboxPerActiveFrame[0]!;
+      const a = makePlayer({ characterId, currentMoveId, facing, y:500 - getCharacterStats(characterId).hurtboxRadius });
+      const b = makePlayer({ id:'p2', characterId:'all-rounder', x:a.x + gap*facing, y:472 });
+      // Same coordinates and hitbox on an unmodified fighter isolate the original collision rule.
+      const control = { ...a, characterId:'all-rounder' as const };
+      expect(resolveHit(control,b,hit).hit).toBe(false);
+      expect(resolveHit(a,b,hit).hit).toBe(true);
+      expect(resolveHit(a,{ ...b, x:a.x + 100*facing },hit).hit).toBe(false);
+      for (const x of [a.x - facing, a.x - 24*facing, a.x + 40*facing]) {
+        const other = { ...b, x };
+        expect(resolveHit(a,other,hit)).toEqual(resolveHit(control,other,hit));
+      }
+      const air = { ...b, isGrounded:false };
+      expect(resolveHit(a,air,hit)).toEqual(resolveHit(control,air,hit));
+    });
+  }
+});
 
 function makeHitbox(overrides: Partial<HitboxData> = {}): HitboxData {
   return {

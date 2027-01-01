@@ -145,3 +145,8 @@ In a fresh hosted Zane/Velvet Stage 10 room, keyboard movement approached to a r
 The first hosted ground-hit attempt timed out and did not capture pre-strike telemetry. It is retained as a failed trial, not claimed as a pass or attributed to a specific cause. The fresh diagnostic run recorded positions and passed the hit check; no game code was changed between these trials. The hosted sampler verifies real moves, damage and room behavior, not the production render-start milliseconds. Those latency comparisons come from the local instrumented baseline/responsive/jitter trials above.
 
 [Release and hosted evidence](../assets/reviews/attack-hosted-1ac7448-2026-11-30.json). Existing game pages must reload to receive the new client. This closes the identified snapshot-bound local-art response defect; real network round trip, remote interpolation, paired-action timing and separate-machine feel are not claimed solved.
+
+
+## November 30 live root-cause audit
+
+The hardware-rendered production audit supersedes earlier claims that startup artwork and movement smoothing complete online parity. See the [local-parity diagnosis and implementation gates](ONLINE-LOCAL-PARITY.md) for isolated latency, real two/three/four-browser rooms, the private buffer experiment, methodology corrections and the next checkpoint/replay work. Production runtime is unchanged.

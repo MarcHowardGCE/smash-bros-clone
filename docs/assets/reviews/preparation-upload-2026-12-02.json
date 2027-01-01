@@ -1,0 +1,5432 @@
+{
+  "date": "2026-12-02",
+  "productionChanged": false,
+  "performanceSignoff": false,
+  "presentationSignoff": false,
+  "tests": {
+    "workspacePassed": 3952,
+    "existingSkips": 17,
+    "fullBuild": true,
+    "rollbackFocused": 60,
+    "gpuPreparationFocused": 3,
+    "finalReadyClientPassed": 1662,
+    "finalReadyClientBuild": true
+  },
+  "checkpointCopy": {
+    "method": "Isolated Node checkpoint construction, alternating order, warmed, identical stable input state. Not browser action response or total replay time.",
+    "rows": [
+      {
+        "players": 2,
+        "loopsPerSample": 500,
+        "samples": 7,
+        "legacyMs": 0.15229419999999994,
+        "optimizedMs": 0.08373280000000022,
+        "times": {
+          "legacy": [
+            0.12498320000000002,
+            0.15229419999999994,
+            0.15790380000000004,
+            0.12597540000000004,
+            0.11804240000000005,
+            0.1683678000000002,
+            0.160692
+          ],
+          "optimized": [
+            0.0755730000000001,
+            0.08024360000000001,
+            0.09680000000000018,
+            0.07631600000000004,
+            0.09662999999999988,
+            0.10212239999999997,
+            0.08373280000000022
+          ]
+        },
+        "fingerprintEqual": true
+      },
+      {
+        "players": 4,
+        "loopsPerSample": 500,
+        "samples": 7,
+        "legacyMs": 0.2405909999999999,
+        "optimizedMs": 0.1534470000000001,
+        "times": {
+          "legacy": [
+            0.23347440000000005,
+            0.25011900000000015,
+            0.2405909999999999,
+            0.22970600000000013,
+            0.23404579999999986,
+            0.2850030000000006,
+            0.3054363999999996
+          ],
+          "optimized": [
+            0.15010140000000002,
+            0.15018280000000003,
+            0.1534470000000001,
+            0.15041579999999977,
+            0.15379719999999997,
+            0.16797699999999985,
+            0.19819859999999972
+          ]
+        },
+        "fingerprintEqual": true
+      }
+    ]
+  },
+  "baseline": {
+    "passed": true,
+    "cases": [
+      {
+        "name": "online-84-4p-4",
+        "seed": 84,
+        "seats": 4,
+        "characters": [
+          "hulk-hoagie",
+          "mr-wrong",
+          "loopy",
+          "mrs-tasselbottom"
+        ],
+        "convergence": {
+          "passed": true,
+          "tick": 978
+        },
+        "lostEdges": [],
+        "views": [
+          {
+            "seat": 0,
+            "actions": [
+              {
+                "action": "Move",
+                "facing": 1,
+                "responseMs": 6.900000095367432,
+                "renderMs": 0.2999999523162842,
+                "preparations": [
+                  {
+                    "cost": 6.099999904632568,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "engineCheckpointMs": 3.1999998092651367,
+                      "engineCheckpointCalls": 25,
+                      "checkpointMs": 5.199999570846558,
+                      "checkpointCalls": 25,
+                      "reconcileMs": 5.799999952316284,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 23,
+                      "advanceMs": 0.20000004768371582,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Attack",
+                "facing": 1,
+                "responseMs": 37.90000009536743,
+                "renderMs": 0.40000009536743164,
+                "preparations": [
+                  {
+                    "cost": 8,
+                    "phases": {
+                      "submitMs": 0.10000014305114746,
+                      "submitCalls": 1,
+                      "engineCheckpointMs": 3.700000286102295,
+                      "engineCheckpointCalls": 29,
+                      "checkpointMs": 5.799999952316284,
+                      "checkpointCalls": 29,
+                      "reconcileMs": 6.3999998569488525,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 26,
+                      "advanceMs": 1.5,
+                      "advanceCalls": 2
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Shield",
+                "facing": 1,
+                "responseMs": 3.5,
+                "renderMs": 0.7000000476837158,
+                "preparations": [
+                  {
+                    "cost": 0.7999999523162842,
+                    "phases": {
+                      "submitMs": 0.09999990463256836,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.10000014305114746,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.10000014305114746,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.7000000476837158,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Jump",
+                "facing": 1,
+                "responseMs": 1.8999998569488525,
+                "renderMs": 0.39999985694885254,
+                "preparations": [
+                  {
+                    "cost": 0.9000000953674316,
+                    "phases": {
+                      "submitMs": 0.10000014305114746,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.09999990463256836,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.20000004768371582,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.7999999523162842,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Move",
+                "facing": -1,
+                "responseMs": 6.400000095367432,
+                "renderMs": 0.2999999523162842,
+                "preparations": [
+                  {
+                    "cost": 0.6999998092651367,
+                    "phases": {
+                      "submitMs": 0.09999990463256836,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.20000004768371582,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.39999985694885254,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.5999999046325684,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Attack",
+                "facing": -1,
+                "responseMs": 12.5,
+                "renderMs": 0.20000004768371582,
+                "preparations": [
+                  {
+                    "cost": 9.900000095367432,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "engineCheckpointMs": 3.999999523162842,
+                      "engineCheckpointCalls": 28,
+                      "checkpointMs": 6.100000381469727,
+                      "checkpointCalls": 28,
+                      "reconcileMs": 9.400000095367432,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 26,
+                      "advanceMs": 0.40000009536743164,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Shield",
+                "facing": -1,
+                "responseMs": 4.1000001430511475,
+                "renderMs": 0.3000001907348633,
+                "preparations": [
+                  {
+                    "cost": 0.6000001430511475,
+                    "phases": {
+                      "submitMs": 0.10000014305114746,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.19999980926513672,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.2999999523162842,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.5,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Jump",
+                "facing": -1,
+                "responseMs": 20.700000047683716,
+                "renderMs": 0.20000004768371582,
+                "preparations": [
+                  {
+                    "cost": 8.300000190734863,
+                    "phases": {
+                      "submitMs": 0.10000014305114746,
+                      "submitCalls": 1,
+                      "engineCheckpointMs": 2.8999993801116943,
+                      "engineCheckpointCalls": 27,
+                      "checkpointMs": 5.09999942779541,
+                      "checkpointCalls": 27,
+                      "reconcileMs": 7.8999998569488525,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 25,
+                      "advanceMs": 0.3000001907348633,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              }
+            ]
+          },
+          {
+            "seat": 1,
+            "actions": [
+              {
+                "action": "Move",
+                "facing": 1,
+                "responseMs": 10.200000047683716,
+                "renderMs": 0.2999999523162842,
+                "preparations": [
+                  {
+                    "cost": 5,
+                    "phases": {
+                      "submitMs": 0.09999990463256836,
+                      "submitCalls": 1,
+                      "engineCheckpointMs": 2.6999998092651367,
+                      "engineCheckpointCalls": 16,
+                      "checkpointMs": 4,
+                      "checkpointCalls": 16,
+                      "reconcileMs": 4.6000001430511475,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 14,
+                      "advanceMs": 0.2999999523162842,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Attack",
+                "facing": 1,
+                "responseMs": 22.799999952316284,
+                "renderMs": 8.799999952316284,
+                "preparations": [
+                  {
+                    "cost": 1.2999999523162842,
+                    "phases": {
+                      "submitMs": 0.09999990463256836,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.19999980926513672,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.2999999523162842,
+                      "checkpointCalls": 1,
+                      "advanceMs": 1.1000001430511475,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": [
+                  {
+                    "kind": "texture-upload",
+                    "time": 16126.5,
+                    "begin": 16118.299999952316,
+                    "cost": 8.200000047683716,
+                    "uid": 7,
+                    "width": 2048,
+                    "height": 2048,
+                    "label": ""
+                  }
+                ]
+              },
+              {
+                "action": "Shield",
+                "facing": 1,
+                "responseMs": 4.200000047683716,
+                "renderMs": 0.5999999046325684,
+                "preparations": [
+                  {
+                    "cost": 1,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "reconcileMs": 0.09999990463256836,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.09999990463256836,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.2999999523162842,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.9000000953674316,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Jump",
+                "facing": 1,
+                "responseMs": 1.8999998569488525,
+                "renderMs": 0.2999999523162842,
+                "preparations": [
+                  {
+                    "cost": 0.8000001907348633,
+                    "phases": {
+                      "submitMs": 0.10000014305114746,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.20000004768371582,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.3000001907348633,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.7000000476837158,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Move",
+                "facing": -1,
+                "responseMs": 6.200000047683716,
+                "renderMs": 0.09999990463256836,
+                "preparations": [
+                  {
+                    "cost": 0.5,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.09999990463256836,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.20000004768371582,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.5,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Attack",
+                "facing": -1,
+                "responseMs": 9,
+                "renderMs": 0.2999999523162842,
+                "preparations": [
+                  {
+                    "cost": 6.299999952316284,
+                    "phases": {
+                      "submitMs": 0.09999990463256836,
+                      "submitCalls": 1,
+                      "engineCheckpointMs": 2.3999998569488525,
+                      "engineCheckpointCalls": 19,
+                      "checkpointMs": 4.099999666213989,
+                      "checkpointCalls": 19,
+                      "reconcileMs": 5.900000095367432,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 17,
+                      "advanceMs": 0.2999999523162842,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Shield",
+                "facing": -1,
+                "responseMs": 4.299999952316284,
+                "renderMs": 0.40000009536743164,
+                "preparations": [
+                  {
+                    "cost": 0.5999999046325684,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.09999990463256836,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.2999999523162842,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.5999999046325684,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Jump",
+                "facing": -1,
+                "responseMs": 12.799999952316284,
+                "renderMs": 0.20000004768371582,
+                "preparations": [
+                  {
+                    "cost": 0.5,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.2999999523162842,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.2999999523162842,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.5,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              }
+            ]
+          },
+          {
+            "seat": 2,
+            "actions": [
+              {
+                "action": "Move",
+                "facing": 1,
+                "responseMs": 5.700000047683716,
+                "renderMs": 0.2999999523162842,
+                "preparations": [
+                  {
+                    "cost": 0.39999985694885254,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.20000004768371582,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.2999999523162842,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.39999985694885254,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Attack",
+                "facing": 1,
+                "responseMs": 48.799999952316284,
+                "renderMs": 10.599999904632568,
+                "preparations": [
+                  {
+                    "cost": 8.5,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "engineCheckpointMs": 3.700000524520874,
+                      "engineCheckpointCalls": 26,
+                      "checkpointMs": 6.200000286102295,
+                      "checkpointCalls": 26,
+                      "reconcileMs": 7.1000001430511475,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 23,
+                      "advanceMs": 1.3999998569488525,
+                      "advanceCalls": 2
+                    }
+                  },
+                  {
+                    "cost": 0.8000001907348633,
+                    "phases": {
+                      "submitMs": 0.10000014305114746,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.09999990463256836,
+                      "engineCheckpointCalls": 2,
+                      "checkpointMs": 0.39999985694885254,
+                      "checkpointCalls": 2,
+                      "advanceMs": 0.7000000476837158,
+                      "advanceCalls": 2
+                    }
+                  }
+                ],
+                "uploads": [
+                  {
+                    "kind": "texture-upload",
+                    "time": 14586.099999904633,
+                    "begin": 14575.899999856949,
+                    "cost": 10.200000047683716,
+                    "uid": 9,
+                    "width": 2048,
+                    "height": 2048,
+                    "label": ""
+                  }
+                ]
+              },
+              {
+                "action": "Shield",
+                "facing": 1,
+                "responseMs": 3.299999952316284,
+                "renderMs": 0.6000001430511475,
+                "preparations": [
+                  {
+                    "cost": 0.7999999523162842,
+                    "phases": {
+                      "submitMs": 0.09999990463256836,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.20000004768371582,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.20000004768371582,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.6000001430511475,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Jump",
+                "facing": 1,
+                "responseMs": 1.5,
+                "renderMs": 0.20000004768371582,
+                "preparations": [
+                  {
+                    "cost": 0.7000000476837158,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.20000004768371582,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.20000004768371582,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.7000000476837158,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Move",
+                "facing": -1,
+                "responseMs": 6.1000001430511475,
+                "renderMs": 0.10000014305114746,
+                "preparations": [
+                  {
+                    "cost": 0.39999985694885254,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.10000014305114746,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.20000004768371582,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.39999985694885254,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Attack",
+                "facing": -1,
+                "responseMs": 10.099999904632568,
+                "renderMs": 0.19999980926513672,
+                "preparations": [
+                  {
+                    "cost": 7.5,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "engineCheckpointMs": 2.700000286102295,
+                      "engineCheckpointCalls": 24,
+                      "checkpointMs": 4.699999809265137,
+                      "checkpointCalls": 24,
+                      "reconcileMs": 7.099999904632568,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 22,
+                      "advanceMs": 0.40000009536743164,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Shield",
+                "facing": -1,
+                "responseMs": 11.199999809265137,
+                "renderMs": 0.2999999523162842,
+                "preparations": [
+                  {
+                    "cost": 7.800000190734863,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "engineCheckpointMs": 3.000000476837158,
+                      "engineCheckpointCalls": 24,
+                      "checkpointMs": 4.799999952316284,
+                      "checkpointCalls": 24,
+                      "reconcileMs": 7.299999952316284,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 22,
+                      "advanceMs": 0.40000009536743164,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Jump",
+                "facing": -1,
+                "responseMs": 12.700000047683716,
+                "renderMs": 0.20000004768371582,
+                "preparations": [
+                  {
+                    "cost": 0.5,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.09999990463256836,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.19999980926513672,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.5,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              }
+            ]
+          },
+          {
+            "seat": 3,
+            "actions": [
+              {
+                "action": "Move",
+                "facing": 1,
+                "responseMs": 5.800000190734863,
+                "renderMs": 0.20000004768371582,
+                "preparations": [
+                  {
+                    "cost": 0.6000001430511475,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "reconcileMs": 0.09999990463256836,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.20000004768371582,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.2999999523162842,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.40000009536743164,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Attack",
+                "facing": 1,
+                "responseMs": 24.800000190734863,
+                "renderMs": 10.600000143051147,
+                "preparations": [
+                  {
+                    "cost": 1.4000000953674316,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.20000004768371582,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.20000004768371582,
+                      "checkpointCalls": 1,
+                      "advanceMs": 1.2000000476837158,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": [
+                  {
+                    "kind": "texture-upload",
+                    "time": 13082.600000143051,
+                    "begin": 13072.400000095367,
+                    "cost": 10.200000047683716,
+                    "uid": 13,
+                    "width": 2048,
+                    "height": 2048,
+                    "label": ""
+                  }
+                ]
+              },
+              {
+                "action": "Shield",
+                "facing": 1,
+                "responseMs": 3.5999999046325684,
+                "renderMs": 0.7000000476837158,
+                "preparations": [
+                  {
+                    "cost": 0.7999999523162842,
+                    "phases": {
+                      "submitMs": 0.09999990463256836,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.20000004768371582,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.20000004768371582,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.7000000476837158,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Jump",
+                "facing": 1,
+                "responseMs": 1.4000000953674316,
+                "renderMs": 0.3000001907348633,
+                "preparations": [
+                  {
+                    "cost": 0.7000000476837158,
+                    "phases": {
+                      "submitMs": 0.10000014305114746,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.10000014305114746,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.20000004768371582,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.5999999046325684,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Move",
+                "facing": -1,
+                "responseMs": 6.3999998569488525,
+                "renderMs": 0.2999999523162842,
+                "preparations": [
+                  {
+                    "cost": 0.6999998092651367,
+                    "phases": {
+                      "submitMs": 0.09999990463256836,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.20000004768371582,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.39999985694885254,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.5999999046325684,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Attack",
+                "facing": -1,
+                "responseMs": 3.1000001430511475,
+                "renderMs": 0.20000004768371582,
+                "preparations": [
+                  {
+                    "cost": 0.7000000476837158,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.20000004768371582,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.40000009536743164,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.7000000476837158,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Shield",
+                "facing": -1,
+                "responseMs": 4.199999809265137,
+                "renderMs": 0.2999999523162842,
+                "preparations": [
+                  {
+                    "cost": 0.7000000476837158,
+                    "phases": {
+                      "submitMs": 0.10000014305114746,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.20000004768371582,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.20000004768371582,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.5,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Jump",
+                "facing": -1,
+                "responseMs": 20.200000047683716,
+                "renderMs": 0.20000004768371582,
+                "preparations": [
+                  {
+                    "cost": 8.100000143051147,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "engineCheckpointMs": 2.499999761581421,
+                      "engineCheckpointCalls": 25,
+                      "checkpointMs": 4.300000190734863,
+                      "checkpointCalls": 25,
+                      "reconcileMs": 7.700000047683716,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 23,
+                      "advanceMs": 0.2999999523162842,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "preuploadCandidate": {
+    "passed": true,
+    "cases": [
+      {
+        "name": "online-84-4p-4",
+        "seed": 84,
+        "seats": 4,
+        "characters": [
+          "hulk-hoagie",
+          "mr-wrong",
+          "loopy",
+          "mrs-tasselbottom"
+        ],
+        "convergence": {
+          "passed": true,
+          "tick": 966
+        },
+        "lostEdges": [],
+        "views": [
+          {
+            "seat": 0,
+            "preupload": {
+              "count": 12,
+              "ms": 75.20000004768372
+            },
+            "actions": [
+              {
+                "action": "Move",
+                "facing": 1,
+                "responseMs": 11.299999952316284,
+                "renderMs": 0.2999999523162842,
+                "preparations": [
+                  {
+                    "cost": 6.299999952316284,
+                    "phases": {
+                      "submitMs": 0.09999990463256836,
+                      "submitCalls": 1,
+                      "engineCheckpointMs": 2.8999998569488525,
+                      "engineCheckpointCalls": 23,
+                      "checkpointMs": 4.899999618530273,
+                      "checkpointCalls": 23,
+                      "reconcileMs": 5.900000095367432,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 21,
+                      "advanceMs": 0.20000004768371582,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Attack",
+                "facing": 1,
+                "responseMs": 6,
+                "renderMs": 0.39999985694885254,
+                "preparations": [
+                  {
+                    "cost": 1.1000001430511475,
+                    "phases": {
+                      "submitMs": 0.10000014305114746,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.20000004768371582,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.3000001907348633,
+                      "checkpointCalls": 1,
+                      "advanceMs": 1,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Shield",
+                "facing": 1,
+                "responseMs": 10.100000143051147,
+                "renderMs": 0.9000000953674316,
+                "preparations": [
+                  {
+                    "cost": 0.8000001907348633,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.20000004768371582,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.20000004768371582,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.7000000476837158,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Jump",
+                "facing": 1,
+                "responseMs": 15.900000095367432,
+                "renderMs": 0.3000001907348633,
+                "preparations": [
+                  {
+                    "cost": 0.7999999523162842,
+                    "phases": {
+                      "submitMs": 0.09999990463256836,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.19999980926513672,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.2999999523162842,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.7000000476837158,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Move",
+                "facing": -1,
+                "responseMs": 16.700000047683716,
+                "renderMs": 0.5,
+                "preparations": [
+                  {
+                    "cost": 0.6000001430511475,
+                    "phases": {
+                      "submitMs": 0.09999990463256836,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.09999990463256836,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.20000004768371582,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.40000009536743164,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Attack",
+                "facing": -1,
+                "responseMs": 9.5,
+                "renderMs": 0.20000004768371582,
+                "preparations": [
+                  {
+                    "cost": 8.699999809265137,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "engineCheckpointMs": 3.4000000953674316,
+                      "engineCheckpointCalls": 23,
+                      "checkpointMs": 5.699999570846558,
+                      "checkpointCalls": 23,
+                      "reconcileMs": 8.200000047683716,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 21,
+                      "advanceMs": 0.39999985694885254,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Shield",
+                "facing": -1,
+                "responseMs": 2.6000001430511475,
+                "renderMs": 0.40000009536743164,
+                "preparations": [
+                  {
+                    "cost": 0.5999999046325684,
+                    "phases": {
+                      "submitMs": 0.09999990463256836,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.09999990463256836,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.09999990463256836,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.40000009536743164,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Jump",
+                "facing": -1,
+                "responseMs": 1.4000000953674316,
+                "renderMs": 0.20000004768371582,
+                "preparations": [
+                  {
+                    "cost": 0.5999999046325684,
+                    "phases": {
+                      "submitMs": 0.09999990463256836,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.20000004768371582,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.2999999523162842,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.5,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              }
+            ]
+          },
+          {
+            "seat": 1,
+            "preupload": {
+              "count": 12,
+              "ms": 93.70000004768372
+            },
+            "actions": [
+              {
+                "action": "Move",
+                "facing": 1,
+                "responseMs": 11.100000143051147,
+                "renderMs": 0.20000004768371582,
+                "preparations": [
+                  {
+                    "cost": 6.200000047683716,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "engineCheckpointMs": 3.200000047683716,
+                      "engineCheckpointCalls": 18,
+                      "checkpointMs": 4.599999666213989,
+                      "checkpointCalls": 18,
+                      "reconcileMs": 6,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 16,
+                      "advanceMs": 0.09999990463256836,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Attack",
+                "facing": 1,
+                "responseMs": 6.6000001430511475,
+                "renderMs": 0.8000001907348633,
+                "preparations": [
+                  {
+                    "cost": 1.0999999046325684,
+                    "phases": {
+                      "submitMs": 0.09999990463256836,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.10000014305114746,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.2999999523162842,
+                      "checkpointCalls": 1,
+                      "advanceMs": 1,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Shield",
+                "facing": 1,
+                "responseMs": 14.400000095367432,
+                "renderMs": 0.7000000476837158,
+                "preparations": [
+                  {
+                    "cost": 5.900000095367432,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "engineCheckpointMs": 2.799999237060547,
+                      "engineCheckpointCalls": 20,
+                      "checkpointMs": 4.299999952316284,
+                      "checkpointCalls": 20,
+                      "reconcileMs": 5.099999904632568,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 18,
+                      "advanceMs": 0.7000000476837158,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Jump",
+                "facing": 1,
+                "responseMs": 13.100000143051147,
+                "renderMs": 0.3000001907348633,
+                "preparations": [
+                  {
+                    "cost": 1.1999998092651367,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.2999999523162842,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.39999985694885254,
+                      "checkpointCalls": 1,
+                      "advanceMs": 1.0999999046325684,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Move",
+                "facing": -1,
+                "responseMs": 16.5,
+                "renderMs": 0.20000004768371582,
+                "preparations": [
+                  {
+                    "cost": 0.6999998092651367,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.2999999523162842,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.39999985694885254,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.5999999046325684,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Attack",
+                "facing": -1,
+                "responseMs": 8.400000095367432,
+                "renderMs": 0.3000001907348633,
+                "preparations": [
+                  {
+                    "cost": 6.5,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "engineCheckpointMs": 2.3999993801116943,
+                      "engineCheckpointCalls": 15,
+                      "checkpointMs": 3.6999995708465576,
+                      "checkpointCalls": 15,
+                      "reconcileMs": 5.8999998569488525,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 13,
+                      "advanceMs": 0.5,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Shield",
+                "facing": -1,
+                "responseMs": 2.5999999046325684,
+                "renderMs": 0.2999999523162842,
+                "preparations": [
+                  {
+                    "cost": 0.7999999523162842,
+                    "phases": {
+                      "submitMs": 0.09999990463256836,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.2999999523162842,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.39999985694885254,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.5999999046325684,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Jump",
+                "facing": -1,
+                "responseMs": 1.3999998569488525,
+                "renderMs": 0.20000004768371582,
+                "preparations": [
+                  {
+                    "cost": 0.6000001430511475,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.19999980926513672,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.2999999523162842,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.5,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              }
+            ]
+          },
+          {
+            "seat": 2,
+            "preupload": {
+              "count": 12,
+              "ms": 103.80000019073486
+            },
+            "actions": [
+              {
+                "action": "Move",
+                "facing": 1,
+                "responseMs": 5.800000190734863,
+                "renderMs": 0.3000001907348633,
+                "preparations": [
+                  {
+                    "cost": 0.5,
+                    "phases": {
+                      "submitMs": 0.10000014305114746,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.20000004768371582,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.20000004768371582,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.39999985694885254,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Attack",
+                "facing": 1,
+                "responseMs": 6,
+                "renderMs": 0.5,
+                "preparations": [
+                  {
+                    "cost": 0.9000000953674316,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.20000004768371582,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.3000001907348633,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.9000000953674316,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Shield",
+                "facing": 1,
+                "responseMs": 10.300000190734863,
+                "renderMs": 0.7000000476837158,
+                "preparations": [
+                  {
+                    "cost": 0.9000000953674316,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.2999999523162842,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.2999999523162842,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.9000000953674316,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Jump",
+                "facing": 1,
+                "responseMs": 16,
+                "renderMs": 0.2999999523162842,
+                "preparations": [
+                  {
+                    "cost": 0.7999999523162842,
+                    "phases": {
+                      "submitMs": 0.09999990463256836,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.20000004768371582,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.2999999523162842,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.7000000476837158,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Move",
+                "facing": -1,
+                "responseMs": 16.5,
+                "renderMs": 0.2999999523162842,
+                "preparations": [
+                  {
+                    "cost": 0.5999999046325684,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.20000004768371582,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.2999999523162842,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.5,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Attack",
+                "facing": -1,
+                "responseMs": 2.5999999046325684,
+                "renderMs": 0.20000004768371582,
+                "preparations": [
+                  {
+                    "cost": 0.7000000476837158,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.20000004768371582,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.3000001907348633,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.6000001430511475,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Shield",
+                "facing": -1,
+                "responseMs": 2.5999999046325684,
+                "renderMs": 0.39999985694885254,
+                "preparations": [
+                  {
+                    "cost": 0.7000000476837158,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.20000004768371582,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.40000009536743164,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.7000000476837158,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Jump",
+                "facing": -1,
+                "responseMs": 8.699999809265137,
+                "renderMs": 0.19999980926513672,
+                "preparations": [
+                  {
+                    "cost": 7.799999952316284,
+                    "phases": {
+                      "submitMs": 0.10000014305114746,
+                      "submitCalls": 1,
+                      "engineCheckpointMs": 3.4000003337860107,
+                      "engineCheckpointCalls": 22,
+                      "checkpointMs": 5.1000001430511475,
+                      "checkpointCalls": 22,
+                      "reconcileMs": 7.199999809265137,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 20,
+                      "advanceMs": 0.5,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              }
+            ]
+          },
+          {
+            "seat": 3,
+            "preupload": {
+              "count": 12,
+              "ms": 114.29999995231628
+            },
+            "actions": [
+              {
+                "action": "Move",
+                "facing": 1,
+                "responseMs": 9.299999952316284,
+                "renderMs": 0.2999999523162842,
+                "preparations": [
+                  {
+                    "cost": 4.200000047683716,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "engineCheckpointMs": 1.7000000476837158,
+                      "engineCheckpointCalls": 15,
+                      "checkpointMs": 3,
+                      "checkpointCalls": 15,
+                      "reconcileMs": 3.799999952316284,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 13,
+                      "advanceMs": 0.3000001907348633,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Attack",
+                "facing": 1,
+                "responseMs": 5.8999998569488525,
+                "renderMs": 0.5,
+                "preparations": [
+                  {
+                    "cost": 0.7999999523162842,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.20000004768371582,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.20000004768371582,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.7999999523162842,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Shield",
+                "facing": 1,
+                "responseMs": 10.299999952316284,
+                "renderMs": 0.7999999523162842,
+                "preparations": [
+                  {
+                    "cost": 0.9000000953674316,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.20000004768371582,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.40000009536743164,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.9000000953674316,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Jump",
+                "facing": 1,
+                "responseMs": 22.40000009536743,
+                "renderMs": 0.3000001907348633,
+                "preparations": [
+                  {
+                    "cost": 7.099999904632568,
+                    "phases": {
+                      "submitMs": 0.09999990463256836,
+                      "submitCalls": 1,
+                      "engineCheckpointMs": 2.900000810623169,
+                      "engineCheckpointCalls": 20,
+                      "checkpointMs": 4.500000953674316,
+                      "checkpointCalls": 20,
+                      "reconcileMs": 6.400000095367432,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 18,
+                      "advanceMs": 0.5,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Move",
+                "facing": -1,
+                "responseMs": 39.40000009536743,
+                "renderMs": 0.20000004768371582,
+                "preparations": [
+                  {
+                    "cost": 6.799999952316284,
+                    "phases": {
+                      "submitMs": 0.09999990463256836,
+                      "submitCalls": 1,
+                      "engineCheckpointMs": 2.8999998569488525,
+                      "engineCheckpointCalls": 21,
+                      "checkpointMs": 4.499999761581421,
+                      "checkpointCalls": 21,
+                      "reconcileMs": 6.1000001430511475,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 18,
+                      "advanceMs": 0.5999999046325684,
+                      "advanceCalls": 2
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Attack",
+                "facing": -1,
+                "responseMs": 17.299999952316284,
+                "renderMs": 0.2999999523162842,
+                "preparations": [
+                  {
+                    "cost": 0.7000000476837158,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.19999980926513672,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.2999999523162842,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.6000001430511475,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Shield",
+                "facing": -1,
+                "responseMs": 2.700000047683716,
+                "renderMs": 0.2999999523162842,
+                "preparations": [
+                  {
+                    "cost": 0.7999999523162842,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.40000009536743164,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.5,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.7999999523162842,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              },
+              {
+                "action": "Jump",
+                "facing": -1,
+                "responseMs": 1.4000000953674316,
+                "renderMs": 0.20000004768371582,
+                "preparations": [
+                  {
+                    "cost": 0.5,
+                    "phases": {
+                      "submitMs": 0,
+                      "submitCalls": 1,
+                      "reconcileMs": 0,
+                      "reconcileCalls": 1,
+                      "replayedTicks": 0,
+                      "engineCheckpointMs": 0.20000004768371582,
+                      "engineCheckpointCalls": 1,
+                      "checkpointMs": 0.20000004768371582,
+                      "checkpointCalls": 1,
+                      "advanceMs": 0.5,
+                      "advanceCalls": 1
+                    }
+                  }
+                ],
+                "uploads": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "after": [
+    {
+      "name": "mr-wrong-84-prepared",
+      "passed": true,
+      "cases": [
+        {
+          "name": "online-84-4p-4",
+          "seed": 84,
+          "seats": 4,
+          "characters": [
+            "hulk-hoagie",
+            "mr-wrong",
+            "loopy",
+            "mrs-tasselbottom"
+          ],
+          "convergence": {
+            "passed": true,
+            "tick": 1000
+          },
+          "lostEdges": [],
+          "views": [
+            {
+              "seat": 0,
+              "preupload": {
+                "count": 12,
+                "ms": 70.09999990463257
+              },
+              "actions": [
+                {
+                  "action": "Move",
+                  "facing": 1,
+                  "responseMs": 5.200000047683716,
+                  "renderMs": 0.20000004768371582,
+                  "preparations": [
+                    {
+                      "cost": 4.200000047683716,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "engineCheckpointMs": 3.1000001430511475,
+                        "engineCheckpointCalls": 25,
+                        "checkpointMs": 3.200000286102295,
+                        "checkpointCalls": 25,
+                        "reconcileMs": 4.099999904632568,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 23,
+                        "advanceMs": 0.10000014305114746,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Attack",
+                  "facing": 1,
+                  "responseMs": 16.399999856948853,
+                  "renderMs": 0.2999999523162842,
+                  "preparations": [
+                    {
+                      "cost": 1,
+                      "phases": {
+                        "submitMs": 0.10000014305114746,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.19999980926513672,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.19999980926513672,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.8999998569488525,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Shield",
+                  "facing": 1,
+                  "responseMs": 9.600000143051147,
+                  "renderMs": 0.6000001430511475,
+                  "preparations": [
+                    {
+                      "cost": 0.6999998092651367,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.09999990463256836,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.09999990463256836,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.6999998092651367,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Jump",
+                  "facing": 1,
+                  "responseMs": 3.0999999046325684,
+                  "renderMs": 0.2999999523162842,
+                  "preparations": [
+                    {
+                      "cost": 0.7000000476837158,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.7000000476837158,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Move",
+                  "facing": -1,
+                  "responseMs": 16.5,
+                  "renderMs": 0.3000001907348633,
+                  "preparations": [
+                    {
+                      "cost": 0.5999999046325684,
+                      "phases": {
+                        "submitMs": 0.09999990463256836,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.5,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Attack",
+                  "facing": -1,
+                  "responseMs": 4.099999904632568,
+                  "renderMs": 0.19999980926513672,
+                  "preparations": [
+                    {
+                      "cost": 0.5999999046325684,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.5,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Shield",
+                  "facing": -1,
+                  "responseMs": 9.299999952316284,
+                  "renderMs": 0.2999999523162842,
+                  "preparations": [
+                    {
+                      "cost": 8,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "engineCheckpointMs": 4.09999942779541,
+                        "engineCheckpointCalls": 31,
+                        "checkpointMs": 4.399999141693115,
+                        "checkpointCalls": 31,
+                        "reconcileMs": 7.5,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 29,
+                        "advanceMs": 0.40000009536743164,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Jump",
+                  "facing": -1,
+                  "responseMs": 12.299999952316284,
+                  "renderMs": 0.19999980926513672,
+                  "preparations": [
+                    {
+                      "cost": 8.5,
+                      "phases": {
+                        "submitMs": 0.09999990463256836,
+                        "submitCalls": 1,
+                        "engineCheckpointMs": 3.6000008583068848,
+                        "engineCheckpointCalls": 28,
+                        "checkpointMs": 4.200001239776611,
+                        "checkpointCalls": 28,
+                        "reconcileMs": 8.099999904632568,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 26,
+                        "advanceMs": 0.3000001907348633,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                }
+              ]
+            },
+            {
+              "seat": 1,
+              "preupload": {
+                "count": 12,
+                "ms": 90.29999995231628
+              },
+              "actions": [
+                {
+                  "action": "Move",
+                  "facing": 1,
+                  "responseMs": 1.5999999046325684,
+                  "renderMs": 0.2999999523162842,
+                  "preparations": [
+                    {
+                      "cost": 0.39999985694885254,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.2999999523162842,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.39999985694885254,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Attack",
+                  "facing": 1,
+                  "responseMs": 16.799999952316284,
+                  "renderMs": 0.5999999046325684,
+                  "preparations": [
+                    {
+                      "cost": 1,
+                      "phases": {
+                        "submitMs": 0.09999990463256836,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.9000000953674316,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Shield",
+                  "facing": 1,
+                  "responseMs": 9.5,
+                  "renderMs": 0.5,
+                  "preparations": [
+                    {
+                      "cost": 0.7000000476837158,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.7000000476837158,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Jump",
+                  "facing": 1,
+                  "responseMs": 6.599999904632568,
+                  "renderMs": 0.19999980926513672,
+                  "preparations": [
+                    {
+                      "cost": 4.300000190734863,
+                      "phases": {
+                        "submitMs": 0.10000014305114746,
+                        "submitCalls": 1,
+                        "engineCheckpointMs": 1.6000001430511475,
+                        "engineCheckpointCalls": 17,
+                        "checkpointMs": 1.7000000476837158,
+                        "checkpointCalls": 17,
+                        "reconcileMs": 3.5,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 15,
+                        "advanceMs": 0.7000000476837158,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Move",
+                  "facing": -1,
+                  "responseMs": 16.59999990463257,
+                  "renderMs": 0.2999999523162842,
+                  "preparations": [
+                    {
+                      "cost": 0.2999999523162842,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.2999999523162842,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Attack",
+                  "facing": -1,
+                  "responseMs": 8.799999952316284,
+                  "renderMs": 0.2999999523162842,
+                  "preparations": [
+                    {
+                      "cost": 5.099999904632568,
+                      "phases": {
+                        "submitMs": 0.09999990463256836,
+                        "submitCalls": 1,
+                        "engineCheckpointMs": 2.3000001907348633,
+                        "engineCheckpointCalls": 15,
+                        "checkpointMs": 2.4000000953674316,
+                        "checkpointCalls": 15,
+                        "reconcileMs": 4.599999904632568,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 13,
+                        "advanceMs": 0.40000009536743164,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Shield",
+                  "facing": -1,
+                  "responseMs": 6.700000047683716,
+                  "renderMs": 0.2999999523162842,
+                  "preparations": [
+                    {
+                      "cost": 5.200000047683716,
+                      "phases": {
+                        "submitMs": 0.10000014305114746,
+                        "submitCalls": 1,
+                        "engineCheckpointMs": 2.200000286102295,
+                        "engineCheckpointCalls": 19,
+                        "checkpointMs": 2.3000001907348633,
+                        "checkpointCalls": 19,
+                        "reconcileMs": 4.799999952316284,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 17,
+                        "advanceMs": 0.2999999523162842,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Jump",
+                  "facing": -1,
+                  "responseMs": 4.099999904632568,
+                  "renderMs": 0.20000004768371582,
+                  "preparations": [
+                    {
+                      "cost": 0.40000009536743164,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.10000014305114746,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.10000014305114746,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.40000009536743164,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                }
+              ]
+            },
+            {
+              "seat": 2,
+              "preupload": {
+                "count": 12,
+                "ms": 83.09999990463257
+              },
+              "actions": [
+                {
+                  "action": "Move",
+                  "facing": 1,
+                  "responseMs": 1.3999998569488525,
+                  "renderMs": 0.2999999523162842,
+                  "preparations": [
+                    {
+                      "cost": 0.19999980926513672,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.09999990463256836,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.09999990463256836,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.19999980926513672,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Attack",
+                  "facing": 1,
+                  "responseMs": 13.600000143051147,
+                  "renderMs": 0.40000009536743164,
+                  "preparations": [
+                    {
+                      "cost": 0.8999998569488525,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.19999980926513672,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.19999980926513672,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.7999999523162842,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Shield",
+                  "facing": 1,
+                  "responseMs": 9.399999856948853,
+                  "renderMs": 0.5,
+                  "preparations": [
+                    {
+                      "cost": 0.7000000476837158,
+                      "phases": {
+                        "submitMs": 0.09999990463256836,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.6000001430511475,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Jump",
+                  "facing": 1,
+                  "responseMs": 2.799999952316284,
+                  "renderMs": 0.20000004768371582,
+                  "preparations": [
+                    {
+                      "cost": 0.7000000476837158,
+                      "phases": {
+                        "submitMs": 0.10000014305114746,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.5,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Move",
+                  "facing": -1,
+                  "responseMs": 11.299999952316284,
+                  "renderMs": 0.20000004768371582,
+                  "preparations": [
+                    {
+                      "cost": 0.5,
+                      "phases": {
+                        "submitMs": 0.09999990463256836,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.2999999523162842,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.2999999523162842,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.40000009536743164,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Attack",
+                  "facing": -1,
+                  "responseMs": 4.700000047683716,
+                  "renderMs": 0.2999999523162842,
+                  "preparations": [
+                    {
+                      "cost": 0.5999999046325684,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.19999980926513672,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.19999980926513672,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.5999999046325684,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Shield",
+                  "facing": -1,
+                  "responseMs": 2.200000047683716,
+                  "renderMs": 0.2999999523162842,
+                  "preparations": [
+                    {
+                      "cost": 0.40000009536743164,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.10000014305114746,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.10000014305114746,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.40000009536743164,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Jump",
+                  "facing": -1,
+                  "responseMs": 8.5,
+                  "renderMs": 0.20000004768371582,
+                  "preparations": [
+                    {
+                      "cost": 4.900000095367432,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "engineCheckpointMs": 2.4000003337860107,
+                        "engineCheckpointCalls": 20,
+                        "checkpointMs": 2.6000001430511475,
+                        "checkpointCalls": 20,
+                        "reconcileMs": 4.599999904632568,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 18,
+                        "advanceMs": 0.3000001907348633,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                }
+              ]
+            },
+            {
+              "seat": 3,
+              "preupload": {
+                "count": 12,
+                "ms": 83.20000004768372
+              },
+              "actions": [
+                {
+                  "action": "Move",
+                  "facing": 1,
+                  "responseMs": 5.599999904632568,
+                  "renderMs": 0.20000004768371582,
+                  "preparations": [
+                    {
+                      "cost": 4.6000001430511475,
+                      "phases": {
+                        "submitMs": 0.09999990463256836,
+                        "submitCalls": 1,
+                        "engineCheckpointMs": 3.3999998569488525,
+                        "engineCheckpointCalls": 25,
+                        "checkpointMs": 3.3999998569488525,
+                        "checkpointCalls": 25,
+                        "reconcileMs": 4.299999952316284,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 23,
+                        "advanceMs": 0.10000014305114746,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Attack",
+                  "facing": 1,
+                  "responseMs": 17,
+                  "renderMs": 0.6999998092651367,
+                  "preparations": [
+                    {
+                      "cost": 1.1000001430511475,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.3000001907348633,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.3000001907348633,
+                        "checkpointCalls": 1,
+                        "advanceMs": 1,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Shield",
+                  "facing": 1,
+                  "responseMs": 14.299999952316284,
+                  "renderMs": 0.5999999046325684,
+                  "preparations": [
+                    {
+                      "cost": 5.300000190734863,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "engineCheckpointMs": 3.0999999046325684,
+                        "engineCheckpointCalls": 19,
+                        "checkpointMs": 3.299999952316284,
+                        "checkpointCalls": 19,
+                        "reconcileMs": 4.3999998569488525,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 17,
+                        "advanceMs": 0.7000000476837158,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Jump",
+                  "facing": 1,
+                  "responseMs": 3.0999999046325684,
+                  "renderMs": 0.2999999523162842,
+                  "preparations": [
+                    {
+                      "cost": 0.7000000476837158,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.3000001907348633,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.7000000476837158,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Move",
+                  "facing": -1,
+                  "responseMs": 10.800000190734863,
+                  "renderMs": 0.3000001907348633,
+                  "preparations": [
+                    {
+                      "cost": 0.2999999523162842,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.10000014305114746,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.10000014305114746,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.2999999523162842,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Attack",
+                  "facing": -1,
+                  "responseMs": 8.799999952316284,
+                  "renderMs": 0.2999999523162842,
+                  "preparations": [
+                    {
+                      "cost": 5.1000001430511475,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "engineCheckpointMs": 2.200000286102295,
+                        "engineCheckpointCalls": 15,
+                        "checkpointMs": 2.200000286102295,
+                        "checkpointCalls": 15,
+                        "reconcileMs": 4.5,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 13,
+                        "advanceMs": 0.5,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Shield",
+                  "facing": -1,
+                  "responseMs": 6.5,
+                  "renderMs": 0.3000001907348633,
+                  "preparations": [
+                    {
+                      "cost": 4.900000095367432,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "engineCheckpointMs": 2.6000001430511475,
+                        "engineCheckpointCalls": 20,
+                        "checkpointMs": 2.700000286102295,
+                        "checkpointCalls": 20,
+                        "reconcileMs": 4.5,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 18,
+                        "advanceMs": 0.20000004768371582,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Jump",
+                  "facing": -1,
+                  "responseMs": 4.099999904632568,
+                  "renderMs": 0.09999990463256836,
+                  "preparations": [
+                    {
+                      "cost": 0.5,
+                      "phases": {
+                        "submitMs": 0.09999990463256836,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.10000014305114746,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.10000014305114746,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.40000009536743164,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "loopy-83-prepared",
+      "passed": true,
+      "cases": [
+        {
+          "name": "online-83-4p-4",
+          "seed": 83,
+          "seats": 4,
+          "characters": [
+            "hulk-hoagie",
+            "mr-wrong",
+            "loopy",
+            "mrs-tasselbottom"
+          ],
+          "convergence": {
+            "passed": true,
+            "tick": 986
+          },
+          "lostEdges": [],
+          "views": [
+            {
+              "seat": 0,
+              "preupload": {
+                "count": 12,
+                "ms": 69.40000009536743
+              },
+              "actions": [
+                {
+                  "action": "Move",
+                  "facing": 1,
+                  "responseMs": 14.299999952316284,
+                  "renderMs": 0.2999999523162842,
+                  "preparations": [
+                    {
+                      "cost": 0.40000009536743164,
+                      "phases": {
+                        "submitMs": 0.09999990463256836,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.09999990463256836,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.09999990463256836,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.20000004768371582,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Attack",
+                  "facing": 1,
+                  "responseMs": 10.299999952316284,
+                  "renderMs": 0.5,
+                  "preparations": [
+                    {
+                      "cost": 1.4000000953674316,
+                      "phases": {
+                        "submitMs": 0.09999990463256836,
+                        "submitCalls": 1,
+                        "reconcileMs": 0.10000014305114746,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 1.0999999046325684,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Shield",
+                  "facing": 1,
+                  "responseMs": 17.59999990463257,
+                  "renderMs": 0.5999999046325684,
+                  "preparations": [
+                    {
+                      "cost": 1,
+                      "phases": {
+                        "submitMs": 0.09999990463256836,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.09999990463256836,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.09999990463256836,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.7999999523162842,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Jump",
+                  "facing": 1,
+                  "responseMs": 14,
+                  "renderMs": 0.19999980926513672,
+                  "preparations": [
+                    {
+                      "cost": 0.7999999523162842,
+                      "phases": {
+                        "submitMs": 0.10000014305114746,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.5999999046325684,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Move",
+                  "facing": -1,
+                  "responseMs": 16.700000047683716,
+                  "renderMs": 0.2999999523162842,
+                  "preparations": [
+                    {
+                      "cost": 0.2999999523162842,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.09999990463256836,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.09999990463256836,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.2999999523162842,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Attack",
+                  "facing": -1,
+                  "responseMs": 6.400000095367432,
+                  "renderMs": 0.20000004768371582,
+                  "preparations": [
+                    {
+                      "cost": 5.099999904632568,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "engineCheckpointMs": 2.1000006198883057,
+                        "engineCheckpointCalls": 20,
+                        "checkpointMs": 2.200000524520874,
+                        "checkpointCalls": 20,
+                        "reconcileMs": 4.6000001430511475,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 18,
+                        "advanceMs": 0.39999985694885254,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Shield",
+                  "facing": -1,
+                  "responseMs": 8,
+                  "renderMs": 0.40000009536743164,
+                  "preparations": [
+                    {
+                      "cost": 0.6000001430511475,
+                      "phases": {
+                        "submitMs": 0.10000014305114746,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.09999990463256836,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.5,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Jump",
+                  "facing": -1,
+                  "responseMs": 14.799999952316284,
+                  "renderMs": 0.09999990463256836,
+                  "preparations": [
+                    {
+                      "cost": 7,
+                      "phases": {
+                        "submitMs": 0.09999990463256836,
+                        "submitCalls": 1,
+                        "engineCheckpointMs": 3.6999995708465576,
+                        "engineCheckpointCalls": 24,
+                        "checkpointMs": 3.8999996185302734,
+                        "checkpointCalls": 24,
+                        "reconcileMs": 6.5,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 22,
+                        "advanceMs": 0.40000009536743164,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                }
+              ]
+            },
+            {
+              "seat": 1,
+              "preupload": {
+                "count": 12,
+                "ms": 82.09999990463257
+              },
+              "actions": [
+                {
+                  "action": "Move",
+                  "facing": 1,
+                  "responseMs": 14.299999952316284,
+                  "renderMs": 0.2999999523162842,
+                  "preparations": [
+                    {
+                      "cost": 0.2999999523162842,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.20000004768371582,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Attack",
+                  "facing": 1,
+                  "responseMs": 10.400000095367432,
+                  "renderMs": 0.40000009536743164,
+                  "preparations": [
+                    {
+                      "cost": 1.2999999523162842,
+                      "phases": {
+                        "submitMs": 0.10000014305114746,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.19999980926513672,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.19999980926513672,
+                        "checkpointCalls": 1,
+                        "advanceMs": 1.1999998092651367,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Shield",
+                  "facing": 1,
+                  "responseMs": 14.5,
+                  "renderMs": 0.8999998569488525,
+                  "preparations": [
+                    {
+                      "cost": 0.7000000476837158,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.09999990463256836,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.09999990463256836,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.7000000476837158,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Jump",
+                  "facing": 1,
+                  "responseMs": 14.299999952316284,
+                  "renderMs": 0.40000009536743164,
+                  "preparations": [
+                    {
+                      "cost": 0.7999999523162842,
+                      "phases": {
+                        "submitMs": 0.10000014305114746,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.19999980926513672,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.19999980926513672,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.6999998092651367,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Move",
+                  "facing": -1,
+                  "responseMs": 16.5,
+                  "renderMs": 0.2999999523162842,
+                  "preparations": [
+                    {
+                      "cost": 0.39999985694885254,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.39999985694885254,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Attack",
+                  "facing": -1,
+                  "responseMs": 2.299999952316284,
+                  "renderMs": 0.39999985694885254,
+                  "preparations": [
+                    {
+                      "cost": 0.7000000476837158,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.2999999523162842,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.2999999523162842,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.5999999046325684,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Shield",
+                  "facing": -1,
+                  "responseMs": 7.900000095367432,
+                  "renderMs": 0.40000009536743164,
+                  "preparations": [
+                    {
+                      "cost": 0.5999999046325684,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.5,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Jump",
+                  "facing": -1,
+                  "responseMs": 8.299999952316284,
+                  "renderMs": 0.2999999523162842,
+                  "preparations": [
+                    {
+                      "cost": 0.40000009536743164,
+                      "phases": {
+                        "submitMs": 0.09999990463256836,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.3000001907348633,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                }
+              ]
+            },
+            {
+              "seat": 2,
+              "preupload": {
+                "count": 12,
+                "ms": 84.09999990463257
+              },
+              "actions": [
+                {
+                  "action": "Move",
+                  "facing": 1,
+                  "responseMs": 14.299999952316284,
+                  "renderMs": 0.20000004768371582,
+                  "preparations": [
+                    {
+                      "cost": 0.39999985694885254,
+                      "phases": {
+                        "submitMs": 0.10000014305114746,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.19999980926513672,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.19999980926513672,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.19999980926513672,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Attack",
+                  "facing": 1,
+                  "responseMs": 9.599999904632568,
+                  "renderMs": 0.5,
+                  "preparations": [
+                    {
+                      "cost": 0.9000000953674316,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.10000014305114746,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.10000014305114746,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.7999999523162842,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Shield",
+                  "facing": 1,
+                  "responseMs": 16.700000047683716,
+                  "renderMs": 0.5,
+                  "preparations": [
+                    {
+                      "cost": 0.7999999523162842,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.09999990463256836,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.09999990463256836,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.6999998092651367,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Jump",
+                  "facing": 1,
+                  "responseMs": 14.100000143051147,
+                  "renderMs": 0.20000004768371582,
+                  "preparations": [
+                    {
+                      "cost": 0.7999999523162842,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.7999999523162842,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Move",
+                  "facing": -1,
+                  "responseMs": 16.59999990463257,
+                  "renderMs": 0.2999999523162842,
+                  "preparations": [
+                    {
+                      "cost": 0.5,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.2999999523162842,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.2999999523162842,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.5,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Attack",
+                  "facing": -1,
+                  "responseMs": 7.400000095367432,
+                  "renderMs": 0.3000001907348633,
+                  "preparations": [
+                    {
+                      "cost": 5.799999952316284,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "engineCheckpointMs": 2.799999952316284,
+                        "engineCheckpointCalls": 22,
+                        "checkpointMs": 2.999999761581421,
+                        "checkpointCalls": 22,
+                        "reconcileMs": 5.3999998569488525,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 20,
+                        "advanceMs": 0.2999999523162842,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Shield",
+                  "facing": -1,
+                  "responseMs": 8.200000047683716,
+                  "renderMs": 0.2999999523162842,
+                  "preparations": [
+                    {
+                      "cost": 0.7000000476837158,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.6000001430511475,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Jump",
+                  "facing": -1,
+                  "responseMs": 8.700000047683716,
+                  "renderMs": 0.2999999523162842,
+                  "preparations": [
+                    {
+                      "cost": 0.5,
+                      "phases": {
+                        "submitMs": 0.09999990463256836,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.09999990463256836,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.09999990463256836,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.40000009536743164,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                }
+              ]
+            },
+            {
+              "seat": 3,
+              "preupload": {
+                "count": 12,
+                "ms": 81.5
+              },
+              "actions": [
+                {
+                  "action": "Move",
+                  "facing": 1,
+                  "responseMs": 14.200000047683716,
+                  "renderMs": 0.20000004768371582,
+                  "preparations": [
+                    {
+                      "cost": 0.2999999523162842,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.19999980926513672,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.19999980926513672,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.2999999523162842,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Attack",
+                  "facing": 1,
+                  "responseMs": 10.299999952316284,
+                  "renderMs": 0.5,
+                  "preparations": [
+                    {
+                      "cost": 1,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.2999999523162842,
+                        "checkpointCalls": 1,
+                        "advanceMs": 1,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Shield",
+                  "facing": 1,
+                  "responseMs": 17.399999856948853,
+                  "renderMs": 0.5999999046325684,
+                  "preparations": [
+                    {
+                      "cost": 0.7999999523162842,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.2999999523162842,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.2999999523162842,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.7000000476837158,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Jump",
+                  "facing": 1,
+                  "responseMs": 13.799999952316284,
+                  "renderMs": 0.19999980926513672,
+                  "preparations": [
+                    {
+                      "cost": 0.5999999046325684,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.5,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Move",
+                  "facing": -1,
+                  "responseMs": 16.600000143051147,
+                  "renderMs": 0.2999999523162842,
+                  "preparations": [
+                    {
+                      "cost": 0.5999999046325684,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.10000014305114746,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.5,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Attack",
+                  "facing": -1,
+                  "responseMs": 8.600000143051147,
+                  "renderMs": 0.40000009536743164,
+                  "preparations": [
+                    {
+                      "cost": 7,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "engineCheckpointMs": 3.000000238418579,
+                        "engineCheckpointCalls": 21,
+                        "checkpointMs": 3.200000286102295,
+                        "checkpointCalls": 21,
+                        "reconcileMs": 6.400000095367432,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 19,
+                        "advanceMs": 0.5,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Shield",
+                  "facing": -1,
+                  "responseMs": 7.799999952316284,
+                  "renderMs": 0.2999999523162842,
+                  "preparations": [
+                    {
+                      "cost": 0.6000001430511475,
+                      "phases": {
+                        "submitMs": 0.10000014305114746,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.5,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Jump",
+                  "facing": -1,
+                  "responseMs": 8.399999856948853,
+                  "renderMs": 0.19999980926513672,
+                  "preparations": [
+                    {
+                      "cost": 0.40000009536743164,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.09999990463256836,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.09999990463256836,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.2999999523162842,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "zane-17-prepared",
+      "passed": true,
+      "cases": [
+        {
+          "name": "online-17-4p-8",
+          "seed": 17,
+          "seats": 4,
+          "characters": [
+            "zane-corvo",
+            "velvet-reply",
+            "all-rounder",
+            "abe-lincoln"
+          ],
+          "convergence": {
+            "passed": true,
+            "tick": 957
+          },
+          "lostEdges": [],
+          "views": [
+            {
+              "seat": 0,
+              "preupload": {
+                "count": 13,
+                "ms": 84.70000004768372
+              },
+              "actions": [
+                {
+                  "action": "Move",
+                  "facing": 1,
+                  "responseMs": 9.700000047683716,
+                  "renderMs": 0.2999999523162842,
+                  "preparations": [
+                    {
+                      "cost": 0.40000009536743164,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.3000001907348633,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Attack",
+                  "facing": 1,
+                  "responseMs": 5.700000047683716,
+                  "renderMs": 0.5,
+                  "preparations": [
+                    {
+                      "cost": 0.8999998569488525,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.19999980926513672,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.19999980926513672,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.8999998569488525,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Shield",
+                  "facing": 1,
+                  "responseMs": 16.699999809265137,
+                  "renderMs": 0.39999985694885254,
+                  "preparations": [
+                    {
+                      "cost": 0.7000000476837158,
+                      "phases": {
+                        "submitMs": 0.10000014305114746,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.09999990463256836,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.09999990463256836,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.5999999046325684,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Jump",
+                  "facing": 1,
+                  "responseMs": 6.200000047683716,
+                  "renderMs": 0.20000004768371582,
+                  "preparations": [
+                    {
+                      "cost": 1.1999998092651367,
+                      "phases": {
+                        "submitMs": 0.09999990463256836,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.5,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.5,
+                        "checkpointCalls": 1,
+                        "advanceMs": 1.0999999046325684,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Move",
+                  "facing": -1,
+                  "responseMs": 8.099999904632568,
+                  "renderMs": 0.2999999523162842,
+                  "preparations": [
+                    {
+                      "cost": 5.5,
+                      "phases": {
+                        "submitMs": 0.09999990463256836,
+                        "submitCalls": 1,
+                        "engineCheckpointMs": 2.4000000953674316,
+                        "engineCheckpointCalls": 18,
+                        "checkpointMs": 2.799999952316284,
+                        "checkpointCalls": 18,
+                        "reconcileMs": 5.200000047683716,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 16,
+                        "advanceMs": 0.20000004768371582,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Attack",
+                  "facing": -1,
+                  "responseMs": 7.299999952316284,
+                  "renderMs": 0.20000004768371582,
+                  "preparations": [
+                    {
+                      "cost": 5,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "engineCheckpointMs": 2.299999475479126,
+                        "engineCheckpointCalls": 19,
+                        "checkpointMs": 2.5999999046325684,
+                        "checkpointCalls": 19,
+                        "reconcileMs": 4.599999904632568,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 17,
+                        "advanceMs": 0.3000001907348633,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Shield",
+                  "facing": -1,
+                  "responseMs": 4.599999904632568,
+                  "renderMs": 0.2999999523162842,
+                  "preparations": [
+                    {
+                      "cost": 0.5,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.5,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Jump",
+                  "facing": -1,
+                  "responseMs": 4,
+                  "renderMs": 0.20000004768371582,
+                  "preparations": [
+                    {
+                      "cost": 0.6000001430511475,
+                      "phases": {
+                        "submitMs": 0.10000014305114746,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.5,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                }
+              ]
+            },
+            {
+              "seat": 1,
+              "preupload": {
+                "count": 13,
+                "ms": 92.59999990463257
+              },
+              "actions": [
+                {
+                  "action": "Move",
+                  "facing": 1,
+                  "responseMs": 9.799999952316284,
+                  "renderMs": 0.40000009536743164,
+                  "preparations": [
+                    {
+                      "cost": 0.3000001907348633,
+                      "phases": {
+                        "submitMs": 0.10000014305114746,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.09999990463256836,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.20000004768371582,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Attack",
+                  "facing": 1,
+                  "responseMs": 5.5,
+                  "renderMs": 0.40000009536743164,
+                  "preparations": [
+                    {
+                      "cost": 0.8999998569488525,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.19999980926513672,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.19999980926513672,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.7999999523162842,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Shield",
+                  "facing": 1,
+                  "responseMs": 12.899999856948853,
+                  "renderMs": 0.5,
+                  "preparations": [
+                    {
+                      "cost": 0.7000000476837158,
+                      "phases": {
+                        "submitMs": 0.10000014305114746,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.5999999046325684,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Jump",
+                  "facing": 1,
+                  "responseMs": 5.5,
+                  "renderMs": 0.20000004768371582,
+                  "preparations": [
+                    {
+                      "cost": 0.7000000476837158,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.7000000476837158,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Move",
+                  "facing": -1,
+                  "responseMs": 9.199999809265137,
+                  "renderMs": 0.19999980926513672,
+                  "preparations": [
+                    {
+                      "cost": 6.5,
+                      "phases": {
+                        "submitMs": 0.09999990463256836,
+                        "submitCalls": 1,
+                        "engineCheckpointMs": 3.1000001430511475,
+                        "engineCheckpointCalls": 23,
+                        "checkpointMs": 3.200000047683716,
+                        "checkpointCalls": 23,
+                        "reconcileMs": 6.099999904632568,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 21,
+                        "advanceMs": 0.3000001907348633,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Attack",
+                  "facing": -1,
+                  "responseMs": 10.900000095367432,
+                  "renderMs": 0.3000001907348633,
+                  "preparations": [
+                    {
+                      "cost": 8.200000047683716,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "engineCheckpointMs": 3.8999993801116943,
+                        "engineCheckpointCalls": 26,
+                        "checkpointMs": 4.09999942779541,
+                        "checkpointCalls": 26,
+                        "reconcileMs": 7.900000095367432,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 24,
+                        "advanceMs": 0.2999999523162842,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Shield",
+                  "facing": -1,
+                  "responseMs": 10.5,
+                  "renderMs": 0.2999999523162842,
+                  "preparations": [
+                    {
+                      "cost": 6.599999904632568,
+                      "phases": {
+                        "submitMs": 0.09999990463256836,
+                        "submitCalls": 1,
+                        "engineCheckpointMs": 3.3000004291534424,
+                        "engineCheckpointCalls": 22,
+                        "checkpointMs": 3.4000003337860107,
+                        "checkpointCalls": 22,
+                        "reconcileMs": 6.200000047683716,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 20,
+                        "advanceMs": 0.2999999523162842,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Jump",
+                  "facing": -1,
+                  "responseMs": 3.6000001430511475,
+                  "renderMs": 0.20000004768371582,
+                  "preparations": [
+                    {
+                      "cost": 0.39999985694885254,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.10000014305114746,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.39999985694885254,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                }
+              ]
+            },
+            {
+              "seat": 2,
+              "preupload": {
+                "count": 13,
+                "ms": 89.19999980926514
+              },
+              "actions": [
+                {
+                  "action": "Move",
+                  "facing": 1,
+                  "responseMs": 9.799999952316284,
+                  "renderMs": 0.20000004768371582,
+                  "preparations": [
+                    {
+                      "cost": 0.39999985694885254,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.19999980926513672,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.19999980926513672,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.2999999523162842,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Attack",
+                  "facing": 1,
+                  "responseMs": 8.599999904632568,
+                  "renderMs": 0.2999999523162842,
+                  "preparations": [
+                    {
+                      "cost": 3.8999998569488525,
+                      "phases": {
+                        "submitMs": 0.09999990463256836,
+                        "submitCalls": 1,
+                        "engineCheckpointMs": 2.299999952316284,
+                        "engineCheckpointCalls": 18,
+                        "checkpointMs": 2.4000000953674316,
+                        "checkpointCalls": 18,
+                        "reconcileMs": 3.0999999046325684,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 16,
+                        "advanceMs": 0.7000000476837158,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Shield",
+                  "facing": 1,
+                  "responseMs": 13.699999809265137,
+                  "renderMs": 0.39999985694885254,
+                  "preparations": [
+                    {
+                      "cost": 0.5999999046325684,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.09999990463256836,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.09999990463256836,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.5999999046325684,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Jump",
+                  "facing": 1,
+                  "responseMs": 1.4000000953674316,
+                  "renderMs": 0.3000001907348633,
+                  "preparations": [
+                    {
+                      "cost": 0.6000001430511475,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.6000001430511475,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Move",
+                  "facing": -1,
+                  "responseMs": 3,
+                  "renderMs": 0.3000001907348633,
+                  "preparations": [
+                    {
+                      "cost": 0.39999985694885254,
+                      "phases": {
+                        "submitMs": 0.09999990463256836,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.2999999523162842,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Attack",
+                  "facing": -1,
+                  "responseMs": 8,
+                  "renderMs": 0.20000004768371582,
+                  "preparations": [
+                    {
+                      "cost": 5.700000047683716,
+                      "phases": {
+                        "submitMs": 0.10000014305114746,
+                        "submitCalls": 1,
+                        "engineCheckpointMs": 2.6999998092651367,
+                        "engineCheckpointCalls": 22,
+                        "checkpointMs": 3.0999999046325684,
+                        "checkpointCalls": 22,
+                        "reconcileMs": 5.200000047683716,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 20,
+                        "advanceMs": 0.39999985694885254,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Shield",
+                  "facing": -1,
+                  "responseMs": 11.599999904632568,
+                  "renderMs": 0.2999999523162842,
+                  "preparations": [
+                    {
+                      "cost": 7.5,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "engineCheckpointMs": 3.3000004291534424,
+                        "engineCheckpointCalls": 27,
+                        "checkpointMs": 3.500000238418579,
+                        "checkpointCalls": 27,
+                        "reconcileMs": 7.199999809265137,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 25,
+                        "advanceMs": 0.3000001907348633,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Jump",
+                  "facing": -1,
+                  "responseMs": 3.6000001430511475,
+                  "renderMs": 0.20000004768371582,
+                  "preparations": [
+                    {
+                      "cost": 0.5,
+                      "phases": {
+                        "submitMs": 0.09999990463256836,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.3000001907348633,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.3000001907348633,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.40000009536743164,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                }
+              ]
+            },
+            {
+              "seat": 3,
+              "preupload": {
+                "count": 13,
+                "ms": 90.90000009536743
+              },
+              "actions": [
+                {
+                  "action": "Move",
+                  "facing": 1,
+                  "responseMs": 9.899999856948853,
+                  "renderMs": 0.20000004768371582,
+                  "preparations": [
+                    {
+                      "cost": 0.2999999523162842,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.09999990463256836,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.2999999523162842,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Attack",
+                  "facing": 1,
+                  "responseMs": 5.8999998569488525,
+                  "renderMs": 0.39999985694885254,
+                  "preparations": [
+                    {
+                      "cost": 0.9000000953674316,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.3000001907348633,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.9000000953674316,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Shield",
+                  "facing": 1,
+                  "responseMs": 12.399999856948853,
+                  "renderMs": 0.39999985694885254,
+                  "preparations": [
+                    {
+                      "cost": 0.7000000476837158,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.6000001430511475,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Jump",
+                  "facing": 1,
+                  "responseMs": 5.5,
+                  "renderMs": 0.3000001907348633,
+                  "preparations": [
+                    {
+                      "cost": 0.7000000476837158,
+                      "phases": {
+                        "submitMs": 0.10000014305114746,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.10000014305114746,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.10000014305114746,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.5999999046325684,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Move",
+                  "facing": -1,
+                  "responseMs": 3.299999952316284,
+                  "renderMs": 0.2999999523162842,
+                  "preparations": [
+                    {
+                      "cost": 0.5,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.40000009536743164,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Attack",
+                  "facing": -1,
+                  "responseMs": 3,
+                  "renderMs": 0.19999980926513672,
+                  "preparations": [
+                    {
+                      "cost": 0.5,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.2999999523162842,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.2999999523162842,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.5,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Shield",
+                  "facing": -1,
+                  "responseMs": 9.200000047683716,
+                  "renderMs": 0.40000009536743164,
+                  "preparations": [
+                    {
+                      "cost": 5.200000047683716,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "engineCheckpointMs": 2.5,
+                        "engineCheckpointCalls": 20,
+                        "checkpointMs": 2.799999952316284,
+                        "checkpointCalls": 20,
+                        "reconcileMs": 4.799999952316284,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 18,
+                        "advanceMs": 0.40000009536743164,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                },
+                {
+                  "action": "Jump",
+                  "facing": -1,
+                  "responseMs": 3.700000047683716,
+                  "renderMs": 0.20000004768371582,
+                  "preparations": [
+                    {
+                      "cost": 0.40000009536743164,
+                      "phases": {
+                        "submitMs": 0,
+                        "submitCalls": 1,
+                        "reconcileMs": 0,
+                        "reconcileCalls": 1,
+                        "replayedTicks": 0,
+                        "engineCheckpointMs": 0.20000004768371582,
+                        "engineCheckpointCalls": 1,
+                        "checkpointMs": 0.20000004768371582,
+                        "checkpointCalls": 1,
+                        "advanceMs": 0.40000009536743164,
+                        "advanceCalls": 1
+                      }
+                    }
+                  ],
+                  "uploads": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "main": [
+    {
+      "name": "2p",
+      "passed": true,
+      "convergence": {
+        "passed": true,
+        "tick": 2480,
+        "clients": 2,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "replay": {
+        "pulses": 3,
+        "exactOneTickPulses": 3,
+        "acceptedEdges": 6,
+        "totalEdges": 6,
+        "finiteResponses": true,
+        "passed": true
+      },
+      "lostEdges": [],
+      "landings": [
+        {
+          "seat": 0,
+          "local": true,
+          "headBefore": 481,
+          "headAfter": 482,
+          "sourceBefore": 481,
+          "sourceAfter": 482,
+          "yBefore": 458.5,
+          "yAfter": 472,
+          "step": 13.5,
+          "clip": "land_heavy"
+        },
+        {
+          "seat": 1,
+          "local": false,
+          "headBefore": 491,
+          "headAfter": 492,
+          "sourceBefore": 481,
+          "sourceAfter": 482,
+          "yBefore": 458.4188409931691,
+          "yAfter": 472,
+          "step": 13.581159006830887,
+          "clip": "land_heavy"
+        }
+      ],
+      "views": [
+        {
+          "actionsMs": [
+            11.699999809265137,
+            7.5,
+            8.099999904632568,
+            8.800000190734863,
+            4.200000047683716,
+            2.1999998092651367
+          ],
+          "platform": {
+            "maxRenderedVerticalStep": 22.75,
+            "frames": 62,
+            "remoteCorrectionSamples": 0,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 0,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 0
+          },
+          "readyMarks": [
+            {
+              "time": 6466.600000143051,
+              "id": 1
+            }
+          ],
+          "fighterUploads": [
+            {
+              "time": 6418.700000047684,
+              "cost": 11.5,
+              "width": 2048,
+              "height": 2048,
+              "uid": 12,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 6430.300000190735,
+              "cost": 11.5,
+              "width": 2048,
+              "height": 2048,
+              "uid": 10,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 6442.5,
+              "cost": 12.199999809265137,
+              "width": 2048,
+              "height": 2048,
+              "uid": 11,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 6448.5,
+              "cost": 5.900000095367432,
+              "width": 2048,
+              "height": 2048,
+              "uid": 9,
+              "fighter": true,
+              "phase": "outside-workload"
+            }
+          ],
+          "uploadsAfterReady": 0,
+          "inMatchUploads": 0,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "recovery": {
+            "drops": 0,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 0,
+            "historicalProximityAborts": 0,
+            "tick": 2431
+          }
+        },
+        {
+          "actionsMs": [
+            7.3999998569488525,
+            5.6000001430511475,
+            9.200000047683716,
+            7.599999904632568,
+            6.800000190734863,
+            9.5
+          ],
+          "platform": {
+            "maxRenderedVerticalStep": 18.269143403828878,
+            "frames": 62,
+            "remoteCorrectionSamples": 12,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 78,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "readyMarks": [
+            {
+              "time": 2001.2000000476837,
+              "id": 1
+            }
+          ],
+          "fighterUploads": [
+            {
+              "time": 1961.2000000476837,
+              "cost": 11.099999904632568,
+              "width": 2048,
+              "height": 2048,
+              "uid": 12,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 1973,
+              "cost": 11.599999904632568,
+              "width": 2048,
+              "height": 2048,
+              "uid": 8,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 1978.6000001430511,
+              "cost": 5.5,
+              "width": 2048,
+              "height": 2048,
+              "uid": 11,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 1990,
+              "cost": 11.299999952316284,
+              "width": 2048,
+              "height": 2048,
+              "uid": 10,
+              "fighter": true,
+              "phase": "outside-workload"
+            }
+          ],
+          "uploadsAfterReady": 0,
+          "inMatchUploads": 0,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "recovery": {
+            "drops": 1,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 16,
+            "historicalProximityAborts": 0,
+            "tick": 2426
+          }
+        }
+      ]
+    },
+    {
+      "name": "4p",
+      "passed": true,
+      "convergence": {
+        "passed": true,
+        "tick": 3221,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "replay": {
+        "pulses": 3,
+        "exactOneTickPulses": 3,
+        "acceptedEdges": 6,
+        "totalEdges": 6,
+        "finiteResponses": true,
+        "passed": true
+      },
+      "lostEdges": [],
+      "landings": [
+        {
+          "seat": 0,
+          "local": true,
+          "headBefore": 1163,
+          "headAfter": 1164,
+          "sourceBefore": 1163,
+          "sourceAfter": 1164,
+          "yBefore": 458.5,
+          "yAfter": 472,
+          "step": 13.5,
+          "clip": "land_heavy"
+        },
+        {
+          "seat": 1,
+          "local": false,
+          "headBefore": 1180,
+          "headAfter": 1181,
+          "sourceBefore": 1163,
+          "sourceAfter": 1164,
+          "yBefore": 458.5,
+          "yAfter": 472,
+          "step": 13.5,
+          "clip": "land_heavy"
+        },
+        {
+          "seat": 2,
+          "local": false,
+          "headBefore": 1165,
+          "headAfter": 1166,
+          "sourceBefore": 1143,
+          "sourceAfter": 1166,
+          "yBefore": 322,
+          "yAfter": 472,
+          "step": 150,
+          "clip": "land_heavy"
+        },
+        {
+          "seat": 3,
+          "local": false,
+          "headBefore": 1175,
+          "headAfter": 1176,
+          "sourceBefore": 1163,
+          "sourceAfter": 1164,
+          "yBefore": 458.5,
+          "yAfter": 472,
+          "step": 13.5,
+          "clip": "land_heavy"
+        }
+      ],
+      "views": [
+        {
+          "actionsMs": [
+            2.0999999046325684,
+            25.700000047683716,
+            3.5,
+            10.099999904632568,
+            18.90000009536743,
+            2.4000000953674316
+          ],
+          "platform": {
+            "maxRenderedVerticalStep": 13.5,
+            "frames": 61,
+            "remoteCorrectionSamples": 0,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 0,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 0
+          },
+          "readyMarks": [
+            {
+              "time": 9963.199999809265,
+              "id": 1
+            }
+          ],
+          "fighterUploads": [
+            {
+              "time": 9471,
+              "cost": 12.5,
+              "width": 2048,
+              "height": 2048,
+              "uid": 14,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 9483.299999952316,
+              "cost": 12.199999809265137,
+              "width": 2048,
+              "height": 2048,
+              "uid": 11,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 9491.899999856949,
+              "cost": 8.299999952316284,
+              "width": 2048,
+              "height": 2048,
+              "uid": 15,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 9503.899999856949,
+              "cost": 11.799999952316284,
+              "width": 2048,
+              "height": 2048,
+              "uid": 9,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 9516.199999809265,
+              "cost": 11.400000095367432,
+              "width": 2048,
+              "height": 2048,
+              "uid": 16,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 9537.699999809265,
+              "cost": 21.300000190734863,
+              "width": 2048,
+              "height": 2048,
+              "uid": 17,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 9544.599999904633,
+              "cost": 6.800000190734863,
+              "width": 2048,
+              "height": 2048,
+              "uid": 18,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 9555.299999952316,
+              "cost": 10.5,
+              "width": 2048,
+              "height": 2048,
+              "uid": 10,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 9562.799999952316,
+              "cost": 6.6000001430511475,
+              "width": 2048,
+              "height": 2048,
+              "uid": 20,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 9583.599999904633,
+              "cost": 20.5,
+              "width": 2048,
+              "height": 2048,
+              "uid": 12,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 9602.599999904633,
+              "cost": 18.799999952316284,
+              "width": 2048,
+              "height": 2048,
+              "uid": 19,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 9620.899999856949,
+              "cost": 18.09999990463257,
+              "width": 2048,
+              "height": 2048,
+              "uid": 13,
+              "fighter": true,
+              "phase": "outside-workload"
+            }
+          ],
+          "uploadsAfterReady": 0,
+          "inMatchUploads": 0,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "recovery": {
+            "drops": 0,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 0,
+            "historicalProximityAborts": 0,
+            "tick": 3104
+          }
+        },
+        {
+          "actionsMs": [
+            15.599999904632568,
+            3.5,
+            5.5,
+            7,
+            9.600000143051147,
+            9.699999809265137
+          ],
+          "platform": {
+            "maxRenderedVerticalStep": 18.850000000000023,
+            "frames": 61,
+            "remoteCorrectionSamples": 14,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 150,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "readyMarks": [
+            {
+              "time": 5618.700000047684,
+              "id": 1
+            }
+          ],
+          "fighterUploads": [
+            {
+              "time": 5119.700000047684,
+              "cost": 12.5,
+              "width": 2048,
+              "height": 2048,
+              "uid": 14,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 5132.299999952316,
+              "cost": 12.5,
+              "width": 2048,
+              "height": 2048,
+              "uid": 10,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 5145.799999952316,
+              "cost": 13.5,
+              "width": 2048,
+              "height": 2048,
+              "uid": 15,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 5154,
+              "cost": 8,
+              "width": 2048,
+              "height": 2048,
+              "uid": 9,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 5166.400000095367,
+              "cost": 11.400000095367432,
+              "width": 2048,
+              "height": 2048,
+              "uid": 18,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 5187.799999952316,
+              "cost": 21.200000047683716,
+              "width": 2048,
+              "height": 2048,
+              "uid": 16,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 5206.700000047684,
+              "cost": 18.800000190734863,
+              "width": 2048,
+              "height": 2048,
+              "uid": 17,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 5227.200000047684,
+              "cost": 20.299999952316284,
+              "width": 2048,
+              "height": 2048,
+              "uid": 11,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 5247.600000143051,
+              "cost": 19.600000143051147,
+              "width": 2048,
+              "height": 2048,
+              "uid": 19,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 5255.400000095367,
+              "cost": 7.599999904632568,
+              "width": 2048,
+              "height": 2048,
+              "uid": 12,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 5274.100000143051,
+              "cost": 18.40000009536743,
+              "width": 2048,
+              "height": 2048,
+              "uid": 20,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 5283,
+              "cost": 8.699999809265137,
+              "width": 2048,
+              "height": 2048,
+              "uid": 13,
+              "fighter": true,
+              "phase": "outside-workload"
+            }
+          ],
+          "uploadsAfterReady": 0,
+          "inMatchUploads": 0,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "recovery": {
+            "drops": 1,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 22,
+            "historicalProximityAborts": 0,
+            "tick": 3108
+          }
+        },
+        {
+          "actionsMs": [],
+          "platform": {
+            "maxRenderedVerticalStep": 150,
+            "frames": 61,
+            "remoteCorrectionSamples": 14,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 150,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "readyMarks": [
+            {
+              "time": 4327.799999952316,
+              "id": 1
+            }
+          ],
+          "fighterUploads": [
+            {
+              "time": 3823.9000000953674,
+              "cost": 14.200000047683716,
+              "width": 2048,
+              "height": 2048,
+              "uid": 14,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 3838,
+              "cost": 14,
+              "width": 2048,
+              "height": 2048,
+              "uid": 11,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 3850.9000000953674,
+              "cost": 12.900000095367432,
+              "width": 2048,
+              "height": 2048,
+              "uid": 15,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 3863.2000000476837,
+              "cost": 12.099999904632568,
+              "width": 2048,
+              "height": 2048,
+              "uid": 9,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 3871,
+              "cost": 7,
+              "width": 2048,
+              "height": 2048,
+              "uid": 16,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 3892.5999999046326,
+              "cost": 21.5,
+              "width": 2048,
+              "height": 2048,
+              "uid": 17,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 3910.7000000476837,
+              "cost": 17.799999952316284,
+              "width": 2048,
+              "height": 2048,
+              "uid": 18,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 3931.0999999046326,
+              "cost": 20.200000047683716,
+              "width": 2048,
+              "height": 2048,
+              "uid": 10,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 3951.9000000953674,
+              "cost": 20,
+              "width": 2048,
+              "height": 2048,
+              "uid": 19,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 3970.5,
+              "cost": 18.299999952316284,
+              "width": 2048,
+              "height": 2048,
+              "uid": 12,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 3986.2999999523163,
+              "cost": 15.700000047683716,
+              "width": 2048,
+              "height": 2048,
+              "uid": 20,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 3995.7999999523163,
+              "cost": 9.099999904632568,
+              "width": 2048,
+              "height": 2048,
+              "uid": 13,
+              "fighter": true,
+              "phase": "outside-workload"
+            }
+          ],
+          "uploadsAfterReady": 0,
+          "inMatchUploads": 0,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "recovery": {
+            "drops": 1,
+            "contacts": 12,
+            "aborts": 1,
+            "maxLag": 22,
+            "historicalProximityAborts": 0,
+            "tick": 3105
+          }
+        },
+        {
+          "actionsMs": [],
+          "platform": {
+            "maxRenderedVerticalStep": 18.850000000000023,
+            "frames": 61,
+            "remoteCorrectionSamples": 1,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 99.44999999999999,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "readyMarks": [
+            {
+              "time": 2882.699999809265,
+              "id": 1
+            }
+          ],
+          "fighterUploads": [
+            {
+              "time": 2509.0999999046326,
+              "cost": 13.099999904632568,
+              "width": 2048,
+              "height": 2048,
+              "uid": 15,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 2522,
+              "cost": 12.799999952316284,
+              "width": 2048,
+              "height": 2048,
+              "uid": 14,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 2535,
+              "cost": 12.899999856948853,
+              "width": 2048,
+              "height": 2048,
+              "uid": 16,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 2543.0999999046326,
+              "cost": 8,
+              "width": 2048,
+              "height": 2048,
+              "uid": 9,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 2556.2999999523163,
+              "cost": 12.5,
+              "width": 2048,
+              "height": 2048,
+              "uid": 11,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 2577.5999999046326,
+              "cost": 21.100000143051147,
+              "width": 2048,
+              "height": 2048,
+              "uid": 17,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 2595.5999999046326,
+              "cost": 17.90000009536743,
+              "width": 2048,
+              "height": 2048,
+              "uid": 19,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 2606,
+              "cost": 10.100000143051147,
+              "width": 2048,
+              "height": 2048,
+              "uid": 10,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 2627.7999999523163,
+              "cost": 20.700000047683716,
+              "width": 2048,
+              "height": 2048,
+              "uid": 20,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 2637.199999809265,
+              "cost": 9.200000047683716,
+              "width": 2048,
+              "height": 2048,
+              "uid": 12,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 2645.5999999046326,
+              "cost": 8.200000047683716,
+              "width": 2048,
+              "height": 2048,
+              "uid": 18,
+              "fighter": true,
+              "phase": "outside-workload"
+            },
+            {
+              "time": 2664.5999999046326,
+              "cost": 18.90000009536743,
+              "width": 2048,
+              "height": 2048,
+              "uid": 13,
+              "fighter": true,
+              "phase": "outside-workload"
+            }
+          ],
+          "uploadsAfterReady": 0,
+          "inMatchUploads": 0,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "recovery": {
+            "drops": 1,
+            "contacts": 12,
+            "aborts": 0,
+            "maxLag": 18,
+            "historicalProximityAborts": 0,
+            "tick": 3102
+          }
+        }
+      ]
+    }
+  ],
+  "paired": {
+    "passed": true,
+    "cases": [
+      {
+        "seats": 2,
+        "views": [
+          {
+            "contacts": 26,
+            "played": 26,
+            "unmatched": 0,
+            "restarts": 0,
+            "idleLeakage": 0,
+            "freezeViolations": 0,
+            "incoherentPairs": 0,
+            "resyncs": 0
+          },
+          {
+            "contacts": 26,
+            "played": 26,
+            "unmatched": 0,
+            "restarts": 0,
+            "idleLeakage": 0,
+            "freezeViolations": 0,
+            "incoherentPairs": 0,
+            "resyncs": 0
+          }
+        ]
+      },
+      {
+        "seats": 4,
+        "views": [
+          {
+            "contacts": 26,
+            "played": 26,
+            "unmatched": 0,
+            "restarts": 0,
+            "idleLeakage": 0,
+            "freezeViolations": 0,
+            "incoherentPairs": 0,
+            "resyncs": 0
+          },
+          {
+            "contacts": 26,
+            "played": 26,
+            "unmatched": 0,
+            "restarts": 0,
+            "idleLeakage": 0,
+            "freezeViolations": 0,
+            "incoherentPairs": 0,
+            "resyncs": 0
+          },
+          {
+            "contacts": 26,
+            "played": 26,
+            "unmatched": 0,
+            "restarts": 0,
+            "idleLeakage": 0,
+            "freezeViolations": 0,
+            "incoherentPairs": 0,
+            "resyncs": 0
+          },
+          {
+            "contacts": 26,
+            "played": 26,
+            "unmatched": 0,
+            "restarts": 0,
+            "idleLeakage": 0,
+            "freezeViolations": 0,
+            "incoherentPairs": 0,
+            "resyncs": 0
+          }
+        ]
+      }
+    ]
+  },
+  "lifecycle": {
+    "passed": true,
+    "checks": 7,
+    "upstreamMs": 120,
+    "commandMs": 120,
+    "authorityMs": 200
+  },
+  "forcedStall": {
+    "passed": true,
+    "resultCache": {
+      "phase": "result",
+      "winner": "player_1796256310865_73ibn0",
+      "mode": "legacy",
+      "cachePhase": "result",
+      "canonicalResultAuthorities": 1,
+      "rawCacheEmpty": true,
+      "source": "canonical-result"
+    }
+  },
+  "visualFailure": {
+    "step": 150,
+    "before": {
+      "time": 26759.5,
+      "head": 1165,
+      "source": 1143,
+      "y": 322,
+      "grounded": false
+    },
+    "after": {
+      "time": 26774.700000047684,
+      "head": 1166,
+      "source": 1166,
+      "y": 472,
+      "grounded": true
+    },
+    "actors": [
+      {
+        "slot": 0,
+        "x": 415,
+        "y": 472,
+        "stocks": 3,
+        "ko": false
+      },
+      {
+        "slot": 1,
+        "x": 865,
+        "y": 472,
+        "stocks": 3,
+        "ko": false
+      },
+      {
+        "slot": 2,
+        "x": 234.2688414587949,
+        "y": 472,
+        "stocks": 3,
+        "ko": false
+      },
+      {
+        "slot": 3,
+        "x": 1045.3694467959087,
+        "y": 472,
+        "stocks": 3,
+        "ko": false
+      }
+    ],
+    "authorityDeliveries": [
+      {
+        "direction": "down-event",
+        "event": "canonical:authority",
+        "queuedAt": 26627.400000095367,
+        "deliveredAt": 26760.200000047684
+      }
+    ],
+    "recovery": {
+      "drops": 1,
+      "contacts": 12,
+      "aborts": 1,
+      "maxLag": 22,
+      "historicalProximityAborts": 0,
+      "tick": 3105
+    },
+    "inference": "Abort coincides with authority delivery; source lag22 is below24 and live local separation is180.73 (>180), with no stock/KO change or historical-proximity abort. Unavailable retired history is the likely guard. Exact abort-reason/checkpoint-availability telemetry was absent; do not invent it."
+  },
+  "bundle": {
+    "beforeMainKB": 862.31,
+    "beforeGzipKB": 256.89,
+    "afterMainKB": 965.64,
+    "afterGzipKB": 286.32,
+    "note": "Prepare-system registration adds code and preparation latency; artwork payloads unchanged. Cold/deployed load not requalified."
+  },
+  "limits": [
+    "The original78.1ms Shield/51.3ms Move tails remain preserved, not proven eliminated.",
+    "Three prepared4p diagnostic rooms cover96 native actions; the full60-lineup/1,360-sample matrix predates these changes.",
+    "Final4p functional transport/convergence passed but one observer failed visual continuity with a150-unit snap. This blocks visual signoff.",
+    "Profile and microbenchmark numbers isolate components; unequal runs do not establish statistical local/WAN latency equivalence.",
+    "GPU preparation shifts69–114ms per tested context into the pre-fight wait and grows the main bundle by29.43KB gzip. GPU residency, slower devices and deployed cold loading remain qualification work.",
+    "Paired/lifecycle stress gates overlapped the final client verification; their functional assertions are retained, not their timing as an idle-machine performance baseline. Final actual-main-scene timing checks ran after verification completed."
+  ]
+}

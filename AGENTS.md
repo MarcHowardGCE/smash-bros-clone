@@ -5,7 +5,7 @@ A multiplayer browser platform fighter with percent-based damage, blast-zone KOs
 ---
 
 ## 🤖 Model Routing (inherit from root AGENTS.md)
-Model routing is configured centrally in `C:\Users\misac\.omo\omo.jsonc`. Do not duplicate model IDs in documentation.
+Model routing is configured centrally in `~/.omo/omo.jsonc`. Do not duplicate model IDs in documentation.
 **This repo's palace wing:** `smash-bros` — use `wing="smash-bros"` in mempalace_search calls.
 Always pass `category=` when spawning subagents; never pass a raw model ID.
 
@@ -77,7 +77,7 @@ Breaking this breaks the client-side prediction/reconciliation loop. Any diverge
 
 ### 2. Server authority
 
-All game state lives on the server. `GameEngine.ts` (in `apps/server`) is the single source of truth. The client predicts **movement only** via `LocalPredictor`. It never simulates speculative hit detection, damage, hitstun, KOs, or grab outcomes. AttackPresentation may show a bounded local windup and advance confirmed clip artwork between snapshots; its visual state is never fed into physics, input eligibility, or combat. Combat results always arrive from the server snapshot. Never put hit detection, knockback calculation, or stock-loss logic in the client.
+Online authority stays on the server, which runs packages/engine/src/simulation/GameEngine.ts; the old server file is a compatibility re-export. The production client currently predicts movement and bounded attack artwork. The experimental @smash/engine/rollback core can simulate complete speculative matches for isolated replay tests. Speculative hits, damage, stocks and results are untrusted predictions: never submit them as authoritative state or commit room results, rewards, audio or irreversible UI effects from replay. The explicit local canonicalInputPilot now exercises full-match predicted rendering, pacing and bounded recovery. Keep production defaults unchanged until the replay, presentation and release gates in docs/plans/ONLINE-LOCAL-PARITY.md pass. Server-authoritative corrections must identify their epoch and monotonic revision.
 
 ### 3. Binary protocol
 
@@ -99,7 +99,7 @@ The server ticks at 60 Hz (`TICK_MS = 1000 / 60`) using a deadline scheduler (`s
 
 4. **`packages/engine/src/hitbox/index.ts`** — circle overlap collision, Smash Bros knockback formula, hit trading by priority. `resolveHit` and `resolveHitTrade` are the core combat functions.
 
-5. **`apps/server/src/GameEngine.ts`** — authoritative server-side game loop. Runs the full 17-step pipeline per tick: FSM, physics, hitbox, grab sync, KO detection, win condition. Also defines `EMPTY_INPUT` used when no input arrives for a player.
+5. **`packages/engine/src/simulation/GameEngine.ts`** — shared full-match simulation, run authoritatively by the server and locally for offline play. Runs the full 17-step pipeline per tick: FSM, physics, hitbox, grab sync, KO detection, win condition. Also defines `EMPTY_INPUT` used when no input arrives for a player.
 
 6. **`apps/server/src/MatchSession.ts`** — owns the deadline-driven tick loop, drives `GameEngine`, and broadcasts msgpack snapshots at 20 Hz. Read the scheduling comments and preserve `BROADCAST_EVERY = 3`.
 

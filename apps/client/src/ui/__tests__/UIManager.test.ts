@@ -96,7 +96,7 @@ describe('UIManager', () => {
     it('should render the primary result action', () => {
       uiManager.showResult('p1', 'p1');
       expect(mockOverlay.innerHTML).toContain('id="play-again-btn"');
-      expect(mockOverlay.innerHTML).toContain('Online Play');
+      expect(mockOverlay.innerHTML).toContain('Ready for Rematch');
     });
 
     it('should render Main Menu button', () => {
@@ -136,6 +136,21 @@ describe('UIManager', () => {
   });
 
   describe('showLobby', () => {
+    it('moves the featured illustration and cues each new focus only once', () => {
+      const cue = vi.fn();
+      uiManager.onModeMove = cue;
+      uiManager.showLobby();
+      expect(cue).not.toHaveBeenCalled();
+      const next = mockOverlay.querySelector<HTMLButtonElement>('#online-play-btn')!;
+      next.focus();
+      next.dispatchEvent(new Event('pointermove'));
+      expect(mockOverlay.querySelector('.home-menu')?.getAttribute('data-mode')).toBe('1');
+      expect(cue).toHaveBeenCalledTimes(1);
+      mockOverlay.querySelector<HTMLButtonElement>('#practice-btn')!.focus();
+      expect(cue).toHaveBeenCalledTimes(2);
+      expect(mockOverlay.querySelector('.home-menu')?.getAttribute('data-mode')).toBe('2');
+    });
+
     it('should render the logo inside the responsive main menu panel', () => {
       uiManager.showLobby();
       const img = mockOverlay.querySelector('img[alt="Everybody Throws Hands"]') as HTMLImageElement;
@@ -641,12 +656,14 @@ describe('UIManager', () => {
       expect(document.getElementById('network-charselect-panel')).not.toBeNull();
     });
 
-    it('should update status with green color when other player confirms', () => {
+    it('should mark the status ready only while the other player is confirmed', () => {
       uiManager.updateNetworkCharacterSelect('p2' as any, 'fighter1', true);
 
       const statusEl = document.getElementById('network-charselect-status-p2') as HTMLElement;
       expect(statusEl?.textContent).toBe('Ready · fighter1');
-      expect(statusEl?.style.color).toMatch(/rgba\(0,\s*255,\s*0,\s*0\.8\)/);
+      expect(statusEl?.dataset.ready).toBe('true');
+      uiManager.updateNetworkCharacterSelect('p2' as any, 'fighter1', false);
+      expect(statusEl?.dataset.ready).toBe('false');
     });
 
     it('should offer server-backed change after myPlayerId confirms', () => {
@@ -753,6 +770,8 @@ describe('UIManager', () => {
         toggleMuted: vi.fn(),
         getVolume: vi.fn().mockReturnValue(0.5),
         setVolume: vi.fn(),
+        getEffectsVolume: vi.fn().mockReturnValue(0.5),
+        setEffectsVolume: vi.fn(),
       };
       const onAudioChanged = vi.fn();
 
@@ -776,6 +795,8 @@ describe('UIManager', () => {
         toggleMuted: vi.fn(),
         getVolume: vi.fn().mockReturnValue(0.5),
         setVolume: vi.fn(),
+        getEffectsVolume: vi.fn().mockReturnValue(0.5),
+        setEffectsVolume: vi.fn(),
       };
       const onAudioChanged = vi.fn();
 
@@ -795,6 +816,8 @@ describe('UIManager', () => {
         toggleMuted: vi.fn(),
         getVolume: vi.fn().mockReturnValueOnce(0.5).mockReturnValueOnce(0.55),
         setVolume: vi.fn(),
+        getEffectsVolume: vi.fn().mockReturnValue(0.5),
+        setEffectsVolume: vi.fn(),
       };
       const onAudioChanged = vi.fn();
 
@@ -811,6 +834,8 @@ describe('UIManager', () => {
         toggleMuted: vi.fn(),
         getVolume: vi.fn().mockReturnValue(0.5),
         setVolume: vi.fn(),
+        getEffectsVolume: vi.fn().mockReturnValue(0.5),
+        setEffectsVolume: vi.fn(),
       };
       const onAudioChanged = vi.fn();
 
@@ -821,20 +846,25 @@ describe('UIManager', () => {
       expect(mockOverlay.querySelector('#volume-row')).not.toBeNull();
     });
 
-    it('should show updated menu hint with adjustment direction', () => {
+    it('shows adjustment directions only where the sound controls are available', () => {
       const mockAudioManager = {
         isMuted: vi.fn().mockReturnValue(false),
         toggleMuted: vi.fn(),
         getVolume: vi.fn().mockReturnValue(0.5),
         setVolume: vi.fn(),
+        getEffectsVolume: vi.fn().mockReturnValue(0.5),
+        setEffectsVolume: vi.fn(),
       };
       const onAudioChanged = vi.fn();
 
       uiManager.setAudioManager(mockAudioManager as any, onAudioChanged);
       uiManager.showLobby();
 
-      const hint = mockOverlay.querySelector('.menu-hint');
-      expect(hint?.textContent).toContain('←→ Adjust');
+      const home = mockOverlay.querySelector('.home-menu .menu-hint')!;
+      expect(home.textContent).toContain('Navigate');
+      expect(home.textContent).not.toContain('Adjust');
+      uiManager.showSoundSettings(false, vi.fn());
+      expect(mockOverlay.querySelector('.sound-settings .picker-help')?.textContent).toContain('←→ Adjust');
     });
   });
 });

@@ -31,6 +31,8 @@ export interface StorageAdapter {
 export interface AudioPreferences {
   /** Playback volume level (0.0–1.0). */
   volume: number;
+  /** Missing for legacy preferences with one shared level. */
+  effectsVolume?: number;
   /** Whether audio is muted. */
   muted: boolean;
 }
@@ -88,7 +90,9 @@ export function loadAudioPreferences(storage: StorageAdapter): AudioPreferences 
     muted = obj.muted;
   }
 
-  return { volume, muted };
+  const prefs: AudioPreferences = { volume, muted };
+  if (typeof obj.effectsVolume === 'number') prefs.effectsVolume = Math.max(0, Math.min(1, obj.effectsVolume));
+  return prefs;
 }
 
 /**
@@ -107,6 +111,7 @@ export function saveAudioPreferences(
     volume: Math.max(0, Math.min(1, prefs.volume)),
     muted: Boolean(prefs.muted),
   };
+  if (prefs.effectsVolume !== undefined) sanitized.effectsVolume = Math.max(0, Math.min(1, prefs.effectsVolume));
   const json = JSON.stringify(sanitized);
   storage.setItem(AUDIO_PREFERENCES_KEY, json);
 }

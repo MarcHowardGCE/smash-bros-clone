@@ -130,6 +130,51 @@ export class FSMController {
     this.currentState = this.getState(initialState);
   }
 
+  /** Detached checkpoint; methods/prototypes stay in the registry. */
+  createCheckpoint() {
+    const checkpoint = {
+      stateName: this.stateName,
+      states: [...this.stateRegistry].map(([name, state]) =>
+        [name, { ...state }] as [PlayerStateEnum, Record<string, unknown>]),
+    };
+    // Each wrapper and memory object is already fresh. Current state memory is
+    // scalar-only, so no mutable references remain to detach. Preserve the full
+    // structured-clone behavior if future states add nested data or symbol keys.
+    if (typeof checkpoint.stateName === 'string' && checkpoint.states.every(([, memory]) =>
+      Object.getOwnPropertySymbols(memory).length === 0 && Object.values(memory).every(value =>
+        value === null || !['object', 'function', 'symbol'].includes(typeof value)))) return checkpoint;
+    return structuredClone(checkpoint);
+  }
+
+  restoreCheckpoint(checkpoint: ReturnType<FSMController['createCheckpoint']>): void {
+    const copy = structuredClone(checkpoint);
+    if (!this.stateRegistry.has(copy.stateName) || copy.states.length !== this.stateRegistry.size ||
+        new Set(copy.states.map(([name]) => name)).size !== this.stateRegistry.size ||
+        copy.states.some(([name]) => !this.stateRegistry.has(name))) {
+      throw new Error('Incompatible FSM checkpoint');
+    }
+    // State-instance memory is currently finite scalar caches/configuration only.
+    // Validate every entry before mutating any registry object, including inactive states.
+    for (const [name, memory] of copy.states) {
+      const expected = this.stateRegistry.get(name)! as unknown as Record<string, unknown>;
+      if (!memory || Object.getPrototypeOf(memory) !== Object.prototype ||
+          Object.keys(memory).length !== Object.keys(expected).length ||
+          Object.keys(memory).some(key => !Object.hasOwn(expected, key) ||
+            (typeof expected[key] === 'number'
+              ? typeof memory[key] !== 'number' || !Number.isFinite(memory[key])
+              : typeof expected[key] === 'boolean' ? memory[key] !== expected[key] : true))) {
+        throw new Error('Invalid FSM checkpoint memory');
+      }
+    }
+    for (const [name, memory] of copy.states) {
+      const state = this.stateRegistry.get(name)!;
+      for (const key of Object.keys(state)) delete (state as unknown as Record<string, unknown>)[key];
+      Object.assign(state, memory);
+    }
+    this.stateName = copy.stateName;
+    this.currentState = this.getState(copy.stateName);
+  }
+
   /**
    * Advances the FSM by one game tick (one 60 Hz frame).
    *
@@ -174,7 +219,13 @@ export class FSMController {
       playerForStateMachine.hitstunFramesRemaining <= 0 && !playerForStateMachine.isTumbling &&
       playerForStateMachine.shieldReaction !== 'break';
     const jumpAttack=!(playerForStateMachine.state===PlayerStateEnum.SHIELD&&(playerForStateMachine.shieldStunFrames>0||playerForStateMachine.shieldReleaseFrame!==undefined))&&!input?.smashAttack&&playerForStateMachine.isGrounded&&(groundedHitstunReady||[PlayerStateEnum.IDLE,PlayerStateEnum.WALK,PlayerStateEnum.DASH,PlayerStateEnum.RUN,PlayerStateEnum.CROUCH,PlayerStateEnum.SHIELD].includes(playerForStateMachine.state as PlayerStateEnum))&&((input?.pressed??0)&(INPUT_BITS.JUMP|INPUT_BITS.ATTACK))===(INPUT_BITS.JUMP|INPUT_BITS.ATTACK);
-    let transition = jumpAttack?{nextState:PlayerStateEnum.JUMPSQUAT}:this.currentState.update(ctx, playerForStateMachine.stateFrame);
+    // Physics can leave a one-tick locomotion label after walking off a platform.
+    // Fresh attacks must start in the aerial state; ATTACK with an aerial move
+    // would be cancelled by the grounded-state fall guard on the following tick.
+    const walkOffAttack=!playerForStateMachine.isGrounded&&
+      [PlayerStateEnum.IDLE,PlayerStateEnum.WALK,PlayerStateEnum.DASH,PlayerStateEnum.RUN,PlayerStateEnum.RUN_BRAKE,PlayerStateEnum.RUN_TURN,PlayerStateEnum.CROUCH].includes(playerForStateMachine.state as PlayerStateEnum)&&
+      Boolean((input?.pressed??0)&(INPUT_BITS.ATTACK|INPUT_BITS.SPECIAL|INPUT_BITS.GRAB));
+    let transition = walkOffAttack?{nextState:PlayerStateEnum.AIR_ATTACK}:jumpAttack?{nextState:PlayerStateEnum.JUMPSQUAT}:this.currentState.update(ctx, playerForStateMachine.stateFrame);
 
     // stateFrame advances here — before any transition is applied. This is intentional:
     // the current state's update() already ran against the current stateFrame value,

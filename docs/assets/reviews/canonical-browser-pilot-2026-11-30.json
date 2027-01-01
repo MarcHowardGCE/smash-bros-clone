@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-30T16:29:04.301Z",
+  "method": "Actual GameClient + native keyboard/rAF in two isolated Chrome contexts against local createApp opt-in pilot; no Pixi/menu rendering and no artificial network delay",
+  "browser": "158.0.8127.37",
+  "passed": true,
+  "errors": [],
+  "checks": [
+    {
+      "name": "canonical movement and acknowledgement",
+      "before": {
+        "mode": "canonical",
+        "paused": false,
+        "tick": 60,
+        "seq": 60,
+        "x": 415
+      },
+      "after": {
+        "mode": "canonical",
+        "paused": false,
+        "tick": 90,
+        "seq": 90,
+        "x": 536.0251499999999
+      }
+    },
+    {
+      "name": "pause/resume rebased",
+      "after": {
+        "mode": "canonical",
+        "paused": false
+      }
+    },
+    {
+      "name": "credentialed reconnect",
+      "after": {
+        "mode": "canonical",
+        "paused": false
+      }
+    },
+    {
+      "name": "mixed-capability timeout falls back to legacy",
+      "summaries": [
+        {
+          "mode": "legacy",
+          "paused": false,
+          "tick": 12,
+          "seq": 17,
+          "x": 415
+        },
+        {
+          "mode": "legacy",
+          "paused": false,
+          "tick": 12,
+          "seq": 12,
+          "x": 865
+        }
+      ]
+    }
+  ]
+}

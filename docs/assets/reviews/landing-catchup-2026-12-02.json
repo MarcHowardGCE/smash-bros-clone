@@ -1,0 +1,468 @@
+{
+  "date": "2026-12-02",
+  "productionChanged": false,
+  "change": "Stop on the last recorded airborne sample before advancing across a remote locomotion landing. Clear fractional position at that boundary; advance to the recorded floor state next, without debt or an invented grounded position.",
+  "regression": {
+    "before": "Expected source19, received20: reproduced skip under a two-tick head advance.",
+    "after": "Source19 airborne then20 grounded, no abort and eventual catch-up; snapshot unchanged.",
+    "focusedPassed": 43,
+    "clientPassed": 1653,
+    "clientBuild": true
+  },
+  "trials": [
+    {
+      "name": "2p",
+      "passed": true,
+      "network": {
+        "seed": 83,
+        "uplinks": [
+          80,
+          20
+        ],
+        "packetDelay": true,
+        "replayDirections": true,
+        "adaptiveLead": true
+      },
+      "convergence": {
+        "passed": true,
+        "tick": 2484,
+        "clients": 2,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "replay": {
+        "pulses": 3,
+        "exactOneTickPulses": 3,
+        "acceptedEdges": 6,
+        "totalEdges": 6,
+        "finiteResponses": true,
+        "passed": true
+      },
+      "activeLostEdges": [],
+      "landings": [
+        {
+          "seat": 0,
+          "local": true,
+          "headBefore": 484,
+          "headAfter": 486,
+          "sourceBefore": 484,
+          "sourceAfter": 486,
+          "yBefore": 445.5,
+          "yAfter": 472,
+          "step": 26.5,
+          "clip": "land_heavy"
+        },
+        {
+          "seat": 1,
+          "local": false,
+          "headBefore": 497,
+          "headAfter": 498,
+          "sourceBefore": 485,
+          "sourceAfter": 486,
+          "yBefore": 458.5,
+          "yAfter": 472,
+          "step": 13.5,
+          "clip": "land_heavy"
+        }
+      ],
+      "views": [
+        {
+          "attackResponseMs": [
+            9.600000023841858,
+            7.5,
+            5,
+            11.299999952316284,
+            3.899999976158142,
+            11.700000047683716
+          ],
+          "platform": {
+            "maxRenderedVerticalStep": 26.5,
+            "frames": 62,
+            "remoteCorrectionSamples": 0,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 0,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 0
+          },
+          "hitlagCounts": {
+            "recovery-shown": 0,
+            "available-shown": 6,
+            "available-missed": 0,
+            "expired-before-discovery": 6,
+            "no-hitlag": 0,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "artMissing": 0,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "recovery": {
+            "drops": 0,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 0,
+            "historicalProximityAborts": 0,
+            "tick": 2420
+          }
+        },
+        {
+          "attackResponseMs": [
+            6.299999952316284,
+            8,
+            11.300000071525574,
+            8.5,
+            1.399999976158142,
+            4.399999976158142
+          ],
+          "platform": {
+            "maxRenderedVerticalStep": 18.850000000000023,
+            "frames": 62,
+            "remoteCorrectionSamples": 1,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 99.44999999999999,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "hitlagCounts": {
+            "recovery-shown": 0,
+            "available-shown": 6,
+            "available-missed": 0,
+            "expired-before-discovery": 6,
+            "no-hitlag": 0,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "artMissing": 0,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "recovery": {
+            "drops": 1,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 18,
+            "historicalProximityAborts": 0,
+            "tick": 2417
+          }
+        }
+      ]
+    },
+    {
+      "name": "4p",
+      "passed": true,
+      "network": {
+        "seed": 83,
+        "uplinks": [
+          20,
+          80,
+          20,
+          20
+        ],
+        "packetDelay": true,
+        "replayDirections": true,
+        "adaptiveLead": true
+      },
+      "convergence": {
+        "passed": true,
+        "tick": 3353,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "replay": {
+        "pulses": 3,
+        "exactOneTickPulses": 3,
+        "acceptedEdges": 6,
+        "totalEdges": 6,
+        "finiteResponses": true,
+        "passed": true
+      },
+      "activeLostEdges": [],
+      "landings": [
+        {
+          "seat": 0,
+          "local": true,
+          "headBefore": 1174,
+          "headAfter": 1175,
+          "sourceBefore": 1174,
+          "sourceAfter": 1175,
+          "yBefore": 458.5,
+          "yAfter": 472,
+          "step": 13.5,
+          "clip": "land_heavy"
+        },
+        {
+          "seat": 1,
+          "local": false,
+          "headBefore": 1184,
+          "headAfter": 1185,
+          "sourceBefore": 1174,
+          "sourceAfter": 1175,
+          "yBefore": 458.5,
+          "yAfter": 472,
+          "step": 13.5,
+          "clip": "land_heavy"
+        },
+        {
+          "seat": 2,
+          "local": false,
+          "headBefore": 1181,
+          "headAfter": 1182,
+          "sourceBefore": 1174,
+          "sourceAfter": 1175,
+          "yBefore": 458.5,
+          "yAfter": 472,
+          "step": 13.5,
+          "clip": "land_heavy"
+        },
+        {
+          "seat": 3,
+          "local": false,
+          "headBefore": 1180,
+          "headAfter": 1181,
+          "sourceBefore": 1174,
+          "sourceAfter": 1175,
+          "yBefore": 458.5,
+          "yAfter": 472,
+          "step": 13.5,
+          "clip": "land_heavy"
+        }
+      ],
+      "views": [
+        {
+          "attackResponseMs": [
+            9.5,
+            5.100000023841858,
+            9.899999976158142,
+            19.600000023841858,
+            12.200000047683716,
+            2.1999999284744263
+          ],
+          "platform": {
+            "maxRenderedVerticalStep": 13.5,
+            "frames": 62,
+            "remoteCorrectionSamples": 0,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 0,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 0
+          },
+          "hitlagCounts": {
+            "recovery-shown": 0,
+            "available-shown": 6,
+            "available-missed": 0,
+            "expired-before-discovery": 6,
+            "no-hitlag": 0,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "artMissing": 0,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "recovery": {
+            "drops": 0,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 0,
+            "historicalProximityAborts": 0,
+            "tick": 3165
+          }
+        },
+        {
+          "attackResponseMs": [
+            2.8000000715255737,
+            5.200000047683716,
+            7.5,
+            11.699999928474426,
+            6.299999952316284,
+            12.900000095367432
+          ],
+          "platform": {
+            "maxRenderedVerticalStep": 25.350000000000023,
+            "frames": 62,
+            "remoteCorrectionSamples": 12,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 68.25,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "hitlagCounts": {
+            "recovery-shown": 0,
+            "available-shown": 6,
+            "available-missed": 0,
+            "expired-before-discovery": 6,
+            "no-hitlag": 0,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "artMissing": 0,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "recovery": {
+            "drops": 1,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 16,
+            "historicalProximityAborts": 0,
+            "tick": 3167
+          }
+        },
+        {
+          "attackResponseMs": [],
+          "platform": {
+            "maxRenderedVerticalStep": 18.850000000000023,
+            "frames": 62,
+            "remoteCorrectionSamples": 15,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 50.69999999999999,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "hitlagCounts": {
+            "recovery-shown": 12,
+            "available-shown": 0,
+            "available-missed": 0,
+            "expired-before-discovery": 0,
+            "no-hitlag": 0,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "artMissing": 0,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "recovery": {
+            "drops": 1,
+            "contacts": 12,
+            "aborts": 0,
+            "maxLag": 16,
+            "historicalProximityAborts": 0,
+            "tick": 3166
+          }
+        },
+        {
+          "attackResponseMs": [],
+          "platform": {
+            "maxRenderedVerticalStep": 18.850000000000023,
+            "frames": 62,
+            "remoteCorrectionSamples": 1,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 42.89999999999998,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "hitlagCounts": {
+            "recovery-shown": 12,
+            "available-shown": 0,
+            "available-missed": 0,
+            "expired-before-discovery": 0,
+            "no-hitlag": 0,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "artMissing": 0,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "recovery": {
+            "drops": 1,
+            "contacts": 12,
+            "aborts": 0,
+            "maxLag": 19,
+            "historicalProximityAborts": 0,
+            "tick": 3165
+          }
+        }
+      ]
+    }
+  ],
+  "paired": {
+    "passed": true,
+    "cases": [
+      {
+        "seats": 2,
+        "views": [
+          {
+            "contacts": 26,
+            "played": 26,
+            "unmatched": 0,
+            "restarts": 0,
+            "idleLeakage": 0,
+            "freezeViolations": 0,
+            "incoherentPairs": 0,
+            "resyncs": 0
+          },
+          {
+            "contacts": 26,
+            "played": 26,
+            "unmatched": 0,
+            "restarts": 0,
+            "idleLeakage": 0,
+            "freezeViolations": 0,
+            "incoherentPairs": 0,
+            "resyncs": 0
+          }
+        ]
+      },
+      {
+        "seats": 4,
+        "views": [
+          {
+            "contacts": 26,
+            "played": 26,
+            "unmatched": 0,
+            "restarts": 0,
+            "idleLeakage": 0,
+            "freezeViolations": 0,
+            "incoherentPairs": 0,
+            "resyncs": 0
+          },
+          {
+            "contacts": 26,
+            "played": 26,
+            "unmatched": 0,
+            "restarts": 0,
+            "idleLeakage": 0,
+            "freezeViolations": 0,
+            "incoherentPairs": 0,
+            "resyncs": 0
+          },
+          {
+            "contacts": 26,
+            "played": 26,
+            "unmatched": 0,
+            "restarts": 0,
+            "idleLeakage": 0,
+            "freezeViolations": 0,
+            "incoherentPairs": 0,
+            "resyncs": 0
+          },
+          {
+            "contacts": 26,
+            "played": 26,
+            "unmatched": 0,
+            "restarts": 0,
+            "idleLeakage": 0,
+            "freezeViolations": 0,
+            "incoherentPairs": 0,
+            "resyncs": 0
+          }
+        ]
+      }
+    ]
+  },
+  "limits": [
+    "Local installed-Chrome loopback with ordered packet-delay injection, not physical WAN or local-display parity signoff.",
+    "Two/four-client single seed83 trials, not full-roster or seed matrix.",
+    "Close-proximity safety snap and expired local hitlag policy are unchanged and remain release review work.",
+    "Maximum rendered step includes normal accelerated falling and ordinary multi-tick frame/head advances. It is distinct from correction distance.",
+    "No engine/server/input/physics/art/timing/lag-cap changes."
+  ]
+}

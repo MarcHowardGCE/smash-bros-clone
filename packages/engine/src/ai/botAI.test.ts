@@ -98,6 +98,50 @@ describe('createBotMemory', () => {
 });
 
 describe('decideBotInput', () => {
+  it('continues the drop while braking on the first airborne tick on World 6', () => {
+    const self = createPlayerFixture({ id:'bot', characterId:'mrs-tasselbottom', x:945, y:331,
+      vx:5, vy:0, isGrounded:false, state:PlayerStateEnum.AIRBORNE });
+    const opponent = createPlayerFixture({ id:'opponent', x:1025, y:490 });
+    const pick = (y:number) => decideBotInput(
+      { ...createState({ ...self,y },opponent), stageId:'stage6' }, self.id, opponent.id,
+      { ...BOT_DIFFICULTY_PRESETS.medium, executionErrorRate:0 }, createBotMemory(18)).bits;
+    expect(pick(331)).toBe(INPUT_BITS.DOWN | INPUT_BITS.LEFT);
+    expect(pick(337)).toBe(INPUT_BITS.LEFT);
+    expect(pick(320)).toBe(INPUT_BITS.LEFT);
+  });
+
+  it.each([1,-1] as const)('uses the actual tilt reach from a standing start (%i)', facing => {
+    const decide = (characterId: PlayerState['characterId'], gap: number) => {
+      const self = createPlayerFixture({ id:'bot', characterId, state:PlayerStateEnum.IDLE, x:640, y:472, facing });
+      const opponent = createPlayerFixture({ id:'opponent', characterId:'all-rounder', x:640+gap*facing, y:472 });
+      return decideBotInput(createState(self,opponent), self.id, opponent.id,
+        { ...BOT_DIFFICULTY_PRESETS.hard, executionErrorRate:0 }, createBotMemory(18)).bits;
+    };
+    const toward = facing === 1 ? INPUT_BITS.RIGHT : INPUT_BITS.LEFT;
+    expect(decide('mr-wrong', 64)).toBe(toward | INPUT_BITS.ATTACK);
+    expect(decide('velvet-reply', 56)).toBe(toward | INPUT_BITS.ATTACK);
+    expect(decide('zane-corvo', 56)).toBe(toward);
+    expect(decide('velvet-reply', 42)).toBe(toward);
+  });
+
+  it.each([1,-1] as const)('protects the edge and throws outward on side %i', facing => {
+    const self = createPlayerFixture({ id:'bot', facing, x:640 - facing*426, y:472 });
+    const opponent = createPlayerFixture({ id:'opponent', x:640 - facing*480, y:610, isGrounded:false });
+    const decide = (changes:Partial<PlayerState>) => decideBotInput(
+      { ...createState({ ...self, ...changes }, opponent), stageId:'stage1' }, self.id, opponent.id,
+      { ...BOT_DIFFICULTY_PRESETS.hard, executionErrorRate:0 }, createBotMemory(18)).bits;
+    const inward = facing > 0 ? INPUT_BITS.RIGHT : INPUT_BITS.LEFT;
+    const outward = facing > 0 ? INPUT_BITS.LEFT : INPUT_BITS.RIGHT;
+    expect(decide({})).toBe(0);
+    expect(decide({vx:-5*facing})).toBe(inward);
+    expect(decide({isGrounded:false, y:355, vx:-5*facing})).toBe(inward);
+    expect(decide({isGrounded:false, x:opponent.x, vy:-4, hasDoubleJump:false})).toBe(inward);
+    const hold = { state:PlayerStateEnum.GRAB_HOLDING, isGrabbing:true, grabbedPlayerId:opponent.id };
+    expect(decide(hold)).toBe(0);
+    expect(decide({ ...hold, stateFrame:1 })).toBe(outward);
+    expect(decide({ ...hold, stateFrame:1, x:640 })).toBe(inward);
+  });
+
   it('returns no input and unchanged memory during self hitstun (rule 1)', () => {
     const self = createPlayerFixture({ id: 'bot', hitstunFramesRemaining: 5 });
     const opponent = createPlayerFixture({ id: 'opponent' });
@@ -235,6 +279,70 @@ describe('decideBotInput', () => {
     );
 
     expect((result.bits & INPUT_BITS.SHIELD) !== 0).toBe(true);
+  });
+
+  it('weights a fresh guard by difficulty, respects reaction delay and keeps an existing guard', () => {
+    const self = createPlayerFixture({ id: 'bot', x: 640 });
+    const threat = createPlayerFixture({
+      id: 'opponent', x: 700, currentMoveId: MoveId.JAB, activeHitbox: makeHitbox(),
+    });
+    function defend(level: keyof typeof BOT_DIFFICULTY_PRESETS, age: number, seed: number, guarding = false) {
+      // Isolate the decision with a sustained threat. Jab startup is three ticks.
+      const state = createState({ ...self, isShielding: guarding }, { ...threat, stateFrame: age + 3 });
+      return decideBotInput(state, 'bot', 'opponent', BOT_DIFFICULTY_PRESETS[level], createBotMemory(seed)).bits;
+    }
+    for (const level of ['easy', 'medium', 'hard'] as const) {
+      const delay = BOT_DIFFICULTY_PRESETS[level].reactionDelayFrames;
+      expect(defend(level, delay - 1, 18) & INPUT_BITS.SHIELD).toBe(0);
+      expect(defend(level, delay, 18)).toBe(INPUT_BITS.SHIELD);
+      // Seed 134 draws 0.63 for the choice and 0.68 for execution.
+      expect(defend(level, delay, 134)).toBe(level === 'easy' ? 0 : INPUT_BITS.SHIELD);
+      expect(defend(level, delay, 123)).toBe(0);
+      expect(defend(level, delay, 134, true)).toBe(INPUT_BITS.SHIELD);
+      expect(defend(level, delay, 0)).toBe(0); // A shield choice can still fumble.
+    }
+  });
+
+  it('commits to a reachable platform, changes sides after misses and forgets interrupted routes', () => {
+    const start = createPlayerFixture({ id: 'bot', characterId: 'mrs-tasselbottom', x: 640, y: 486 });
+    const top = createPlayerFixture({ id: 'opponent', x: 640, y: 232 });
+    function step(self: PlayerState, memory: BotMemory, opponent = top) {
+      return decideBotInput({ ...createState(self, opponent), stageId: 'stage4' }, self.id, opponent.id,
+        BOT_DIFFICULTY_PRESETS.hard, memory);
+    }
+    const first = step(start, createBotMemory(1337));
+    expect(first.bits).toBe(INPUT_BITS.LEFT);
+    expect(first.memory.pursuit?.landing).toBe('platform-0');
+    const air = { ...start, isGrounded: false, state: PlayerStateEnum.AIRBORNE, vy: -1, y: 386, x: 440 };
+    const mid = step(air, first.memory);
+    expect(mid.memory.pursuit?.landing).toBe('platform-0');
+    expect(mid.bits & INPUT_BITS.RIGHT).toBe(0);
+    const retry = step(start, mid.memory);
+    expect(retry.memory.pursuit?.misses).toBe(1);
+    const otherSide = step(start, step(air, retry.memory).memory);
+    expect(otherSide.memory.pursuit?.landing).toBe('platform-2');
+    const landed = step({ ...start, x: 365, y: 321 }, mid.memory);
+    expect(landed.memory.pursuit).toMatchObject({ landing: 'platform-1', misses: 0 });
+
+    for (const changed of [{ hitstunFramesRemaining: 6 }, { respawnTimer: 6 }, { isKnockedOut: true }]) {
+      expect(step({ ...air, ...changed }, mid.memory)).toEqual({ bits: 0, memory: { rngState: mid.memory.rngState } });
+    }
+    expect(step(air, mid.memory, { ...top, id: 'new' }).memory.pursuit).toBeUndefined();
+    expect(step(air, mid.memory, { ...top, isGrounded: false }).memory.pursuit).toBeUndefined();
+  });
+
+  it('does not dive through the destination or spend up special on a safe landing', () => {
+    const self = createPlayerFixture({ id: 'bot', characterId: 'mrs-tasselbottom', x: 591, y: 194,
+      isGrounded: false, hasDoubleJump: false, vy: 8, state: PlayerStateEnum.AIRBORNE });
+    const opponent = createPlayerFixture({ id: 'opponent', x: 595, y: 232 });
+    const memory = { rngState: 18, pursuit: { targetId: opponent.id, landing: 'platform-1',
+      goal: 'platform-1', airborne: true, misses: 0 } };
+    const decide = (p: PlayerState) => decideBotInput({ ...createState(p, opponent), stageId: 'stage4' },
+      p.id, opponent.id, BOT_DIFFICULTY_PRESETS.hard, memory);
+    expect(decide(self).memory.pursuit).toEqual(memory.pursuit);
+    expect(decide(self).bits & (INPUT_BITS.DOWN | INPUT_BITS.SPECIAL)).toBe(0);
+    expect(decide({ ...self, y: 225 }).bits & INPUT_BITS.SPECIAL).toBe(0);
+    expect(decide({ ...self, x: 520, y: 225 }).bits).toBe(INPUT_BITS.RIGHT | INPUT_BITS.UP | INPUT_BITS.SPECIAL);
   });
 
   it('can choose punish grab branch for high quality when in punish window (rule 5)', () => {

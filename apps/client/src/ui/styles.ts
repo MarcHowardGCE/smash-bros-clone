@@ -1,4 +1,5 @@
 import { illustratedMenuStyles } from './illustratedMenuStyles';
+import arcadeStyles from './arcade.css?inline';
 import menuPolishStyles from './menuPolish.css?inline';
 
 /** @fileoverview Injects global CSS styles for UI overlays, buttons, inputs, and splash screen. */
@@ -186,6 +187,6 @@ export function injectStyles(): void {
       to { opacity: 0.6; }
     }
   `;
-  style.textContent += illustratedMenuStyles + menuPolishStyles;
+  style.textContent += illustratedMenuStyles + menuPolishStyles + arcadeStyles;
   document.head.appendChild(style);
 }

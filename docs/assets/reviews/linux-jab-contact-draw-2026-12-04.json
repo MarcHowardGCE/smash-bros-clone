@@ -1,0 +1,693 @@
+{
+  "date": "2026-12-04",
+  "productionChanged": false,
+  "runtimeChanged": true,
+  "environment": "Offline network-none Docker Desktop/WSL2, 8 CPU/8 GiB, Chrome158 SwiftShader, cached image with verified current source overlays; not clean checkout or independent-machine WAN.",
+  "source": {
+    "productionChanged": false,
+    "sourceVerifiedBefore": true,
+    "jobs": [
+      {
+        "name": "build",
+        "status": 0,
+        "elapsedMs": 39122
+      },
+      {
+        "name": "client-tests",
+        "status": 0,
+        "elapsedMs": 18026
+      },
+      {
+        "name": "4p-full86-a",
+        "status": 0,
+        "elapsedMs": 148759
+      },
+      {
+        "name": "4p-full86-b",
+        "status": 0,
+        "elapsedMs": 135041
+      },
+      {
+        "name": "2p-full83",
+        "status": 0,
+        "elapsedMs": 94743
+      },
+      {
+        "name": "response-4p",
+        "status": 0,
+        "elapsedMs": 35484
+      }
+    ],
+    "sourceVerifiedAfter": true,
+    "passed": true
+  },
+  "clientTests": 1764,
+  "runs": [
+    {
+      "name": "4p-full86-a",
+      "path": "test-results-linux-jab-visual-2026-12-04/4p-full86-a",
+      "rawPassed": true,
+      "network": {
+        "seed": 86,
+        "uplinks": [
+          80,
+          20,
+          20,
+          20
+        ],
+        "packetDelay": true,
+        "uplinkAtServer": true,
+        "jitterScale": 1,
+        "replayDirections": false,
+        "adaptiveLead": true
+      },
+      "checks": 20,
+      "combatPassed": true,
+      "controls": {
+        "checked": 372,
+        "unaccepted": []
+      },
+      "visual": {
+        "passed": true,
+        "missed": [],
+        "unknown": [],
+        "deferred": []
+      },
+      "hitlag": {
+        "passed": true,
+        "completed": 2,
+        "failed": 0,
+        "unavailable": 2
+      },
+      "convergence": {
+        "passed": true,
+        "tick": 7873,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "fourActive": {
+        "checks": [
+          {
+            "name": "all-four-jab",
+            "kind": "simultaneous-jab",
+            "participants": 4
+          },
+          {
+            "name": "all-four-grab",
+            "kind": "simultaneous-grab",
+            "participants": 4,
+            "overlappingPairFrames": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "name": "all-four-pummel",
+            "kind": "simultaneous-pummel",
+            "participants": 4
+          },
+          {
+            "name": "all-four-throw",
+            "kind": "simultaneous-throw",
+            "participants": 4
+          }
+        ],
+        "contacts": 6,
+        "overlappingPairFrames": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "receiptAttempts": {
+        "accepted": 25031,
+        "duplicate": 384,
+        "too-future": 733,
+        "too-old": 93
+      },
+      "rejectedButtonEdges": [
+        {
+          "hadAck": true,
+          "time": 20312.689298,
+          "wallTimeMs": 1796383700544.3826,
+          "owner": "player_1796383687899_2zmug0",
+          "tick": 426,
+          "seq": 426,
+          "pressed": 16,
+          "released": 0,
+          "receivedDuring": "initial-stall",
+          "serverTick": 417,
+          "ok": false,
+          "result": "too-future",
+          "receiptAgeTicks": -9,
+          "sampledPhase": "outside-workload",
+          "recovered": true
+        }
+      ],
+      "serverResidenceP95": 200.49997900000017,
+      "nonzeroBrowserUpstreamDelays": 0,
+      "views": [
+        {
+          "visibility": {
+            "recovery-shown": 0,
+            "available-shown": 11,
+            "available-missed": 0,
+            "expired-before-discovery": 11,
+            "no-hitlag": 10,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "recoveries": [],
+          "contacts": 32,
+          "missingArt": 0,
+          "maxHeadConfirmedGap": 50
+        },
+        {
+          "visibility": {
+            "recovery-shown": 0,
+            "available-shown": 9,
+            "available-missed": 0,
+            "expired-before-discovery": 13,
+            "no-hitlag": 10,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "recoveries": [],
+          "contacts": 32,
+          "missingArt": 0,
+          "maxHeadConfirmedGap": 46
+        },
+        {
+          "visibility": {
+            "recovery-shown": 18,
+            "available-shown": 2,
+            "available-missed": 0,
+            "expired-before-discovery": 2,
+            "no-hitlag": 10,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "recoveries": [],
+          "contacts": 32,
+          "missingArt": 0,
+          "maxHeadConfirmedGap": 44
+        },
+        {
+          "visibility": {
+            "recovery-shown": 18,
+            "available-shown": 0,
+            "available-missed": 0,
+            "expired-before-discovery": 4,
+            "no-hitlag": 10,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "recoveries": [],
+          "contacts": 32,
+          "missingArt": 0,
+          "maxHeadConfirmedGap": 45
+        }
+      ]
+    },
+    {
+      "name": "4p-full86-b",
+      "path": "test-results-linux-jab-visual-2026-12-04/4p-full86-b",
+      "rawPassed": true,
+      "network": {
+        "seed": 86,
+        "uplinks": [
+          80,
+          20,
+          20,
+          20
+        ],
+        "packetDelay": true,
+        "uplinkAtServer": true,
+        "jitterScale": 1,
+        "replayDirections": false,
+        "adaptiveLead": true
+      },
+      "checks": 20,
+      "combatPassed": true,
+      "controls": {
+        "checked": 334,
+        "unaccepted": []
+      },
+      "visual": {
+        "passed": true,
+        "missed": [],
+        "unknown": [],
+        "deferred": []
+      },
+      "hitlag": {
+        "passed": true,
+        "completed": 2,
+        "failed": 0,
+        "unavailable": 2
+      },
+      "convergence": {
+        "passed": true,
+        "tick": 7104,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "fourActive": {
+        "checks": [
+          {
+            "name": "all-four-jab",
+            "kind": "simultaneous-jab",
+            "participants": 4
+          },
+          {
+            "name": "all-four-grab",
+            "kind": "simultaneous-grab",
+            "participants": 4,
+            "overlappingPairFrames": [
+              3,
+              3,
+              2,
+              1
+            ]
+          },
+          {
+            "name": "all-four-pummel",
+            "kind": "simultaneous-pummel",
+            "participants": 4
+          },
+          {
+            "name": "all-four-throw",
+            "kind": "simultaneous-throw",
+            "participants": 4
+          }
+        ],
+        "contacts": 6,
+        "overlappingPairFrames": [
+          3,
+          3,
+          2,
+          1
+        ]
+      },
+      "receiptAttempts": {
+        "accepted": 22644,
+        "duplicate": 346,
+        "too-future": 609,
+        "too-old": 74
+      },
+      "rejectedButtonEdges": [
+        {
+          "hadAck": true,
+          "time": 19879.387301,
+          "wallTimeMs": 1796383848875.9146,
+          "owner": "player_1796383836446_kagxw6",
+          "tick": 423,
+          "seq": 423,
+          "pressed": 16,
+          "released": 0,
+          "receivedDuring": "initial-stall",
+          "serverTick": 414,
+          "ok": false,
+          "result": "too-future",
+          "receiptAgeTicks": -9,
+          "sampledPhase": "outside-workload",
+          "recovered": true
+        }
+      ],
+      "serverResidenceP95": 200.09390299999723,
+      "nonzeroBrowserUpstreamDelays": 0,
+      "views": [
+        {
+          "visibility": {
+            "recovery-shown": 0,
+            "available-shown": 11,
+            "available-missed": 0,
+            "expired-before-discovery": 11,
+            "no-hitlag": 10,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "recoveries": [],
+          "contacts": 32,
+          "missingArt": 0,
+          "maxHeadConfirmedGap": 49
+        },
+        {
+          "visibility": {
+            "recovery-shown": 0,
+            "available-shown": 9,
+            "available-missed": 0,
+            "expired-before-discovery": 13,
+            "no-hitlag": 10,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "recoveries": [],
+          "contacts": 32,
+          "missingArt": 0,
+          "maxHeadConfirmedGap": 47
+        },
+        {
+          "visibility": {
+            "recovery-shown": 18,
+            "available-shown": 2,
+            "available-missed": 0,
+            "expired-before-discovery": 2,
+            "no-hitlag": 10,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "recoveries": [],
+          "contacts": 32,
+          "missingArt": 0,
+          "maxHeadConfirmedGap": 49
+        },
+        {
+          "visibility": {
+            "recovery-shown": 17,
+            "available-shown": 0,
+            "available-missed": 0,
+            "expired-before-discovery": 5,
+            "no-hitlag": 10,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "recoveries": [],
+          "contacts": 32,
+          "missingArt": 0,
+          "maxHeadConfirmedGap": 45
+        }
+      ]
+    },
+    {
+      "name": "2p-full83",
+      "path": "test-results-linux-jab-visual-2026-12-04/2p-full83",
+      "rawPassed": true,
+      "network": {
+        "seed": 83,
+        "uplinks": [
+          20,
+          80
+        ],
+        "packetDelay": true,
+        "uplinkAtServer": true,
+        "jitterScale": 1,
+        "replayDirections": false,
+        "adaptiveLead": true
+      },
+      "checks": 16,
+      "combatPassed": true,
+      "controls": {
+        "checked": 216,
+        "unaccepted": []
+      },
+      "visual": {
+        "passed": true,
+        "missed": [],
+        "unknown": [],
+        "deferred": []
+      },
+      "hitlag": {
+        "passed": true,
+        "completed": 2,
+        "failed": 0,
+        "unavailable": 2
+      },
+      "convergence": {
+        "passed": true,
+        "tick": 5159,
+        "clients": 2,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "receiptAttempts": {
+        "accepted": 8062,
+        "duplicate": 229,
+        "too-future": 28,
+        "too-old": 5
+      },
+      "rejectedButtonEdges": [],
+      "serverResidenceP95": 200.576893999998,
+      "nonzeroBrowserUpstreamDelays": 0,
+      "views": [
+        {
+          "visibility": {
+            "recovery-shown": 0,
+            "available-shown": 7,
+            "available-missed": 0,
+            "expired-before-discovery": 11,
+            "no-hitlag": 8,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "recoveries": [],
+          "contacts": 26,
+          "missingArt": 0,
+          "maxHeadConfirmedGap": 45
+        },
+        {
+          "visibility": {
+            "recovery-shown": 0,
+            "available-shown": 8,
+            "available-missed": 0,
+            "expired-before-discovery": 10,
+            "no-hitlag": 8,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "recoveries": [],
+          "contacts": 26,
+          "missingArt": 0,
+          "maxHeadConfirmedGap": 47
+        }
+      ]
+    }
+  ],
+  "response": {
+    "passed": true,
+    "path": "test-results-linux-jab-visual-2026-12-04/response-4p",
+    "checks": 15,
+    "results": [
+      {
+        "seat": 0,
+        "phase": "startup",
+        "action": "Move",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 12479.099999999977,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 188.09999999997672,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 0,
+        "phase": "resume",
+        "action": "Attack",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 15667.299999999988,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 354.20000000001164,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "startup",
+        "action": "Jump",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 10763.899999999965,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 394.20000000001164,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "resume",
+        "action": "Shield",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 13915.599999999977,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 361.4000000000233,
+        "responseAfterCanonicalMs": 16.20000000001164,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-Move",
+        "action": "Move",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 16439.199999999953,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 344.69999999995343,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-Jump",
+        "action": "Jump",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 19430.199999999953,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 759.5999999999767,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-Attack",
+        "action": "Attack",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 22018.199999999953,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 724.6999999999534,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-Shield",
+        "action": "Shield",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 24252,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 339.20000000001164,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "paused-reconnect-resume",
+        "action": "Shield",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 27068.399999999965,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 368.4000000000233,
+        "responseAfterCanonicalMs": 17.20000000001164,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-held-Move",
+        "action": "Move",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 29673.79999999999,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 339.79999999998836,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 2,
+        "phase": "startup",
+        "action": "Attack",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 9049.700000000012,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 241,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 2,
+        "phase": "resume",
+        "action": "Move",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 12221.200000000012,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 340.9000000000233,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 3,
+        "phase": "startup",
+        "action": "Shield",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 7825.300000000047,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 658.7000000000116,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 3,
+        "phase": "resume",
+        "action": "Jump",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 10984.800000000047,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 712.6000000000349,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-held-live-Attack",
+        "action": "Attack",
+        "modeAtKey": "canonical",
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 3,
+        "responseAfterCanonicalMs": 3,
+        "passed": true
+      }
+    ],
+    "pausedTapLeaked": false,
+    "convergence": {
+      "passed": true,
+      "tick": 988
+    }
+  },
+  "gateHashes": {
+    "scripts/bench/available-hitlag-gate.cjs": "1495a9171b2e715f1f8b3e38a00ed90b0a46ae842c8a5bd9be7714ba12eb5590",
+    "scripts/bench/canonical-combat-analysis.cjs": "9658db5defaca9433164ce0f951debe8a0d35fff779143b5e86e0529ed802327"
+  },
+  "limits": [
+    "Unavailable hitlag input-probe windows are not completed checks.",
+    "Original missed jab remains a preserved historical failure; fresh successful repeats do not rewrite it.",
+    "Finite scripted seeds and fixed roles do not establish all-roster, free-for-all, WAN or physical-controller signoff.",
+    "Loopback negotiation/reconnect response is separate from jitter; no fresh-page recovery signoff."
+  ],
+  "visualGateUnchanged": true
+}

@@ -1,3 +1,4 @@
+import {canonicalLaunchAngle} from '../../physics/canonicalAngle.js';
 /**
  * Tracked body launches permit an early air dodge or aerial when both the
  * live-hitstun and remaining launch-speed gates are met.
@@ -11,8 +12,8 @@ import { hasLaunch, LAUNCH } from '../../physics/launchMotion.js';
 const airborne = new AirborneState();
 const idle = new IdleState();
 
-const METEOR_CANCEL_MIN_ANGLE = (260 * Math.PI) / 180;
-const METEOR_CANCEL_MAX_ANGLE = (280 * Math.PI) / 180;
+const METEOR_CANCEL_MIN_ANGLE = canonicalLaunchAngle((260 * Math.PI) / 180);
+const METEOR_CANCEL_MAX_ANGLE = canonicalLaunchAngle((280 * Math.PI) / 180);
 const METEOR_CANCEL_ELAPSED_FRAMES = 8;
 
 export class HitstunState extends BaseState {
@@ -33,7 +34,7 @@ export class HitstunState extends BaseState {
     }
 
     // Legacy reactions without a tracked body launch retain their existing exit.
-    const knockbackAngle = ctx.player.lastHitKnockbackAngle;
+    const knockbackAngle = ctx.player.lastHitKnockbackAngle == null ? ctx.player.lastHitKnockbackAngle : canonicalLaunchAngle(ctx.player.lastHitKnockbackAngle);
     const isDownwardMeteor =
       knockbackAngle !== null &&
       knockbackAngle !== undefined &&

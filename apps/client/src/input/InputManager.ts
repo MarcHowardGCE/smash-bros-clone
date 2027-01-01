@@ -16,6 +16,11 @@ import type { GamepadInputSource } from './GamepadInputSource.js';
  * Options for InputManager initialization.
  */
 export interface InputManagerOptions {
+  onResetHeld?:()=>void;
+  /** Optional wake-up after a real keyboard transition; does not consume input. */
+  onInputChanged?:()=>void;
+  /** Opt-in canonical sampling: retain one held tick for a keyboard tap completed between polls. */
+  preserveShortTaps?:boolean;
   /** Enable double-tap smash detection (defaults to false for backward compatibility) */
   doubleTapSmash?: boolean;
 }
@@ -28,12 +33,15 @@ export interface InputManagerOptions {
  * while the other still holds the same action.
  */
 export class InputManager {
+  private onResetHeld:(()=>void)|undefined;
+  private readonly onInputChanged:(()=>void)|undefined;
   private currentHeld: InputBitmask = 0;
   private readonly keyboardPresses = new Map<number,number>();
   private keyboardReleases = 0;
   private lastHeld: InputBitmask = 0;
   private lastAnalogActive=false;
   private lastJumpButtons=0;
+  private readonly preserveShortTaps:boolean;
   private lastFaceAttackHeld = false;
   private rightStickAttackLatched = false;
   private pendingTaunts:InputBitmask=0;
@@ -85,6 +93,9 @@ export class InputManager {
       gamepadSource = gamepadSourceOrOptions as GamepadInputSource;
     }
 
+    this.preserveShortTaps=opts.preserveShortTaps===true;
+    this.onResetHeld=opts.onResetHeld;
+    this.onInputChanged=opts.onInputChanged;
     this.gamepadSource = gamepadSource ?? null;
     this.doubleTapSmashEnabled = opts.doubleTapSmash ?? false;
     this.setupListeners();
@@ -103,6 +114,8 @@ export class InputManager {
     this.lastFaceAttackHeld = false;
     this.rightStickAttackLatched = false;
   }
+
+  getSequenceNumber():number{return this.seqCounter;}
 
   setSequenceNumber(seq: number): void {
     this.seqCounter = Math.max(this.seqCounter, seq);
@@ -124,13 +137,18 @@ export class InputManager {
     window.removeEventListener('blur', this.resetHeld);
   }
 
+  /** Whether a keyboard wake still has an unconsumed transition. */
+  hasPendingKeyboardInput(): boolean {
+    return this.keyboardPresses.size > 0 || this.keyboardReleases !== 0 || this.pendingTaunts !== 0;
+  }
+
   private setupListeners(): void {
     window.addEventListener('keydown', this.onKeyDown);
     window.addEventListener('keyup', this.onKeyUp);
     window.addEventListener('blur', this.resetHeld);
   }
 
-  private readonly resetHeld = (): void => { this.currentHeld = 0;this.pendingTaunts=0;this.keyboardPresses.clear();this.keyboardReleases=0; };
+  private readonly resetHeld = (): void => { this.currentHeld = 0;this.pendingTaunts=0;this.keyboardPresses.clear();this.keyboardReleases=0;this.onResetHeld?.(); };
 
   private readonly onKeyDown = (e: KeyboardEvent): void => {
     const target = e.target;
@@ -141,21 +159,25 @@ export class InputManager {
     if (bit !== 0) {
       e.preventDefault();
       if(!(this.currentHeld&bit)&&(bit&(INPUT_BITS.TAUNT_UP|INPUT_BITS.TAUNT_SIDE|INPUT_BITS.TAUNT_DOWN)))this.pendingTaunts|=bit;
-      if (!(this.currentHeld & bit)) this.keyboardPresses.set(bit,this.getCurrentTime());
+      const changed=!(this.currentHeld & bit);
+      if (changed) this.keyboardPresses.set(bit,this.getCurrentTime());
       this.currentHeld |= bit;
 
       // Track double-tap smash detection
       if (this.doubleTapSmashEnabled) {
         this.updateDoubleTapSmash(bit);
       }
+      if(changed)this.onInputChanged?.();
     }
   };
 
   private readonly onKeyUp = (e: KeyboardEvent): void => {
     const bit = this.keyToBit(e.code);
     if (bit !== 0) {
-      if(this.currentHeld & bit)this.keyboardReleases |= bit;
+      const changed=Boolean(this.currentHeld & bit);
+      if(changed)this.keyboardReleases |= bit;
       this.currentHeld &= ~bit;
+      if(changed)this.onInputChanged?.();
     }
   };
 
@@ -249,15 +271,20 @@ export class InputManager {
     }
 
     // Merge keyboard and gamepad bits with OR (both active simultaneously)
-    const held = this.currentHeld | gamepadBits;
+    let held = this.currentHeld | gamepadBits;
     const prev = this.lastHeld;
     let keyboardPressed=0;
     for(const [bit,time] of this.keyboardPresses)if(this.getCurrentTime()-time<=250)keyboardPressed|=bit;
     const keyboardReleased=this.keyboardReleases;
     this.keyboardPresses.clear();this.keyboardReleases=0;
+    // Held-driven controls (directions and Shield) need a sampled hold, not a
+    // neutral command carrying both edges. Apply the same ordering to action taps.
+    // The following poll diffs this hold against physical state and releases it.
+    const completedKeyboardTaps=this.preserveShortTaps?keyboardPressed&keyboardReleased:0;
+    held |= completedKeyboardTaps;
 
     const jumpButtons=sticks.jumpButtons??0,newJumpButtons=jumpButtons&~this.lastJumpButtons;this.lastJumpButtons=jumpButtons;
-    const faceAttackHeld = gamepadFaceAttackHeld || Boolean(this.currentHeld & INPUT_BITS.ATTACK);
+    const faceAttackHeld = gamepadFaceAttackHeld || Boolean((this.currentHeld|completedKeyboardTaps) & INPUT_BITS.ATTACK);
     const rightStickAttackHeld = Math.hypot(sticks.cStickX ?? 0, sticks.cStickY ?? 0) >= .55;
     const faceAttackPressed = (faceAttackHeld || Boolean(keyboardPressed & INPUT_BITS.ATTACK)) && !this.lastFaceAttackHeld;
     const rightStickAttackPressed = rightStickAttackHeld && !this.rightStickAttackLatched;
@@ -283,7 +310,7 @@ export class InputManager {
     // Update with merged value (not keyboard-only) so next frame's diff is correct
     this.lastHeld = held;
 
-    if(this.currentHeld&(INPUT_BITS.LEFT|INPUT_BITS.RIGHT|INPUT_BITS.UP|INPUT_BITS.DOWN)){delete sticks.stickX;delete sticks.stickY;}
+    if((this.currentHeld|completedKeyboardTaps)&(INPUT_BITS.LEFT|INPUT_BITS.RIGHT|INPUT_BITS.UP|INPUT_BITS.DOWN)){delete sticks.stickX;delete sticks.stickY;}
     const analogActive=!!(sticks.stickX||sticks.stickY),analogReleased=this.lastAnalogActive&&!analogActive;this.lastAnalogActive=analogActive;
     // Only emit event if something changed OR if we're holding keys
     if (!force && held === 0 && pressed === 0 && released === 0 && !analogActive && !analogReleased) return null;

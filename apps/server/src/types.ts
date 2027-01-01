@@ -5,7 +5,7 @@
  * Client-facing types live in `packages/shared`.
  */
 
-import type { PlayerId, CharacterId } from '@smash/shared';
+import type { PlayerId, CharacterId, MatchTotals } from '@smash/shared';
 
 /**
  * The current lifecycle phase of a room.
@@ -13,8 +13,7 @@ import type { PlayerId, CharacterId } from '@smash/shared';
  * Rooms advance through phases in order:
  * `LOBBY → CHARACTER_SELECT → STAGE_SELECT → COUNTDOWN → MATCH → RESULT`
  *
- * `READY_CHECK` is reserved for a future feature where players must
- * explicitly confirm readiness after returning from a previous match.
+ * A unanimous rematch goes from RESULT to STAGE_SELECT with a new preparation.
  */
 export type SessionPhase = 'LOBBY' | 'CHARACTER_SELECT' | 'READY_CHECK' | 'STAGE_SELECT' | 'COUNTDOWN' | 'MATCH' | 'RESULT';
 
@@ -59,5 +58,7 @@ export interface Room {
   createdAt: number;
   stageId: string;
   stageBackgroundVariant?: number;
+  /** Only until rematch consent or room disposal. No live session or events are replayed. */
+  result?: { state: Uint8Array; winnerId: PlayerId | null; scores: Record<PlayerId, MatchTotals> };
   stagePreparation?: { id: number; readyPlayers: Set<PlayerId> };
 }

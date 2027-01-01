@@ -1,4 +1,3 @@
-import {getStageLayout,getCharacterStats,PHYSICS} from '@smash/shared';
 /**
  * @fileoverview Reactive bot AI — frame-by-frame input decision engine.
  *
@@ -9,7 +8,7 @@ import {getStageLayout,getCharacterStats,PHYSICS} from '@smash/shared';
  *   4. Threat incoming — shield (reaction gated by `reactionDelayFrames`).
  *   5. Opponent in punish window — attack or grab.
  *   5.5. Edge-guard offense — challenge opponent off-stage or wait at ledge.
- *   6. Neutral — approach, platform-jump if needed, occasionally press attack.
+ *   6. Neutral — approach, commit to a platform landing or contest at close range.
  *
  * Difficulty tiers are controlled via {@link BotDifficultyConfig}:
  *   - `reactionDelayFrames` — how many frames after a hitbox becomes active
@@ -27,16 +26,18 @@ import {getStageLayout,getCharacterStats,PHYSICS} from '@smash/shared';
 import {
   INPUT_BITS,
   PlayerStateEnum,
-  STAGE,
+  getStageLayout, getCharacterStats,
   type GameState,
   type InputBitmask,
   type PlayerId,
 } from '@smash/shared';
 import * as sensors from './sensors.js';
+import { platformPursuit, type Pursuit } from './platformPursuit.js';
 
-/** Persistent per-bot memory carrying the LCG RNG state across ticks. */
+/** Only the platform branch carries a landing plan into the next decision. */
 export interface BotMemory {
   rngState: number;
+  pursuit?: Pursuit;
 }
 
 /**
@@ -107,8 +108,6 @@ export function selectTarget(
   candidateIds: PlayerId[],
   reactionDelayFrames: number
 ): PlayerId | null {
-  const layout = getStageLayout(state.stageId);
-  const stage = { MAIN_PLATFORM: layout.mainPlatform };
   const self = state.players[botPlayerId];
   if (self === undefined) {
     throw new Error(`Bot player not found in GameState: ${botPlayerId}`);
@@ -154,7 +153,7 @@ export function selectTarget(
  *
  * @param state - Current full game state snapshot.
  * @param botPlayerId - The ID of the bot player.
- * @param opponentPlayerId - The target opponent selected by {@link selectTarget}.
+ * @param opponentPlayerId - The target from {@link selectTarget}, or null while all opponents respawn.
  * @param difficultyConfig - Reaction delay, decision quality, and execution
  *   error rate for this bot's difficulty tier.
  * @param memory - Bot's current RNG memory; pass the value returned by the
@@ -165,14 +164,14 @@ export function selectTarget(
 export function decideBotInput(
   state: GameState,
   botPlayerId: PlayerId,
-  opponentPlayerId: PlayerId,
+  opponentPlayerId: PlayerId | null,
   difficultyConfig: BotDifficultyConfig,
   memory: BotMemory
 ): { bits: InputBitmask; memory: BotMemory } {
   const layout = getStageLayout(state.stageId);
   const stage = { MAIN_PLATFORM: layout.mainPlatform };
   const self = state.players[botPlayerId];
-  const opponent = state.players[opponentPlayerId];
+  const opponent = opponentPlayerId === null ? null : state.players[opponentPlayerId];
 
   if (self === undefined) {
     throw new Error(`Bot player not found in GameState: ${botPlayerId}`);
@@ -182,19 +181,24 @@ export function decideBotInput(
   }
 
   // (1)
-  if (self.hitstunFramesRemaining > 0 || self.respawnTimer > 0) {
-    return { bits: 0, memory };
+  if (self.hitstunFramesRemaining > 0 || self.respawnTimer > 0 || self.isKnockedOut) {
+    return { bits: 0, memory: createBotMemory(memory.rngState) };
   }
 
-  // (2)
-  if (sensors.isOffStage(self, stage) && self.ledgeId === null) {
-    const towardCenterBits = self.x < 640 ? INPUT_BITS.RIGHT : INPUT_BITS.LEFT;
-    const recoveryBits = self.hasDoubleJump ? INPUT_BITS.JUMP : (INPUT_BITS.UP|INPUT_BITS.SPECIAL);
-    return applyExecutionError(
-      towardCenterBits | recoveryBits,
-      difficultyConfig.executionErrorRate,
-      memory
-    );
+  // (2) Recovery is independent of target selection. The old offstage
+  // threshold alone left a strip beside the deck where a falling bot could
+  // buffer down-air and lock itself out of both recovery options.
+  const deck = layout.mainPlatform;
+  const edge = Math.min(self.x - deck.x, deck.x + deck.width - self.x);
+  const inward = self.x < deck.x + deck.width / 2 ? INPUT_BITS.RIGHT : INPUT_BITS.LEFT;
+  const feet = self.y + getCharacterStats(self.characterId).hurtboxRadius;
+  const steer = (bits: InputBitmask) => applyExecutionError(bits, difficultyConfig.executionErrorRate, memory);
+  if (self.ledgeId === null && (sensors.isOffStage(self, stage) ||
+      (!self.isGrounded && (self.y > deck.y || (edge < 0 && feet > deck.y)) && self.vy >= 0))) {
+    // Keep the special in reserve on the ascent. Pressing it on the tick
+    // after double jump cuts off the jump before it can gain height.
+    if (self.vy < 0) return steer(inward);
+    return steer(inward | (self.hasDoubleJump ? INPUT_BITS.JUMP : INPUT_BITS.UP | INPUT_BITS.SPECIAL));
   }
 
   // (3)
@@ -206,7 +210,7 @@ export function decideBotInput(
 
     let intendedBits: InputBitmask;
     if (decisionRoll.value < climbWeight) {
-      intendedBits = self.x < 640 ? INPUT_BITS.RIGHT : INPUT_BITS.LEFT;
+      intendedBits = inward;
     } else if (decisionRoll.value < climbWeight + rollWeight) {
       intendedBits = INPUT_BITS.SHIELD;
     } else {
@@ -220,18 +224,63 @@ export function decideBotInput(
     );
   }
 
-  // (4)
+  const outward = inward === INPUT_BITS.RIGHT ? INPUT_BITS.LEFT : INPUT_BITS.RIGHT;
+  const driftingOut = inward === INPUT_BITS.RIGHT ? self.vx < 0 : self.vx > 0;
+  const braking = driftingOut && edge < Math.abs(self.vx) * 10 + 12;
+  if (!opponent) {
+    if (edge < 0 || braking) return steer(inward);
+    return { bits: 0, memory: createBotMemory(memory.rngState) };
+  }
+
+  // Choose from the holder's position and facing, not the target score.
+  // A held victim is placed in front even when our back is to the edge.
+  if (self.state === PlayerStateEnum.GRAB_HOLDING && self.grabbedPlayerId) {
+    if (self.stateFrame === 0) return { bits: 0, memory: createBotMemory(memory.rngState) };
+    return steer(edge < 120 ? outward : self.facing > 0 ? INPUT_BITS.RIGHT : INPUT_BITS.LEFT);
+  }
+
+  const dx = opponent.x - self.x;
+  const dy = opponent.y - self.y;
+  const toward = dx < 0 ? INPUT_BITS.LEFT : INPUT_BITS.RIGHT;
+  const brakeInAir = driftingOut && edge < Math.abs(self.vx) * 20 + 12;
+
+  // Down must survive the first airborne tick while the feet still touch
+  // the platform. Otherwise the next collision re-lands and accelerates
+  // the bot toward the edge on each repeated drop attempt.
+  if (dy > 45 && layout.platforms.some(platform =>
+    !platform.solid && self.x >= platform.x && self.x <= platform.x + platform.width &&
+    (self.isGrounded ? Math.abs(feet - platform.y) <= 3 :
+      self.state === PlayerStateEnum.AIRBORNE && self.vy >= 0 && feet >= platform.y && feet <= platform.y + 3))) {
+    const chase = Math.abs(dx) > APPROACH_DEADZONE_X ? toward : 0;
+    return steer(INPUT_BITS.DOWN | (brakeInAir ? inward : chase));
+  }
+
+  // Project ahead through an aerial commitment. Braking only when the
+  // opponent is already outside is too late after a fast platform drop.
+  if (!self.isGrounded && (edge < 0 || brakeInAir)) {
+    return steer(inward);
+  }
+
+  // (4) Weight raising a fresh shield. Do not reroll an established guard.
   if (sensors.isThreatIncoming(self, opponent, difficultyConfig.reactionDelayFrames)) {
     const decisionRoll = nextRandom(memory);
     const shieldWeight = difficultyConfig.decisionQuality >= 0.75 ? 0.7 : 0.5;
-    const intendedBits =
-      decisionRoll.value < shieldWeight ? INPUT_BITS.SHIELD : INPUT_BITS.SHIELD;
+    const guard = self.isShielding || decisionRoll.value < shieldWeight;
+    const intendedBits = guard ? INPUT_BITS.SHIELD : 0;
 
     return applyExecutionError(
       intendedBits,
       difficultyConfig.executionErrorRate,
       decisionRoll.nextMemory
     );
+  }
+
+  // Use a poke from outside jab range. A neutral attack or grab at this
+  // spacing whiffs, especially for the long-reach fighters.
+  if (!opponent.isInvincible && !opponent.isShielding &&
+      (self.state === PlayerStateEnum.IDLE || self.state === PlayerStateEnum.WALK) &&
+      Math.abs(opponent.x - self.x) > APPROACH_DEADZONE_X && sensors.inTiltRange(self, opponent)) {
+    return steer(INPUT_BITS.ATTACK | (self.facing === 1 ? INPUT_BITS.RIGHT : INPUT_BITS.LEFT));
   }
 
   // (5)
@@ -247,6 +296,17 @@ export function decideBotInput(
       difficultyConfig.executionErrorRate,
       decisionRoll.nextMemory
     );
+  }
+
+  // Do not chase a falling body through the edge or fast-fall past the
+  // platform while approaching a ledge occupant. Keep attacks in reach.
+  const targetAtEdge = opponent.x <= deck.x + 16 || opponent.x >= deck.x + deck.width - 16;
+  const towardEdge = outward === INPUT_BITS.LEFT ? opponent.x <= self.x : opponent.x >= self.x;
+  if (targetAtEdge && (towardEdge || opponent.ledgeId != null) && edge < 100) {
+    if (braking) return steer(inward);
+    if (edge < 30 && (Math.abs(opponent.x - self.x) > 36 || opponent.y > deck.y)) {
+      return { bits: 0, memory: createBotMemory(memory.rngState) };
+    }
   }
 
   // (5.5) edge-guard offense: challenge opponent off-stage or wait at ledge
@@ -270,56 +330,40 @@ export function decideBotInput(
     );
   }
 
-  const dx = opponent.x - self.x;
-  const dy = opponent.y - self.y;
-  const toward = dx < 0 ? INPUT_BITS.LEFT : INPUT_BITS.RIGHT;
-  const press = (bits: InputBitmask) => applyExecutionError(bits, difficultyConfig.executionErrorRate, memory);
-
-  // Descend through a soft platform before trying to resolve a horizontal tie.
-  const feet = self.y + getCharacterStats(self.characterId).hurtboxRadius;
-  const softPlatform = self.isGrounded && layout.platforms.some(platform =>
-    !platform.solid && Math.abs(feet - platform.y) <= 3 &&
-    self.x >= platform.x && self.x <= platform.x + platform.width);
-  if (dy > 45 && softPlatform) {
-    return press(INPUT_BITS.DOWN | (Math.abs(dx) > APPROACH_DEADZONE_X ? toward : 0));
-  }
-  if (!self.isGrounded && dy > 30 && Math.abs(dx) <= 55 && !opponent.isInvincible) {
+  // Down bypasses soft-platform collision. Keep steering until the feet touch
+  // on a descending transfer, even if the opponent is already in attack range.
+  const plan = platformPursuit(layout, self, opponent, memory.pursuit);
+  const finishLanding = plan && !self.isGrounded && dy > 0;
+  if (!finishLanding && !self.isGrounded && dy > 30 && Math.abs(dx) <= 55 && !opponent.isInvincible) {
     const roll = nextRandom(memory);
     return applyExecutionError(INPUT_BITS.DOWN | (roll.value < 0.6 ? INPUT_BITS.ATTACK : 0),
       difficultyConfig.executionErrorRate, roll.nextMemory);
   }
-  if (Math.abs(dx) <= APPROACH_DEADZONE_X && Math.abs(dy) <= 45 && !(opponent.isGrounded && dy < -12 && self.hasDoubleJump && !self.isGrounded) && !opponent.isInvincible) {
-    if (Math.abs(dx) > 1 && Math.sign(dx) !== self.facing) return press(toward);
+  const canClimb = opponent.isGrounded && dy < -12 && self.hasDoubleJump && !self.isGrounded;
+  if (!finishLanding && !canClimb && !opponent.isInvincible &&
+      Math.abs(dx) <= APPROACH_DEADZONE_X && Math.abs(dy) <= 45) {
+    if (Math.abs(dx) > 1 && Math.sign(dx) !== self.facing) return steer(toward);
     const roll = nextRandom(memory);
     const weight = difficultyConfig.decisionQuality >= 0.75 ? 0.45 : 0.25;
     return applyExecutionError(roll.value < weight ? INPUT_BITS.ATTACK : 0,
       difficultyConfig.executionErrorRate, roll.nextMemory);
   }
 
-  if (dy < (self.isGrounded ? -90 : -12) && opponent.isGrounded) {
-    const stats = getCharacterStats(self.characterId);
-    const gravity = stats.gravity ?? PHYSICS.GRAVITY;
-    const doubleRise = (stats.doubleJumpVelocity ?? PHYSICS.DOUBLE_JUMP_VELOCITY) ** 2 / (2 * gravity);
-    const fullRise = stats.jumpVelocity ** 2 / (2 * gravity);
-    const feet = self.y + stats.hurtboxRadius;
-    const targetFeet = opponent.y + getCharacterStats(opponent.characterId).hurtboxRadius;
-    const reachable = layout.platforms.filter(p =>
-      p.y >= targetFeet - 2 && feet - p.y > 12 && feet - p.y < fullRise + doubleRise - 12);
-    const singleJump = reachable.filter(p => feet - p.y < fullRise - 8);
-    const platform = (self.isGrounded && singleJump.length ? singleJump : reachable).sort((a, b) => a.y - b.y || Math.abs(a.x + a.width / 2 - self.x) - Math.abs(b.x + b.width / 2 - self.x))[0];
-    const goal = platform ? Math.max(platform.x + 12, Math.min(platform.x + platform.width - 12, opponent.x)) : opponent.x;
-    const distance = goal - self.x;
-    const steer = Math.abs(distance) <= 12 ? 0 : distance < 0 ? INPUT_BITS.LEFT : INPUT_BITS.RIGHT;
-    if (self.isGrounded && (platform || -dy < fullRise + doubleRise) && Math.abs(distance) <= 95) {
-      return press(jumpInputForState(self.state, steer));
-    }
-    if (self.state === PlayerStateEnum.AIRBORNE && self.hasDoubleJump && self.vy >= -2 &&
-        (platform ? feet > platform.y - 8 : -dy < doubleRise) && Math.abs(distance) <= 95) {
-      return press(steer | INPUT_BITS.JUMP);
-    }
-    return press(steer);
+  if (plan) {
+    const result = steer(plan.bits);
+    return { bits: result.bits, memory: { ...result.memory, pursuit: plan.pursuit } };
   }
-  if (Math.abs(dx) > APPROACH_DEADZONE_X) return press(toward);
 
-  return { bits: 0, memory };
+  // Fallback for an unrecognized support or an already airborne pursuer.
+  if (opponent.isGrounded && dy < (self.isGrounded ? -90 : -12) && Math.abs(dx) <= 95) {
+    const direction = Math.abs(dx) <= 12 ? 0 : toward;
+    if (self.isGrounded) return steer(jumpInputForState(self.state, direction));
+    if (self.state === PlayerStateEnum.AIRBORNE && self.hasDoubleJump && self.vy >= -2) {
+      return steer(direction | INPUT_BITS.JUMP);
+    }
+    return steer(direction);
+  }
+  if (Math.abs(dx) > APPROACH_DEADZONE_X) return steer(toward);
+
+  return { bits: 0, memory: createBotMemory(memory.rngState) };
 }

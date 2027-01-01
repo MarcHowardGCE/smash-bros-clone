@@ -1,0 +1,1110 @@
+{
+  "date": "2026-12-03",
+  "productionChanged": false,
+  "runtimeChanged": false,
+  "source": {
+    "verifiedBefore": true,
+    "verifiedAfter": true,
+    "jobs": [
+      {
+        "name": "build",
+        "status": 0,
+        "elapsedMs": 44702
+      },
+      {
+        "name": "2p-control",
+        "status": 0,
+        "elapsedMs": 90895
+      },
+      {
+        "name": "4p-control",
+        "status": 0,
+        "elapsedMs": 127800
+      },
+      {
+        "name": "4p-quarter-seed17",
+        "status": 0,
+        "elapsedMs": 130955
+      },
+      {
+        "name": "4p-half-seed83",
+        "status": 0,
+        "elapsedMs": 125388
+      },
+      {
+        "name": "4p-full-seed86",
+        "status": 0,
+        "elapsedMs": 138176
+      }
+    ],
+    "manifest": "test-results-linux-latency-envelope-2026-12-03/report.json"
+  },
+  "environment": "Linux Node 24 / Chrome 158 SwiftShader, Docker Desktop WSL2, eight CPU/eight GiB, network none/no published ports, cached image with hashed source overlays",
+  "runs": [
+    {
+      "name": "2p-control",
+      "seats": 2,
+      "seed": 84,
+      "scale": 0,
+      "path": "test-results-linux-latency-envelope-2026-12-03/2p-control",
+      "passed": true,
+      "combatPassed": true,
+      "checks": 16,
+      "expectedContacts": 26,
+      "hitlag": {
+        "completed": 4,
+        "failed": 0,
+        "unavailable": 0,
+        "expected": 4,
+        "strict": true
+      },
+      "controls": {
+        "passed": true,
+        "checked": 236,
+        "unaccepted": 0
+      },
+      "convergence": {
+        "passed": true,
+        "tick": 4856,
+        "clients": 2,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "participants": [
+        {
+          "id": "player_1796348383303_7vwe2j",
+          "preludeEdges": 0
+        },
+        {
+          "id": "player_1796348383307_flgmcv",
+          "preludeEdges": 0
+        }
+      ],
+      "views": [
+        {
+          "paired": {
+            "uniqueContacts": 26,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 141,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 0,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "confirmed": 26,
+          "played": 26,
+          "artMissing": 0,
+          "recoveries": 0,
+          "hitlagVisibility": {
+            "recovery-shown": 0,
+            "available-shown": 18,
+            "available-missed": 0,
+            "expired-before-discovery": 0,
+            "no-hitlag": 8,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "fourPairProof": null
+        },
+        {
+          "paired": {
+            "uniqueContacts": 26,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 142,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 0,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "confirmed": 26,
+          "played": 26,
+          "artMissing": 0,
+          "recoveries": 0,
+          "hitlagVisibility": {
+            "recovery-shown": 0,
+            "available-shown": 18,
+            "available-missed": 0,
+            "expired-before-discovery": 0,
+            "no-hitlag": 8,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "fourPairProof": null
+        }
+      ]
+    },
+    {
+      "name": "4p-control",
+      "seats": 4,
+      "seed": 84,
+      "scale": 0,
+      "path": "test-results-linux-latency-envelope-2026-12-03/4p-control",
+      "passed": true,
+      "combatPassed": true,
+      "checks": 20,
+      "expectedContacts": 32,
+      "hitlag": {
+        "completed": 4,
+        "failed": 0,
+        "unavailable": 0,
+        "expected": 4,
+        "strict": true
+      },
+      "controls": {
+        "passed": true,
+        "checked": 354,
+        "unaccepted": 0
+      },
+      "convergence": {
+        "passed": true,
+        "tick": 6378,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "fourActive": {
+        "checks": [
+          {
+            "name": "all-four-jab",
+            "kind": "simultaneous-jab",
+            "participants": 4
+          },
+          {
+            "name": "all-four-grab",
+            "kind": "simultaneous-grab",
+            "participants": 4,
+            "overlappingPairFrames": [
+              1,
+              3,
+              1,
+              1
+            ]
+          },
+          {
+            "name": "all-four-pummel",
+            "kind": "simultaneous-pummel",
+            "participants": 4
+          },
+          {
+            "name": "all-four-throw",
+            "kind": "simultaneous-throw",
+            "participants": 4
+          }
+        ],
+        "contacts": 6,
+        "overlappingPairFrames": [
+          1,
+          3,
+          1,
+          1
+        ]
+      },
+      "participants": [
+        {
+          "id": "player_1796348476870_dmdc6k",
+          "preludeEdges": 28
+        },
+        {
+          "id": "player_1796348476876_tjzrbg",
+          "preludeEdges": 26
+        },
+        {
+          "id": "player_1796348476883_hwlbs2",
+          "preludeEdges": 24
+        },
+        {
+          "id": "player_1796348476885_q2pnyi",
+          "preludeEdges": 24
+        }
+      ],
+      "views": [
+        {
+          "paired": {
+            "uniqueContacts": 32,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 102,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 0,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "confirmed": 32,
+          "played": 32,
+          "artMissing": 0,
+          "recoveries": 0,
+          "hitlagVisibility": {
+            "recovery-shown": 0,
+            "available-shown": 21,
+            "available-missed": 0,
+            "expired-before-discovery": 1,
+            "no-hitlag": 10,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "fourPairProof": {
+            "simultaneousCorrectPairs": 1,
+            "participants": 4,
+            "passed": true
+          }
+        },
+        {
+          "paired": {
+            "uniqueContacts": 32,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 96,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 0,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "confirmed": 32,
+          "played": 32,
+          "artMissing": 0,
+          "recoveries": 0,
+          "hitlagVisibility": {
+            "recovery-shown": 0,
+            "available-shown": 15,
+            "available-missed": 0,
+            "expired-before-discovery": 7,
+            "no-hitlag": 10,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "fourPairProof": {
+            "simultaneousCorrectPairs": 3,
+            "participants": 4,
+            "passed": true
+          }
+        },
+        {
+          "paired": {
+            "uniqueContacts": 32,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 93,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 90,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "confirmed": 32,
+          "played": 32,
+          "artMissing": 0,
+          "recoveries": 0,
+          "hitlagVisibility": {
+            "recovery-shown": 0,
+            "available-shown": 20,
+            "available-missed": 1,
+            "expired-before-discovery": 1,
+            "no-hitlag": 10,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "fourPairProof": {
+            "simultaneousCorrectPairs": 1,
+            "participants": 4,
+            "passed": true
+          }
+        },
+        {
+          "paired": {
+            "uniqueContacts": 32,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 92,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 91,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "confirmed": 32,
+          "played": 32,
+          "artMissing": 0,
+          "recoveries": 0,
+          "hitlagVisibility": {
+            "recovery-shown": 0,
+            "available-shown": 18,
+            "available-missed": 1,
+            "expired-before-discovery": 3,
+            "no-hitlag": 10,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "fourPairProof": {
+            "simultaneousCorrectPairs": 1,
+            "participants": 4,
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "4p-quarter-seed17",
+      "seats": 4,
+      "seed": 17,
+      "scale": 0.25,
+      "path": "test-results-linux-latency-envelope-2026-12-03/4p-quarter-seed17",
+      "passed": true,
+      "combatPassed": true,
+      "checks": 20,
+      "expectedContacts": 32,
+      "hitlag": {
+        "completed": 4,
+        "failed": 0,
+        "unavailable": 0,
+        "expected": 4,
+        "strict": true
+      },
+      "controls": {
+        "passed": true,
+        "checked": 348,
+        "unaccepted": 0
+      },
+      "convergence": {
+        "passed": true,
+        "tick": 6460,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "fourActive": {
+        "checks": [
+          {
+            "name": "all-four-jab",
+            "kind": "simultaneous-jab",
+            "participants": 4
+          },
+          {
+            "name": "all-four-grab",
+            "kind": "simultaneous-grab",
+            "participants": 4,
+            "overlappingPairFrames": [
+              2,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "name": "all-four-pummel",
+            "kind": "simultaneous-pummel",
+            "participants": 4
+          },
+          {
+            "name": "all-four-throw",
+            "kind": "simultaneous-throw",
+            "participants": 4
+          }
+        ],
+        "contacts": 6,
+        "overlappingPairFrames": [
+          2,
+          1,
+          1,
+          1
+        ]
+      },
+      "participants": [
+        {
+          "id": "player_1796348605368_ros98i",
+          "preludeEdges": 22
+        },
+        {
+          "id": "player_1796348605374_6ff9zu",
+          "preludeEdges": 26
+        },
+        {
+          "id": "player_1796348605375_aawrht",
+          "preludeEdges": 24
+        },
+        {
+          "id": "player_1796348605382_a8sbwf",
+          "preludeEdges": 18
+        }
+      ],
+      "views": [
+        {
+          "paired": {
+            "uniqueContacts": 32,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 104,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 0,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "confirmed": 32,
+          "played": 32,
+          "artMissing": 0,
+          "recoveries": 0,
+          "hitlagVisibility": {
+            "recovery-shown": 0,
+            "available-shown": 14,
+            "available-missed": 0,
+            "expired-before-discovery": 8,
+            "no-hitlag": 10,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "fourPairProof": {
+            "simultaneousCorrectPairs": 2,
+            "participants": 4,
+            "passed": true
+          }
+        },
+        {
+          "paired": {
+            "uniqueContacts": 32,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 99,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 0,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "confirmed": 32,
+          "played": 32,
+          "artMissing": 0,
+          "recoveries": 0,
+          "hitlagVisibility": {
+            "recovery-shown": 0,
+            "available-shown": 18,
+            "available-missed": 0,
+            "expired-before-discovery": 4,
+            "no-hitlag": 10,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "fourPairProof": {
+            "simultaneousCorrectPairs": 1,
+            "participants": 4,
+            "passed": true
+          }
+        },
+        {
+          "paired": {
+            "uniqueContacts": 32,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 92,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 85,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "confirmed": 32,
+          "played": 32,
+          "artMissing": 0,
+          "recoveries": 0,
+          "hitlagVisibility": {
+            "recovery-shown": 4,
+            "available-shown": 13,
+            "available-missed": 0,
+            "expired-before-discovery": 5,
+            "no-hitlag": 10,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "fourPairProof": {
+            "simultaneousCorrectPairs": 1,
+            "participants": 4,
+            "passed": true
+          }
+        },
+        {
+          "paired": {
+            "uniqueContacts": 32,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 91,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 98,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "confirmed": 32,
+          "played": 32,
+          "artMissing": 0,
+          "recoveries": 0,
+          "hitlagVisibility": {
+            "recovery-shown": 6,
+            "available-shown": 11,
+            "available-missed": 0,
+            "expired-before-discovery": 5,
+            "no-hitlag": 10,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "fourPairProof": {
+            "simultaneousCorrectPairs": 1,
+            "participants": 4,
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "4p-half-seed83",
+      "seats": 4,
+      "seed": 83,
+      "scale": 0.5,
+      "path": "test-results-linux-latency-envelope-2026-12-03/4p-half-seed83",
+      "passed": true,
+      "combatPassed": true,
+      "checks": 20,
+      "expectedContacts": 32,
+      "hitlag": {
+        "completed": 3,
+        "failed": 0,
+        "unavailable": 1,
+        "expected": 4,
+        "strict": false
+      },
+      "controls": {
+        "passed": true,
+        "checked": 338,
+        "unaccepted": 0
+      },
+      "convergence": {
+        "passed": true,
+        "tick": 6477,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "fourActive": {
+        "checks": [
+          {
+            "name": "all-four-jab",
+            "kind": "simultaneous-jab",
+            "participants": 4
+          },
+          {
+            "name": "all-four-grab",
+            "kind": "simultaneous-grab",
+            "participants": 4,
+            "overlappingPairFrames": [
+              2,
+              3,
+              2,
+              2
+            ]
+          },
+          {
+            "name": "all-four-pummel",
+            "kind": "simultaneous-pummel",
+            "participants": 4
+          },
+          {
+            "name": "all-four-throw",
+            "kind": "simultaneous-throw",
+            "participants": 4
+          }
+        ],
+        "contacts": 6,
+        "overlappingPairFrames": [
+          2,
+          3,
+          2,
+          2
+        ]
+      },
+      "participants": [
+        {
+          "id": "player_1796348736057_mh3suh",
+          "preludeEdges": 22
+        },
+        {
+          "id": "player_1796348736063_styhw5",
+          "preludeEdges": 30
+        },
+        {
+          "id": "player_1796348736065_9ift60",
+          "preludeEdges": 24
+        },
+        {
+          "id": "player_1796348736068_mub8mr",
+          "preludeEdges": 16
+        }
+      ],
+      "views": [
+        {
+          "paired": {
+            "uniqueContacts": 32,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 105,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 0,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "confirmed": 32,
+          "played": 32,
+          "artMissing": 0,
+          "recoveries": 0,
+          "hitlagVisibility": {
+            "recovery-shown": 0,
+            "available-shown": 8,
+            "available-missed": 0,
+            "expired-before-discovery": 14,
+            "no-hitlag": 10,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "fourPairProof": {
+            "simultaneousCorrectPairs": 2,
+            "participants": 4,
+            "passed": true
+          }
+        },
+        {
+          "paired": {
+            "uniqueContacts": 32,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 98,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 0,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "confirmed": 32,
+          "played": 32,
+          "artMissing": 0,
+          "recoveries": 0,
+          "hitlagVisibility": {
+            "recovery-shown": 0,
+            "available-shown": 9,
+            "available-missed": 0,
+            "expired-before-discovery": 13,
+            "no-hitlag": 10,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "fourPairProof": {
+            "simultaneousCorrectPairs": 4,
+            "participants": 4,
+            "passed": true
+          }
+        },
+        {
+          "paired": {
+            "uniqueContacts": 32,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 92,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 79,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "confirmed": 32,
+          "played": 32,
+          "artMissing": 0,
+          "recoveries": 0,
+          "hitlagVisibility": {
+            "recovery-shown": 16,
+            "available-shown": 3,
+            "available-missed": 0,
+            "expired-before-discovery": 3,
+            "no-hitlag": 10,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "fourPairProof": {
+            "simultaneousCorrectPairs": 3,
+            "participants": 4,
+            "passed": true
+          }
+        },
+        {
+          "paired": {
+            "uniqueContacts": 32,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 92,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 83,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "confirmed": 32,
+          "played": 32,
+          "artMissing": 0,
+          "recoveries": 0,
+          "hitlagVisibility": {
+            "recovery-shown": 12,
+            "available-shown": 6,
+            "available-missed": 0,
+            "expired-before-discovery": 4,
+            "no-hitlag": 10,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "fourPairProof": {
+            "simultaneousCorrectPairs": 2,
+            "participants": 4,
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "4p-full-seed86",
+      "seats": 4,
+      "seed": 86,
+      "scale": 1,
+      "path": "test-results-linux-latency-envelope-2026-12-03/4p-full-seed86",
+      "passed": true,
+      "combatPassed": true,
+      "checks": 20,
+      "expectedContacts": 32,
+      "hitlag": {
+        "completed": 2,
+        "failed": 0,
+        "unavailable": 2,
+        "expected": 4,
+        "strict": false
+      },
+      "controls": {
+        "passed": true,
+        "checked": 384,
+        "unaccepted": 0
+      },
+      "convergence": {
+        "passed": true,
+        "tick": 7264,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "fourActive": {
+        "checks": [
+          {
+            "name": "all-four-jab",
+            "kind": "simultaneous-jab",
+            "participants": 4
+          },
+          {
+            "name": "all-four-grab",
+            "kind": "simultaneous-grab",
+            "participants": 4,
+            "overlappingPairFrames": [
+              1,
+              2,
+              1,
+              1
+            ]
+          },
+          {
+            "name": "all-four-pummel",
+            "kind": "simultaneous-pummel",
+            "participants": 4
+          },
+          {
+            "name": "all-four-throw",
+            "kind": "simultaneous-throw",
+            "participants": 4
+          }
+        ],
+        "contacts": 6,
+        "overlappingPairFrames": [
+          1,
+          2,
+          1,
+          1
+        ]
+      },
+      "participants": [
+        {
+          "id": "player_1796348860926_4lnkd1",
+          "preludeEdges": 20
+        },
+        {
+          "id": "player_1796348860934_93c8j9",
+          "preludeEdges": 36
+        },
+        {
+          "id": "player_1796348860940_n9p71k",
+          "preludeEdges": 30
+        },
+        {
+          "id": "player_1796348860942_r1k2wm",
+          "preludeEdges": 20
+        }
+      ],
+      "views": [
+        {
+          "paired": {
+            "uniqueContacts": 32,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 96,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 0,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "confirmed": 32,
+          "played": 32,
+          "artMissing": 0,
+          "recoveries": 0,
+          "hitlagVisibility": {
+            "recovery-shown": 0,
+            "available-shown": 9,
+            "available-missed": 0,
+            "expired-before-discovery": 13,
+            "no-hitlag": 10,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "fourPairProof": {
+            "simultaneousCorrectPairs": 1,
+            "participants": 4,
+            "passed": true
+          }
+        },
+        {
+          "paired": {
+            "uniqueContacts": 32,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 97,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 0,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "confirmed": 32,
+          "played": 32,
+          "artMissing": 0,
+          "recoveries": 0,
+          "hitlagVisibility": {
+            "recovery-shown": 0,
+            "available-shown": 8,
+            "available-missed": 0,
+            "expired-before-discovery": 14,
+            "no-hitlag": 10,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "fourPairProof": {
+            "simultaneousCorrectPairs": 2,
+            "participants": 4,
+            "passed": true
+          }
+        },
+        {
+          "paired": {
+            "uniqueContacts": 32,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 86,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 48,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "confirmed": 32,
+          "played": 32,
+          "artMissing": 0,
+          "recoveries": 0,
+          "hitlagVisibility": {
+            "recovery-shown": 17,
+            "available-shown": 3,
+            "available-missed": 0,
+            "expired-before-discovery": 2,
+            "no-hitlag": 10,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "fourPairProof": {
+            "simultaneousCorrectPairs": 1,
+            "participants": 4,
+            "passed": true
+          }
+        },
+        {
+          "paired": {
+            "uniqueContacts": 32,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 76,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 44,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "confirmed": 32,
+          "played": 32,
+          "artMissing": 0,
+          "recoveries": 0,
+          "hitlagVisibility": {
+            "recovery-shown": 17,
+            "available-shown": 0,
+            "available-missed": 0,
+            "expired-before-discovery": 5,
+            "no-hitlag": 10,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "fourPairProof": {
+            "simultaneousCorrectPairs": 1,
+            "participants": 4,
+            "passed": true
+          }
+        }
+      ]
+    }
+  ],
+  "allConcurrentPairProofsPassed": true,
+  "limits": [
+    "One run per seed/scale; these are injected FIFO delays, not a real bandwidth/RTT or geographic SLA.",
+    "Four-player prelude has two concurrent separated holder/victim pairs. Slots 0/2 attack; slots 1/3 defend/react. It is not four-way trades or all-roster coverage.",
+    "Half/full jitter raw gate permits unavailable arms; raw success does not mean strict full hitlag coverage.",
+    "No native GPU/controllers, independent-machine WAN, hosted test or production change.",
+    "Full unchanged client/engine/server test suites were not rerun for private fixture-only changes."
+  ],
+  "validation": {
+    "analysisProbeTests": 18,
+    "fifoDelayChecksPassed": true,
+    "syntaxChecksPassed": true,
+    "visualSignoffPassed": false
+  },
+  "visualFindings": [
+    {
+      "case": "4p-control",
+      "seat": 2,
+      "contactTick": 4553,
+      "move": "JAB",
+      "phase": "r0-s1-guard",
+      "remainingHitlagAtDiscovery": 2,
+      "presentedBefore": 4531,
+      "presentedNext": 4559,
+      "nextFrameDelayMs": 96,
+      "recoveredWithin1500ms": false
+    },
+    {
+      "case": "4p-control",
+      "seat": 3,
+      "contactTick": 2834,
+      "move": "JAB",
+      "phase": "r0-s0-guard",
+      "remainingHitlagAtDiscovery": 3,
+      "presentedBefore": 2811,
+      "presentedNext": 2842,
+      "nextFrameDelayMs": 102,
+      "recoveredWithin1500ms": false
+    }
+  ]
+}

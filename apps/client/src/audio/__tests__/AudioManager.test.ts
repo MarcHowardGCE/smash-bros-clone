@@ -118,12 +118,12 @@ describe('AudioManager', () => {
       audioManager.setVolume(0.6);
       audioManager.setMuted(true);
       const prefs = audioManager.getPreferences();
-      expect(prefs).toEqual({ volume: 0.6, muted: true });
+      expect(prefs).toEqual({ volume: 0.6, effectsVolume: 0.3, muted: true });
     });
 
     it('should return default values initially', () => {
       const prefs = audioManager.getPreferences();
-      expect(prefs).toEqual({ volume: 0.3, muted: false });
+      expect(prefs).toEqual({ volume: 0.3, effectsVolume: 0.3, muted: false });
     });
 
     it('should reflect changes after setVolume', () => {
@@ -217,13 +217,13 @@ describe('AudioManager', () => {
     it('should seed from constructor initial object', () => {
       const manager = new AudioManager({ volume: 0.65, muted: true });
       const prefs = manager.getPreferences();
-      expect(prefs).toEqual({ volume: 0.65, muted: true });
+      expect(prefs).toEqual({ volume: 0.65, effectsVolume: 0.65, muted: true });
     });
 
     it('should use defaults when initial object is empty', () => {
       const manager = new AudioManager({});
       const prefs = manager.getPreferences();
-      expect(prefs).toEqual({ volume: 0.3, muted: false });
+      expect(prefs).toEqual({ volume: 0.3, effectsVolume: 0.3, muted: false });
     });
 
     it('should clamp initial volume and preserve muted', () => {

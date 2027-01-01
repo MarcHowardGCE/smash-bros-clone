@@ -1,0 +1,321 @@
+{
+  "date": "2026-12-18",
+  "scope": "R1.1 local verification only",
+  "base": "307e28f plus working tree changes on audit/live-online-parity",
+  "build": {
+    "entry": "/assets/index-DRzKpbl7.js",
+    "sha256": "e5175d55d8e8032a004c90a63ba5b84566d16fae67700972e5e5b444541ee05e",
+    "atlasQuality": 96,
+    "skipAssetPack": true
+  },
+  "browser": "Windows headless Chrome, 1280 by 720, DPR 1. Local loopback only.",
+  "before": {
+    "scenario": "Both requests for the first Zane atlas blocked in the compiled local game",
+    "failedRequests": 2,
+    "alert": [],
+    "stageToLiveMs": 4112,
+    "hud": "P1\n0%\n■■■\nP2\n0%\n■■■",
+    "observed": "Polygon Zane and normal Velvet"
+  },
+  "compiled": {
+    "command": "node scripts/bench/artwork-readiness.cjs",
+    "constraints": "slow2 and slow4 use 8 Mbps down, 4 Mbps up and 40 ms latency. Cold and warm pairs use the normal connection with cache enabled and no request interception.",
+    "definitions": {
+      "attempts": "Requests intercepted for the targeted URL. Backdrop interception is removed on retry. The attack case corrupts one jab frame in the first manifest response.",
+      "healthyPage": "Requests for Velvet page 0 in that page lifetime.",
+      "alertMs": "Elapsed from beginning scripted seat selection to visible Retry, or from clicking Free Practice for Dojo. Includes selection clicks. No inference about latency after an individual request fails.",
+      "countdown": "Distinct consecutive labels observed in the match intro. A local match expects 3, 2, 1, GO! and practice expects no countdown.",
+      "music": "Calls to play a looping stage track during this page lifetime. No stage starts allowed before Retry.",
+      "cached": "Resource Timing zero-transfer atlas reuse.",
+      "revalidated": "Atlas requests with HTTP 304 on the wire from Chrome DevTools Protocol.",
+      "change": "The old request was held open through Back, then aborted after choosing Swift instead of Zane."
+    },
+    "results": [
+      {
+        "name": "first",
+        "attempts": 2,
+        "healthyPage": 1,
+        "alertMs": 320,
+        "fighters": [
+          "zane-corvo",
+          "velvet-reply"
+        ],
+        "music": 1,
+        "countdown": [
+          "3",
+          "2",
+          "1",
+          "GO!"
+        ],
+        "atlasRequests": 6,
+        "cached": 0,
+        "revalidated": 0
+      },
+      {
+        "name": "later",
+        "attempts": 2,
+        "healthyPage": 1,
+        "alertMs": 376,
+        "fighters": [
+          "zane-corvo",
+          "velvet-reply",
+          "loopy",
+          "hulk-hoagie"
+        ],
+        "music": 1,
+        "countdown": [
+          "3",
+          "2",
+          "1",
+          "GO!"
+        ],
+        "atlasRequests": 12,
+        "cached": 0,
+        "revalidated": 0
+      },
+      {
+        "name": "dojo",
+        "attempts": 2,
+        "healthyPage": 1,
+        "alertMs": 64,
+        "fighters": [
+          "zane-corvo",
+          "velvet-reply"
+        ],
+        "music": 1,
+        "countdown": [],
+        "atlasRequests": 6,
+        "cached": 0,
+        "revalidated": 0
+      },
+      {
+        "name": "attack",
+        "attempts": 2,
+        "healthyPage": 1,
+        "alertMs": 367,
+        "fighters": [
+          "zane-corvo",
+          "velvet-reply"
+        ],
+        "music": 1,
+        "countdown": [
+          "3",
+          "2",
+          "1",
+          "GO!"
+        ],
+        "atlasRequests": 5,
+        "cached": 0,
+        "revalidated": 0
+      },
+      {
+        "name": "platform",
+        "attempts": 2,
+        "healthyPage": 1,
+        "alertMs": 435,
+        "fighters": [
+          "zane-corvo",
+          "velvet-reply",
+          "loopy",
+          "hulk-hoagie"
+        ],
+        "music": 1,
+        "countdown": [
+          "3",
+          "2",
+          "1",
+          "GO!"
+        ],
+        "atlasRequests": 11,
+        "cached": 0,
+        "revalidated": 0
+      },
+      {
+        "name": "background",
+        "attempts": 1,
+        "healthyPage": 1,
+        "alertMs": 293,
+        "fighters": [
+          "zane-corvo",
+          "velvet-reply"
+        ],
+        "music": 1,
+        "countdown": [
+          "3",
+          "2",
+          "1",
+          "GO!"
+        ],
+        "atlasRequests": 5,
+        "cached": 0,
+        "revalidated": 0
+      },
+      {
+        "name": "change",
+        "attempts": 1,
+        "healthyPage": 1,
+        "fighters": [
+          "swift",
+          "velvet-reply"
+        ],
+        "music": 1,
+        "countdown": [
+          "3",
+          "2",
+          "1",
+          "GO!"
+        ],
+        "atlasRequests": 9,
+        "cached": 0,
+        "revalidated": 0
+      },
+      {
+        "name": "slow2",
+        "attempts": 2,
+        "healthyPage": 1,
+        "alertMs": 3066,
+        "fighters": [
+          "zane-corvo",
+          "velvet-reply"
+        ],
+        "music": 1,
+        "countdown": [
+          "3",
+          "2",
+          "1",
+          "GO!"
+        ],
+        "atlasRequests": 6,
+        "cached": 0,
+        "revalidated": 0
+      },
+      {
+        "name": "slow4",
+        "attempts": 2,
+        "healthyPage": 1,
+        "alertMs": 1681,
+        "fighters": [
+          "zane-corvo",
+          "velvet-reply",
+          "loopy",
+          "hulk-hoagie"
+        ],
+        "music": 1,
+        "countdown": [
+          "3",
+          "2",
+          "1",
+          "GO!"
+        ],
+        "atlasRequests": 12,
+        "cached": 0,
+        "revalidated": 0
+      },
+      {
+        "name": "cold2",
+        "attempts": 0,
+        "healthyPage": 1,
+        "fighters": [
+          "zane-corvo",
+          "velvet-reply"
+        ],
+        "music": 1,
+        "countdown": [
+          "3",
+          "2",
+          "1",
+          "GO!"
+        ],
+        "atlasRequests": 5,
+        "cached": 0,
+        "revalidated": 0
+      },
+      {
+        "name": "warm2",
+        "attempts": 0,
+        "healthyPage": 1,
+        "fighters": [
+          "zane-corvo",
+          "velvet-reply"
+        ],
+        "music": 1,
+        "countdown": [
+          "3",
+          "2",
+          "1",
+          "GO!"
+        ],
+        "atlasRequests": 5,
+        "cached": 0,
+        "revalidated": 5
+      },
+      {
+        "name": "cold4",
+        "attempts": 0,
+        "healthyPage": 1,
+        "fighters": [
+          "zane-corvo",
+          "velvet-reply",
+          "loopy",
+          "hulk-hoagie"
+        ],
+        "music": 1,
+        "countdown": [
+          "3",
+          "2",
+          "1",
+          "GO!"
+        ],
+        "atlasRequests": 11,
+        "cached": 0,
+        "revalidated": 0
+      },
+      {
+        "name": "warm4",
+        "attempts": 0,
+        "healthyPage": 1,
+        "fighters": [
+          "zane-corvo",
+          "velvet-reply",
+          "loopy",
+          "hulk-hoagie"
+        ],
+        "music": 1,
+        "countdown": [
+          "3",
+          "2",
+          "1",
+          "GO!"
+        ],
+        "atlasRequests": 11,
+        "cached": 0,
+        "revalidated": 11
+      }
+    ]
+  },
+  "diagnosticBrowser": {
+    "runs": [
+      "local-art-recovery.spec.ts (4)",
+      "online-art-recovery.spec.ts (4)"
+    ],
+    "passed": 8,
+    "roster": "30 browser frames per lineup for 2 + 4 + 4 unique seats, all ten body and clip identities present after retry.",
+    "online": "Two-client suspended atlas, reconfirmation, rejoin during preparation, direct retry, live reconnect and four-client wait at 3/4 until the final guest retries."
+  },
+  "tests": {
+    "client": {
+      "passed": 1836
+    },
+    "server": {
+      "passed": 917,
+      "skipped": 16
+    }
+  },
+  "limitations": [
+    "Existing dirty checkout",
+    "Single machine",
+    "One sample per case",
+    "No hardware, hosted, or WAN qualification",
+    "No public rollout"
+  ]
+}

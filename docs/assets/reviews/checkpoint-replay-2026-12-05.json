@@ -1,0 +1,3785 @@
+{
+  "date": "2026-12-05",
+  "productionChanged": false,
+  "native": {
+    "qualification": {
+      "productionChanged": false,
+      "beforeMismatches": [],
+      "jobs": [
+        {
+          "name": "build",
+          "status": 0,
+          "ms": 43510
+        },
+        {
+          "name": "focused-client-tests",
+          "status": 0,
+          "ms": 29000
+        },
+        {
+          "name": "engine-tests",
+          "status": 0,
+          "ms": 11346
+        },
+        {
+          "name": "observer-tests",
+          "status": 0,
+          "ms": 162
+        },
+        {
+          "name": "boundary-tests",
+          "status": 0,
+          "ms": 233
+        },
+        {
+          "name": "response-4p",
+          "status": 0,
+          "ms": 158032
+        },
+        {
+          "name": "response-pair",
+          "status": 0,
+          "ms": 72853
+        },
+        {
+          "name": "combat-4p-86",
+          "status": 0,
+          "ms": 371458
+        },
+        {
+          "name": "main-response",
+          "status": 0,
+          "ms": 44539
+        }
+      ],
+      "residency": [
+        {
+          "seat": 0,
+          "pages": [
+            {
+              "uid": 19,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 12,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 20,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 11,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 13,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 14,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 16,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 9,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 15,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 17,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 18,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 10,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            }
+          ],
+          "repeatFighterUploads": [],
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "pages": [
+            {
+              "uid": 19,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 12,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 20,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 11,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 15,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 13,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 16,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 9,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 14,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 17,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 18,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 10,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            }
+          ],
+          "repeatFighterUploads": [],
+          "passed": true
+        },
+        {
+          "seat": 2,
+          "pages": [
+            {
+              "uid": 19,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 12,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 20,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 11,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 16,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 13,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 15,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 8,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 14,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 17,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 18,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 10,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            }
+          ],
+          "repeatFighterUploads": [],
+          "passed": true
+        },
+        {
+          "seat": 3,
+          "pages": [
+            {
+              "uid": 19,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 12,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 20,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 11,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 14,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 13,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 16,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 9,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 15,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 17,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 18,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 10,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            }
+          ],
+          "repeatFighterUploads": [],
+          "passed": true
+        }
+      ],
+      "afterMismatches": [],
+      "passed": true,
+      "profilePassed": false
+    },
+    "response": {
+      "groups": [
+        {
+          "mode": "local",
+          "action": "Move",
+          "response": {
+            "n": 28,
+            "median": 9.199999809265137,
+            "p95": 14.700000047683716,
+            "max": 14.700000047683716
+          },
+          "perActionPresentationMax": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "perActionSubmissionMax": {
+            "n": 28,
+            "median": 17.09999990463257,
+            "p95": 17.299999952316284,
+            "max": 17.40000009536743
+          }
+        },
+        {
+          "mode": "local",
+          "action": "Attack",
+          "response": {
+            "n": 28,
+            "median": 13.5,
+            "p95": 17.299999952316284,
+            "max": 17.399999856948853
+          },
+          "perActionPresentationMax": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "perActionSubmissionMax": {
+            "n": 28,
+            "median": 17.399999856948853,
+            "p95": 17.700000047683716,
+            "max": 33
+          }
+        },
+        {
+          "mode": "local",
+          "action": "Shield",
+          "response": {
+            "n": 28,
+            "median": 10.299999952316284,
+            "p95": 13.200000047683716,
+            "max": 13.5
+          },
+          "perActionPresentationMax": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "perActionSubmissionMax": {
+            "n": 28,
+            "median": 17.200000047683716,
+            "p95": 18,
+            "max": 18.40000009536743
+          }
+        },
+        {
+          "mode": "local",
+          "action": "Jump",
+          "response": {
+            "n": 28,
+            "median": 9.299999952316284,
+            "p95": 16.700000047683716,
+            "max": 16.700000047683716
+          },
+          "perActionPresentationMax": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "perActionSubmissionMax": {
+            "n": 28,
+            "median": 17,
+            "p95": 17.5,
+            "max": 17.5
+          }
+        },
+        {
+          "mode": "online",
+          "action": "Move",
+          "response": {
+            "n": 32,
+            "median": 5.8999998569488525,
+            "p95": 11.900000095367432,
+            "max": 12
+          },
+          "perActionPresentationMax": {
+            "n": 32,
+            "median": 19.100000143051147,
+            "p95": 23,
+            "max": 26
+          },
+          "perActionSubmissionMax": {
+            "n": 32,
+            "median": 20.600000143051147,
+            "p95": 27.700000047683716,
+            "max": 29.5
+          }
+        },
+        {
+          "mode": "online",
+          "action": "Attack",
+          "response": {
+            "n": 32,
+            "median": 6.5,
+            "p95": 13.599999904632568,
+            "max": 13.599999904632568
+          },
+          "perActionPresentationMax": {
+            "n": 32,
+            "median": 18.200000047683716,
+            "p95": 23.700000047683716,
+            "max": 23.799999952316284
+          },
+          "perActionSubmissionMax": {
+            "n": 32,
+            "median": 21.5,
+            "p95": 27.40000009536743,
+            "max": 28
+          }
+        },
+        {
+          "mode": "online",
+          "action": "Shield",
+          "response": {
+            "n": 32,
+            "median": 7.8999998569488525,
+            "p95": 15.299999952316284,
+            "max": 15.5
+          },
+          "perActionPresentationMax": {
+            "n": 32,
+            "median": 18.09999990463257,
+            "p95": 28.100000143051147,
+            "max": 29.5
+          },
+          "perActionSubmissionMax": {
+            "n": 32,
+            "median": 22.5,
+            "p95": 29.299999952316284,
+            "max": 33.59999990463257
+          }
+        },
+        {
+          "mode": "online",
+          "action": "Jump",
+          "response": {
+            "n": 32,
+            "median": 6.099999904632568,
+            "p95": 16.200000047683716,
+            "max": 16.700000047683716
+          },
+          "perActionPresentationMax": {
+            "n": 32,
+            "median": 19.100000143051147,
+            "p95": 29.90000009536743,
+            "max": 30.5
+          },
+          "perActionSubmissionMax": {
+            "n": 32,
+            "median": 22.399999856948853,
+            "p95": 30.100000143051147,
+            "max": 31
+          }
+        }
+      ],
+      "onlineResponse": {
+        "n": 128,
+        "median": 6.5,
+        "p95": 15.299999952316284,
+        "max": 16.700000047683716
+      },
+      "onlinePresentationMax": {
+        "n": 128,
+        "median": 18.5,
+        "p95": 24.799999952316284,
+        "max": 30.5
+      },
+      "onlineSubmissionMax": {
+        "n": 128,
+        "median": 22,
+        "p95": 28.600000143051147,
+        "max": 33.59999990463257
+      },
+      "onlineMinusLocal": {
+        "n": 128,
+        "median": -1.7999999523162842,
+        "p95": 5,
+        "max": 8.200000047683716
+      },
+      "over50": [],
+      "missingArt": []
+    },
+    "rooms": 9,
+    "responses": 240,
+    "edges": 688,
+    "unaccepted": [],
+    "combat": {
+      "source": "test-results-checkpoint-cost-2026-12-05/native/combat-4p-86",
+      "passed": true,
+      "checks": 36,
+      "controls": {
+        "passed": true,
+        "total": 773,
+        "unaccepted": []
+      },
+      "terminal": {
+        "passed": true,
+        "expected": 8,
+        "completed": 8,
+        "failed": []
+      },
+      "visual": true,
+      "payloadVisual": true,
+      "convergence": {
+        "passed": true,
+        "tick": 19105,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "costs": [
+        {
+          "seat": 0,
+          "textureInitCallbacks": 0,
+          "observedFighterInitializations": 0,
+          "dropped": 0,
+          "contactRender": {
+            "n": 17,
+            "median": 0.20000004768371582,
+            "p95": 0.7999999523162842,
+            "max": 0.7999999523162842
+          },
+          "otherRender": {
+            "n": 11792,
+            "median": 0.09999990463256836,
+            "p95": 0.20000004768371582,
+            "max": 1
+          },
+          "contactPresent": {
+            "n": 17,
+            "median": 1.1999998092651367,
+            "p95": 1.7000000476837158,
+            "max": 1.7000000476837158
+          },
+          "overBudget": []
+        },
+        {
+          "seat": 1,
+          "textureInitCallbacks": 0,
+          "observedFighterInitializations": 0,
+          "dropped": 0,
+          "contactRender": {
+            "n": 14,
+            "median": 0.19999980926513672,
+            "p95": 0.3000001907348633,
+            "max": 0.3000001907348633
+          },
+          "otherRender": {
+            "n": 11770,
+            "median": 0.09999990463256836,
+            "p95": 0.20000004768371582,
+            "max": 0.6999998092651367
+          },
+          "contactPresent": {
+            "n": 14,
+            "median": 1.2000000476837158,
+            "p95": 2.5,
+            "max": 2.5
+          },
+          "overBudget": []
+        },
+        {
+          "seat": 2,
+          "textureInitCallbacks": 0,
+          "observedFighterInitializations": 0,
+          "dropped": 0,
+          "contactRender": {
+            "n": 18,
+            "median": 0.20000004768371582,
+            "p95": 0.9000000953674316,
+            "max": 0.9000000953674316
+          },
+          "otherRender": {
+            "n": 11769,
+            "median": 0.09999990463256836,
+            "p95": 0.20000004768371582,
+            "max": 0.40000009536743164
+          },
+          "contactPresent": {
+            "n": 18,
+            "median": 1.2999999523162842,
+            "p95": 2.0999999046325684,
+            "max": 2.0999999046325684
+          },
+          "overBudget": []
+        },
+        {
+          "seat": 3,
+          "textureInitCallbacks": 0,
+          "observedFighterInitializations": 0,
+          "dropped": 0,
+          "contactRender": {
+            "n": 14,
+            "median": 0.20000004768371582,
+            "p95": 0.2999999523162842,
+            "max": 0.2999999523162842
+          },
+          "otherRender": {
+            "n": 11760,
+            "median": 0.09999990463256836,
+            "p95": 0.20000004768371582,
+            "max": 0.6999998092651367
+          },
+          "contactPresent": {
+            "n": 14,
+            "median": 1.2000000476837158,
+            "p95": 1.7000000476837158,
+            "max": 1.7000000476837158
+          },
+          "overBudget": []
+        }
+      ],
+      "profiles": []
+    },
+    "startup": {
+      "passed": true,
+      "checks": 15,
+      "failed": [],
+      "convergence": {
+        "passed": true,
+        "tick": 1010
+      }
+    }
+  },
+  "prior": {
+    "response": {
+      "groups": [
+        {
+          "mode": "local",
+          "action": "Move",
+          "response": {
+            "n": 28,
+            "median": 12,
+            "p95": 14.599999904632568,
+            "max": 14.700000047683716
+          },
+          "perActionPresentationMax": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "perActionSubmissionMax": {
+            "n": 28,
+            "median": 16.90000009536743,
+            "p95": 17,
+            "max": 17.100000143051147
+          }
+        },
+        {
+          "mode": "local",
+          "action": "Attack",
+          "response": {
+            "n": 28,
+            "median": 13.199999809265137,
+            "p95": 16.59999990463257,
+            "max": 17.300000190734863
+          },
+          "perActionPresentationMax": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "perActionSubmissionMax": {
+            "n": 28,
+            "median": 17.199999809265137,
+            "p95": 17.800000190734863,
+            "max": 17.90000009536743
+          }
+        },
+        {
+          "mode": "local",
+          "action": "Shield",
+          "response": {
+            "n": 28,
+            "median": 9.900000095367432,
+            "p95": 15.099999904632568,
+            "max": 15.100000143051147
+          },
+          "perActionPresentationMax": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "perActionSubmissionMax": {
+            "n": 28,
+            "median": 17.200000047683716,
+            "p95": 17.90000009536743,
+            "max": 33.60000014305115
+          }
+        },
+        {
+          "mode": "local",
+          "action": "Jump",
+          "response": {
+            "n": 28,
+            "median": 9.200000047683716,
+            "p95": 13.099999904632568,
+            "max": 13.400000095367432
+          },
+          "perActionPresentationMax": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "perActionSubmissionMax": {
+            "n": 28,
+            "median": 17,
+            "p95": 17.5,
+            "max": 17.5
+          }
+        },
+        {
+          "mode": "online",
+          "action": "Move",
+          "response": {
+            "n": 32,
+            "median": 9.299999952316284,
+            "p95": 15.699999809265137,
+            "max": 16.59999990463257
+          },
+          "perActionPresentationMax": {
+            "n": 32,
+            "median": 19.199999809265137,
+            "p95": 23.59999990463257,
+            "max": 27.299999952316284
+          },
+          "perActionSubmissionMax": {
+            "n": 32,
+            "median": 21.899999856948853,
+            "p95": 27.09999990463257,
+            "max": 28.600000143051147
+          }
+        },
+        {
+          "mode": "online",
+          "action": "Attack",
+          "response": {
+            "n": 32,
+            "median": 8.700000047683716,
+            "p95": 16.700000047683716,
+            "max": 16.90000009536743
+          },
+          "perActionPresentationMax": {
+            "n": 32,
+            "median": 18.59999990463257,
+            "p95": 24,
+            "max": 30.600000143051147
+          },
+          "perActionSubmissionMax": {
+            "n": 32,
+            "median": 22.700000047683716,
+            "p95": 26.90000009536743,
+            "max": 30.5
+          }
+        },
+        {
+          "mode": "online",
+          "action": "Shield",
+          "response": {
+            "n": 32,
+            "median": 8,
+            "p95": 12.600000143051147,
+            "max": 12.700000047683716
+          },
+          "perActionPresentationMax": {
+            "n": 32,
+            "median": 19.299999952316284,
+            "p95": 25.100000143051147,
+            "max": 25.5
+          },
+          "perActionSubmissionMax": {
+            "n": 32,
+            "median": 23.200000047683716,
+            "p95": 30.899999856948853,
+            "max": 31.600000143051147
+          }
+        },
+        {
+          "mode": "online",
+          "action": "Jump",
+          "response": {
+            "n": 32,
+            "median": 8,
+            "p95": 16,
+            "max": 16.59999990463257
+          },
+          "perActionPresentationMax": {
+            "n": 32,
+            "median": 20.100000143051147,
+            "p95": 27.200000047683716,
+            "max": 29.700000047683716
+          },
+          "perActionSubmissionMax": {
+            "n": 32,
+            "median": 23.200000047683716,
+            "p95": 32.5,
+            "max": 32.80000019073486
+          }
+        }
+      ],
+      "onlineResponse": {
+        "n": 128,
+        "median": 8.299999952316284,
+        "p95": 15.699999809265137,
+        "max": 16.90000009536743
+      },
+      "onlinePresentationMax": {
+        "n": 128,
+        "median": 19.299999952316284,
+        "p95": 25.5,
+        "max": 30.600000143051147
+      },
+      "onlineSubmissionMax": {
+        "n": 128,
+        "median": 22.699999809265137,
+        "p95": 29.40000009536743,
+        "max": 32.80000019073486
+      },
+      "onlineMinusLocal": {
+        "n": 128,
+        "median": -1.200000286102295,
+        "p95": 7.999999761581421,
+        "max": 11.500000238418579
+      },
+      "over50": [],
+      "missingArt": []
+    }
+  },
+  "microbenchmark": {
+    "baseline": {
+      "productionChanged": false,
+      "method": "Node microbenchmark of unchanged 24-tick delayed-input replay; clocks/server admission not exercised. All 25 retained checkpoints, outputs and original inputs hashed per fighter/facing. Timings exclude fingerprint work.",
+      "platform": "win32",
+      "node": "v24.13.0",
+      "checkpoint": {
+        "n": 20,
+        "median": 0.15859159999999975,
+        "p95": 0.19598400000000038,
+        "max": 0.19598400000000038
+      },
+      "query": {
+        "n": 20,
+        "median": 0.10761120000000028,
+        "p95": 0.11998320000000012,
+        "max": 0.11998320000000012
+      },
+      "replay": {
+        "n": 100,
+        "median": 8.062199999999848,
+        "p95": 10.253600000000006,
+        "max": 11.430099999999982
+      },
+      "proof": [
+        {
+          "fighter": "all-rounder",
+          "facing": -1,
+          "hash": "e7d455aec6079327c5ed46c3cc6229c434c73b567df9a995fea8f7ec079524c0"
+        },
+        {
+          "fighter": "all-rounder",
+          "facing": 1,
+          "hash": "b6605cb65e52b3380ccb480fcc5791643ab29604c5d1f789a4dc0b82a17c9be0"
+        },
+        {
+          "fighter": "abe-lincoln",
+          "facing": -1,
+          "hash": "3ef601416f7de75f443790395cdda9e38059225375d045f6725f070fef357dd0"
+        },
+        {
+          "fighter": "abe-lincoln",
+          "facing": 1,
+          "hash": "2caafb6326cf4ee613f26c5f67745b571bd3f249d6f147806f6123a1bfccb082"
+        },
+        {
+          "fighter": "swift",
+          "facing": -1,
+          "hash": "c7a109187f99bad954db1c0d4d20c06234129106d71a9f855cbf15fb38fbc313"
+        },
+        {
+          "fighter": "swift",
+          "facing": 1,
+          "hash": "e2adbfc90650bd3edce71f0fcaba623b0a785d925a54e5ec38f4e747fc77e38f"
+        },
+        {
+          "fighter": "moonshine",
+          "facing": -1,
+          "hash": "f14b7e6badaf6b1f07c47f6a984cc13a1dc45120594b10aabe1b3ae5f9b2622b"
+        },
+        {
+          "fighter": "moonshine",
+          "facing": 1,
+          "hash": "b5aa3a3846c804d861017930a06d7e5b1872681df8bfe7fd584fdd1a732805b3"
+        },
+        {
+          "fighter": "hulk-hoagie",
+          "facing": -1,
+          "hash": "8755812fdde2c5e86e8562bfeb91b1278f22fe342ea4c76ccda3d4c304b5a96d"
+        },
+        {
+          "fighter": "hulk-hoagie",
+          "facing": 1,
+          "hash": "be20bced06dc406c87fec77d9a57ebc779217dbc963e53f345082a7d44843213"
+        },
+        {
+          "fighter": "mr-wrong",
+          "facing": -1,
+          "hash": "a0d13b7a2c4405be9ee588952b591ee498d5dfd9658491ef7c29a1e92b3d7307"
+        },
+        {
+          "fighter": "mr-wrong",
+          "facing": 1,
+          "hash": "efe165cf3e7ce11900d0fd4a6e9d8ceb8e094caefd10ea0372f63bddc72cd20a"
+        },
+        {
+          "fighter": "loopy",
+          "facing": -1,
+          "hash": "9a35ed260784d4692f2d516a410178573507b13158369ec09c650ec958a647e1"
+        },
+        {
+          "fighter": "loopy",
+          "facing": 1,
+          "hash": "a2f0f99a649a09ad834475c716f8f3cd52339d05333df36159451dd6b4458e43"
+        },
+        {
+          "fighter": "mrs-tasselbottom",
+          "facing": -1,
+          "hash": "45871b25b1d769546831bcce32be733fd15fe5840795da026353a6cd88b1e770"
+        },
+        {
+          "fighter": "mrs-tasselbottom",
+          "facing": 1,
+          "hash": "a72f7987dfc4a11cf76574baf0c520f1f6427f5d12cc776eedbf6014295fe5d8"
+        },
+        {
+          "fighter": "zane-corvo",
+          "facing": -1,
+          "hash": "04706b48c20a5a6e69341f12292a90950e5eaa672e6016533a1fcfade53e14ac"
+        },
+        {
+          "fighter": "zane-corvo",
+          "facing": 1,
+          "hash": "2aa39bb2917c252683e1a1e5b06975c9345e0c1320f0b00dae0b33fe69046df6"
+        },
+        {
+          "fighter": "velvet-reply",
+          "facing": -1,
+          "hash": "f459a471426b7a25a751f9227d8a80d1ee4743a611d12dd7e1e6c38cae40813f"
+        },
+        {
+          "fighter": "velvet-reply",
+          "facing": 1,
+          "hash": "d3572c7da7b8f81c14f3d043e354b42fb8c01d0b1e74ba21dd774b44352dbcfd"
+        }
+      ],
+      "sourceHashes": {
+        "packages/engine/src/simulation/GameEngine.ts": "28e40e13c4cc043ebcb3685ade5e0a3c5d47abcd92edba00c40fe00a482e5846",
+        "packages/engine/src/simulation/RollbackMatch.ts": "423f7dcfe1148dc4f504b608a759c6b665e87a6e028be4f7afb04c9b3b81d0f0",
+        "apps/client/src/network/CanonicalClientPilot.ts": "661c028f7c55f432574c7adef772a5763bb93417b2eb6b7e198b84fca3fd515c"
+      }
+    },
+    "candidate": {
+      "productionChanged": false,
+      "method": "Node microbenchmark of unchanged 24-tick delayed-input replay; clocks/server admission not exercised. All 25 retained checkpoints, outputs and original inputs hashed per fighter/facing. Timings exclude fingerprint work.",
+      "platform": "win32",
+      "node": "v24.13.0",
+      "checkpoint": {
+        "n": 20,
+        "median": 0.09707720000000017,
+        "p95": 0.11622839999999997,
+        "max": 0.11622839999999997
+      },
+      "query": {
+        "n": 20,
+        "median": 0.02176519999999982,
+        "p95": 0.0323463999999999,
+        "max": 0.0323463999999999
+      },
+      "replay": {
+        "n": 100,
+        "median": 6.043300000000045,
+        "p95": 8.089400000000069,
+        "max": 10.7029
+      },
+      "proof": [
+        {
+          "fighter": "all-rounder",
+          "facing": -1,
+          "hash": "e7d455aec6079327c5ed46c3cc6229c434c73b567df9a995fea8f7ec079524c0"
+        },
+        {
+          "fighter": "all-rounder",
+          "facing": 1,
+          "hash": "b6605cb65e52b3380ccb480fcc5791643ab29604c5d1f789a4dc0b82a17c9be0"
+        },
+        {
+          "fighter": "abe-lincoln",
+          "facing": -1,
+          "hash": "3ef601416f7de75f443790395cdda9e38059225375d045f6725f070fef357dd0"
+        },
+        {
+          "fighter": "abe-lincoln",
+          "facing": 1,
+          "hash": "2caafb6326cf4ee613f26c5f67745b571bd3f249d6f147806f6123a1bfccb082"
+        },
+        {
+          "fighter": "swift",
+          "facing": -1,
+          "hash": "c7a109187f99bad954db1c0d4d20c06234129106d71a9f855cbf15fb38fbc313"
+        },
+        {
+          "fighter": "swift",
+          "facing": 1,
+          "hash": "e2adbfc90650bd3edce71f0fcaba623b0a785d925a54e5ec38f4e747fc77e38f"
+        },
+        {
+          "fighter": "moonshine",
+          "facing": -1,
+          "hash": "f14b7e6badaf6b1f07c47f6a984cc13a1dc45120594b10aabe1b3ae5f9b2622b"
+        },
+        {
+          "fighter": "moonshine",
+          "facing": 1,
+          "hash": "b5aa3a3846c804d861017930a06d7e5b1872681df8bfe7fd584fdd1a732805b3"
+        },
+        {
+          "fighter": "hulk-hoagie",
+          "facing": -1,
+          "hash": "8755812fdde2c5e86e8562bfeb91b1278f22fe342ea4c76ccda3d4c304b5a96d"
+        },
+        {
+          "fighter": "hulk-hoagie",
+          "facing": 1,
+          "hash": "be20bced06dc406c87fec77d9a57ebc779217dbc963e53f345082a7d44843213"
+        },
+        {
+          "fighter": "mr-wrong",
+          "facing": -1,
+          "hash": "a0d13b7a2c4405be9ee588952b591ee498d5dfd9658491ef7c29a1e92b3d7307"
+        },
+        {
+          "fighter": "mr-wrong",
+          "facing": 1,
+          "hash": "efe165cf3e7ce11900d0fd4a6e9d8ceb8e094caefd10ea0372f63bddc72cd20a"
+        },
+        {
+          "fighter": "loopy",
+          "facing": -1,
+          "hash": "9a35ed260784d4692f2d516a410178573507b13158369ec09c650ec958a647e1"
+        },
+        {
+          "fighter": "loopy",
+          "facing": 1,
+          "hash": "a2f0f99a649a09ad834475c716f8f3cd52339d05333df36159451dd6b4458e43"
+        },
+        {
+          "fighter": "mrs-tasselbottom",
+          "facing": -1,
+          "hash": "45871b25b1d769546831bcce32be733fd15fe5840795da026353a6cd88b1e770"
+        },
+        {
+          "fighter": "mrs-tasselbottom",
+          "facing": 1,
+          "hash": "a72f7987dfc4a11cf76574baf0c520f1f6427f5d12cc776eedbf6014295fe5d8"
+        },
+        {
+          "fighter": "zane-corvo",
+          "facing": -1,
+          "hash": "04706b48c20a5a6e69341f12292a90950e5eaa672e6016533a1fcfade53e14ac"
+        },
+        {
+          "fighter": "zane-corvo",
+          "facing": 1,
+          "hash": "2aa39bb2917c252683e1a1e5b06975c9345e0c1320f0b00dae0b33fe69046df6"
+        },
+        {
+          "fighter": "velvet-reply",
+          "facing": -1,
+          "hash": "f459a471426b7a25a751f9227d8a80d1ee4743a611d12dd7e1e6c38cae40813f"
+        },
+        {
+          "fighter": "velvet-reply",
+          "facing": 1,
+          "hash": "d3572c7da7b8f81c14f3d043e354b42fb8c01d0b1e74ba21dd774b44352dbcfd"
+        }
+      ],
+      "sourceHashes": {
+        "packages/engine/src/simulation/GameEngine.ts": "aafd7f5b59c950b66899f7ab99e90d2297dc9ab7d8421e5f6e64a50de916a569",
+        "packages/engine/src/simulation/RollbackMatch.ts": "e29e47967385c345c208f6f538aa6a37b1f74a0ff26e66ef3f744c307b354e37",
+        "apps/client/src/network/CanonicalClientPilot.ts": "4f673131eb3196050dcd6b9e3f427e482b423af518f3b396f67a349a1eaa315c"
+      }
+    },
+    "exactNativeProofs": true,
+    "linux": {
+      "productionChanged": false,
+      "method": "Node microbenchmark of unchanged 24-tick delayed-input replay; clocks/server admission not exercised. All 25 retained checkpoints, outputs and original inputs hashed per fighter/facing. Timings exclude fingerprint work.",
+      "platform": "linux",
+      "node": "v24.22.2",
+      "checkpoint": {
+        "n": 20,
+        "median": 0.08071068799999989,
+        "p95": 0.10622612400000071,
+        "max": 0.10622612400000071
+      },
+      "query": {
+        "n": 20,
+        "median": 0.01384026399999948,
+        "p95": 0.016778440000000047,
+        "max": 0.016778440000000047
+      },
+      "replay": {
+        "n": 100,
+        "median": 6.032656999999972,
+        "p95": 9.68140900000003,
+        "max": 12.091750999999931
+      },
+      "proof": [
+        {
+          "fighter": "all-rounder",
+          "facing": -1,
+          "hash": "e7d455aec6079327c5ed46c3cc6229c434c73b567df9a995fea8f7ec079524c0"
+        },
+        {
+          "fighter": "all-rounder",
+          "facing": 1,
+          "hash": "b6605cb65e52b3380ccb480fcc5791643ab29604c5d1f789a4dc0b82a17c9be0"
+        },
+        {
+          "fighter": "abe-lincoln",
+          "facing": -1,
+          "hash": "3ef601416f7de75f443790395cdda9e38059225375d045f6725f070fef357dd0"
+        },
+        {
+          "fighter": "abe-lincoln",
+          "facing": 1,
+          "hash": "2caafb6326cf4ee613f26c5f67745b571bd3f249d6f147806f6123a1bfccb082"
+        },
+        {
+          "fighter": "swift",
+          "facing": -1,
+          "hash": "c7a109187f99bad954db1c0d4d20c06234129106d71a9f855cbf15fb38fbc313"
+        },
+        {
+          "fighter": "swift",
+          "facing": 1,
+          "hash": "e2adbfc90650bd3edce71f0fcaba623b0a785d925a54e5ec38f4e747fc77e38f"
+        },
+        {
+          "fighter": "moonshine",
+          "facing": -1,
+          "hash": "f14b7e6badaf6b1f07c47f6a984cc13a1dc45120594b10aabe1b3ae5f9b2622b"
+        },
+        {
+          "fighter": "moonshine",
+          "facing": 1,
+          "hash": "b5aa3a3846c804d861017930a06d7e5b1872681df8bfe7fd584fdd1a732805b3"
+        },
+        {
+          "fighter": "hulk-hoagie",
+          "facing": -1,
+          "hash": "8755812fdde2c5e86e8562bfeb91b1278f22fe342ea4c76ccda3d4c304b5a96d"
+        },
+        {
+          "fighter": "hulk-hoagie",
+          "facing": 1,
+          "hash": "be20bced06dc406c87fec77d9a57ebc779217dbc963e53f345082a7d44843213"
+        },
+        {
+          "fighter": "mr-wrong",
+          "facing": -1,
+          "hash": "a0d13b7a2c4405be9ee588952b591ee498d5dfd9658491ef7c29a1e92b3d7307"
+        },
+        {
+          "fighter": "mr-wrong",
+          "facing": 1,
+          "hash": "efe165cf3e7ce11900d0fd4a6e9d8ceb8e094caefd10ea0372f63bddc72cd20a"
+        },
+        {
+          "fighter": "loopy",
+          "facing": -1,
+          "hash": "9a35ed260784d4692f2d516a410178573507b13158369ec09c650ec958a647e1"
+        },
+        {
+          "fighter": "loopy",
+          "facing": 1,
+          "hash": "a2f0f99a649a09ad834475c716f8f3cd52339d05333df36159451dd6b4458e43"
+        },
+        {
+          "fighter": "mrs-tasselbottom",
+          "facing": -1,
+          "hash": "45871b25b1d769546831bcce32be733fd15fe5840795da026353a6cd88b1e770"
+        },
+        {
+          "fighter": "mrs-tasselbottom",
+          "facing": 1,
+          "hash": "a72f7987dfc4a11cf76574baf0c520f1f6427f5d12cc776eedbf6014295fe5d8"
+        },
+        {
+          "fighter": "zane-corvo",
+          "facing": -1,
+          "hash": "04706b48c20a5a6e69341f12292a90950e5eaa672e6016533a1fcfade53e14ac"
+        },
+        {
+          "fighter": "zane-corvo",
+          "facing": 1,
+          "hash": "2aa39bb2917c252683e1a1e5b06975c9345e0c1320f0b00dae0b33fe69046df6"
+        },
+        {
+          "fighter": "velvet-reply",
+          "facing": -1,
+          "hash": "f459a471426b7a25a751f9227d8a80d1ee4743a611d12dd7e1e6c38cae40813f"
+        },
+        {
+          "fighter": "velvet-reply",
+          "facing": 1,
+          "hash": "d3572c7da7b8f81c14f3d043e354b42fb8c01d0b1e74ba21dd774b44352dbcfd"
+        }
+      ],
+      "sourceHashes": {
+        "packages/engine/src/simulation/GameEngine.ts": "aafd7f5b59c950b66899f7ab99e90d2297dc9ab7d8421e5f6e64a50de916a569",
+        "packages/engine/src/simulation/RollbackMatch.ts": "e29e47967385c345c208f6f538aa6a37b1f74a0ff26e66ef3f744c307b354e37",
+        "apps/client/src/network/CanonicalClientPilot.ts": "4f673131eb3196050dcd6b9e3f427e482b423af518f3b396f67a349a1eaa315c"
+      }
+    },
+    "exactLinuxProofs": true
+  },
+  "linux": {
+    "qualification": {
+      "productionChanged": false,
+      "beforeMismatches": [],
+      "jobs": [
+        {
+          "name": "build",
+          "status": 0,
+          "ms": 37903
+        },
+        {
+          "name": "client-tests",
+          "status": 0,
+          "ms": 18312
+        },
+        {
+          "name": "engine-tests",
+          "status": 0,
+          "ms": 3171
+        },
+        {
+          "name": "observer-tests",
+          "status": 0,
+          "ms": 68
+        },
+        {
+          "name": "boundary-tests",
+          "status": 0,
+          "ms": 78
+        },
+        {
+          "name": "combat-4p-86",
+          "status": 1,
+          "ms": 298687
+        },
+        {
+          "name": "main-response",
+          "status": 0,
+          "ms": 36411
+        },
+        {
+          "name": "graphics",
+          "status": 0,
+          "ms": 413
+        }
+      ],
+      "residency": [
+        {
+          "seat": 0,
+          "pages": [
+            {
+              "uid": 11,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 9,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 12,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 8,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 18,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 19,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 20,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 16,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 13,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 15,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 17,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 10,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            }
+          ],
+          "repeatFighterUploads": [],
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "pages": [
+            {
+              "uid": 11,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 9,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 12,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 8,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 18,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 19,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 20,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 16,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 13,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 15,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 17,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 10,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            }
+          ],
+          "repeatFighterUploads": [],
+          "passed": true
+        },
+        {
+          "seat": 2,
+          "pages": [
+            {
+              "uid": 11,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 9,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 12,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 8,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 18,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 19,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 20,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 17,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 13,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 15,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 16,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 10,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            }
+          ],
+          "repeatFighterUploads": [],
+          "passed": true
+        },
+        {
+          "seat": 3,
+          "pages": [
+            {
+              "uid": 11,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 9,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 12,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 8,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 18,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 19,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 20,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 16,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 13,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 15,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 17,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 10,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            }
+          ],
+          "repeatFighterUploads": [],
+          "passed": true
+        }
+      ],
+      "afterMismatches": [],
+      "passed": false,
+      "profilePassed": false
+    },
+    "host": {
+      "status": 1,
+      "productionChanged": false,
+      "image": "eth-linux-startup-fix:2026-12-03",
+      "network": "none"
+    },
+    "combat": {
+      "source": "test-results-checkpoint-cost-2026-12-05/linux/combat-4p-86",
+      "passed": false,
+      "failure": "Terminal hitlag boundary gate failed",
+      "checks": 36,
+      "controls": {
+        "passed": true,
+        "total": 822,
+        "unaccepted": []
+      },
+      "terminal": {
+        "passed": false,
+        "expected": 8,
+        "completed": 7,
+        "failed": [
+          {
+            "id": "r0-s2-heavy0-actor0",
+            "phase": "r0-s2-heavy0",
+            "stage": 0,
+            "completed": false,
+            "unavailable": true,
+            "reason": "no-prepared-frozen-sample",
+            "frozenSamples": 11,
+            "matched": [],
+            "seat": 2,
+            "startAt": 3,
+            "missedStart": true,
+            "boundaryObservations": [
+              {
+                "allowed": true,
+                "phase": "r0-s2-heavy0",
+                "head": 2312,
+                "nextTick": 2313,
+                "nextSeq": 2313,
+                "hitlag": 16,
+                "forecastEntry": 16
+              },
+              {
+                "allowed": true,
+                "phase": "r0-s2-heavy0",
+                "head": 2313,
+                "nextTick": 2314,
+                "nextSeq": 2314,
+                "hitlag": 15,
+                "forecastEntry": 15
+              },
+              {
+                "allowed": true,
+                "phase": "r0-s2-heavy0",
+                "head": 2314,
+                "nextTick": 2315,
+                "nextSeq": 2315,
+                "hitlag": 14,
+                "forecastEntry": 14
+              },
+              {
+                "allowed": true,
+                "phase": "r0-s2-heavy0",
+                "head": 2315,
+                "nextTick": 2317,
+                "nextSeq": 2317,
+                "hitlag": 13,
+                "forecastEntry": 12
+              },
+              {
+                "allowed": true,
+                "phase": "r0-s2-heavy0",
+                "head": 2317,
+                "nextTick": 2318,
+                "nextSeq": 2318,
+                "hitlag": 11,
+                "forecastEntry": 11
+              },
+              {
+                "allowed": true,
+                "phase": "r0-s2-heavy0",
+                "head": 2318,
+                "nextTick": 2319,
+                "nextSeq": 2319,
+                "hitlag": 10,
+                "forecastEntry": 10
+              },
+              {
+                "allowed": true,
+                "phase": "r0-s2-heavy0",
+                "head": 2319,
+                "nextTick": 2320,
+                "nextSeq": 2320,
+                "hitlag": 9,
+                "forecastEntry": 9
+              },
+              {
+                "allowed": true,
+                "phase": "r0-s2-heavy0",
+                "head": 2320,
+                "nextTick": 2321,
+                "nextSeq": 2321,
+                "hitlag": 8,
+                "forecastEntry": 8
+              },
+              {
+                "allowed": true,
+                "phase": "r0-s2-heavy0",
+                "head": 2321,
+                "nextTick": 2323,
+                "nextSeq": 2323,
+                "hitlag": 7,
+                "forecastEntry": 6
+              },
+              {
+                "allowed": true,
+                "phase": "r0-s2-heavy0",
+                "head": 2323,
+                "nextTick": 2324,
+                "nextSeq": 2324,
+                "hitlag": 5,
+                "forecastEntry": 5
+              },
+              {
+                "allowed": true,
+                "phase": "r0-s2-heavy0",
+                "head": 2324,
+                "nextTick": 2327,
+                "nextSeq": 2327,
+                "hitlag": 4,
+                "forecastEntry": 2
+              }
+            ],
+            "entry": [],
+            "passed": false
+          }
+        ]
+      },
+      "visual": true,
+      "payloadVisual": true,
+      "convergence": {
+        "passed": true,
+        "tick": 16435,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "costs": [
+        {
+          "seat": 0,
+          "textureInitCallbacks": 0,
+          "observedFighterInitializations": 0,
+          "dropped": 0,
+          "contactRender": {
+            "n": 17,
+            "median": 0.30000000004656613,
+            "p95": 1.0999999999912689,
+            "max": 1.0999999999912689
+          },
+          "otherRender": {
+            "n": 2329,
+            "median": 0.1000000000349246,
+            "p95": 0.29999999998835847,
+            "max": 0.9000000000232831
+          },
+          "contactPresent": {
+            "n": 17,
+            "median": 1.2999999999883585,
+            "p95": 2,
+            "max": 2
+          },
+          "overBudget": []
+        },
+        {
+          "seat": 1,
+          "textureInitCallbacks": 0,
+          "observedFighterInitializations": 0,
+          "dropped": 0,
+          "contactRender": {
+            "n": 14,
+            "median": 0.29999999998835847,
+            "p95": 0.8000000000029104,
+            "max": 0.8000000000029104
+          },
+          "otherRender": {
+            "n": 2273,
+            "median": 0.10000000000582077,
+            "p95": 0.20000000001164153,
+            "max": 2.2999999999883585
+          },
+          "contactPresent": {
+            "n": 14,
+            "median": 1.2000000000116415,
+            "p95": 2.2999999999883585,
+            "max": 2.2999999999883585
+          },
+          "overBudget": []
+        },
+        {
+          "seat": 2,
+          "textureInitCallbacks": 0,
+          "observedFighterInitializations": 0,
+          "dropped": 0,
+          "contactRender": {
+            "n": 16,
+            "median": 0.3000000000174623,
+            "p95": 1.2999999999883585,
+            "max": 1.2999999999883585
+          },
+          "otherRender": {
+            "n": 2293,
+            "median": 0.1000000000349246,
+            "p95": 0.29999999998835847,
+            "max": 2.8999999999941792
+          },
+          "contactPresent": {
+            "n": 16,
+            "median": 1.3999999999650754,
+            "p95": 4,
+            "max": 4
+          },
+          "overBudget": []
+        },
+        {
+          "seat": 3,
+          "textureInitCallbacks": 0,
+          "observedFighterInitializations": 0,
+          "dropped": 0,
+          "contactRender": {
+            "n": 14,
+            "median": 0.29999999998835847,
+            "p95": 0.39999999999417923,
+            "max": 0.39999999999417923
+          },
+          "otherRender": {
+            "n": 2241,
+            "median": 0.1000000000349246,
+            "p95": 0.20000000001164153,
+            "max": 2.2999999999883585
+          },
+          "contactPresent": {
+            "n": 14,
+            "median": 1.3999999999941792,
+            "p95": 1.7000000000116415,
+            "max": 1.7000000000116415
+          },
+          "overBudget": []
+        }
+      ],
+      "profiles": []
+    },
+    "startup": {
+      "passed": true,
+      "checks": 15,
+      "failed": [],
+      "convergence": {
+        "passed": true,
+        "tick": 1000
+      }
+    }
+  },
+  "linuxRetest": {
+    "qualification": {
+      "productionChanged": false,
+      "beforeMismatches": [],
+      "jobs": [
+        {
+          "name": "combat-4p-86",
+          "status": 0,
+          "ms": 293723
+        },
+        {
+          "name": "main-response",
+          "status": 0,
+          "ms": 38053
+        },
+        {
+          "name": "graphics",
+          "status": 0,
+          "ms": 460
+        }
+      ],
+      "residency": [
+        {
+          "seat": 0,
+          "pages": [
+            {
+              "uid": 11,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 9,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 12,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 8,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 18,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 19,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 20,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 17,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 14,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 15,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 16,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 10,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            }
+          ],
+          "repeatFighterUploads": [],
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "pages": [
+            {
+              "uid": 11,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 9,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 12,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 8,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 18,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 19,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 20,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 17,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 13,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 15,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 16,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 10,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            }
+          ],
+          "repeatFighterUploads": [],
+          "passed": true
+        },
+        {
+          "seat": 2,
+          "pages": [
+            {
+              "uid": 11,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 9,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 12,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 8,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 18,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 19,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 20,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 16,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 13,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 15,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 17,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 10,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            }
+          ],
+          "repeatFighterUploads": [],
+          "passed": true
+        },
+        {
+          "seat": 3,
+          "pages": [
+            {
+              "uid": 15,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 10,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 11,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 9,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 18,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 19,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 20,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 17,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 12,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 14,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 16,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 8,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            }
+          ],
+          "repeatFighterUploads": [],
+          "passed": true
+        }
+      ],
+      "afterMismatches": [],
+      "passed": true,
+      "profilePassed": false
+    },
+    "host": {
+      "status": 0,
+      "productionChanged": false,
+      "image": "eth-linux-startup-fix:2026-12-03",
+      "network": "none"
+    },
+    "combat": {
+      "source": "test-results-checkpoint-cost-2026-12-05/linux-retest/combat-4p-86",
+      "passed": true,
+      "checks": 36,
+      "controls": {
+        "passed": true,
+        "total": 797,
+        "unaccepted": []
+      },
+      "terminal": {
+        "passed": true,
+        "expected": 8,
+        "completed": 8,
+        "failed": []
+      },
+      "visual": true,
+      "payloadVisual": true,
+      "convergence": {
+        "passed": true,
+        "tick": 16175,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "costs": [
+        {
+          "seat": 0,
+          "textureInitCallbacks": 0,
+          "observedFighterInitializations": 0,
+          "dropped": 0,
+          "contactRender": {
+            "n": 15,
+            "median": 0.30000000004656613,
+            "p95": 0.9000000000232831,
+            "max": 0.9000000000232831
+          },
+          "otherRender": {
+            "n": 2248,
+            "median": 0.10000000009313226,
+            "p95": 0.2999999999301508,
+            "max": 0.6999999999534339
+          },
+          "contactPresent": {
+            "n": 15,
+            "median": 1.3000000000465661,
+            "p95": 2.299999999930151,
+            "max": 2.299999999930151
+          },
+          "overBudget": []
+        },
+        {
+          "seat": 1,
+          "textureInitCallbacks": 0,
+          "observedFighterInitializations": 0,
+          "dropped": 0,
+          "contactRender": {
+            "n": 14,
+            "median": 0.2999999999301508,
+            "p95": 0.40000000002328306,
+            "max": 0.40000000002328306
+          },
+          "otherRender": {
+            "n": 2191,
+            "median": 0.10000000009313226,
+            "p95": 0.2000000000698492,
+            "max": 2.699999999953434
+          },
+          "contactPresent": {
+            "n": 14,
+            "median": 1.2999999999301508,
+            "p95": 4.5,
+            "max": 4.5
+          },
+          "overBudget": []
+        },
+        {
+          "seat": 2,
+          "textureInitCallbacks": 0,
+          "observedFighterInitializations": 0,
+          "dropped": 0,
+          "contactRender": {
+            "n": 16,
+            "median": 0.2999999999301508,
+            "p95": 1,
+            "max": 1
+          },
+          "otherRender": {
+            "n": 2210,
+            "median": 0.10000000009313226,
+            "p95": 0.2999999999301508,
+            "max": 0.9000000000232831
+          },
+          "contactPresent": {
+            "n": 16,
+            "median": 1.3000000000465661,
+            "p95": 2.200000000069849,
+            "max": 2.200000000069849
+          },
+          "overBudget": []
+        },
+        {
+          "seat": 3,
+          "textureInitCallbacks": 0,
+          "observedFighterInitializations": 0,
+          "dropped": 0,
+          "contactRender": {
+            "n": 13,
+            "median": 0.30000000004656613,
+            "p95": 1,
+            "max": 1
+          },
+          "otherRender": {
+            "n": 2223,
+            "median": 0.10000000009313226,
+            "p95": 0.2000000000698492,
+            "max": 1.099999999976717
+          },
+          "contactPresent": {
+            "n": 13,
+            "median": 1.5,
+            "p95": 2.200000000069849,
+            "max": 2.200000000069849
+          },
+          "overBudget": []
+        }
+      ],
+      "profiles": []
+    },
+    "startup": {
+      "passed": true,
+      "checks": 15,
+      "failed": [],
+      "convergence": {
+        "passed": true,
+        "tick": 1003
+      }
+    }
+  },
+  "method": "Serial opt-in loopback qualification. Node clone/replay microbenchmark is separate from browser profiling and uninstrumented response. Required retained history and input identity proofs unchanged.",
+  "cpuDiagnostic": {
+    "profiled": true,
+    "rawPassed": true,
+    "method": "Profiled preparation intervals and sampled self-time hints; excluded from unprofiled timing. Nested phase costs overlap. Does not retroactively identify the original missed rAF task.",
+    "views": [
+      {
+        "case": "online-86-4p-0",
+        "seat": 0,
+        "preparationCount": 144,
+        "worstPreparations": [
+          {
+            "kind": "prepare",
+            "time": 19490.10000014305,
+            "begin": 19483.5,
+            "cost": 6.6000001430511475,
+            "before": 584,
+            "head": 585,
+            "tick": 585,
+            "pressed": 0,
+            "released": 4,
+            "phases": {
+              "submitMs": 0,
+              "submitCalls": 1,
+              "engineCheckpointMs": 1.8999998569488525,
+              "engineCheckpointCalls": 25,
+              "checkpointMs": 2.1999995708465576,
+              "checkpointCalls": 25,
+              "reconcileMs": 5.700000047683716,
+              "reconcileCalls": 1,
+              "replayedTicks": 23,
+              "advanceMs": 0.40000009536743164,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "prepare",
+            "time": 19402.300000190735,
+            "begin": 19396.60000014305,
+            "cost": 5.700000047683716,
+            "before": 579,
+            "head": 580,
+            "tick": 580,
+            "pressed": 4,
+            "released": 0,
+            "phases": {
+              "submitMs": 0.09999990463256836,
+              "submitCalls": 1,
+              "engineCheckpointMs": 2.1999995708465576,
+              "engineCheckpointCalls": 25,
+              "checkpointMs": 2.3999993801116943,
+              "checkpointCalls": 25,
+              "reconcileMs": 4.900000095367432,
+              "reconcileCalls": 1,
+              "replayedTicks": 23,
+              "advanceMs": 0.5,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "prepare",
+            "time": 24262.300000190735,
+            "begin": 24256.700000047684,
+            "cost": 5.6000001430511475,
+            "before": 870,
+            "head": 871,
+            "tick": 871,
+            "pressed": 0,
+            "released": 0,
+            "phases": {
+              "submitMs": 0.20000004768371582,
+              "submitCalls": 1,
+              "engineCheckpointMs": 1.3999998569488525,
+              "engineCheckpointCalls": 21,
+              "checkpointMs": 1.5999996662139893,
+              "checkpointCalls": 21,
+              "reconcileMs": 4.8999998569488525,
+              "reconcileCalls": 1,
+              "replayedTicks": 19,
+              "advanceMs": 0.20000004768371582,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "prepare",
+            "time": 24277.300000190735,
+            "begin": 24271.700000047684,
+            "cost": 5.6000001430511475,
+            "before": 871,
+            "head": 872,
+            "tick": 872,
+            "pressed": 0,
+            "released": 0,
+            "phases": {
+              "submitMs": 0.09999990463256836,
+              "submitCalls": 1,
+              "engineCheckpointMs": 1.700000286102295,
+              "engineCheckpointCalls": 21,
+              "checkpointMs": 1.9000000953674316,
+              "checkpointCalls": 21,
+              "reconcileMs": 5,
+              "reconcileCalls": 1,
+              "replayedTicks": 19,
+              "advanceMs": 0.3000001907348633,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "prepare",
+            "time": 21941.800000190735,
+            "begin": 21936.300000190735,
+            "cost": 5.5,
+            "before": 731,
+            "head": 732,
+            "tick": 732,
+            "pressed": 0,
+            "released": 0,
+            "phases": {
+              "submitMs": 0,
+              "submitCalls": 1,
+              "engineCheckpointMs": 1.6999988555908203,
+              "engineCheckpointCalls": 21,
+              "checkpointMs": 1.6999988555908203,
+              "checkpointCalls": 21,
+              "reconcileMs": 5,
+              "reconcileCalls": 1,
+              "replayedTicks": 19,
+              "advanceMs": 0.3000001907348633,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "prepare",
+            "time": 22512.900000095367,
+            "begin": 22507.400000095367,
+            "cost": 5.5,
+            "before": 765,
+            "head": 766,
+            "tick": 766,
+            "pressed": 0,
+            "released": 0,
+            "phases": {
+              "submitMs": 0,
+              "submitCalls": 1,
+              "engineCheckpointMs": 2.1000003814697266,
+              "engineCheckpointCalls": 21,
+              "checkpointMs": 2.40000057220459,
+              "checkpointCalls": 21,
+              "reconcileMs": 5,
+              "reconcileCalls": 1,
+              "replayedTicks": 19,
+              "advanceMs": 0.20000004768371582,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "prepare",
+            "time": 17925.10000014305,
+            "begin": 17919.700000047684,
+            "cost": 5.400000095367432,
+            "before": 490,
+            "head": 491,
+            "tick": 491,
+            "pressed": 0,
+            "released": 0,
+            "phases": {
+              "submitMs": 0,
+              "submitCalls": 1,
+              "engineCheckpointMs": 2.4000003337860107,
+              "engineCheckpointCalls": 22,
+              "checkpointMs": 2.6000006198883057,
+              "checkpointCalls": 22,
+              "reconcileMs": 5,
+              "reconcileCalls": 1,
+              "replayedTicks": 20,
+              "advanceMs": 0.09999990463256836,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "prepare",
+            "time": 21877.5,
+            "begin": 21872.200000047684,
+            "cost": 5.299999952316284,
+            "before": 727,
+            "head": 728,
+            "tick": 728,
+            "pressed": 0,
+            "released": 0,
+            "phases": {
+              "submitMs": 0,
+              "submitCalls": 1,
+              "engineCheckpointMs": 1.500000238418579,
+              "engineCheckpointCalls": 19,
+              "checkpointMs": 1.500000238418579,
+              "checkpointCalls": 19,
+              "reconcileMs": 4.800000190734863,
+              "reconcileCalls": 1,
+              "replayedTicks": 17,
+              "advanceMs": 0.19999980926513672,
+              "advanceCalls": 1
+            }
+          }
+        ],
+        "hotSelfSamples": [
+          {
+            "name": "createCheckpoint",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 28753,
+            "sampledMs": 1173.4249999999984
+          },
+          {
+            "name": "createCheckpoint",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 31216,
+            "sampledMs": 649.2689999999997
+          },
+          {
+            "name": "structuredClone",
+            "url": "",
+            "line": -1,
+            "sampledMs": 492.17299999999983
+          },
+          {
+            "name": "Ds",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 30905,
+            "sampledMs": 368.5299999999999
+          },
+          {
+            "name": "(garbage collector)",
+            "url": "",
+            "line": -1,
+            "sampledMs": 342.8459999999997
+          },
+          {
+            "name": "updatePlayer",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 31443,
+            "sampledMs": 336.3
+          },
+          {
+            "name": "r",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 28071,
+            "sampledMs": 288.4359999999998
+          },
+          {
+            "name": "is",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 28493,
+            "sampledMs": 211.04399999999987
+          },
+          {
+            "name": "checkpoint",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 33188,
+            "sampledMs": 140.28299999999996
+          },
+          {
+            "name": "(anonymous)",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 28756,
+            "sampledMs": 130.82800000000006
+          },
+          {
+            "name": "restoreCheckpoint",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 31242,
+            "sampledMs": 127.00800000000005
+          },
+          {
+            "name": "applyStateTransitions",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 31665,
+            "sampledMs": 125.87200000000001
+          },
+          {
+            "name": "Tr",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 30603,
+            "sampledMs": 114.174
+          },
+          {
+            "name": "Dm",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 30371,
+            "sampledMs": 110.057
+          },
+          {
+            "name": "Ns",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 30201,
+            "sampledMs": 108.19
+          }
+        ]
+      },
+      {
+        "case": "online-86-4p-0",
+        "seat": 1,
+        "preparationCount": 136,
+        "worstPreparations": [
+          {
+            "kind": "prepare",
+            "time": 22451.799999952316,
+            "begin": 22444.599999904633,
+            "cost": 7.200000047683716,
+            "before": 862,
+            "head": 863,
+            "tick": 863,
+            "pressed": 0,
+            "released": 4,
+            "phases": {
+              "submitMs": 0,
+              "submitCalls": 1,
+              "engineCheckpointMs": 1.6999993324279785,
+              "engineCheckpointCalls": 21,
+              "checkpointMs": 1.8999991416931152,
+              "checkpointCalls": 21,
+              "reconcileMs": 5.299999952316284,
+              "reconcileCalls": 1,
+              "replayedTicks": 19,
+              "advanceMs": 1.5999999046325684,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "prepare",
+            "time": 17838.299999952316,
+            "begin": 17831.699999809265,
+            "cost": 6.6000001430511475,
+            "before": 585,
+            "head": 586,
+            "tick": 586,
+            "pressed": 0,
+            "released": 0,
+            "phases": {
+              "submitMs": 0,
+              "submitCalls": 1,
+              "engineCheckpointMs": 2.3000001907348633,
+              "engineCheckpointCalls": 26,
+              "checkpointMs": 2.8000001907348633,
+              "checkpointCalls": 26,
+              "reconcileMs": 6.099999904632568,
+              "reconcileCalls": 1,
+              "replayedTicks": 24,
+              "advanceMs": 0.20000004768371582,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "prepare",
+            "time": 20169.799999952316,
+            "begin": 20163.799999952316,
+            "cost": 6,
+            "before": 725,
+            "head": 726,
+            "tick": 726,
+            "pressed": 0,
+            "released": 1,
+            "phases": {
+              "submitMs": 0,
+              "submitCalls": 1,
+              "engineCheckpointMs": 1.700000524520874,
+              "engineCheckpointCalls": 17,
+              "checkpointMs": 1.8000004291534424,
+              "checkpointCalls": 17,
+              "reconcileMs": 5.5,
+              "reconcileCalls": 1,
+              "replayedTicks": 15,
+              "advanceMs": 0.20000004768371582,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "prepare",
+            "time": 20083.299999952316,
+            "begin": 20077.599999904633,
+            "cost": 5.700000047683716,
+            "before": 720,
+            "head": 721,
+            "tick": 721,
+            "pressed": 1,
+            "released": 0,
+            "phases": {
+              "submitMs": 0.20000004768371582,
+              "submitCalls": 1,
+              "engineCheckpointMs": 2.5,
+              "engineCheckpointCalls": 23,
+              "checkpointMs": 2.5999999046325684,
+              "checkpointCalls": 23,
+              "reconcileMs": 5.200000047683716,
+              "reconcileCalls": 1,
+              "replayedTicks": 21,
+              "advanceMs": 0.20000004768371582,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "prepare",
+            "time": 20301.5,
+            "begin": 20295.89999985695,
+            "cost": 5.6000001430511475,
+            "before": 733,
+            "head": 734,
+            "tick": 734,
+            "pressed": 0,
+            "released": 0,
+            "phases": {
+              "submitMs": 0,
+              "submitCalls": 1,
+              "engineCheckpointMs": 1.7000010013580322,
+              "engineCheckpointCalls": 20,
+              "checkpointMs": 1.7000010013580322,
+              "checkpointCalls": 20,
+              "reconcileMs": 5.200000047683716,
+              "reconcileCalls": 1,
+              "replayedTicks": 18,
+              "advanceMs": 0.20000004768371582,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "prepare",
+            "time": 20744.299999952316,
+            "begin": 20739.099999904633,
+            "cost": 5.200000047683716,
+            "before": 759,
+            "head": 760,
+            "tick": 760,
+            "pressed": 16,
+            "released": 0,
+            "phases": {
+              "submitMs": 0.10000014305114746,
+              "submitCalls": 1,
+              "engineCheckpointMs": 1.299999713897705,
+              "engineCheckpointCalls": 20,
+              "checkpointMs": 1.4999995231628418,
+              "checkpointCalls": 20,
+              "reconcileMs": 4.700000047683716,
+              "reconcileCalls": 1,
+              "replayedTicks": 18,
+              "advanceMs": 0.2999999523162842,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "prepare",
+            "time": 22604.099999904633,
+            "begin": 22598.89999985695,
+            "cost": 5.200000047683716,
+            "before": 871,
+            "head": 872,
+            "tick": 872,
+            "pressed": 0,
+            "released": 0,
+            "phases": {
+              "submitMs": 0,
+              "submitCalls": 1,
+              "engineCheckpointMs": 1.3999996185302734,
+              "engineCheckpointCalls": 22,
+              "checkpointMs": 1.6999995708465576,
+              "checkpointCalls": 22,
+              "reconcileMs": 4.700000047683716,
+              "reconcileCalls": 1,
+              "replayedTicks": 20,
+              "advanceMs": 0.10000014305114746,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "prepare",
+            "time": 20764.099999904633,
+            "begin": 20759.199999809265,
+            "cost": 4.900000095367432,
+            "before": 760,
+            "head": 761,
+            "tick": 761,
+            "pressed": 0,
+            "released": 0,
+            "phases": {
+              "submitMs": 0,
+              "submitCalls": 1,
+              "engineCheckpointMs": 1.3000001907348633,
+              "engineCheckpointCalls": 18,
+              "checkpointMs": 1.3000001907348633,
+              "checkpointCalls": 18,
+              "reconcileMs": 4.299999952316284,
+              "reconcileCalls": 1,
+              "replayedTicks": 16,
+              "advanceMs": 0.3000001907348633,
+              "advanceCalls": 1
+            }
+          }
+        ],
+        "hotSelfSamples": [
+          {
+            "name": "createCheckpoint",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 28753,
+            "sampledMs": 1292.9409999999996
+          },
+          {
+            "name": "createCheckpoint",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 31216,
+            "sampledMs": 630.9270000000002
+          },
+          {
+            "name": "structuredClone",
+            "url": "",
+            "line": -1,
+            "sampledMs": 502.25699999999995
+          },
+          {
+            "name": "Ds",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 30905,
+            "sampledMs": 403.19800000000004
+          },
+          {
+            "name": "updatePlayer",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 31443,
+            "sampledMs": 384.09799999999996
+          },
+          {
+            "name": "(garbage collector)",
+            "url": "",
+            "line": -1,
+            "sampledMs": 321.2959999999998
+          },
+          {
+            "name": "r",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 28071,
+            "sampledMs": 288.05300000000005
+          },
+          {
+            "name": "is",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 28493,
+            "sampledMs": 164.40799999999984
+          },
+          {
+            "name": "tick",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 28792,
+            "sampledMs": 133.52500000000003
+          },
+          {
+            "name": "applyStateTransitions",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 31665,
+            "sampledMs": 132.07300000000004
+          },
+          {
+            "name": "(anonymous)",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 28756,
+            "sampledMs": 131.672
+          },
+          {
+            "name": "checkpoint",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 33188,
+            "sampledMs": 120.83399999999997
+          },
+          {
+            "name": "restoreCheckpoint",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 31242,
+            "sampledMs": 120.76200000000004
+          },
+          {
+            "name": "eventsAt",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 33203,
+            "sampledMs": 112.69700000000003
+          },
+          {
+            "name": "withHitboxState",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 32188,
+            "sampledMs": 94.57000000000004
+          }
+        ]
+      },
+      {
+        "case": "online-86-4p-0",
+        "seat": 2,
+        "preparationCount": 143,
+        "worstPreparations": [
+          {
+            "kind": "prepare",
+            "time": 20866.900000095367,
+            "begin": 20860.60000014305,
+            "cost": 6.299999952316284,
+            "before": 872,
+            "head": 873,
+            "tick": 873,
+            "pressed": 0,
+            "released": 0,
+            "phases": {
+              "submitMs": 0,
+              "submitCalls": 1,
+              "engineCheckpointMs": 2.1000001430511475,
+              "engineCheckpointCalls": 24,
+              "checkpointMs": 2.4000000953674316,
+              "checkpointCalls": 24,
+              "reconcileMs": 5.800000190734863,
+              "reconcileCalls": 1,
+              "replayedTicks": 22,
+              "advanceMs": 0.19999980926513672,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "prepare",
+            "time": 15378.700000047684,
+            "begin": 15372.600000143051,
+            "cost": 6.099999904632568,
+            "before": 542,
+            "head": 543,
+            "tick": 543,
+            "pressed": 0,
+            "released": 0,
+            "phases": {
+              "submitMs": 0,
+              "submitCalls": 1,
+              "engineCheckpointMs": 2.499999761581421,
+              "engineCheckpointCalls": 24,
+              "checkpointMs": 2.6999998092651367,
+              "checkpointCalls": 24,
+              "reconcileMs": 5.700000047683716,
+              "reconcileCalls": 1,
+              "replayedTicks": 22,
+              "advanceMs": 0.20000004768371582,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "prepare",
+            "time": 18376,
+            "begin": 18370.10000014305,
+            "cost": 5.8999998569488525,
+            "before": 723,
+            "head": 724,
+            "tick": 724,
+            "pressed": 1,
+            "released": 0,
+            "phases": {
+              "submitMs": 0,
+              "submitCalls": 1,
+              "engineCheckpointMs": 2.200000047683716,
+              "engineCheckpointCalls": 25,
+              "checkpointMs": 2.200000047683716,
+              "checkpointCalls": 25,
+              "reconcileMs": 5.3999998569488525,
+              "reconcileCalls": 1,
+              "replayedTicks": 23,
+              "advanceMs": 0.20000004768371582,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "prepare",
+            "time": 19176.799999952316,
+            "begin": 19171,
+            "cost": 5.799999952316284,
+            "before": 770,
+            "head": 771,
+            "tick": 771,
+            "pressed": 0,
+            "released": 0,
+            "phases": {
+              "submitMs": 0,
+              "submitCalls": 1,
+              "engineCheckpointMs": 1.6000001430511475,
+              "engineCheckpointCalls": 21,
+              "checkpointMs": 1.700000286102295,
+              "checkpointCalls": 21,
+              "reconcileMs": 5.200000047683716,
+              "reconcileCalls": 1,
+              "replayedTicks": 19,
+              "advanceMs": 0.20000004768371582,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "prepare",
+            "time": 19038.200000047684,
+            "begin": 19032.60000014305,
+            "cost": 5.599999904632568,
+            "before": 762,
+            "head": 763,
+            "tick": 763,
+            "pressed": 16,
+            "released": 0,
+            "phases": {
+              "submitMs": 0,
+              "submitCalls": 1,
+              "engineCheckpointMs": 1.8000006675720215,
+              "engineCheckpointCalls": 23,
+              "checkpointMs": 2.1000006198883057,
+              "checkpointCalls": 23,
+              "reconcileMs": 4.800000190734863,
+              "reconcileCalls": 1,
+              "replayedTicks": 21,
+              "advanceMs": 0.5,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "prepare",
+            "time": 19983.799999952316,
+            "begin": 19978.799999952316,
+            "cost": 5,
+            "before": 819,
+            "head": 820,
+            "tick": 820,
+            "pressed": 0,
+            "released": 0,
+            "phases": {
+              "submitMs": 0.09999990463256836,
+              "submitCalls": 1,
+              "engineCheckpointMs": 1.5,
+              "engineCheckpointCalls": 18,
+              "checkpointMs": 2,
+              "checkpointCalls": 18,
+              "reconcileMs": 4.5,
+              "reconcileCalls": 1,
+              "replayedTicks": 16,
+              "advanceMs": 0.20000004768371582,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "prepare",
+            "time": 19873.400000095367,
+            "begin": 19868.5,
+            "cost": 4.900000095367432,
+            "before": 812,
+            "head": 813,
+            "tick": 813,
+            "pressed": 0,
+            "released": 0,
+            "phases": {
+              "submitMs": 0.09999990463256836,
+              "submitCalls": 1,
+              "engineCheckpointMs": 1.799999475479126,
+              "engineCheckpointCalls": 21,
+              "checkpointMs": 2.1999995708465576,
+              "checkpointCalls": 21,
+              "reconcileMs": 4.400000095367432,
+              "reconcileCalls": 1,
+              "replayedTicks": 19,
+              "advanceMs": 0.09999990463256836,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "prepare",
+            "time": 15394.100000143051,
+            "begin": 15389.5,
+            "cost": 4.6000001430511475,
+            "before": 543,
+            "head": 544,
+            "tick": 544,
+            "pressed": 0,
+            "released": 0,
+            "phases": {
+              "submitMs": 0.09999990463256836,
+              "submitCalls": 1,
+              "engineCheckpointMs": 1.4000000953674316,
+              "engineCheckpointCalls": 20,
+              "checkpointMs": 1.7000000476837158,
+              "checkpointCalls": 20,
+              "reconcileMs": 3.9000000953674316,
+              "reconcileCalls": 1,
+              "replayedTicks": 18,
+              "advanceMs": 0.20000004768371582,
+              "advanceCalls": 1
+            }
+          }
+        ],
+        "hotSelfSamples": [
+          {
+            "name": "createCheckpoint",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 28753,
+            "sampledMs": 1394.3409999999994
+          },
+          {
+            "name": "createCheckpoint",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 31216,
+            "sampledMs": 775.6660000000003
+          },
+          {
+            "name": "structuredClone",
+            "url": "",
+            "line": -1,
+            "sampledMs": 509.8289999999996
+          },
+          {
+            "name": "Ds",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 30905,
+            "sampledMs": 450.9300000000001
+          },
+          {
+            "name": "updatePlayer",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 31443,
+            "sampledMs": 405.8949999999999
+          },
+          {
+            "name": "(garbage collector)",
+            "url": "",
+            "line": -1,
+            "sampledMs": 379.0510000000001
+          },
+          {
+            "name": "r",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 28071,
+            "sampledMs": 313.7449999999999
+          },
+          {
+            "name": "is",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 28493,
+            "sampledMs": 214.3859999999999
+          },
+          {
+            "name": "checkpoint",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 33188,
+            "sampledMs": 146.80199999999994
+          },
+          {
+            "name": "Dm",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 30371,
+            "sampledMs": 144.14299999999994
+          },
+          {
+            "name": "eventsAt",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 33203,
+            "sampledMs": 142.21300000000005
+          },
+          {
+            "name": "tick",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 28792,
+            "sampledMs": 140.34799999999998
+          },
+          {
+            "name": "(anonymous)",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 28756,
+            "sampledMs": 133.73800000000006
+          },
+          {
+            "name": "restoreCheckpoint",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 31242,
+            "sampledMs": 131.615
+          },
+          {
+            "name": "applyStateTransitions",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 31665,
+            "sampledMs": 122.20300000000003
+          }
+        ]
+      },
+      {
+        "case": "online-86-4p-0",
+        "seat": 3,
+        "preparationCount": 137,
+        "worstPreparations": [
+          {
+            "kind": "prepare",
+            "time": 16980.299999952316,
+            "begin": 16974,
+            "cost": 6.299999952316284,
+            "before": 731,
+            "head": 732,
+            "tick": 732,
+            "pressed": 0,
+            "released": 0,
+            "phases": {
+              "submitMs": 0.10000014305114746,
+              "submitCalls": 1,
+              "engineCheckpointMs": 2,
+              "engineCheckpointCalls": 20,
+              "checkpointMs": 2.4000000953674316,
+              "checkpointCalls": 20,
+              "reconcileMs": 5.599999904632568,
+              "reconcileCalls": 1,
+              "replayedTicks": 18,
+              "advanceMs": 0.2999999523162842,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "prepare",
+            "time": 16915.5,
+            "begin": 16909.89999985695,
+            "cost": 5.6000001430511475,
+            "before": 727,
+            "head": 728,
+            "tick": 728,
+            "pressed": 0,
+            "released": 0,
+            "phases": {
+              "submitMs": 0.09999990463256836,
+              "submitCalls": 1,
+              "engineCheckpointMs": 2.1999990940093994,
+              "engineCheckpointCalls": 19,
+              "checkpointMs": 2.299999237060547,
+              "checkpointCalls": 19,
+              "reconcileMs": 5.1000001430511475,
+              "reconcileCalls": 1,
+              "replayedTicks": 17,
+              "advanceMs": 0.20000004768371582,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "prepare",
+            "time": 14680.599999904633,
+            "begin": 14675.199999809265,
+            "cost": 5.400000095367432,
+            "before": 592,
+            "head": 594,
+            "tick": 594,
+            "pressed": 0,
+            "released": 0,
+            "phases": {
+              "submitMs": 0,
+              "submitCalls": 1,
+              "engineCheckpointMs": 1.799999475479126,
+              "engineCheckpointCalls": 18,
+              "checkpointMs": 1.8999996185302734,
+              "checkpointCalls": 18,
+              "reconcileMs": 4.799999952316284,
+              "reconcileCalls": 1,
+              "replayedTicks": 15,
+              "advanceMs": 0.40000009536743164,
+              "advanceCalls": 2
+            }
+          },
+          {
+            "kind": "prepare",
+            "time": 17610.699999809265,
+            "begin": 17605.5,
+            "cost": 5.199999809265137,
+            "before": 768,
+            "head": 769,
+            "tick": 769,
+            "pressed": 0,
+            "released": 0,
+            "phases": {
+              "submitMs": 0,
+              "submitCalls": 1,
+              "engineCheckpointMs": 1.6999995708465576,
+              "engineCheckpointCalls": 20,
+              "checkpointMs": 1.799999713897705,
+              "checkpointCalls": 20,
+              "reconcileMs": 4.599999904632568,
+              "reconcileCalls": 1,
+              "replayedTicks": 18,
+              "advanceMs": 0.19999980926513672,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "prepare",
+            "time": 14439.399999856949,
+            "begin": 14434.299999952316,
+            "cost": 5.099999904632568,
+            "before": 579,
+            "head": 580,
+            "tick": 580,
+            "pressed": 4,
+            "released": 0,
+            "phases": {
+              "submitMs": 0,
+              "submitCalls": 1,
+              "engineCheckpointMs": 1.799999713897705,
+              "engineCheckpointCalls": 21,
+              "checkpointMs": 2.1000001430511475,
+              "checkpointCalls": 21,
+              "reconcileMs": 4.199999809265137,
+              "reconcileCalls": 1,
+              "replayedTicks": 19,
+              "advanceMs": 0.6000001430511475,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "prepare",
+            "time": 18515.599999904633,
+            "begin": 18510.5,
+            "cost": 5.099999904632568,
+            "before": 823,
+            "head": 824,
+            "tick": 824,
+            "pressed": 0,
+            "released": 0,
+            "phases": {
+              "submitMs": 0,
+              "submitCalls": 1,
+              "engineCheckpointMs": 2.0999999046325684,
+              "engineCheckpointCalls": 22,
+              "checkpointMs": 2.299999952316284,
+              "checkpointCalls": 22,
+              "reconcileMs": 4.700000047683716,
+              "reconcileCalls": 1,
+              "replayedTicks": 20,
+              "advanceMs": 0.10000014305114746,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "prepare",
+            "time": 16963,
+            "begin": 16958,
+            "cost": 5,
+            "before": 730,
+            "head": 731,
+            "tick": 731,
+            "pressed": 0,
+            "released": 0,
+            "phases": {
+              "submitMs": 0,
+              "submitCalls": 1,
+              "engineCheckpointMs": 2.000000238418579,
+              "engineCheckpointCalls": 18,
+              "checkpointMs": 2.200000047683716,
+              "checkpointCalls": 18,
+              "reconcileMs": 4.400000095367432,
+              "reconcileCalls": 1,
+              "replayedTicks": 16,
+              "advanceMs": 0.20000004768371582,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "prepare",
+            "time": 18386.199999809265,
+            "begin": 18381.199999809265,
+            "cost": 5,
+            "before": 815,
+            "head": 816,
+            "tick": 816,
+            "pressed": 0,
+            "released": 64,
+            "phases": {
+              "submitMs": 0,
+              "submitCalls": 1,
+              "engineCheckpointMs": 1.900000810623169,
+              "engineCheckpointCalls": 20,
+              "checkpointMs": 2.1000008583068848,
+              "checkpointCalls": 20,
+              "reconcileMs": 4.6000001430511475,
+              "reconcileCalls": 1,
+              "replayedTicks": 18,
+              "advanceMs": 0.19999980926513672,
+              "advanceCalls": 1
+            }
+          }
+        ],
+        "hotSelfSamples": [
+          {
+            "name": "createCheckpoint",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 28753,
+            "sampledMs": 1200.5500000000009
+          },
+          {
+            "name": "createCheckpoint",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 31216,
+            "sampledMs": 607.3889999999994
+          },
+          {
+            "name": "structuredClone",
+            "url": "",
+            "line": -1,
+            "sampledMs": 478.5640000000002
+          },
+          {
+            "name": "Ds",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 30905,
+            "sampledMs": 375.80899999999986
+          },
+          {
+            "name": "r",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 28071,
+            "sampledMs": 335.4160000000002
+          },
+          {
+            "name": "(garbage collector)",
+            "url": "",
+            "line": -1,
+            "sampledMs": 314.87899999999985
+          },
+          {
+            "name": "updatePlayer",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 31443,
+            "sampledMs": 309.7970000000001
+          },
+          {
+            "name": "is",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 28493,
+            "sampledMs": 183.26699999999997
+          },
+          {
+            "name": "applyStateTransitions",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 31665,
+            "sampledMs": 137.18999999999997
+          },
+          {
+            "name": "restoreCheckpoint",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 31242,
+            "sampledMs": 133.22800000000004
+          },
+          {
+            "name": "Tr",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 30603,
+            "sampledMs": 133.09300000000007
+          },
+          {
+            "name": "checkpoint",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 33188,
+            "sampledMs": 132.31600000000006
+          },
+          {
+            "name": "(anonymous)",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 28756,
+            "sampledMs": 132.04
+          },
+          {
+            "name": "Dm",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 30371,
+            "sampledMs": 122.261
+          },
+          {
+            "name": "tick",
+            "url": "http://127.0.0.1:50965/roster-response.browser-bVQ8r7L2.mjs",
+            "line": 28792,
+            "sampledMs": 107.935
+          }
+        ]
+      }
+    ]
+  },
+  "source": {
+    "nativeManifestSha256": "2e9adf3a63f7038ad5d7f36be41efb57ddeaa0d0764baae5a4db62aa35d88b1f",
+    "benchmarkSha256": "9f04d14adf797b1504956b99e0e3a37d6e613a077fce977bd8f8f7633c5f1146",
+    "linuxManifestSha256": "2e9adf3a63f7038ad5d7f36be41efb57ddeaa0d0764baae5a4db62aa35d88b1f"
+  },
+  "limits": [
+    "Not WAN, physical-controller latency, GPU execution time or scanout.",
+    "Final response coverage is nine native rooms, not the entire ten-fighter 2/3/4-player seed matrix. Linux covers sustained four-player combat and full-game negotiation.",
+    "Single before/after microbenchmark runs; no universal latency guarantee. Replay maxima and multi-ms browser preparation remain.",
+    "Profiled captures have different replay lengths; nested phase timers overlap.",
+    "Original intermittent pairing timeout remains unexplained; raw failure retained.",
+    "Production unchanged; no commit, push or deploy."
+  ],
+  "validation": {
+    "docs": {
+      "relativeLinks": 1690,
+      "markdownFiles": 74,
+      "broken": 0
+    },
+    "guideSmokeProofsMatch": true,
+    "runtimeSourceMismatches": [],
+    "utf8AndWhitespaceIssues": [],
+    "benchmarkSyntaxPassed": true,
+    "ownedContainersRemoved": true
+  }
+}

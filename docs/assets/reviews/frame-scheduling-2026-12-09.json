@@ -1,0 +1,1402 @@
+{
+  "date": "2026-12-09",
+  "productionChanged": false,
+  "qualificationPassed": true,
+  "cadenceSignoffPassed": false,
+  "releaseReady": false,
+  "method": "Same-host WSL2 D3D12 GPU, eight CPUs/eight GB/one GB shm, verified hardware compositing; headless/windowed controls and legacy/corrected local drawing. Instrumented scheduling is diagnostic only. All qualification latency/art/input/contact/convergence gates unchanged. No scanout or independent-machine WAN claim.",
+  "findings": {
+    "windowedMedianFrameTimestampMs": 33.3,
+    "headlessMedianFrameTimestampMs": 16.7,
+    "legacyDrawsPerObservedRafMaximum": 4,
+    "correctedDrawsPerObservedRafMaximum": 1,
+    "localPendingFrameExample": {
+      "from": 14826.5,
+      "to": 14888.299999999988,
+      "ms": 61.79999999998836,
+      "action": "Move",
+      "facing": -1,
+      "raf": [
+        {
+          "id": 1056,
+          "name": "",
+          "requestedAt": 14797.600000000006,
+          "startedAt": 14825.699999999983,
+          "endedAt": 14825.699999999983,
+          "timestamp": 14820.6,
+          "deliveryAfterTimestamp": 5.099999999982174,
+          "draws": 0
+        },
+        {
+          "id": 1057,
+          "name": "",
+          "requestedAt": 14797.600000000006,
+          "startedAt": 14825.799999999988,
+          "endedAt": 14826.5,
+          "timestamp": 14820.6,
+          "deliveryAfterTimestamp": 5.199999999987995,
+          "draws": 2
+        },
+        {
+          "id": 1058,
+          "name": "",
+          "requestedAt": 14825.699999999983,
+          "startedAt": 14888,
+          "endedAt": 14888,
+          "timestamp": 14887.3,
+          "deliveryAfterTimestamp": 0.7000000000007276,
+          "draws": 0
+        },
+        {
+          "id": 1059,
+          "name": "",
+          "requestedAt": 14825.799999999988,
+          "startedAt": 14888,
+          "endedAt": 14888.600000000006,
+          "timestamp": 14887.3,
+          "deliveryAfterTimestamp": 0.7000000000007276,
+          "draws": 3
+        }
+      ],
+      "timers": [],
+      "drawSources": [
+        {
+          "time": 14826.299999999988,
+          "state": "DASH",
+          "source": {
+            "kind": "raf",
+            "id": 1057
+          }
+        },
+        {
+          "time": 14826.5,
+          "state": "DASH",
+          "source": {
+            "kind": "raf",
+            "id": 1057
+          }
+        },
+        {
+          "time": 14888.299999999988,
+          "state": "IDLE",
+          "source": {
+            "kind": "raf",
+            "id": 1059
+          }
+        },
+        {
+          "time": 14888.5,
+          "state": "IDLE",
+          "source": {
+            "kind": "raf",
+            "id": 1059
+          }
+        },
+        {
+          "time": 14888.600000000006,
+          "state": "IDLE",
+          "source": {
+            "kind": "raf",
+            "id": 1059
+          }
+        }
+      ],
+      "rendererTasks": [
+        {
+          "name": "RunTask",
+          "ms": 1.017,
+          "relativeStart": -0.875
+        },
+        {
+          "name": "ThreadControllerImpl::RunTask",
+          "ms": 1.003,
+          "relativeStart": -0.871
+        },
+        {
+          "name": "ProxyMain::BeginMainFrame",
+          "ms": 0.999,
+          "relativeStart": -0.868
+        },
+        {
+          "name": "RunTask",
+          "ms": 0.961,
+          "relativeStart": 61.372
+        },
+        {
+          "name": "ThreadControllerImpl::RunTask",
+          "ms": 0.935,
+          "relativeStart": 61.374
+        }
+      ]
+    },
+    "applicationTimerDefectConfirmed": false,
+    "corrections": [
+      "Opt-in deadline/callback/rAF instrumentation with exact renderer PID attribution; local task tracing now starts correctly.",
+      "Local fixture now mirrors main.ts snapshot updates plus Pixi ticker painting, retaining a labeled legacy control.",
+      "Explicit headless hardware-GPU control bypasses the sampled windowed Chrome/Xvfb 30Hz path without changing frame caps or game timing."
+    ],
+    "interpretation": "The traced large gaps precede callback delivery and are not explained by same-renderer work. Windowed vs headless is a controlled browser-path comparison, not proof that Xvfb alone or a particular OS component is the sole cause."
+  },
+  "source": {
+    "date": "2026-12-09",
+    "productionChanged": false,
+    "changed": [
+      "scripts/bench/roster-response.browser.ts",
+      "scripts/bench/roster-response.cjs",
+      "scripts/bench/browser-graphics.cjs",
+      "scripts/bench/browser-graphics.test.cjs"
+    ],
+    "added": [
+      "scripts/bench/frame-scheduling.browser.js",
+      "scripts/bench/frame-scheduling.test.cjs",
+      "scripts/bench/local-response-presentation.mjs",
+      "scripts/bench/local-response-presentation.test.mjs",
+      "scripts/bench/frame-scheduling-analysis.cjs"
+    ],
+    "mismatches": [],
+    "applicationChanges": [],
+    "artworkUpdateBodyUnchanged": true,
+    "policyUnchanged": true,
+    "policies": {
+      "apps/client/src/renderer/CanonicalPresentationLoop.ts": {
+        "sha256": "7aed9a633d21e029d36411b6dfc2147999173ff210bf61f12350fc74d2bf19fd",
+        "unchanged": true
+      },
+      "apps/client/src/local/LocalMatch.ts": {
+        "sha256": "9fae7e5a2f47c195f487978ae38e448a5b2e77b2cee813c56555b070b22cf2ee",
+        "unchanged": true
+      },
+      "apps/client/src/network/GameClient.ts": {
+        "sha256": "587b81a75ef68c7dea650232ce99f67c95f579b1cfd98fe014fb7a64e4229d39",
+        "unchanged": true
+      },
+      "apps/client/src/network/CanonicalClientPilot.ts": {
+        "sha256": "24f2a24cf5e5f65679adeb7c70db1bec374e221e5e61a0e040723d94bba19865",
+        "unchanged": true
+      },
+      "apps/client/src/network/CanonicalCommandRetry.ts": {
+        "sha256": "cad0cd123899c8836ab564afa8c78bc198c076272e5ad38801e2fbd4ae92bc42",
+        "unchanged": true
+      },
+      "packages/engine/src/CanonicalInputClock.ts": {
+        "sha256": "e994c33e404a2c1ac91dbc66e73daf9074424fa061004f4ecf9113ebf58386f3",
+        "unchanged": true
+      },
+      "apps/server/src/CanonicalServerAuthority.ts": {
+        "sha256": "d5407d2d9e146993326018dd271fed1d350af3ae2fdf21f5e2ff4eeaeb61cd18",
+        "unchanged": true
+      }
+    },
+    "analysisSourceSha256": "383eee207cd66b74c54253abd1e3fcb871483e0cd9a9a1260d067a917809ed25"
+  },
+  "sourcePhases": {
+    "baselineManifestSha256": "c5528beeda7820f43e00644f4c3b1e23cdd41a6968f5667a608bc7e59b6d72d0",
+    "diagnosticManifestSha256": "14fc2f81441f9db93dd199a50b107dd0204a843ff93a1696d17c45717c8bfd55",
+    "candidateManifestSha256": "c835bf9e5c29e04a6bba7be06aeeed549817686cbec4310184124683242e0b90",
+    "baselineProof": {
+      "mismatches": []
+    },
+    "candidateProof": {
+      "mismatches": []
+    }
+  },
+  "qualification": {
+    "unprofiledActions": 216,
+    "linuxGpuResponseRooms": 7,
+    "nativeResponseRooms": 2,
+    "linuxLocal": {
+      "actions": 48,
+      "onset": {
+        "n": 48,
+        "p50": 26,
+        "p95": 34.300000000046566,
+        "max": 35.79999999993015
+      },
+      "presentation": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "completion": {
+        "n": 48,
+        "p50": 18.400000000023283,
+        "p95": 26.699999999953434,
+        "max": 27.400000000023283
+      }
+    },
+    "linuxOnline": {
+      "actions": 120,
+      "onset": {
+        "n": 120,
+        "p50": 8.600000000093132,
+        "p95": 18,
+        "max": 23.900000000023283
+      },
+      "presentation": {
+        "n": 120,
+        "p50": 20.5,
+        "p95": 27.29999999993015,
+        "max": 30.70000000006985
+      },
+      "completion": {
+        "n": 120,
+        "p50": 21.899999999906868,
+        "p95": 29.599999999976717,
+        "max": 36.10000000009313
+      }
+    },
+    "nativeOnline": {
+      "actions": 48,
+      "onset": {
+        "n": 48,
+        "p50": 5.799999952316284,
+        "p95": 14.899999856948853,
+        "max": 15.200000047683716
+      },
+      "presentation": {
+        "n": 48,
+        "p50": 18.200000047683716,
+        "p95": 26,
+        "max": 30.699999809265137
+      },
+      "completion": {
+        "n": 48,
+        "p50": 21.09999990463257,
+        "p95": 27,
+        "max": 34.700000047683716
+      }
+    },
+    "checkedResponseEdges": 886,
+    "networkAttackReleasesAccepted": 42,
+    "combat": [
+      {
+        "passed": true,
+        "characters": [
+          "swift",
+          "abe-lincoln"
+        ],
+        "checks": 32,
+        "controls": 601,
+        "terminal": 8,
+        "visual": true,
+        "payloadVisual": true,
+        "convergence": true
+      },
+      {
+        "passed": true,
+        "characters": [
+          "zane-corvo",
+          "velvet-reply",
+          "all-rounder",
+          "loopy"
+        ],
+        "checks": 36,
+        "controls": 789,
+        "terminal": 8,
+        "visual": true,
+        "payloadVisual": true,
+        "convergence": true
+      }
+    ],
+    "checkedCombatControls": 1390,
+    "terminalSequences": 16,
+    "startup": {
+      "passed": true,
+      "checks": 15
+    },
+    "testsPerPlatform": {
+      "graphicsAndScheduling": 21,
+      "existingStrictBenchmark": 50
+    },
+    "builds": [
+      "native Windows",
+      "GPU-backed Linux"
+    ],
+    "scope": "Seven Linux GPU rooms: local 2/4p, online seeds 17/211 at 2/4p, plus seed 17 at 3p; two native seed-17 online controls at 2/4p. Both facings and Move/Attack/Shield/Jump. Sustained 2p seed211 Swift/Abe uplinks80/20 and 4p seed17 Zane/Velvet/All-Rounder/Loopy uplinks20/80/20/60, two rounds, complete workloads and both visual gates. Ten fighters in union, not every roster/room/seed cell."
+  },
+  "diagnostics": [
+    {
+      "phase": "diagnostic",
+      "name": "local-0-2p",
+      "case": "local-0-2p-6",
+      "headless": false,
+      "localDraw": "legacy-snapshot",
+      "diagnosticOnly": true,
+      "rawFiniteArtPassed": true,
+      "latencyAlerts": [],
+      "views": [
+        {
+          "seat": 0,
+          "rows": 2175,
+          "dropped": 0,
+          "frameTimestamps": {
+            "n": 256,
+            "p50": 33.29999999999927,
+            "p95": 50,
+            "max": 66.69999999999891
+          },
+          "deliveryAfterFrameTimestamp": {
+            "n": 514,
+            "p50": 7.099999999987631,
+            "p95": 15.700000000000728,
+            "max": 31.699999999982538
+          },
+          "rafCallbackCost": {
+            "n": 514,
+            "p50": 0.1999999999825377,
+            "p95": 0.7000000000116415,
+            "max": 2.1000000000058208
+          },
+          "timerLateness": {
+            "n": 0,
+            "p50": null,
+            "p95": null,
+            "max": null
+          },
+          "maxDrawsPerObservedRaf": 4
+        },
+        {
+          "seat": 1,
+          "rows": 2040,
+          "dropped": 0,
+          "frameTimestamps": {
+            "n": 259,
+            "p50": 33.20000000000073,
+            "p95": 50,
+            "max": 83.39999999999964
+          },
+          "deliveryAfterFrameTimestamp": {
+            "n": 520,
+            "p50": 7.399999999994179,
+            "p95": 15.600000000000364,
+            "max": 16.599999999976717
+          },
+          "rafCallbackCost": {
+            "n": 520,
+            "p50": 0.29999999998835847,
+            "p95": 0.8000000000174623,
+            "max": 16.60000000000582
+          },
+          "timerLateness": {
+            "n": 0,
+            "p50": null,
+            "p95": null,
+            "max": null
+          },
+          "maxDrawsPerObservedRaf": 4
+        }
+      ]
+    },
+    {
+      "phase": "diagnostic",
+      "name": "local-0-4p",
+      "case": "local-0-4p-4",
+      "headless": false,
+      "localDraw": "legacy-snapshot",
+      "diagnosticOnly": true,
+      "rawFiniteArtPassed": true,
+      "latencyAlerts": [],
+      "views": [
+        {
+          "seat": 0,
+          "rows": 2653,
+          "dropped": 0,
+          "frameTimestamps": {
+            "n": 242,
+            "p50": 33.29999999999927,
+            "p95": 33.400000000001455,
+            "max": 50.100000000000364
+          },
+          "deliveryAfterFrameTimestamp": {
+            "n": 486,
+            "p50": 7.399999999994179,
+            "p95": 15.50000000001819,
+            "max": 18.000000000005457
+          },
+          "rafCallbackCost": {
+            "n": 486,
+            "p50": 0.20000000001164153,
+            "p95": 0.6000000000058208,
+            "max": 1.8999999999941792
+          },
+          "timerLateness": {
+            "n": 0,
+            "p50": null,
+            "p95": null,
+            "max": null
+          },
+          "maxDrawsPerObservedRaf": 3
+        },
+        {
+          "seat": 1,
+          "rows": 2554,
+          "dropped": 0,
+          "frameTimestamps": {
+            "n": 242,
+            "p50": 33.29999999999927,
+            "p95": 33.400000000001455,
+            "max": 33.400000000001455
+          },
+          "deliveryAfterFrameTimestamp": {
+            "n": 486,
+            "p50": 7.399999999983265,
+            "p95": 15.200000000006185,
+            "max": 16.299999999999272
+          },
+          "rafCallbackCost": {
+            "n": 486,
+            "p50": 0.29999999998835847,
+            "p95": 0.6000000000058208,
+            "max": 2.1000000000058208
+          },
+          "timerLateness": {
+            "n": 0,
+            "p50": null,
+            "p95": null,
+            "max": null
+          },
+          "maxDrawsPerObservedRaf": 2
+        },
+        {
+          "seat": 2,
+          "rows": 2397,
+          "dropped": 0,
+          "frameTimestamps": {
+            "n": 242,
+            "p50": 33.29999999999927,
+            "p95": 33.400000000001455,
+            "max": 33.400000000001455
+          },
+          "deliveryAfterFrameTimestamp": {
+            "n": 486,
+            "p50": 7.499999999978172,
+            "p95": 15.100000000000364,
+            "max": 16.5
+          },
+          "rafCallbackCost": {
+            "n": 486,
+            "p50": 0.20000000001164153,
+            "p95": 0.6000000000058208,
+            "max": 1.8999999999941792
+          },
+          "timerLateness": {
+            "n": 0,
+            "p50": null,
+            "p95": null,
+            "max": null
+          },
+          "maxDrawsPerObservedRaf": 2
+        },
+        {
+          "seat": 3,
+          "rows": 2210,
+          "dropped": 0,
+          "frameTimestamps": {
+            "n": 241,
+            "p50": 33.29999999999927,
+            "p95": 33.399999999999636,
+            "max": 50
+          },
+          "deliveryAfterFrameTimestamp": {
+            "n": 484,
+            "p50": 7.799999999993815,
+            "p95": 15.799999999999272,
+            "max": 16.700000000006185
+          },
+          "rafCallbackCost": {
+            "n": 484,
+            "p50": 0.29999999998835847,
+            "p95": 0.7999999999883585,
+            "max": 2.3999999999941792
+          },
+          "timerLateness": {
+            "n": 0,
+            "p50": null,
+            "p95": null,
+            "max": null
+          },
+          "maxDrawsPerObservedRaf": 3
+        }
+      ]
+    },
+    {
+      "phase": "diagnostic",
+      "name": "online-17-4p",
+      "case": "online-17-4p-4",
+      "headless": false,
+      "localDraw": "not-applicable",
+      "diagnosticOnly": true,
+      "rawFiniteArtPassed": true,
+      "latencyAlerts": [],
+      "views": [
+        {
+          "seat": 0,
+          "rows": 20484,
+          "dropped": 0,
+          "frameTimestamps": {
+            "n": 235,
+            "p50": 33.29999999999927,
+            "p95": 33.400000000001455,
+            "max": 50
+          },
+          "deliveryAfterFrameTimestamp": {
+            "n": 472,
+            "p50": 7.300000000017462,
+            "p95": 15.699999999993452,
+            "max": 19.499999999992724
+          },
+          "rafCallbackCost": {
+            "n": 472,
+            "p50": 0.20000000001164153,
+            "p95": 3.8999999999650754,
+            "max": 6.300000000046566
+          },
+          "timerLateness": {
+            "n": 168,
+            "p50": 3.099999999976717,
+            "p95": 12.799999999988358,
+            "max": 28.100000000034925
+          },
+          "maxDrawsPerObservedRaf": 1
+        },
+        {
+          "seat": 1,
+          "rows": 20233,
+          "dropped": 0,
+          "frameTimestamps": {
+            "n": 234,
+            "p50": 33.29999999999927,
+            "p95": 33.400000000001455,
+            "max": 66.70000000000073
+          },
+          "deliveryAfterFrameTimestamp": {
+            "n": 470,
+            "p50": 7.699999999989814,
+            "p95": 15.700000000000728,
+            "max": 19.40000000001237
+          },
+          "rafCallbackCost": {
+            "n": 470,
+            "p50": 0.1000000000349246,
+            "p95": 4.399999999965075,
+            "max": 8.299999999988358
+          },
+          "timerLateness": {
+            "n": 175,
+            "p50": 0.20000000001164153,
+            "p95": 10.200000000011642,
+            "max": 29.29999999998836
+          },
+          "maxDrawsPerObservedRaf": 1
+        },
+        {
+          "seat": 2,
+          "rows": 20143,
+          "dropped": 0,
+          "frameTimestamps": {
+            "n": 234,
+            "p50": 33.29999999999927,
+            "p95": 33.400000000001455,
+            "max": 50.10000000000218
+          },
+          "deliveryAfterFrameTimestamp": {
+            "n": 470,
+            "p50": 8.200000000000728,
+            "p95": 15.99999999996544,
+            "max": 19.5
+          },
+          "rafCallbackCost": {
+            "n": 470,
+            "p50": 0.1000000000349246,
+            "p95": 4.7000000000116415,
+            "max": 8.200000000011642
+          },
+          "timerLateness": {
+            "n": 173,
+            "p50": 1.8000000000465661,
+            "p95": 15,
+            "max": 29.29999999998836
+          },
+          "maxDrawsPerObservedRaf": 1
+        },
+        {
+          "seat": 3,
+          "rows": 20238,
+          "dropped": 0,
+          "frameTimestamps": {
+            "n": 235,
+            "p50": 33.29999999999927,
+            "p95": 33.400000000001455,
+            "max": 66.60000000000036
+          },
+          "deliveryAfterFrameTimestamp": {
+            "n": 472,
+            "p50": 8.200000000011642,
+            "p95": 16.299999999999272,
+            "max": 20.699999999987995
+          },
+          "rafCallbackCost": {
+            "n": 472,
+            "p50": 0.1000000000349246,
+            "p95": 4.599999999976717,
+            "max": 8.700000000011642
+          },
+          "timerLateness": {
+            "n": 154,
+            "p50": 1.2000000000116415,
+            "p95": 14.399999999965075,
+            "max": 23.400000000023283
+          },
+          "maxDrawsPerObservedRaf": 1
+        }
+      ]
+    },
+    {
+      "phase": "diagnostic",
+      "name": "online-211-4p",
+      "case": "online-211-4p-4",
+      "headless": false,
+      "localDraw": "not-applicable",
+      "diagnosticOnly": true,
+      "rawFiniteArtPassed": true,
+      "latencyAlerts": [],
+      "views": [
+        {
+          "seat": 0,
+          "rows": 20468,
+          "dropped": 0,
+          "frameTimestamps": {
+            "n": 236,
+            "p50": 33.29999999999927,
+            "p95": 33.400000000001455,
+            "max": 50.100000000000364
+          },
+          "deliveryAfterFrameTimestamp": {
+            "n": 474,
+            "p50": 6.799999999999272,
+            "p95": 15.899999999954161,
+            "max": 19.299999999977445
+          },
+          "rafCallbackCost": {
+            "n": 474,
+            "p50": 0.1000000000349246,
+            "p95": 4.199999999953434,
+            "max": 5.800000000046566
+          },
+          "timerLateness": {
+            "n": 156,
+            "p50": 0.9000000000232831,
+            "p95": 14.700000000011642,
+            "max": 26.70000000001164
+          },
+          "maxDrawsPerObservedRaf": 1
+        },
+        {
+          "seat": 1,
+          "rows": 20255,
+          "dropped": 0,
+          "frameTimestamps": {
+            "n": 237,
+            "p50": 33.29999999999927,
+            "p95": 33.400000000001455,
+            "max": 50.100000000000364
+          },
+          "deliveryAfterFrameTimestamp": {
+            "n": 476,
+            "p50": 7.900000000001455,
+            "p95": 15.399999999965075,
+            "max": 17.199999999964348
+          },
+          "rafCallbackCost": {
+            "n": 476,
+            "p50": 0.1000000000349246,
+            "p95": 4,
+            "max": 5.7000000000116415
+          },
+          "timerLateness": {
+            "n": 154,
+            "p50": 1.7000000000116415,
+            "p95": 15.700000000011642,
+            "max": 21.29999999998836
+          },
+          "maxDrawsPerObservedRaf": 1
+        },
+        {
+          "seat": 2,
+          "rows": 20101,
+          "dropped": 0,
+          "frameTimestamps": {
+            "n": 236,
+            "p50": 33.29999999999927,
+            "p95": 33.400000000001455,
+            "max": 50
+          },
+          "deliveryAfterFrameTimestamp": {
+            "n": 474,
+            "p50": 7.400000000012369,
+            "p95": 15.399999999965075,
+            "max": 17.499999999978172
+          },
+          "rafCallbackCost": {
+            "n": 474,
+            "p50": 0.1000000000349246,
+            "p95": 4.2000000000116415,
+            "max": 5.7999999999883585
+          },
+          "timerLateness": {
+            "n": 163,
+            "p50": 0.20000000001164153,
+            "p95": 21.599999999976717,
+            "max": 28.70000000001164
+          },
+          "maxDrawsPerObservedRaf": 1
+        },
+        {
+          "seat": 3,
+          "rows": 20210,
+          "dropped": 0,
+          "frameTimestamps": {
+            "n": 236,
+            "p50": 33.29999999999927,
+            "p95": 33.400000000001455,
+            "max": 50
+          },
+          "deliveryAfterFrameTimestamp": {
+            "n": 474,
+            "p50": 8.500000000010914,
+            "p95": 15.70000000003347,
+            "max": 17.90000000001237
+          },
+          "rafCallbackCost": {
+            "n": 474,
+            "p50": 0.1000000000349246,
+            "p95": 4.100000000034925,
+            "max": 5.899999999965075
+          },
+          "timerLateness": {
+            "n": 161,
+            "p50": 1.2999999999883585,
+            "p95": 14.900000000023283,
+            "max": 30.79999999998836
+          },
+          "maxDrawsPerObservedRaf": 1
+        }
+      ]
+    },
+    {
+      "phase": "candidate-diagnostic",
+      "name": "headed-local-legacy",
+      "case": "local-0-4p-4",
+      "headless": false,
+      "localDraw": "snapshot",
+      "diagnosticOnly": true,
+      "rawFiniteArtPassed": true,
+      "latencyAlerts": [],
+      "views": [
+        {
+          "seat": 0,
+          "rows": 2658,
+          "dropped": 0,
+          "frameTimestamps": {
+            "n": 237,
+            "p50": 33.29999999999927,
+            "p95": 33.400000000001455,
+            "max": 50.10000000000218
+          },
+          "deliveryAfterFrameTimestamp": {
+            "n": 476,
+            "p50": 7.8999999999541615,
+            "p95": 15.999999999952706,
+            "max": 17
+          },
+          "rafCallbackCost": {
+            "n": 476,
+            "p50": 0.2999999999301508,
+            "p95": 0.6999999999534339,
+            "max": 1.5
+          },
+          "timerLateness": {
+            "n": 0,
+            "p50": null,
+            "p95": null,
+            "max": null
+          },
+          "maxDrawsPerObservedRaf": 3
+        },
+        {
+          "seat": 1,
+          "rows": 2557,
+          "dropped": 0,
+          "frameTimestamps": {
+            "n": 237,
+            "p50": 33.29999999999927,
+            "p95": 33.400000000001455,
+            "max": 50
+          },
+          "deliveryAfterFrameTimestamp": {
+            "n": 476,
+            "p50": 7.599999999976717,
+            "p95": 15.000000000023647,
+            "max": 16.599999999976717
+          },
+          "rafCallbackCost": {
+            "n": 476,
+            "p50": 0.2000000000698492,
+            "p95": 0.6000000000931323,
+            "max": 2.199999999953434
+          },
+          "timerLateness": {
+            "n": 0,
+            "p50": null,
+            "p95": null,
+            "max": null
+          },
+          "maxDrawsPerObservedRaf": 3
+        },
+        {
+          "seat": 2,
+          "rows": 2403,
+          "dropped": 0,
+          "frameTimestamps": {
+            "n": 237,
+            "p50": 33.29999999999927,
+            "p95": 33.400000000001455,
+            "max": 50.100000000000364
+          },
+          "deliveryAfterFrameTimestamp": {
+            "n": 476,
+            "p50": 7.6000000000458385,
+            "p95": 15.60000000002401,
+            "max": 16.599999999976717
+          },
+          "rafCallbackCost": {
+            "n": 476,
+            "p50": 0.19999999995343387,
+            "p95": 0.7000000000698492,
+            "max": 1.6999999999534339
+          },
+          "timerLateness": {
+            "n": 0,
+            "p50": null,
+            "p95": null,
+            "max": null
+          },
+          "maxDrawsPerObservedRaf": 3
+        },
+        {
+          "seat": 3,
+          "rows": 2224,
+          "dropped": 0,
+          "frameTimestamps": {
+            "n": 237,
+            "p50": 33.29999999999927,
+            "p95": 33.400000000001455,
+            "max": 50.100000000000364
+          },
+          "deliveryAfterFrameTimestamp": {
+            "n": 476,
+            "p50": 7.699999999977081,
+            "p95": 15.299999999953798,
+            "max": 16.400000000023283
+          },
+          "rafCallbackCost": {
+            "n": 476,
+            "p50": 0.2000000000698492,
+            "p95": 0.7000000000698492,
+            "max": 2.199999999953434
+          },
+          "timerLateness": {
+            "n": 0,
+            "p50": null,
+            "p95": null,
+            "max": null
+          },
+          "maxDrawsPerObservedRaf": 3
+        }
+      ]
+    },
+    {
+      "phase": "candidate-diagnostic",
+      "name": "headed-local-pixi",
+      "case": "local-0-4p-4",
+      "headless": false,
+      "localDraw": "pixi-ticker",
+      "diagnosticOnly": true,
+      "rawFiniteArtPassed": true,
+      "latencyAlerts": [
+        {
+          "seat": 1,
+          "action": "Shield",
+          "facing": -1,
+          "ms": 56.90000000002328
+        },
+        {
+          "seat": 2,
+          "action": "Jump",
+          "facing": 1,
+          "ms": 53.40000000002328
+        },
+        {
+          "seat": 2,
+          "action": "Move",
+          "facing": -1,
+          "ms": 50.800000000046566
+        },
+        {
+          "seat": 2,
+          "action": "Attack",
+          "facing": -1,
+          "ms": 50.800000000046566
+        },
+        {
+          "seat": 2,
+          "action": "Jump",
+          "facing": -1,
+          "ms": 51.199999999953434
+        },
+        {
+          "seat": 3,
+          "action": "Shield",
+          "facing": 1,
+          "ms": 53.29999999993015
+        }
+      ],
+      "views": [
+        {
+          "seat": 0,
+          "rows": 3984,
+          "dropped": 0,
+          "frameTimestamps": {
+            "n": 266,
+            "p50": 33.29999999999927,
+            "p95": 33.400000000001455,
+            "max": 33.5
+          },
+          "deliveryAfterFrameTimestamp": {
+            "n": 801,
+            "p50": 7.700000000000728,
+            "p95": 15.099999999954889,
+            "max": 16
+          },
+          "rafCallbackCost": {
+            "n": 801,
+            "p50": 0.10000000009313226,
+            "p95": 0.40000000002328306,
+            "max": 1.5
+          },
+          "timerLateness": {
+            "n": 0,
+            "p50": null,
+            "p95": null,
+            "max": null
+          },
+          "maxDrawsPerObservedRaf": 1
+        },
+        {
+          "seat": 1,
+          "rows": 3852,
+          "dropped": 0,
+          "frameTimestamps": {
+            "n": 266,
+            "p50": 33.29999999999927,
+            "p95": 33.400000000001455,
+            "max": 33.5
+          },
+          "deliveryAfterFrameTimestamp": {
+            "n": 801,
+            "p50": 7.800000000046566,
+            "p95": 15.100000000093132,
+            "max": 16.600000000069485
+          },
+          "rafCallbackCost": {
+            "n": 801,
+            "p50": 0.10000000009313226,
+            "p95": 0.40000000002328306,
+            "max": 0.9000000000232831
+          },
+          "timerLateness": {
+            "n": 0,
+            "p50": null,
+            "p95": null,
+            "max": null
+          },
+          "maxDrawsPerObservedRaf": 1
+        },
+        {
+          "seat": 2,
+          "rows": 3632,
+          "dropped": 0,
+          "frameTimestamps": {
+            "n": 266,
+            "p50": 33.29999999999927,
+            "p95": 33.400000000001455,
+            "max": 33.5
+          },
+          "deliveryAfterFrameTimestamp": {
+            "n": 801,
+            "p50": 7.9999999999072315,
+            "p95": 15.100000000000364,
+            "max": 16.79999999993015
+          },
+          "rafCallbackCost": {
+            "n": 801,
+            "p50": 0.19999999995343387,
+            "p95": 0.5,
+            "max": 2.5
+          },
+          "timerLateness": {
+            "n": 0,
+            "p50": null,
+            "p95": null,
+            "max": null
+          },
+          "maxDrawsPerObservedRaf": 1
+        },
+        {
+          "seat": 3,
+          "rows": 3354,
+          "dropped": 0,
+          "frameTimestamps": {
+            "n": 265,
+            "p50": 33.29999999999927,
+            "p95": 33.400000000001455,
+            "max": 33.5
+          },
+          "deliveryAfterFrameTimestamp": {
+            "n": 798,
+            "p50": 7.700000000093496,
+            "p95": 15.500000000047294,
+            "max": 16.900000000092405
+          },
+          "rafCallbackCost": {
+            "n": 798,
+            "p50": 0.19999999995343387,
+            "p95": 0.40000000002328306,
+            "max": 1.5
+          },
+          "timerLateness": {
+            "n": 0,
+            "p50": null,
+            "p95": null,
+            "max": null
+          },
+          "maxDrawsPerObservedRaf": 1
+        }
+      ]
+    },
+    {
+      "phase": "candidate-diagnostic",
+      "name": "headless-local-pixi",
+      "case": "local-0-4p-4",
+      "headless": true,
+      "localDraw": "pixi-ticker",
+      "diagnosticOnly": true,
+      "rawFiniteArtPassed": true,
+      "latencyAlerts": [],
+      "views": [
+        {
+          "seat": 0,
+          "rows": 5470,
+          "dropped": 0,
+          "frameTimestamps": {
+            "n": 387,
+            "p50": 16.69999999999891,
+            "p95": 33.30000000000109,
+            "max": 33.400000000001455
+          },
+          "deliveryAfterFrameTimestamp": {
+            "n": 1164,
+            "p50": 5.5000000000927685,
+            "p95": 14.80000000009386,
+            "max": 16.800000000070213
+          },
+          "rafCallbackCost": {
+            "n": 1164,
+            "p50": 0.10000000009313226,
+            "p95": 0.40000000002328306,
+            "max": 1
+          },
+          "timerLateness": {
+            "n": 0,
+            "p50": null,
+            "p95": null,
+            "max": null
+          },
+          "maxDrawsPerObservedRaf": 1
+        },
+        {
+          "seat": 1,
+          "rows": 5349,
+          "dropped": 0,
+          "frameTimestamps": {
+            "n": 387,
+            "p50": 16.69999999999891,
+            "p95": 33.29999999999927,
+            "max": 33.400000000001455
+          },
+          "deliveryAfterFrameTimestamp": {
+            "n": 1164,
+            "p50": 5.400000000023283,
+            "p95": 15.400000000023283,
+            "max": 16.700000000000728
+          },
+          "rafCallbackCost": {
+            "n": 1164,
+            "p50": 0.10000000009313226,
+            "p95": 0.39999999990686774,
+            "max": 1.2000000000698492
+          },
+          "timerLateness": {
+            "n": 0,
+            "p50": null,
+            "p95": null,
+            "max": null
+          },
+          "maxDrawsPerObservedRaf": 1
+        },
+        {
+          "seat": 2,
+          "rows": 5193,
+          "dropped": 0,
+          "frameTimestamps": {
+            "n": 387,
+            "p50": 16.69999999999891,
+            "p95": 33.29999999999927,
+            "max": 33.400000000001455
+          },
+          "deliveryAfterFrameTimestamp": {
+            "n": 1164,
+            "p50": 6.900000000023283,
+            "p95": 14.599999999976717,
+            "max": 16.39999999995416
+          },
+          "rafCallbackCost": {
+            "n": 1164,
+            "p50": 0.10000000009313226,
+            "p95": 0.40000000002328306,
+            "max": 1.1999999999534339
+          },
+          "timerLateness": {
+            "n": 0,
+            "p50": null,
+            "p95": null,
+            "max": null
+          },
+          "maxDrawsPerObservedRaf": 1
+        },
+        {
+          "seat": 3,
+          "rows": 4979,
+          "dropped": 0,
+          "frameTimestamps": {
+            "n": 388,
+            "p50": 16.69999999999891,
+            "p95": 33.29999999999927,
+            "max": 33.5
+          },
+          "deliveryAfterFrameTimestamp": {
+            "n": 1167,
+            "p50": 5.700000000069849,
+            "p95": 14.39999999997599,
+            "max": 16.700000000046202
+          },
+          "rafCallbackCost": {
+            "n": 1167,
+            "p50": 0.19999999995343387,
+            "p95": 0.40000000002328306,
+            "max": 0.9000000000232831
+          },
+          "timerLateness": {
+            "n": 0,
+            "p50": null,
+            "p95": null,
+            "max": null
+          },
+          "maxDrawsPerObservedRaf": 1
+        }
+      ]
+    },
+    {
+      "phase": "candidate-diagnostic",
+      "name": "headless-online-17",
+      "case": "online-17-4p-4",
+      "headless": true,
+      "localDraw": "not-applicable",
+      "diagnosticOnly": true,
+      "rawFiniteArtPassed": true,
+      "latencyAlerts": [],
+      "views": [
+        {
+          "seat": 0,
+          "rows": 23283,
+          "dropped": 0,
+          "frameTimestamps": {
+            "n": 341,
+            "p50": 16.700000000000728,
+            "p95": 33.30000000000291,
+            "max": 50
+          },
+          "deliveryAfterFrameTimestamp": {
+            "n": 684,
+            "p50": 8.800000000024738,
+            "p95": 15.400000000045111,
+            "max": 19.799999999977445
+          },
+          "rafCallbackCost": {
+            "n": 684,
+            "p50": 0.19999999995343387,
+            "p95": 3.700000000069849,
+            "max": 5.699999999953434
+          },
+          "timerLateness": {
+            "n": 161,
+            "p50": 0.2999999999301508,
+            "p95": 11.5,
+            "max": 16.800000000046566
+          },
+          "maxDrawsPerObservedRaf": 1
+        },
+        {
+          "seat": 1,
+          "rows": 23008,
+          "dropped": 0,
+          "frameTimestamps": {
+            "n": 341,
+            "p50": 16.700000000000728,
+            "p95": 33.399999999999636,
+            "max": 66.70000000000073
+          },
+          "deliveryAfterFrameTimestamp": {
+            "n": 684,
+            "p50": 9.000000000047294,
+            "p95": 15.900000000045111,
+            "max": 18.700000000000728
+          },
+          "rafCallbackCost": {
+            "n": 684,
+            "p50": 0.19999999995343387,
+            "p95": 4.100000000093132,
+            "max": 6.300000000046566
+          },
+          "timerLateness": {
+            "n": 174,
+            "p50": 0.5,
+            "p95": 11.79999999993015,
+            "max": 22.29999999993015
+          },
+          "maxDrawsPerObservedRaf": 1
+        },
+        {
+          "seat": 2,
+          "rows": 22904,
+          "dropped": 0,
+          "frameTimestamps": {
+            "n": 340,
+            "p50": 16.700000000000728,
+            "p95": 33.399999999999636,
+            "max": 50.10000000000218
+          },
+          "deliveryAfterFrameTimestamp": {
+            "n": 682,
+            "p50": 8.999999999978172,
+            "p95": 15.800000000046566,
+            "max": 19.899999999999636
+          },
+          "rafCallbackCost": {
+            "n": 682,
+            "p50": 0.10000000009313226,
+            "p95": 4.300000000046566,
+            "max": 7.100000000093132
+          },
+          "timerLateness": {
+            "n": 138,
+            "p50": 0.30000000004656613,
+            "p95": 13.900000000023283,
+            "max": 23
+          },
+          "maxDrawsPerObservedRaf": 1
+        },
+        {
+          "seat": 3,
+          "rows": 23023,
+          "dropped": 0,
+          "frameTimestamps": {
+            "n": 344,
+            "p50": 16.700000000000728,
+            "p95": 33.399999999999636,
+            "max": 33.5
+          },
+          "deliveryAfterFrameTimestamp": {
+            "n": 690,
+            "p50": 8.599999999907595,
+            "p95": 15.799999999908323,
+            "max": 20.29999999993015
+          },
+          "rafCallbackCost": {
+            "n": 690,
+            "p50": 0.10000000009313226,
+            "p95": 4.399999999906868,
+            "max": 6.099999999976717
+          },
+          "timerLateness": {
+            "n": 170,
+            "p50": 0.40000000002328306,
+            "p95": 9.79999999993015,
+            "max": 13.20000000006985
+          },
+          "maxDrawsPerObservedRaf": 1
+        }
+      ]
+    }
+  ],
+  "negativeControls": {
+    "baseline": true,
+    "controls": [
+      {
+        "name": "legacy-local-paint",
+        "rejected": true,
+        "flags": [
+          "local pipeline"
+        ]
+      },
+      {
+        "name": "instrumented-timing",
+        "rejected": true,
+        "flags": [
+          "unprofiled scope response-local-0-2p"
+        ]
+      },
+      {
+        "name": "missing-seat",
+        "rejected": true,
+        "flags": [
+          "response response-local-0-2p: seat coverage",
+          "sample coverage"
+        ]
+      },
+      {
+        "name": "software-gpu-fallback",
+        "rejected": true,
+        "flags": [
+          "response response-local-0-2p: hardware proof"
+        ]
+      }
+    ],
+    "originalFailure": {
+      "sha256": "fb4daca7558f9562962554bdf42f8adbb264242f90b19f4795fd8e4e37cc1e73",
+      "rejected": true
+    },
+    "passed": true
+  },
+  "raw": "test-results-frame-scheduling-2026-12-09",
+  "limitations": [
+    "Same physical host: WSL2 Mesa D3D12, RTX 5080, virtual X display, eight CPUs/eight GB/one GB shm; not native Linux physical display or WAN.",
+    "Instrumented diagnostics are excluded from unprofiled timing qualification. Corrected windowed local control retains six >50ms alerts.",
+    "Paint cadence, model/pose advancement and scanout are distinct. Repeated latest-pose paints are included, matching main.ts; these results alone do not establish animation smoothness.",
+    "Historical windowed/snapshot timings are not a like-for-like game optimization comparison. Snapshot-update CPU work now occurs outside the local paint callback.",
+    "Headless GPU still has frame-delivery tails. Remaining unprofiled Linux online draw-completion max36.1ms and diagnostic frame timestamp p95~33.3ms remain visible.",
+    "Application/engine/input/transport/clock code is unchanged. Complete application test suites were not repeated for benchmark-only changes; prior full regressions remain the runtime baseline."
+  ],
+  "next": "Verify corrected fixture/full-game callback ordering and cadence on representative independent GPU-backed Linux with a real display, then independent-machine WAN and physical input/scanout checks before controlled staging."
+}

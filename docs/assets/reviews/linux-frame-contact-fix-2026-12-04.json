@@ -1,0 +1,2156 @@
+{
+  "date": "2026-12-04",
+  "productionChanged": false,
+  "runtimeChanged": true,
+  "environment": "Network-none offline Linux Docker Desktop/WSL2, 8 CPU/8 GiB, Chrome158 SwiftShader; cached image with hashed current source overlays, not clean checkout or WAN.",
+  "source": {
+    "productionChanged": false,
+    "sourceVerifiedBefore": true,
+    "jobs": [
+      {
+        "name": "build",
+        "status": 0,
+        "elapsedMs": 33783
+      },
+      {
+        "name": "client-tests",
+        "status": 0,
+        "elapsedMs": 17917
+      },
+      {
+        "name": "cross03-21-full17",
+        "status": 0,
+        "elapsedMs": 266942
+      },
+      {
+        "name": "cross03-21-full17-complete-probes",
+        "completed": 8,
+        "failed": 0,
+        "unavailable": 0,
+        "expected": 8,
+        "passed": true
+      },
+      {
+        "name": "cross02-31-full83",
+        "status": 0,
+        "elapsedMs": 268640
+      },
+      {
+        "name": "cross02-31-full83-complete-probes",
+        "completed": 8,
+        "failed": 0,
+        "unavailable": 0,
+        "expected": 8,
+        "passed": true
+      },
+      {
+        "name": "response-4p",
+        "status": 0,
+        "elapsedMs": 36481
+      }
+    ],
+    "sourceVerifiedAfter": true,
+    "passed": true
+  },
+  "clientTests": 1773,
+  "runs": [
+    {
+      "name": "cross03-21-full17",
+      "path": "test-results-linux-frame-contact-final-2026-12-04/cross03-21-full17",
+      "rawPassed": true,
+      "checks": 36,
+      "expectedContacts": 58,
+      "controls": {
+        "checked": 678,
+        "unaccepted": []
+      },
+      "visual": {
+        "passed": true,
+        "missed": [],
+        "unknown": [],
+        "deferred": []
+      },
+      "hitlag": {
+        "passed": true,
+        "completed": 8,
+        "failed": 0,
+        "unavailable": 0,
+        "expectedArms": 8,
+        "views": [
+          {
+            "arms": [
+              {
+                "id": "r0-s0-heavy0-actor0",
+                "phase": "r0-s0-heavy0",
+                "stage": 3,
+                "completed": true,
+                "unavailable": false,
+                "reason": "completed",
+                "frozenSamples": 4,
+                "observations": [
+                  {
+                    "tick": 1981,
+                    "seq": 1982,
+                    "head": 1981,
+                    "hitlag": 17,
+                    "pressed": 0,
+                    "released": 0
+                  },
+                  {
+                    "tick": 1982,
+                    "seq": 1983,
+                    "head": 1982,
+                    "hitlag": 16,
+                    "pressed": 64,
+                    "released": 0
+                  },
+                  {
+                    "tick": 1983,
+                    "seq": 1984,
+                    "head": 1983,
+                    "hitlag": 15,
+                    "pressed": 0,
+                    "released": 64
+                  },
+                  {
+                    "tick": 1984,
+                    "seq": 1985,
+                    "head": 1984,
+                    "hitlag": 14,
+                    "pressed": 64,
+                    "released": 0
+                  }
+                ],
+                "matched": [
+                  {
+                    "head": 1982,
+                    "tick": 1982,
+                    "seq": 1983,
+                    "hitlag": 17,
+                    "postTickHitlag": 16,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  },
+                  {
+                    "head": 1983,
+                    "tick": 1983,
+                    "seq": 1984,
+                    "hitlag": 16,
+                    "postTickHitlag": 15,
+                    "boundary": "command-entry",
+                    "type": "keyup",
+                    "accepted": true
+                  },
+                  {
+                    "head": 1984,
+                    "tick": 1984,
+                    "seq": 1985,
+                    "hitlag": 15,
+                    "postTickHitlag": 14,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  }
+                ]
+              },
+              {
+                "id": "r0-s3-heavy0-actor1",
+                "phase": "r0-s3-heavy0",
+                "stage": 3,
+                "completed": true,
+                "unavailable": false,
+                "reason": "completed",
+                "frozenSamples": 4,
+                "observations": [
+                  {
+                    "tick": 4301,
+                    "seq": 4302,
+                    "head": 4301,
+                    "hitlag": 12,
+                    "pressed": 0,
+                    "released": 0
+                  },
+                  {
+                    "tick": 4302,
+                    "seq": 4303,
+                    "head": 4302,
+                    "hitlag": 11,
+                    "pressed": 64,
+                    "released": 0
+                  },
+                  {
+                    "tick": 4303,
+                    "seq": 4304,
+                    "head": 4303,
+                    "hitlag": 10,
+                    "pressed": 0,
+                    "released": 64
+                  },
+                  {
+                    "tick": 4304,
+                    "seq": 4305,
+                    "head": 4304,
+                    "hitlag": 9,
+                    "pressed": 64,
+                    "released": 0
+                  }
+                ],
+                "matched": [
+                  {
+                    "head": 4302,
+                    "tick": 4302,
+                    "seq": 4303,
+                    "hitlag": 12,
+                    "postTickHitlag": 11,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  },
+                  {
+                    "head": 4303,
+                    "tick": 4303,
+                    "seq": 4304,
+                    "hitlag": 11,
+                    "postTickHitlag": 10,
+                    "boundary": "command-entry",
+                    "type": "keyup",
+                    "accepted": true
+                  },
+                  {
+                    "head": 4304,
+                    "tick": 4304,
+                    "seq": 4305,
+                    "hitlag": 10,
+                    "postTickHitlag": 9,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  }
+                ]
+              }
+            ],
+            "completed": 2,
+            "unavailable": 0,
+            "failed": 0
+          },
+          {
+            "arms": [
+              {
+                "id": "r1-s2-heavy0-actor1",
+                "phase": "r1-s2-heavy0",
+                "stage": 3,
+                "completed": true,
+                "unavailable": false,
+                "reason": "completed",
+                "frozenSamples": 4,
+                "observations": [
+                  {
+                    "tick": 7586,
+                    "seq": 7586,
+                    "head": 7586,
+                    "hitlag": 15,
+                    "pressed": 0,
+                    "released": 0
+                  },
+                  {
+                    "tick": 7587,
+                    "seq": 7587,
+                    "head": 7587,
+                    "hitlag": 14,
+                    "pressed": 64,
+                    "released": 0
+                  },
+                  {
+                    "tick": 7588,
+                    "seq": 7588,
+                    "head": 7588,
+                    "hitlag": 13,
+                    "pressed": 0,
+                    "released": 64
+                  },
+                  {
+                    "tick": 7589,
+                    "seq": 7589,
+                    "head": 7589,
+                    "hitlag": 12,
+                    "pressed": 64,
+                    "released": 0
+                  }
+                ],
+                "matched": [
+                  {
+                    "head": 7587,
+                    "tick": 7587,
+                    "seq": 7587,
+                    "hitlag": 15,
+                    "postTickHitlag": 14,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  },
+                  {
+                    "head": 7588,
+                    "tick": 7588,
+                    "seq": 7588,
+                    "hitlag": 14,
+                    "postTickHitlag": 13,
+                    "boundary": "command-entry",
+                    "type": "keyup",
+                    "accepted": true
+                  },
+                  {
+                    "head": 7589,
+                    "tick": 7589,
+                    "seq": 7589,
+                    "hitlag": 13,
+                    "postTickHitlag": 12,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  }
+                ]
+              },
+              {
+                "id": "r1-s1-heavy0-actor0",
+                "phase": "r1-s1-heavy0",
+                "stage": 3,
+                "completed": true,
+                "unavailable": false,
+                "reason": "completed",
+                "frozenSamples": 4,
+                "observations": [
+                  {
+                    "tick": 9847,
+                    "seq": 9847,
+                    "head": 9847,
+                    "hitlag": 15,
+                    "pressed": 0,
+                    "released": 0
+                  },
+                  {
+                    "tick": 9848,
+                    "seq": 9848,
+                    "head": 9848,
+                    "hitlag": 14,
+                    "pressed": 64,
+                    "released": 0
+                  },
+                  {
+                    "tick": 9849,
+                    "seq": 9849,
+                    "head": 9849,
+                    "hitlag": 13,
+                    "pressed": 0,
+                    "released": 64
+                  },
+                  {
+                    "tick": 9850,
+                    "seq": 9850,
+                    "head": 9850,
+                    "hitlag": 12,
+                    "pressed": 64,
+                    "released": 0
+                  }
+                ],
+                "matched": [
+                  {
+                    "head": 9848,
+                    "tick": 9848,
+                    "seq": 9848,
+                    "hitlag": 15,
+                    "postTickHitlag": 14,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  },
+                  {
+                    "head": 9849,
+                    "tick": 9849,
+                    "seq": 9849,
+                    "hitlag": 14,
+                    "postTickHitlag": 13,
+                    "boundary": "command-entry",
+                    "type": "keyup",
+                    "accepted": true
+                  },
+                  {
+                    "head": 9850,
+                    "tick": 9850,
+                    "seq": 9850,
+                    "hitlag": 13,
+                    "postTickHitlag": 12,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  }
+                ]
+              }
+            ],
+            "completed": 2,
+            "unavailable": 0,
+            "failed": 0
+          },
+          {
+            "arms": [
+              {
+                "id": "r1-s2-heavy0-actor0",
+                "phase": "r1-s2-heavy0",
+                "stage": 3,
+                "completed": true,
+                "unavailable": false,
+                "reason": "completed",
+                "frozenSamples": 4,
+                "observations": [
+                  {
+                    "tick": 7585,
+                    "seq": 7585,
+                    "head": 7585,
+                    "hitlag": 16,
+                    "pressed": 0,
+                    "released": 0
+                  },
+                  {
+                    "tick": 7586,
+                    "seq": 7586,
+                    "head": 7586,
+                    "hitlag": 15,
+                    "pressed": 64,
+                    "released": 0
+                  },
+                  {
+                    "tick": 7587,
+                    "seq": 7587,
+                    "head": 7587,
+                    "hitlag": 14,
+                    "pressed": 0,
+                    "released": 64
+                  },
+                  {
+                    "tick": 7588,
+                    "seq": 7588,
+                    "head": 7588,
+                    "hitlag": 13,
+                    "pressed": 64,
+                    "released": 0
+                  }
+                ],
+                "matched": [
+                  {
+                    "head": 7586,
+                    "tick": 7586,
+                    "seq": 7586,
+                    "hitlag": 16,
+                    "postTickHitlag": 15,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  },
+                  {
+                    "head": 7587,
+                    "tick": 7587,
+                    "seq": 7587,
+                    "hitlag": 15,
+                    "postTickHitlag": 14,
+                    "boundary": "command-entry",
+                    "type": "keyup",
+                    "accepted": true
+                  },
+                  {
+                    "head": 7588,
+                    "tick": 7588,
+                    "seq": 7588,
+                    "hitlag": 14,
+                    "postTickHitlag": 13,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  }
+                ]
+              },
+              {
+                "id": "r1-s1-heavy0-actor1",
+                "phase": "r1-s1-heavy0",
+                "stage": 3,
+                "completed": true,
+                "unavailable": false,
+                "reason": "completed",
+                "frozenSamples": 4,
+                "observations": [
+                  {
+                    "tick": 9849,
+                    "seq": 9849,
+                    "head": 9849,
+                    "hitlag": 17,
+                    "pressed": 0,
+                    "released": 0
+                  },
+                  {
+                    "tick": 9850,
+                    "seq": 9850,
+                    "head": 9850,
+                    "hitlag": 12,
+                    "pressed": 64,
+                    "released": 0
+                  },
+                  {
+                    "tick": 9851,
+                    "seq": 9851,
+                    "head": 9851,
+                    "hitlag": 11,
+                    "pressed": 0,
+                    "released": 64
+                  },
+                  {
+                    "tick": 9852,
+                    "seq": 9852,
+                    "head": 9852,
+                    "hitlag": 10,
+                    "pressed": 64,
+                    "released": 0
+                  }
+                ],
+                "matched": [
+                  {
+                    "head": 9850,
+                    "tick": 9850,
+                    "seq": 9850,
+                    "hitlag": 13,
+                    "postTickHitlag": 12,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  },
+                  {
+                    "head": 9851,
+                    "tick": 9851,
+                    "seq": 9851,
+                    "hitlag": 12,
+                    "postTickHitlag": 11,
+                    "boundary": "command-entry",
+                    "type": "keyup",
+                    "accepted": true
+                  },
+                  {
+                    "head": 9852,
+                    "tick": 9852,
+                    "seq": 9852,
+                    "hitlag": 11,
+                    "postTickHitlag": 10,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  }
+                ]
+              }
+            ],
+            "completed": 2,
+            "unavailable": 0,
+            "failed": 0
+          },
+          {
+            "arms": [
+              {
+                "id": "r0-s0-heavy0-actor1",
+                "phase": "r0-s0-heavy0",
+                "stage": 3,
+                "completed": true,
+                "unavailable": false,
+                "reason": "completed",
+                "frozenSamples": 4,
+                "observations": [
+                  {
+                    "tick": 1981,
+                    "seq": 1981,
+                    "head": 1981,
+                    "hitlag": 17,
+                    "pressed": 0,
+                    "released": 0
+                  },
+                  {
+                    "tick": 1982,
+                    "seq": 1982,
+                    "head": 1982,
+                    "hitlag": 16,
+                    "pressed": 64,
+                    "released": 0
+                  },
+                  {
+                    "tick": 1983,
+                    "seq": 1983,
+                    "head": 1983,
+                    "hitlag": 15,
+                    "pressed": 0,
+                    "released": 64
+                  },
+                  {
+                    "tick": 1984,
+                    "seq": 1984,
+                    "head": 1984,
+                    "hitlag": 14,
+                    "pressed": 64,
+                    "released": 0
+                  }
+                ],
+                "matched": [
+                  {
+                    "head": 1982,
+                    "tick": 1982,
+                    "seq": 1982,
+                    "hitlag": 17,
+                    "postTickHitlag": 16,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  },
+                  {
+                    "head": 1983,
+                    "tick": 1983,
+                    "seq": 1983,
+                    "hitlag": 16,
+                    "postTickHitlag": 15,
+                    "boundary": "command-entry",
+                    "type": "keyup",
+                    "accepted": true
+                  },
+                  {
+                    "head": 1984,
+                    "tick": 1984,
+                    "seq": 1984,
+                    "hitlag": 15,
+                    "postTickHitlag": 14,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  }
+                ]
+              },
+              {
+                "id": "r0-s3-heavy0-actor0",
+                "phase": "r0-s3-heavy0",
+                "stage": 3,
+                "completed": true,
+                "unavailable": false,
+                "reason": "completed",
+                "frozenSamples": 4,
+                "observations": [
+                  {
+                    "tick": 4297,
+                    "seq": 4297,
+                    "head": 4297,
+                    "hitlag": 16,
+                    "pressed": 0,
+                    "released": 0
+                  },
+                  {
+                    "tick": 4298,
+                    "seq": 4298,
+                    "head": 4298,
+                    "hitlag": 15,
+                    "pressed": 64,
+                    "released": 0
+                  },
+                  {
+                    "tick": 4299,
+                    "seq": 4299,
+                    "head": 4299,
+                    "hitlag": 14,
+                    "pressed": 0,
+                    "released": 64
+                  },
+                  {
+                    "tick": 4300,
+                    "seq": 4300,
+                    "head": 4300,
+                    "hitlag": 13,
+                    "pressed": 64,
+                    "released": 0
+                  }
+                ],
+                "matched": [
+                  {
+                    "head": 4298,
+                    "tick": 4298,
+                    "seq": 4298,
+                    "hitlag": 16,
+                    "postTickHitlag": 15,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  },
+                  {
+                    "head": 4299,
+                    "tick": 4299,
+                    "seq": 4299,
+                    "hitlag": 15,
+                    "postTickHitlag": 14,
+                    "boundary": "command-entry",
+                    "type": "keyup",
+                    "accepted": true
+                  },
+                  {
+                    "head": 4300,
+                    "tick": 4300,
+                    "seq": 4300,
+                    "hitlag": 14,
+                    "postTickHitlag": 13,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  }
+                ]
+              }
+            ],
+            "completed": 2,
+            "unavailable": 0,
+            "failed": 0
+          }
+        ]
+      },
+      "convergence": {
+        "passed": true,
+        "tick": 14772,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "receiptAttempts": {
+        "accepted": 46812,
+        "duplicate": 691,
+        "too-future": 1087,
+        "too-old": 120
+      },
+      "rejectedEdges": [],
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "network": {
+        "seed": 17,
+        "uplinks": [
+          80,
+          20,
+          20,
+          20
+        ],
+        "packetDelay": true,
+        "uplinkAtServer": true,
+        "jitterScale": 1,
+        "replayDirections": false,
+        "adaptiveLead": true
+      },
+      "nonzeroBrowserUpstreamDelays": 0,
+      "views": [
+        {
+          "paired": {
+            "uniqueContacts": 58,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 163,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 39,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "confirmed": 58,
+          "played": 58,
+          "artMissing": 0,
+          "recoveries": [],
+          "visibility": {
+            "recovery-shown": 15,
+            "available-shown": 14,
+            "available-missed": 0,
+            "expired-before-discovery": 11,
+            "no-hitlag": 18,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "maxHeadConfirmedGap": 51,
+          "exactConcurrentPairFrames": 2
+        },
+        {
+          "paired": {
+            "uniqueContacts": 58,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 159,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 63,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "confirmed": 58,
+          "played": 58,
+          "artMissing": 0,
+          "recoveries": [],
+          "visibility": {
+            "recovery-shown": 16,
+            "available-shown": 12,
+            "available-missed": 0,
+            "expired-before-discovery": 12,
+            "no-hitlag": 18,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "maxHeadConfirmedGap": 52,
+          "exactConcurrentPairFrames": 1
+        },
+        {
+          "paired": {
+            "uniqueContacts": 58,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 169,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 68,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "confirmed": 58,
+          "played": 58,
+          "artMissing": 0,
+          "recoveries": [],
+          "visibility": {
+            "recovery-shown": 16,
+            "available-shown": 14,
+            "available-missed": 0,
+            "expired-before-discovery": 10,
+            "no-hitlag": 18,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "maxHeadConfirmedGap": 50,
+          "exactConcurrentPairFrames": 1
+        },
+        {
+          "paired": {
+            "uniqueContacts": 58,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 159,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 40,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "confirmed": 58,
+          "played": 58,
+          "artMissing": 0,
+          "recoveries": [],
+          "visibility": {
+            "recovery-shown": 15,
+            "available-shown": 13,
+            "available-missed": 0,
+            "expired-before-discovery": 12,
+            "no-hitlag": 18,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "maxHeadConfirmedGap": 47,
+          "exactConcurrentPairFrames": 3
+        }
+      ]
+    },
+    {
+      "name": "cross02-31-full83",
+      "path": "test-results-linux-frame-contact-final-2026-12-04/cross02-31-full83",
+      "rawPassed": true,
+      "checks": 36,
+      "expectedContacts": 58,
+      "controls": {
+        "checked": 698,
+        "unaccepted": []
+      },
+      "visual": {
+        "passed": true,
+        "missed": [],
+        "unknown": [],
+        "deferred": []
+      },
+      "hitlag": {
+        "passed": true,
+        "completed": 8,
+        "failed": 0,
+        "unavailable": 0,
+        "expectedArms": 8,
+        "views": [
+          {
+            "arms": [
+              {
+                "id": "r0-s0-heavy0-actor0",
+                "phase": "r0-s0-heavy0",
+                "stage": 3,
+                "completed": true,
+                "unavailable": false,
+                "reason": "completed",
+                "frozenSamples": 4,
+                "observations": [
+                  {
+                    "tick": 1819,
+                    "seq": 1819,
+                    "head": 1819,
+                    "hitlag": 17,
+                    "pressed": 0,
+                    "released": 0
+                  },
+                  {
+                    "tick": 1820,
+                    "seq": 1820,
+                    "head": 1820,
+                    "hitlag": 16,
+                    "pressed": 64,
+                    "released": 0
+                  },
+                  {
+                    "tick": 1821,
+                    "seq": 1821,
+                    "head": 1821,
+                    "hitlag": 15,
+                    "pressed": 0,
+                    "released": 64
+                  },
+                  {
+                    "tick": 1822,
+                    "seq": 1822,
+                    "head": 1822,
+                    "hitlag": 14,
+                    "pressed": 64,
+                    "released": 0
+                  }
+                ],
+                "matched": [
+                  {
+                    "head": 1820,
+                    "tick": 1820,
+                    "seq": 1820,
+                    "hitlag": 17,
+                    "postTickHitlag": 16,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  },
+                  {
+                    "head": 1821,
+                    "tick": 1821,
+                    "seq": 1821,
+                    "hitlag": 16,
+                    "postTickHitlag": 15,
+                    "boundary": "command-entry",
+                    "type": "keyup",
+                    "accepted": true
+                  },
+                  {
+                    "head": 1822,
+                    "tick": 1822,
+                    "seq": 1822,
+                    "hitlag": 15,
+                    "postTickHitlag": 14,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  }
+                ]
+              },
+              {
+                "id": "r0-s2-heavy0-actor1",
+                "phase": "r0-s2-heavy0",
+                "stage": 3,
+                "completed": true,
+                "unavailable": false,
+                "reason": "completed",
+                "frozenSamples": 4,
+                "observations": [
+                  {
+                    "tick": 4367,
+                    "seq": 4367,
+                    "head": 4367,
+                    "hitlag": 17,
+                    "pressed": 0,
+                    "released": 0
+                  },
+                  {
+                    "tick": 4368,
+                    "seq": 4368,
+                    "head": 4368,
+                    "hitlag": 16,
+                    "pressed": 64,
+                    "released": 0
+                  },
+                  {
+                    "tick": 4369,
+                    "seq": 4369,
+                    "head": 4369,
+                    "hitlag": 15,
+                    "pressed": 0,
+                    "released": 64
+                  },
+                  {
+                    "tick": 4370,
+                    "seq": 4370,
+                    "head": 4370,
+                    "hitlag": 14,
+                    "pressed": 64,
+                    "released": 0
+                  }
+                ],
+                "matched": [
+                  {
+                    "head": 4368,
+                    "tick": 4368,
+                    "seq": 4368,
+                    "hitlag": 17,
+                    "postTickHitlag": 16,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  },
+                  {
+                    "head": 4369,
+                    "tick": 4369,
+                    "seq": 4369,
+                    "hitlag": 16,
+                    "postTickHitlag": 15,
+                    "boundary": "command-entry",
+                    "type": "keyup",
+                    "accepted": true
+                  },
+                  {
+                    "head": 4370,
+                    "tick": 4370,
+                    "seq": 4370,
+                    "hitlag": 15,
+                    "postTickHitlag": 14,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  }
+                ]
+              }
+            ],
+            "completed": 2,
+            "unavailable": 0,
+            "failed": 0
+          },
+          {
+            "arms": [
+              {
+                "id": "r1-s3-heavy0-actor1",
+                "phase": "r1-s3-heavy0",
+                "stage": 3,
+                "completed": true,
+                "unavailable": false,
+                "reason": "completed",
+                "frozenSamples": 4,
+                "observations": [
+                  {
+                    "tick": 7832,
+                    "seq": 7832,
+                    "head": 7832,
+                    "hitlag": 10,
+                    "pressed": 0,
+                    "released": 0
+                  },
+                  {
+                    "tick": 7833,
+                    "seq": 7833,
+                    "head": 7833,
+                    "hitlag": 9,
+                    "pressed": 64,
+                    "released": 0
+                  },
+                  {
+                    "tick": 7834,
+                    "seq": 7834,
+                    "head": 7834,
+                    "hitlag": 8,
+                    "pressed": 0,
+                    "released": 64
+                  },
+                  {
+                    "tick": 7835,
+                    "seq": 7835,
+                    "head": 7835,
+                    "hitlag": 7,
+                    "pressed": 64,
+                    "released": 0
+                  }
+                ],
+                "matched": [
+                  {
+                    "head": 7833,
+                    "tick": 7833,
+                    "seq": 7833,
+                    "hitlag": 10,
+                    "postTickHitlag": 9,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  },
+                  {
+                    "head": 7834,
+                    "tick": 7834,
+                    "seq": 7834,
+                    "hitlag": 9,
+                    "postTickHitlag": 8,
+                    "boundary": "command-entry",
+                    "type": "keyup",
+                    "accepted": true
+                  },
+                  {
+                    "head": 7835,
+                    "tick": 7835,
+                    "seq": 7835,
+                    "hitlag": 8,
+                    "postTickHitlag": 7,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  }
+                ]
+              },
+              {
+                "id": "r1-s1-heavy0-actor0",
+                "phase": "r1-s1-heavy0",
+                "stage": 3,
+                "completed": true,
+                "unavailable": false,
+                "reason": "completed",
+                "frozenSamples": 4,
+                "observations": [
+                  {
+                    "tick": 9938,
+                    "seq": 9938,
+                    "head": 9938,
+                    "hitlag": 16,
+                    "pressed": 0,
+                    "released": 0
+                  },
+                  {
+                    "tick": 9939,
+                    "seq": 9939,
+                    "head": 9939,
+                    "hitlag": 15,
+                    "pressed": 64,
+                    "released": 0
+                  },
+                  {
+                    "tick": 9940,
+                    "seq": 9940,
+                    "head": 9940,
+                    "hitlag": 14,
+                    "pressed": 0,
+                    "released": 64
+                  },
+                  {
+                    "tick": 9941,
+                    "seq": 9941,
+                    "head": 9941,
+                    "hitlag": 13,
+                    "pressed": 64,
+                    "released": 0
+                  }
+                ],
+                "matched": [
+                  {
+                    "head": 9939,
+                    "tick": 9939,
+                    "seq": 9939,
+                    "hitlag": 16,
+                    "postTickHitlag": 15,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  },
+                  {
+                    "head": 9940,
+                    "tick": 9940,
+                    "seq": 9940,
+                    "hitlag": 15,
+                    "postTickHitlag": 14,
+                    "boundary": "command-entry",
+                    "type": "keyup",
+                    "accepted": true
+                  },
+                  {
+                    "head": 9941,
+                    "tick": 9941,
+                    "seq": 9941,
+                    "hitlag": 14,
+                    "postTickHitlag": 13,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  }
+                ]
+              }
+            ],
+            "completed": 2,
+            "unavailable": 0,
+            "failed": 0
+          },
+          {
+            "arms": [
+              {
+                "id": "r0-s0-heavy0-actor1",
+                "phase": "r0-s0-heavy0",
+                "stage": 3,
+                "completed": true,
+                "unavailable": false,
+                "reason": "completed",
+                "frozenSamples": 4,
+                "observations": [
+                  {
+                    "tick": 1820,
+                    "seq": 1820,
+                    "head": 1820,
+                    "hitlag": 16,
+                    "pressed": 0,
+                    "released": 0
+                  },
+                  {
+                    "tick": 1821,
+                    "seq": 1821,
+                    "head": 1821,
+                    "hitlag": 15,
+                    "pressed": 64,
+                    "released": 0
+                  },
+                  {
+                    "tick": 1822,
+                    "seq": 1822,
+                    "head": 1822,
+                    "hitlag": 14,
+                    "pressed": 0,
+                    "released": 64
+                  },
+                  {
+                    "tick": 1823,
+                    "seq": 1823,
+                    "head": 1823,
+                    "hitlag": 13,
+                    "pressed": 64,
+                    "released": 0
+                  }
+                ],
+                "matched": [
+                  {
+                    "head": 1821,
+                    "tick": 1821,
+                    "seq": 1821,
+                    "hitlag": 16,
+                    "postTickHitlag": 15,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  },
+                  {
+                    "head": 1822,
+                    "tick": 1822,
+                    "seq": 1822,
+                    "hitlag": 15,
+                    "postTickHitlag": 14,
+                    "boundary": "command-entry",
+                    "type": "keyup",
+                    "accepted": true
+                  },
+                  {
+                    "head": 1823,
+                    "tick": 1823,
+                    "seq": 1823,
+                    "hitlag": 14,
+                    "postTickHitlag": 13,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  }
+                ]
+              },
+              {
+                "id": "r0-s2-heavy0-actor0",
+                "phase": "r0-s2-heavy0",
+                "stage": 3,
+                "completed": true,
+                "unavailable": false,
+                "reason": "completed",
+                "frozenSamples": 4,
+                "observations": [
+                  {
+                    "tick": 4365,
+                    "seq": 4365,
+                    "head": 4365,
+                    "hitlag": 16,
+                    "pressed": 0,
+                    "released": 0
+                  },
+                  {
+                    "tick": 4366,
+                    "seq": 4366,
+                    "head": 4366,
+                    "hitlag": 15,
+                    "pressed": 64,
+                    "released": 0
+                  },
+                  {
+                    "tick": 4367,
+                    "seq": 4367,
+                    "head": 4367,
+                    "hitlag": 14,
+                    "pressed": 0,
+                    "released": 64
+                  },
+                  {
+                    "tick": 4368,
+                    "seq": 4368,
+                    "head": 4368,
+                    "hitlag": 13,
+                    "pressed": 64,
+                    "released": 0
+                  }
+                ],
+                "matched": [
+                  {
+                    "head": 4366,
+                    "tick": 4366,
+                    "seq": 4366,
+                    "hitlag": 16,
+                    "postTickHitlag": 15,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  },
+                  {
+                    "head": 4367,
+                    "tick": 4367,
+                    "seq": 4367,
+                    "hitlag": 15,
+                    "postTickHitlag": 14,
+                    "boundary": "command-entry",
+                    "type": "keyup",
+                    "accepted": true
+                  },
+                  {
+                    "head": 4368,
+                    "tick": 4368,
+                    "seq": 4368,
+                    "hitlag": 14,
+                    "postTickHitlag": 13,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  }
+                ]
+              }
+            ],
+            "completed": 2,
+            "unavailable": 0,
+            "failed": 0
+          },
+          {
+            "arms": [
+              {
+                "id": "r1-s3-heavy0-actor0",
+                "phase": "r1-s3-heavy0",
+                "stage": 3,
+                "completed": true,
+                "unavailable": false,
+                "reason": "completed",
+                "frozenSamples": 4,
+                "observations": [
+                  {
+                    "tick": 7826,
+                    "seq": 7827,
+                    "head": 7826,
+                    "hitlag": 16,
+                    "pressed": 0,
+                    "released": 0
+                  },
+                  {
+                    "tick": 7827,
+                    "seq": 7828,
+                    "head": 7827,
+                    "hitlag": 15,
+                    "pressed": 64,
+                    "released": 0
+                  },
+                  {
+                    "tick": 7828,
+                    "seq": 7829,
+                    "head": 7828,
+                    "hitlag": 14,
+                    "pressed": 0,
+                    "released": 64
+                  },
+                  {
+                    "tick": 7829,
+                    "seq": 7830,
+                    "head": 7829,
+                    "hitlag": 13,
+                    "pressed": 64,
+                    "released": 0
+                  }
+                ],
+                "matched": [
+                  {
+                    "head": 7827,
+                    "tick": 7827,
+                    "seq": 7828,
+                    "hitlag": 16,
+                    "postTickHitlag": 15,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  },
+                  {
+                    "head": 7828,
+                    "tick": 7828,
+                    "seq": 7829,
+                    "hitlag": 15,
+                    "postTickHitlag": 14,
+                    "boundary": "command-entry",
+                    "type": "keyup",
+                    "accepted": true
+                  },
+                  {
+                    "head": 7829,
+                    "tick": 7829,
+                    "seq": 7830,
+                    "hitlag": 14,
+                    "postTickHitlag": 13,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  }
+                ]
+              },
+              {
+                "id": "r1-s1-heavy0-actor1",
+                "phase": "r1-s1-heavy0",
+                "stage": 3,
+                "completed": true,
+                "unavailable": false,
+                "reason": "completed",
+                "frozenSamples": 4,
+                "observations": [
+                  {
+                    "tick": 9943,
+                    "seq": 9944,
+                    "head": 9943,
+                    "hitlag": 11,
+                    "pressed": 0,
+                    "released": 0
+                  },
+                  {
+                    "tick": 9944,
+                    "seq": 9945,
+                    "head": 9944,
+                    "hitlag": 10,
+                    "pressed": 64,
+                    "released": 0
+                  },
+                  {
+                    "tick": 9946,
+                    "seq": 9947,
+                    "head": 9946,
+                    "hitlag": 8,
+                    "pressed": 0,
+                    "released": 64
+                  },
+                  {
+                    "tick": 9947,
+                    "seq": 9948,
+                    "head": 9947,
+                    "hitlag": 7,
+                    "pressed": 64,
+                    "released": 0
+                  }
+                ],
+                "matched": [
+                  {
+                    "head": 9944,
+                    "tick": 9944,
+                    "seq": 9945,
+                    "hitlag": 11,
+                    "postTickHitlag": 10,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  },
+                  {
+                    "head": 9946,
+                    "tick": 9946,
+                    "seq": 9947,
+                    "hitlag": 9,
+                    "postTickHitlag": 8,
+                    "boundary": "command-entry",
+                    "type": "keyup",
+                    "accepted": true
+                  },
+                  {
+                    "head": 9947,
+                    "tick": 9947,
+                    "seq": 9948,
+                    "hitlag": 8,
+                    "postTickHitlag": 7,
+                    "boundary": "command-entry",
+                    "type": "keydown",
+                    "accepted": true
+                  }
+                ]
+              }
+            ],
+            "completed": 2,
+            "unavailable": 0,
+            "failed": 0
+          }
+        ]
+      },
+      "convergence": {
+        "passed": true,
+        "tick": 14836,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "receiptAttempts": {
+        "accepted": 46390,
+        "duplicate": 711,
+        "too-future": 1252,
+        "too-old": 136
+      },
+      "rejectedEdges": [
+        {
+          "hadAck": true,
+          "time": 19849.440515,
+          "wallTimeMs": 1796396757571.4946,
+          "owner": "player_1796396745327_awtwp1",
+          "tick": 418,
+          "seq": 418,
+          "pressed": 16,
+          "released": 0,
+          "receivedDuring": "initial-stall",
+          "serverTick": 409,
+          "ok": false,
+          "result": "too-future",
+          "receiptAgeTicks": -9,
+          "sampledPhase": "outside-workload",
+          "recovered": true
+        },
+        {
+          "hadAck": true,
+          "time": 26121.460561,
+          "wallTimeMs": 1796396763843.5146,
+          "owner": "player_1796396745338_51m5r9",
+          "tick": 794,
+          "seq": 794,
+          "pressed": 1,
+          "released": 0,
+          "receivedDuring": "all-four-grab",
+          "serverTick": 785,
+          "ok": false,
+          "result": "too-future",
+          "sample": {
+            "sampledConfirmed": 761,
+            "sampledHead": 794,
+            "sampledAt": 21940.59999999986,
+            "sampleWallMs": 1796396763823.2002,
+            "serverEstimate": 786,
+            "issuedLead": 8,
+            "playerId": "player_1796396745338_51m5r9",
+            "tick": 794,
+            "seq": 794,
+            "phase": "all-four-grab",
+            "pressed": 1,
+            "released": 0,
+            "held": 1,
+            "faceAttackHeld": false,
+            "rightStickHeld": false
+          },
+          "receiptAgeTicks": -9,
+          "sampledPhase": "all-four-grab",
+          "recovered": true
+        }
+      ],
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "network": {
+        "seed": 83,
+        "uplinks": [
+          80,
+          20,
+          20,
+          20
+        ],
+        "packetDelay": true,
+        "uplinkAtServer": true,
+        "jitterScale": 1,
+        "replayDirections": false,
+        "adaptiveLead": true
+      },
+      "nonzeroBrowserUpstreamDelays": 0,
+      "views": [
+        {
+          "paired": {
+            "uniqueContacts": 58,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 159,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 0,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "confirmed": 58,
+          "played": 58,
+          "artMissing": 0,
+          "recoveries": [],
+          "visibility": {
+            "recovery-shown": 0,
+            "available-shown": 14,
+            "available-missed": 0,
+            "expired-before-discovery": 26,
+            "no-hitlag": 18,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "maxHeadConfirmedGap": 54,
+          "exactConcurrentPairFrames": 1
+        },
+        {
+          "paired": {
+            "uniqueContacts": 58,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 170,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 0,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "confirmed": 58,
+          "played": 58,
+          "artMissing": 0,
+          "recoveries": [],
+          "visibility": {
+            "recovery-shown": 0,
+            "available-shown": 14,
+            "available-missed": 0,
+            "expired-before-discovery": 26,
+            "no-hitlag": 18,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "maxHeadConfirmedGap": 47,
+          "exactConcurrentPairFrames": 1
+        },
+        {
+          "paired": {
+            "uniqueContacts": 58,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 157,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 0,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "confirmed": 58,
+          "played": 58,
+          "artMissing": 0,
+          "recoveries": [],
+          "visibility": {
+            "recovery-shown": 0,
+            "available-shown": 12,
+            "available-missed": 0,
+            "expired-before-discovery": 28,
+            "no-hitlag": 18,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "maxHeadConfirmedGap": 46,
+          "exactConcurrentPairFrames": 1
+        },
+        {
+          "paired": {
+            "uniqueContacts": 58,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 170,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 0,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "confirmed": 58,
+          "played": 58,
+          "artMissing": 0,
+          "recoveries": [],
+          "visibility": {
+            "recovery-shown": 0,
+            "available-shown": 14,
+            "available-missed": 0,
+            "expired-before-discovery": 26,
+            "no-hitlag": 18,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "maxHeadConfirmedGap": 44,
+          "exactConcurrentPairFrames": 1
+        }
+      ]
+    }
+  ],
+  "response": {
+    "path": "test-results-linux-frame-contact-final-2026-12-04/response-4p",
+    "passed": true,
+    "checks": 15,
+    "results": [
+      {
+        "seat": 0,
+        "phase": "startup",
+        "action": "Move",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 12836.600000000093,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 243.19999999995343,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 0,
+        "phase": "resume",
+        "action": "Attack",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 16284,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 757.3000000000466,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "startup",
+        "action": "Jump",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 10996.90000000014,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 278.10000000009313,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "resume",
+        "action": "Shield",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 14083.600000000093,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 369.60000000009313,
+        "responseAfterCanonicalMs": 17.5,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-Move",
+        "action": "Move",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 16692.300000000047,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 354.30000000004657,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-Jump",
+        "action": "Jump",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 19874.90000000014,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 362.19999999995343,
+        "responseAfterCanonicalMs": 17.699999999953434,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-Attack",
+        "action": "Attack",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 22483.600000000093,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 340.69999999995343,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-Shield",
+        "action": "Shield",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 25082.200000000186,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 345,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "paused-reconnect-resume",
+        "action": "Shield",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 27839.700000000186,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 381.19999999995343,
+        "responseAfterCanonicalMs": 42.199999999953434,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-held-Move",
+        "action": "Move",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 30489.300000000047,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 355.0999999998603,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 2,
+        "phase": "startup",
+        "action": "Attack",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 9377.199999999953,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 395.69999999995343,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 2,
+        "phase": "resume",
+        "action": "Move",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 12819.800000000047,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 757.4000000001397,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 3,
+        "phase": "startup",
+        "action": "Shield",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 8030.300000000047,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 695.7000000001863,
+        "responseAfterCanonicalMs": 28.9000000001397,
+        "passed": true
+      },
+      {
+        "seat": 3,
+        "phase": "resume",
+        "action": "Jump",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 11122.600000000093,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 713.6999999999534,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-held-live-Attack",
+        "action": "Attack",
+        "modeAtKey": "canonical",
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 4,
+        "responseAfterCanonicalMs": 4,
+        "passed": true
+      }
+    ],
+    "pausedTapLeaked": false,
+    "convergence": {
+      "passed": true,
+      "tick": 1002
+    }
+  },
+  "gateHashes": {
+    "scripts/bench/available-hitlag-gate.cjs": "1495a9171b2e715f1f8b3e38a00ed90b0a46ae842c8a5bd9be7714ba12eb5590",
+    "scripts/bench/canonical-combat-analysis.cjs": "9658db5defaca9433164ce0f951debe8a0d35fff779143b5e86e0529ed802327",
+    "scripts/bench/canonical-sustained-analysis.cjs": "dffce02a3a5e14e987f51807ab027c2bcbbf9c108cf38902a6756ab47142c130",
+    "scripts/bench/canonical-hitlag-input-analysis.cjs": "334b865bf9b8edcdbb141db9424d73e2c287da95560dd8566fe7930b84cf060f"
+  },
+  "limits": [
+    "Full-strength scripted cross-pair rooms are not broad WAN, native GPU, physical controller or free-for-all qualification.",
+    "Probe source uses simulated right-stick intent plus native keyboard controls.",
+    "All failed earlier rooms remain preserved; successful new runs do not rewrite them.",
+    "Long-charge stress and fresh-page recovery remain separate open items."
+  ],
+  "unchangedGates": {
+    "scripts/bench/available-hitlag-gate.cjs": true,
+    "scripts/bench/canonical-combat-analysis.cjs": true,
+    "scripts/bench/canonical-sustained-analysis.cjs": true,
+    "scripts/bench/canonical-hitlag-input-analysis.cjs": true
+  },
+  "serverAndSimulationChanges": [],
+  "previousCandidate": {
+    "path": "test-results-linux-frame-contact-candidate-2026-12-04",
+    "source": {
+      "productionChanged": false,
+      "sourceVerifiedBefore": true,
+      "jobs": [
+        {
+          "name": "build",
+          "status": 0,
+          "elapsedMs": 36308
+        },
+        {
+          "name": "client-tests",
+          "status": 0,
+          "elapsedMs": 17814
+        },
+        {
+          "name": "cross03-21-full17",
+          "status": 0,
+          "elapsedMs": 296539
+        },
+        {
+          "name": "cross03-21-full17-complete-probes",
+          "completed": 8,
+          "failed": 0,
+          "unavailable": 0,
+          "expected": 8,
+          "passed": true
+        },
+        {
+          "name": "cross02-31-full83",
+          "status": 1,
+          "elapsedMs": 274240
+        },
+        {
+          "name": "cross02-31-full83-complete-probes",
+          "completed": 8,
+          "failed": 0,
+          "unavailable": 0,
+          "expected": 8,
+          "passed": true
+        },
+        {
+          "name": "response-4p",
+          "status": 0,
+          "elapsedMs": 35918
+        }
+      ],
+      "sourceVerifiedAfter": true,
+      "passed": false
+    },
+    "rooms": [
+      {
+        "name": "cross03-21-full17",
+        "rawPassed": true,
+        "controls": 722,
+        "unaccepted": [],
+        "hitlag": [
+          8,
+          0,
+          0
+        ],
+        "freezeViolations": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "visual": {
+          "passed": true,
+          "missed": [],
+          "unknown": [],
+          "deferred": []
+        },
+        "contacts": [
+          58,
+          58,
+          58,
+          58
+        ]
+      },
+      {
+        "name": "cross02-31-full83",
+        "rawPassed": false,
+        "controls": 697,
+        "unaccepted": [],
+        "hitlag": [
+          8,
+          0,
+          0
+        ],
+        "freezeViolations": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "visual": {
+          "passed": true,
+          "missed": [],
+          "unknown": [],
+          "deferred": [
+            {
+              "seat": 0,
+              "tick": 7535,
+              "move": "FORWARD_SMASH",
+              "ageTicks": 1,
+              "initial": 17,
+              "remaining": 16,
+              "shown": false,
+              "recoveryShown": true,
+              "geometryChanged": false,
+              "geometryDelta": {
+                "x": 0,
+                "y": 0
+              },
+              "candidateVersions": 1,
+              "classification": "available-missed"
+            },
+            {
+              "seat": 3,
+              "tick": 8430,
+              "move": "JAB",
+              "ageTicks": 0,
+              "initial": 7,
+              "remaining": 7,
+              "shown": false,
+              "recoveryShown": true,
+              "geometryChanged": false,
+              "geometryDelta": {
+                "x": 0,
+                "y": 0
+              },
+              "candidateVersions": 2,
+              "classification": "available-missed"
+            }
+          ]
+        },
+        "contacts": [
+          58,
+          58,
+          58,
+          58
+        ]
+      }
+    ]
+  },
+  "originalRegression": {
+    "phase": "r0-s3-heavy0",
+    "before": {
+      "head": 4585,
+      "stateFrame": 24,
+      "hitlag": 16,
+      "contactTick": 4584
+    },
+    "after": {
+      "head": 4586,
+      "stateFrame": 19,
+      "hitlag": 9,
+      "contactTick": 4579
+    },
+    "sameArtworkRectangle": "539,1580,186,217"
+  },
+  "summary": {
+    "checked": 1376,
+    "completeArms": 16,
+    "sampledFrozenEdges": 48,
+    "definedCrossPairGatePassed": true,
+    "productionChanged": false
+  }
+}

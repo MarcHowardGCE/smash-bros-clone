@@ -1,0 +1,313 @@
+{
+  "date": "2026-12-09",
+  "productionChanged": false,
+  "sameHostDisplayChecksPassed": true,
+  "flags": [],
+  "releaseReady": false,
+  "physicalScanoutMeasured": false,
+  "nativeLinuxRealDisplayTested": false,
+  "independentMachineWAN": {
+    "tested": false,
+    "status": "blocked",
+    "reason": "User reports no second machine is available."
+  },
+  "method": "Native Windows headed Chrome, actual RTX/DWM desktop with non-overlapping physical-monitor windows, controlled scale factor1 and pre-input computer-use foreground review. Same-host ordered loopback jitter is not WAN; DOM input/render submission is not OS input/scanout.",
+  "local": {
+    "actions": 48,
+    "onset": {
+      "n": 48,
+      "p95": 36.700000047683716,
+      "max": 36.700000047683716
+    },
+    "presentation": {
+      "n": 0,
+      "p95": null,
+      "max": null
+    },
+    "completion": {
+      "n": 48,
+      "p95": 27.40000009536743,
+      "max": 27.59999990463257
+    }
+  },
+  "online": {
+    "actions": 120,
+    "onset": {
+      "n": 120,
+      "p95": 12.600000143051147,
+      "max": 13.700000047683716
+    },
+    "presentation": {
+      "n": 120,
+      "p95": 20.699999809265137,
+      "max": 22.300000190734863
+    },
+    "completion": {
+      "n": 120,
+      "p95": 22.200000047683716,
+      "max": 26.40000009536743
+    }
+  },
+  "checkedResponseEdges": 650,
+  "attackReleases": 30,
+  "combat": [
+    {
+      "passed": true,
+      "characters": [
+        "swift",
+        "abe-lincoln"
+      ],
+      "checks": 32,
+      "controls": 617,
+      "terminal": 8,
+      "visual": true,
+      "payloadVisual": true,
+      "convergence": true,
+      "displayReviewed": 2
+    },
+    {
+      "passed": true,
+      "characters": [
+        "zane-corvo",
+        "velvet-reply",
+        "all-rounder",
+        "loopy"
+      ],
+      "checks": 36,
+      "controls": 852,
+      "terminal": 8,
+      "visual": true,
+      "payloadVisual": true,
+      "convergence": true,
+      "displayReviewed": 4
+    }
+  ],
+  "source": {
+    "date": "2026-12-09",
+    "productionChanged": false,
+    "changed": [
+      "scripts/bench/canonical-main-scene.cjs",
+      "scripts/bench/roster-response.cjs",
+      "scripts/bench/browser-graphics.cjs"
+    ],
+    "added": [
+      "scripts/bench/native-display.cjs",
+      "scripts/bench/native-display.test.cjs"
+    ],
+    "mismatches": [],
+    "applicationChanges": [],
+    "policyUnchanged": true,
+    "unchangedPolicyAndGateSources": {
+      "apps/client/src/renderer/CanonicalPresentationLoop.ts": {
+        "sha256": "7aed9a633d21e029d36411b6dfc2147999173ff210bf61f12350fc74d2bf19fd",
+        "unchanged": true
+      },
+      "apps/client/src/local/LocalMatch.ts": {
+        "sha256": "9fae7e5a2f47c195f487978ae38e448a5b2e77b2cee813c56555b070b22cf2ee",
+        "unchanged": true
+      },
+      "apps/client/src/network/GameClient.ts": {
+        "sha256": "587b81a75ef68c7dea650232ce99f67c95f579b1cfd98fe014fb7a64e4229d39",
+        "unchanged": true
+      },
+      "apps/client/src/network/CanonicalClientPilot.ts": {
+        "sha256": "24f2a24cf5e5f65679adeb7c70db1bec374e221e5e61a0e040723d94bba19865",
+        "unchanged": true
+      },
+      "apps/client/src/network/CanonicalCommandRetry.ts": {
+        "sha256": "cad0cd123899c8836ab564afa8c78bc198c076272e5ad38801e2fbd4ae92bc42",
+        "unchanged": true
+      },
+      "apps/server/src/CanonicalServerAuthority.ts": {
+        "sha256": "d5407d2d9e146993326018dd271fed1d350af3ae2fdf21f5e2ff4eeaeb61cd18",
+        "unchanged": true
+      },
+      "packages/engine/src/CanonicalInputClock.ts": {
+        "sha256": "e994c33e404a2c1ac91dbc66e73daf9074424fa061004f4ecf9113ebf58386f3",
+        "unchanged": true
+      },
+      "scripts/bench/available-hitlag-gate.cjs": {
+        "sha256": "1495a9171b2e715f1f8b3e38a00ed90b0a46ae842c8a5bd9be7714ba12eb5590",
+        "unchanged": true
+      },
+      "scripts/bench/contact-version-analysis.cjs": {
+        "sha256": "39269ac52687730c5427bfbfd50ee898f4ffac4e068fbd69b531215c7969f31b",
+        "unchanged": true
+      },
+      "scripts/bench/canonical-hitlag-boundary-analysis.cjs": {
+        "sha256": "aa9774763ff10827f4fef2d7c9a755998da3c56dc153b62f9f445acd82cdc93d",
+        "unchanged": true
+      }
+    },
+    "analysisSourceSha256": "eff50555a9cf2a61588f2ea7d1d3c87260ee5cd35c6109c4efa8add77a151962"
+  },
+  "negative": {
+    "passed": true,
+    "rejected": [
+      "hidden",
+      "moved",
+      "missing",
+      "duplicate",
+      "noForeground",
+      "software",
+      "headless"
+    ],
+    "originalReleaseFailure": {
+      "sha": "fb4daca7558f9562962554bdf42f8adbb264242f90b19f4795fd8e4e37cc1e73",
+      "flags": [
+        "report/settings",
+        "case failed",
+        "reliability",
+        "edge/release acceptance"
+      ],
+      "lost": 1
+    }
+  },
+  "reviewTimeoutPreserved": {
+    "source": "candidate/runs/response-online-211-4p/report.json",
+    "preInputOnly": true,
+    "sha256": "089c284d46ebb03f196ef61d67731758a5bc7765d738267412128949f7009e5e"
+  },
+  "sourceIdenticalResume": true,
+  "setupFailuresPreserved": [
+    {
+      "name": "response-local-0-2p",
+      "status": 1
+    },
+    {
+      "name": "response-local-0-4p",
+      "status": 1
+    },
+    {
+      "name": "response-online-17-2p",
+      "status": 1
+    },
+    {
+      "name": "response-online-17-4p",
+      "status": 1
+    },
+    {
+      "name": "response-online-211-2p",
+      "status": 1
+    },
+    {
+      "name": "response-online-211-4p",
+      "status": 1
+    },
+    {
+      "name": "response-online-17-3p",
+      "status": 1
+    },
+    {
+      "name": "combat-2p",
+      "status": 1
+    },
+    {
+      "name": "combat-4p",
+      "status": 1
+    }
+  ],
+  "aggregated": "2026-12-18",
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "cases": [
+    {
+      "name": "local-0-2p-6",
+      "characters": [
+        "loopy",
+        "mrs-tasselbottom"
+      ],
+      "actions": 16,
+      "passed": true,
+      "edges": 0,
+      "attackReleases": 0,
+      "lost": 0,
+      "flags": []
+    },
+    {
+      "name": "local-0-4p-4",
+      "characters": [
+        "hulk-hoagie",
+        "mr-wrong",
+        "loopy",
+        "mrs-tasselbottom"
+      ],
+      "actions": 32,
+      "passed": true,
+      "edges": 0,
+      "attackReleases": 0,
+      "lost": 0,
+      "flags": []
+    },
+    {
+      "name": "online-17-2p-6",
+      "characters": [
+        "loopy",
+        "mrs-tasselbottom"
+      ],
+      "actions": 16,
+      "passed": true,
+      "edges": 90,
+      "attackReleases": 4,
+      "lost": 0,
+      "flags": []
+    },
+    {
+      "name": "online-17-4p-4",
+      "characters": [
+        "hulk-hoagie",
+        "mr-wrong",
+        "loopy",
+        "mrs-tasselbottom"
+      ],
+      "actions": 32,
+      "passed": true,
+      "edges": 174,
+      "attackReleases": 8,
+      "lost": 0,
+      "flags": []
+    },
+    {
+      "name": "online-211-2p-6",
+      "characters": [
+        "loopy",
+        "mrs-tasselbottom"
+      ],
+      "actions": 16,
+      "passed": true,
+      "edges": 92,
+      "attackReleases": 4,
+      "lost": 0,
+      "flags": []
+    },
+    {
+      "name": "online-211-4p-4",
+      "characters": [
+        "hulk-hoagie",
+        "mr-wrong",
+        "loopy",
+        "mrs-tasselbottom"
+      ],
+      "actions": 32,
+      "passed": true,
+      "edges": 172,
+      "attackReleases": 8,
+      "lost": 0,
+      "flags": []
+    },
+    {
+      "name": "online-17-3p-3",
+      "characters": [
+        "moonshine",
+        "hulk-hoagie",
+        "mr-wrong"
+      ],
+      "actions": 24,
+      "passed": true,
+      "edges": 122,
+      "attackReleases": 6,
+      "lost": 0,
+      "flags": []
+    }
+  ],
+  "notes": "Required pre-input foreground checks completed. Optional post-workload window review was interrupted. No visual motion, input-to-photon, native Linux monitor or WAN signoff."
+}

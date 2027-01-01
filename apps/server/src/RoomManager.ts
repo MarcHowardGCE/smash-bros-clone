@@ -239,6 +239,7 @@ export class RoomManager {
     if (room.phase !== 'STAGE_SELECT' || !preparation || preparation.id !== preparationId) {
       return { error: 'Arena preparation has changed' };
     }
+    if (this.disconnectedPlayers.has(id)) return { error: 'Player is disconnected' };
     preparation.readyPlayers.add(id);
     const allPrepared = preparation.readyPlayers.size === room.players.size;
     if (allPrepared) {
@@ -278,6 +279,8 @@ export class RoomManager {
     for (const [roomCode, room] of this.rooms.entries()) {
       const slot = room.players.get(playerId);
       if (slot) {
+        if (room.phase === 'RESULT') slot.isReady = false;
+        room.stagePreparation?.readyPlayers.delete(playerId);
         this.disconnectedPlayers.set(playerId, {
           roomCode,
           disconnectedAt: Date.now(),
@@ -346,7 +349,30 @@ export class RoomManager {
    */
   endMatch(roomCode: string): void {
     const room = this.rooms.get(roomCode);
-    if (room) room.phase = 'RESULT';
+    if (!room) return;
+    room.phase = 'RESULT';
+    for (const player of room.players.values()) player.isReady = false;
+  }
+
+  /** Replay the same selections. Every seat must opt in again and acknowledge
+   * a new artwork preparation before a countdown can begin. */
+  readyForRematch(code: string, id: PlayerId): { ok: true } | { error: string } {
+    const room = this.rooms.get(code);
+    const player = room?.players.get(id);
+    if (!room || !player || this.disconnectedPlayers.has(id)) return { error: 'Player not in room' };
+    if (room.phase !== 'RESULT') return { error: 'This match has no pending rematch' };
+    if (room.players.size < 2) return { error: 'No opponents left in this room' };
+    player.isReady = true;
+    if ([...room.players.values()].every(p => p.isReady && !this.disconnectedPlayers.has(p.playerId))) {
+      // MatchSession assigns consecutive slots in getPlayerIds() order. If
+      // someone left, update the new intro only after everyone has consented.
+      let slot = 0;
+      for (const seat of room.players.values()) seat.slotIndex = slot++;
+      delete room.result;
+      room.phase = 'STAGE_SELECT';
+      room.stagePreparation = { id: ++this.nextPreparationId, readyPlayers: new Set() };
+    }
+    return { ok: true };
   }
 
   /**
@@ -359,6 +385,7 @@ export class RoomManager {
     const room = this.rooms.get(roomCode);
     if (!room) return;
     room.phase = 'LOBBY';
+    delete room.result;
     delete room.stagePreparation;
     for (const player of room.players.values()) {
       player.isReady = false;
@@ -381,6 +408,10 @@ export class RoomManager {
         if (slot.socketId === socketId) {
           this.disconnectedPlayers.delete(playerId);
           room.players.delete(playerId);
+          // A changed lineup needs fresh consent from the remaining seats.
+          if (room.phase === 'RESULT') {
+            for (const player of room.players.values()) player.isReady = false;
+          }
           if (room.phase === 'CHARACTER_SELECT' || room.phase === 'STAGE_SELECT' || room.phase === 'COUNTDOWN') {
             room.phase = 'LOBBY';
             delete room.stagePreparation;

@@ -1,8 +1,9 @@
 /** Stage artwork is registered to the same geometry used by authoritative collision. */
-import {Assets,Container,Graphics,Sprite,type Texture} from 'pixi.js';
+import {loadArtworkTexture} from './artworkTexture.js';
+import {Container,Graphics,Sprite,type Texture} from 'pixi.js';
 import {getStageLayout,type StageLayout} from '@smash/shared';
 
-// Keep a stable fallback if the connection stalls; late textures cannot swap it in mid-match.
+// Resolve a bounded failure so the caller can offer a retry.
 export async function waitForStageAsset<T>(asset:Promise<T>):Promise<T|null>{
   let timer:ReturnType<typeof setTimeout>|undefined;
   try{
@@ -15,7 +16,7 @@ export async function waitForStageAsset<T>(asset:Promise<T>):Promise<T|null>{
 }
 
 export class StageRenderer {
-  readonly ready:Promise<void>;
+  readonly ready:Promise<boolean>;
   private container:Container;
   private disposed=false;
   private stage:StageLayout;
@@ -24,8 +25,18 @@ export class StageRenderer {
     this.container=new Container();parentContainer.addChildAt(this.container,0);
     this.draw();
     const base=import.meta.env.BASE_URL||'/';
-    this.ready=waitForStageAsset(Promise.all([Assets.load<Texture>(base+'platform-art/'+this.stage.id+'-main.webp'),Assets.load<Texture>(base+'platform-art/'+this.stage.id+'-soft.webp')]))
-      .then(textures=>{if(!this.disposed&&textures)this.draw(...textures);});
+    const prefix = base + 'platform-art/' + this.stage.id;
+    this.ready = Promise.all([
+      loadArtworkTexture(prefix + '-main.webp', 30_000),
+      loadArtworkTexture(prefix + '-soft.webp', 30_000),
+    ]).then(textures => {
+      if (this.disposed) return false;
+      this.draw(...textures);
+      return true;
+    }).catch(error => {
+      console.warn('[arena] Platform artwork unavailable', error);
+      return false;
+    });
   }
   destroy():void {if(this.disposed)return;this.disposed=true;this.container.destroy({children:true});}
   private draw(main?:Texture,soft?:Texture):void {

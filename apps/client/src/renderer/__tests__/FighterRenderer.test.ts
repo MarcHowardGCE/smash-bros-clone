@@ -1,5 +1,6 @@
+import { MoveId } from '@smash/shared';
 import { describe, it, expect, vi } from 'vitest';
-import { Container, Graphics, Rectangle, Texture } from 'pixi.js';
+import { Container, Graphics, ImageSource, Rectangle, Texture } from 'pixi.js';
 import { FighterRenderer } from '../FighterRenderer';
 import type { FighterPart, IPartRenderer } from '../parts/IPartRenderer';
 import type { TextureProvider } from '../parts/SpritePartRenderer';
@@ -128,6 +129,19 @@ function getShieldBubble(renderer: FighterRenderer): Graphics {
 }
 
 describe('FighterRenderer', () => {
+  it('never exposes polygon parts behind a missing full-body drawing or a KO', () => {
+    const renderer = new FighterRenderer(new Container(), 0, 'all-rounder', {
+      mode: 'polygon', fullBodyPilot: { characters: {} },
+    });
+    const parts = getPartRenderer(renderer).container;
+    expect(parts.visible).toBe(false);
+    renderer.update(makePlayerState());
+    expect(parts.visible).toBe(false);
+    renderer.update(makePlayerState({ isKnockedOut: true }));
+    expect(parts.visible).toBe(false);
+    renderer.destroy();
+  });
+
   for (const rendererCase of RENDERER_CASES) {
     it('hides the eliminated body until results in '+rendererCase.name+' mode', () => {
       const { renderer } = createRendererForCase(rendererCase);
@@ -377,4 +391,53 @@ describe('FighterRenderer', () => {
       expect(partRenderer.container.tint).toBe(0xffffff);
     });
   });
+});
+
+describe('opt-in atlas residency',()=>{
+ it('preserves legacy GC and releases shared active pages on renderer cleanup',()=>{
+  const source=new ImageSource({resource:{width:32,height:32} as any}),texture=new Texture({source}),assets={characters:{'all-rounder':{idle:{scale:1,frames:[{texture,root:[0,0],offsetY:28}]}}}} as any,parent=new Container();
+  const legacy=new FighterRenderer(parent,0,'all-rounder',{fullBodyPilot:assets});expect(source.autoGarbageCollect).toBe(true);legacy.destroy();
+  const one=new FighterRenderer(parent,0,'all-rounder',{fullBodyPilot:assets,keepAtlasResident:true}),two=new FighterRenderer(parent,1,'all-rounder',{fullBodyPilot:assets,keepAtlasResident:true});
+  try{expect(source.autoGarbageCollect).toBe(false);one.destroy();expect(source.autoGarbageCollect).toBe(false);two.destroy();expect(source.autoGarbageCollect).toBe(true);}finally{if(!one.container.destroyed)one.destroy();if(!two.container.destroyed)two.destroy();texture.destroy();source.destroy();parent.destroy();}
+ });
+});
+
+describe('paired drawing boundaries', () => {
+ it.each([1,-1] as const)('plants the original roster sole before separating facing %s', facing => {
+  const frame = {texture:Texture.EMPTY,root:[0,0],offsetY:0};
+  const sole = {...frame,sockets:{footstoolSole:[6,30]}};
+  const head = {...frame,sockets:{footstoolHead:[2,-28]}};
+  const renderer = new FighterRenderer(new Container(),0,'all-rounder',{fullBodyPilot:{characters:{
+   'all-rounder':{
+    footstool_attacker:{scale:1,frames:Array(6).fill(sole)},
+    footstool_ground_victim:{scale:1,frames:Array(6).fill(head)},
+   },
+  }}});
+  for(const age of [1,2,3]){
+   const y=400-12*age;
+   renderer.update({...makePlayerState({x:100,y,state:'AIRBORNE',stateFrame:age,facing}),
+    footstoolRole:'attacker',footstoolFrame:age,footstoolPartnerId:'b',
+    footstoolContact:{characterId:'all-rounder',role:'ground',frame:age,dx:6*facing,dy:472-y,facing}});
+   const d=renderer.getArtDiagnostics();
+   expect(d.clip).toBe('footstool_attacker');
+   if(age<3){
+    expect(d.bodyX+6*facing).toBeCloseTo(100+8*facing);
+    expect(d.bodyY+30).toBeCloseTo(444);
+   }else expect(d.bodyY+30).toBeLessThan(444);
+  }
+  renderer.destroy();
+ });
+ it.each([[640,472,500],[150,472,512],[640,540,580]])('bounds a release at (%s,%s) only over the deck', (x,y,bottom) => {
+  const texture=new Texture({source:new ImageSource({resource:{width:20,height:80} as HTMLImageElement})});
+  const frame={texture,root:[10,40],offsetY:0};
+  const renderer=new FighterRenderer(new Container(),1,'all-rounder',{fullBodyPilot:{characters:{
+   'all-rounder':{throw_victim:{scale:1,frames:Array(6).fill(frame)}},
+  }}});
+  renderer.startGrabReaction(MoveId.DOWN_THROW,1,'a');
+  renderer.update({...makePlayerState({x,y,state:'HITSTUN'}),mainPlatform:{x:190,width:900,y:500}});
+  const d=renderer.getArtDiagnostics();
+  expect(d.clip).toBe('throw_victim');
+  expect(d.bodyY+40).toBeCloseTo(bottom);
+  renderer.destroy();
+ });
 });

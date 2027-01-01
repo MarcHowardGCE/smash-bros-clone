@@ -1,3 +1,6 @@
+import { showcase } from './SelectionShowcase';
+import { CombatHUD } from './CombatHUD';
+import { seatBadge, seatEmblem } from '../SeatIdentity';
 import { settingsHeader, settingsHint, settingsTabEntries, type SettingsRoute } from './SettingsShell';
 import { matchPause, matchResult, type MatchResult } from './MatchMenus';
 import{renderPracticeSetup}from'../practice/PracticeSetup.js';
@@ -7,9 +10,9 @@ import {renderVisualSettingsScreen} from './VisualSettingsScreen';
 import type {StageBackdrop} from '../renderer/StageBackdrop';
 import { fighterComparison, fighterTile, selectionIdle, updateSelectionArtwork } from './FighterComparison';
 import { renderDojoPause } from './DojoPause';
-import { homeMenu, onlineEntry, roomLobby, roomSeats, type LobbySeat } from './EntryMenus';
+import { featureMode, homeMenu, onlineEntry, roomLobby, roomSeats, type LobbySeat } from './EntryMenus';
 import { FIGHTER_PRESENTATION, escapeHtml, fighterPortrait } from './selectionContent';
-import { STAGES } from '../stages/stageConfig';
+import { arenaArtwork, STAGES } from '../stages/stageConfig';
 import { matchIntro, renderWorldPreview, type MatchIntro } from './WorldPreview';
 import { ULTIMATE_MENU, getControllerProfile } from '../input/controllerProfiles';
 import { controllerPrompt, refreshControllerPrompts, type PromptAction } from './controllerPrompts';
@@ -60,6 +63,7 @@ export class UIManager {
   onPracticeLabActions: (() => PracticeLabAction[]) | null = null;
   private visualSettingsHandle:{destroy:()=>void}|null=null;
   private visualSettingsFromPause=false;
+  private currentIntro?: MatchIntro;
   private stageScreenHandle:{destroy:()=>void}|null=null;
   private networkRestoreChoice:((id:string)=>void)|null=null;
   private networkRosterUpdate: ((id: PlayerId, fighter: string, ready: boolean) => void) | null = null;
@@ -95,6 +99,8 @@ export class UIManager {
   refreshControlAssignments(): void { this.controlsScreenHandle?.refresh(); }
 
   refreshControllerHints(): void {
+    const pad = this.overlay.querySelector<HTMLElement>('[data-home-pad]');
+    if (pad) pad.hidden = !(this.activeControllerId ?? this.controllerIdForSlot?.(0));
     refreshControllerPrompts(this.overlay, slot => this.getControllerPromptProfile(slot));
   }
 
@@ -104,6 +110,9 @@ export class UIManager {
   private audioManager: AudioManager | null = null;
   private onAudioChanged: (() => void) | null = null;
 
+  private readonly combatHUD = new CombatHUD();
+  onModeMove?: () => void;
+  onFighterLock?: () => void;
   onCreateRoom: (() => void) | null = null;
   onJoinRoom: ((code: string) => void) | null = null;
   onReady: (() => void) | null = null;
@@ -127,11 +136,7 @@ export class UIManager {
     this.overlay = overlayElement;
     this.hudPanel = document.createElement('div');
     this.hudPanel.id = 'hud-panel';
-    this.hudPanel.style.cssText = `
-      position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
-      display: flex; gap: 40px; font-family: monospace; color: white;
-      pointer-events: none; z-index: 20; background:#241e2c; padding:12px 22px; border:1px solid #b19465; border-radius:6px; max-width:calc(100vw - 32px);
-    `;
+    this.hudPanel.style.display = 'none';
     document.body.appendChild(this.hudPanel);
     this.showConnecting();
   }
@@ -153,6 +158,7 @@ export class UIManager {
   }
 
   private stopMenuNav(): void {
+    this.currentIntro = undefined;
     this.practiceSetupHandle?.destroy();this.practiceSetupHandle=null;
     const roomDisplay=document.getElementById('room-code-display');if(roomDisplay)roomDisplay.style.display='none';
     this.visualSettingsHandle?.destroy();this.visualSettingsHandle=null;this.visualSettingsFromPause=false;
@@ -291,6 +297,22 @@ export class UIManager {
     };
     const entries = this.bindMenuActions(actions);
     entries.push(...this.bindMenuActions({ 'home-audio-btn': () => this.onOpenSound?.() }));
+    const home = this.overlay.querySelector<HTMLElement>('.home-menu')!;
+    this.refreshControllerHints();
+    let selected = 0;
+    entries.forEach((entry, index) => {
+      entry.onHighlight = () => {
+        if (selected === index) return;
+        selected = index;
+        featureMode(home, index);
+        this.onModeMove?.();
+      };
+      entry.element.addEventListener('pointermove', () => {
+        if (index === selected) return;
+        if (document.activeElement === entry.element) this.menuNav?.selectIndex(index);
+        else entry.element.focus({preventScroll:true});
+      });
+    });
     this.startEntryNav(entries);
   }
 
@@ -412,7 +434,7 @@ export class UIManager {
     this.overlay.innerHTML = `<section class="menu-workspace settings-workspace sound-settings">
       ${settingsHeader('sound', 'sound-back', route)}
       <div class="settings-body"><section class="settings-detail"><span class="menu-kicker">Audio</span><h2>Sound</h2>
-      <p>Adjust the game’s master volume or mute it. Changes are saved on this device.</p><div id="sound-options"></div></section></div>
+      <p>Mix music and effects separately. Mute keeps both levels saved on this device.</p><div id="sound-options"></div></section></div>
       ${settingsHint(this.prompt)}</section>`;
     const entries: MenuButton[] = [];
     if (this.audioManager) {
@@ -429,7 +451,7 @@ export class UIManager {
     playerCount: number,
     onSelected: (choices: FighterChoice[]) => void,
     autoConfirmSlots: number[] = [],
-    onBack?: () => void,
+    onBack?: (lineup: FighterChoice[]) => void,
     gamepadSlotByIndex?: ReadonlyMap<number, number> | (() => ReadonlyMap<number, number>),
     initialChoices: readonly FighterChoice[] = [],
   ): void {
@@ -447,10 +469,19 @@ export class UIManager {
     const choices: (FighterChoice | null)[] = Array.from({length:playerCount},(_,i)=>fighters.find(f=>f.id===initialChoices[i]?.id)??null);
     const confirmed: boolean[] = Array(playerCount).fill(false);
     const autoConfirmSlotSet = new Set(autoConfirmSlots);
-    // Initialize selectedFighterIndex: -1 for human slots (no selection), 0 for CPU slots
-    const selectedFighterIndex: number[] = Array(playerCount).fill(0).map((_, i) => 
-      initialChoices[i] ? fighters.findIndex(f=>f.id===initialChoices[i]?.id) : autoConfirmSlotSet.has(i) ? 0 : -1
-    );
+    // Reserve the visible human defaults and any restored picks (including mirrors).
+    // Only fill new CPU seats. Editing a fighter must never shuffle someone else's seat.
+    const reserved = new Set(choices.map(choice => choice?.id ?? fighters[0]?.id));
+    for (let slot = 0; slot < playerCount; slot++) {
+      if (autoConfirmSlotSet.has(slot) && !choices[slot]) {
+        const pick = fighters.find(fighter => !reserved.has(fighter.id)) ?? fighters[0];
+        if (pick) {
+          choices[slot] = pick;
+          reserved.add(pick.id);
+        }
+      }
+    }
+    const selectedFighterIndex = choices.map(choice => choice ? fighters.indexOf(choice) : -1);
     const rafIds: number[] = [];
     let disposed=false;
     let cpuTimer:ReturnType<typeof setTimeout>|undefined;
@@ -470,14 +501,14 @@ export class UIManager {
             ? 'Enter or Z'
             : i === 1
               ? 'U'
-              : CONFIRM_KEYS[i]?.[0] ?? `keyboard`;
+              : CONFIRM_KEYS[i]?.[0]?.replace('Digit', '') ?? 'keyboard';
         html += `
-        <section id="p${i + 1}-panel" class="fighter-player-panel" style="--player-color:${['#7cbab0','#db889a','#e0b567','#a796d4'][i]}">
+        <section id="p${i + 1}-panel" class="fighter-player-panel" style="--player-color:${seatEmblem(i).color}">
           <button type="button" class="menu-quiet fighter-seat-title" data-inspect-seat="${i}" aria-pressed="${i===0}">
             ${playerCount > 2 ? `<picture class="fighter-seat-preview"><source media="(prefers-reduced-motion: no-preference)"><img data-seat-portrait="${i}" alt="" draggable="false"></picture>` : ''}
-            <span>P${i+1} · ${panelRole}</span><strong id="p${i+1}-identity"></strong>
+            ${seatBadge(i)}<span>P${i+1} · ${panelRole}</span><strong id="p${i+1}-identity"></strong>
           </button>
-          <div id="p${i + 1}-status" style="font-size:14px;margin-top:12px;color:rgba(255,255,255,0.5)">
+          <div id="p${i + 1}-status">
             ${isCpuSlot ? confirmHint : `Press ${confirmHint} or ${this.prompt('confirm',i)} to confirm`}
           </div>
           ${isCpuSlot ? '' : `<button type="button" class="ui-btn fighter-ready" data-ready-slot="${i}">Ready · ${this.prompt('confirm',i)}</button>`}
@@ -500,13 +531,12 @@ export class UIManager {
           <p class="picker-help">Arrows / D-pad browse · I / ${this.prompt('story',0)} cycles comparison · Select a seat to edit it</p></footer>
       </section>`;
 
-    // Back button click
-    if (onBack) {
-      document.getElementById('charsel-back-btn')?.addEventListener('click', () => {
-        cleanup();
-        onBack();
-      });
-    }
+    const backToSetup = () => {
+      if (disposed || !onBack) return;
+      cleanup();
+      onBack(selectedFighterIndex.map(index => fighters[index] ?? fighters[0]!));
+    };
+    this.overlay.querySelector('#charsel-back-btn')?.addEventListener('click', backToSetup);
 
     const comparison = fighterComparison(this.overlay, fighters, true);
     let inspectedSeat = 0;
@@ -518,14 +548,19 @@ export class UIManager {
         option.dataset.player = String(inspectedSeat + 1);
         option.setAttribute('aria-pressed', String(seats.includes(inspectedSeat)));
         option.querySelector('.fighter-cursors')!.innerHTML = seats.map(slot =>
-          `<span data-seat="${slot}" data-locked="${confirmed[slot]}" aria-label="Player ${slot + 1}${confirmed[slot] ? ' ready' : ''}">P${slot + 1}${confirmed[slot] ? ' ✓' : ''}</span>`).join('');
+          `<span data-seat="${slot}" data-locked="${confirmed[slot]}" aria-label="Player ${slot + 1}${confirmed[slot] ? ' ready' : ''}">P${slot + 1}</span>`).join('');
       }
     };
-    const showComparison = () => {
+    const humanReady = (slot: number) => Boolean(confirmed[slot]) && !autoConfirmSlotSet.has(slot);
+    const seatPose = (slot: number, id: string, replay = false) => {
+      const picture = this.overlay.querySelector<HTMLPictureElement>('[data-inspect-seat="'+slot+'"] picture');
+      showcase(picture, id, humanReady(slot), replay);
+    };
+    const showComparison = (replay = false) => {
       const fighter = fighters[selectedFighterIndex[inspectedSeat]!] ?? fighters[0];
       const opponent = (inspectedSeat + 1) % playerCount;
       const reference = fighters[selectedFighterIndex[opponent]!] ?? fighters[0];
-      if (fighter) comparison.show(fighter, reference);
+      if (fighter) comparison.show(fighter, reference, humanReady(inspectedSeat), humanReady(opponent), replay);
     };
     const inspectSeat = (slot: number) => {
       inspectedSeat = slot;
@@ -538,18 +573,18 @@ export class UIManager {
     this.overlay.querySelectorAll<HTMLElement>('[data-inspect-seat]').forEach(button => {
       button.addEventListener('click', () => inspectSeat(Number(button.dataset.inspectSeat)));
     });
-    const updateIdentity = (slot: number, fighter: FighterChoice) => {
+    const updateIdentity = (slot: number, fighter: FighterChoice, replay = false) => {
       const name = this.overlay.querySelector('#p'+(slot+1)+'-identity');
       if (name) name.textContent = fighter.displayName;
       const portrait = this.overlay.querySelector<HTMLImageElement>(`[data-seat-portrait="${slot}"]`);
       if (portrait) updateSelectionArtwork(portrait, fighterPortrait(fighter.id), selectionIdle(fighter.id));
+      seatPose(slot, fighter.id, replay);
       refreshRoster();
-      showComparison();
+      showComparison(replay);
     };
     for (let slot = 0; slot < playerCount; slot++) {
       const fighter = choices[slot] ?? fighters[0];
       if (!fighter) continue;
-      if (autoConfirmSlotSet.has(slot)) choices[slot] = fighter;
       updateIdentity(slot, fighter);
     }
     for (const option of options) option.addEventListener('click', () => {
@@ -558,9 +593,10 @@ export class UIManager {
       const index = fighters.findIndex(fighter => fighter.id === option.dataset.id);
       if (index < 0) return;
       if (autoConfirmSlotSet.has(slot)) confirmed[slot] = false;
+      const replay = selectedFighterIndex[slot] === index;
       selectedFighterIndex[slot] = index;
       choices[slot] = fighters[index]!;
-      updateIdentity(slot, fighters[index]!);
+      updateIdentity(slot, fighters[index]!, replay);
       if (autoConfirmSlotSet.has(slot)) confirmSlot(slot);
     });
 
@@ -580,14 +616,34 @@ export class UIManager {
       // Only advance if all slots confirmed AND at least one human slot is confirmed
       const humanSlotsConfirmed = confirmed.some((c, i) => c && !autoConfirmSlotSet.has(i));
       if (confirmed.every(c => c) && choices.every(c => c !== null) && humanSlotsConfirmed) {
+        const lineup = choices as FighterChoice[];
+        const picker = this.overlay.querySelector<HTMLElement>('.fighter-picker')!;
+        const showLock = picker.querySelector('picture[data-showcase][data-confirmed]') &&
+          !window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
         cleanup();
-        onSelected(choices as FighterChoice[]);
+        if (!showLock) {
+          onSelected(lineup);
+          return;
+        }
+        // Freeze the committed lineup only for the local lock pose. Never wait
+        // for a download or hold the server's stage transition.
+        picker.inert = true;
+        const advance = window.setTimeout(() => {
+          this.characterScreenCleanup = null;
+          onSelected(lineup);
+        }, 360);
+        this.characterScreenCleanup = () => window.clearTimeout(advance);
       }
     };
 
     const confirmSlot = (slotIndex: number) => {
       if (disposed || confirmed[slotIndex]) return;
       confirmed[slotIndex] = true;
+      if (humanReady(slotIndex)) {
+        this.onFighterLock?.();
+        seatPose(slotIndex, choices[slotIndex]!.id);
+        inspectSeat(slotIndex);
+      }
       refreshRoster();
       this.overlay.querySelector('#p'+(slotIndex+1)+'-panel')?.setAttribute('data-ready','true');
       const status = document.getElementById(`p${slotIndex + 1}-status`);
@@ -599,7 +655,8 @@ export class UIManager {
     const unlockSlot=(slot:number):boolean=>{
       if(disposed||!confirmed[slot]||autoConfirmSlotSet.has(slot))return false;
       confirmed[slot]=false;
-      refreshRoster();
+      seatPose(slot, choices[slot]!.id);
+      inspectSeat(slot);
       this.overlay.querySelector('#p'+(slot+1)+'-panel')?.setAttribute('data-ready','false');
       const status=this.overlay.querySelector<HTMLElement>('#p'+(slot+1)+'-status');
       if(status){status.textContent='Choosing · confirm when ready';status.style.color='#e6d3b2';}
@@ -632,13 +689,15 @@ export class UIManager {
       }
 
       if (e.code === 'KeyI') { e.preventDefault(); comparison.cycle(); return; }
-      if(e.key==='Enter' && (e.target as HTMLElement)?.closest?.('button:not(.fighter-option)'))return;
+      // Let Enter activate a tabbed control or edit the inspected seat. On P1's
+      // current tile it remains the keyboard shortcut for Ready.
+      if (e.key === 'Enter' && e.target instanceof HTMLButtonElement &&
+          (inspectedSeat !== 0 || e.target !== options[Math.max(0, selectedFighterIndex[0] ?? 0)])) return;
       // Back navigation via Escape
       if(e.key==='Escape' && unlockSlot(0)){e.preventDefault();return;}
       if (e.key === 'Escape' && onBack) {
         e.preventDefault();
-        cleanup();
-        onBack();
+        backToSetup();
         return;
       }
 
@@ -711,7 +770,7 @@ export class UIManager {
           if(pressed & ULTIMATE_MENU.cancel){
             const slot=slotForPad;
             if(unlockSlot(slot)){lastBits.set(gpIndex,bits);continue;}
-            if(slot===0&&onBack){cleanup();onBack();return;}
+            if(slot===0&&onBack){backToSetup();return;}
           }
 
             // D-pad up/down → cycle through fighters (visual highlight only, no auto-select)
@@ -899,6 +958,47 @@ export class UIManager {
     }
   }
 
+  private artworkControls(back: () => void, retry?: () => void): void {
+    this.menuNav = new MenuNavigator(this._gamepadPoller);
+    const buttons = Array.from(this.overlay.querySelectorAll<HTMLButtonElement>('[data-art-action]'));
+    for (const button of buttons) {
+      button.addEventListener('click', button.dataset.artAction === 'retry' ? retry! : back);
+    }
+    this.menuNav.setButtons(buttons.map(element => ({ id: element.id, element, onActivate: () => element.click() })));
+    this.menuNav.start(back);
+    buttons[0]?.focus();
+  }
+
+  showArtworkLoading(back: () => void, intro?: MatchIntro, rejoining = false): void {
+    this.showCountdown(null, intro);
+    // Keep the mounted artwork, but retire loading controls before the first number.
+    this.phase = 'waiting';
+    if (!intro) {
+      this.overlay.innerHTML = '<section class="menu-workspace artwork-recovery"><h1 role="status">Loading artwork…</h1></section>';
+    }
+    const panel = this.overlay.querySelector<HTMLElement>('.menu-workspace')!;
+    panel.insertAdjacentHTML('beforeend', `<div class="artwork-actions"><button type="button" class="menu-quiet"
+      data-art-action="back" id="artwork-back">${rejoining ? 'Leave match' : 'Back'}</button></div>`);
+    this.artworkControls(back);
+  }
+
+  showArtworkFailure(message: string, retry: () => void, back: () => void, mode: 'local' | 'online' | 'rejoin' = 'local'): void {
+    this.stopMenuNav();
+    this.phase = 'waiting';
+    this.hudPanel.style.display = 'none';
+    this.overlay.innerHTML = `<section class="menu-workspace artwork-recovery" aria-labelledby="artwork-heading">
+      <span class="menu-kicker">${mode === 'rejoin' ? 'Return to match' : 'Match setup'}</span>
+      <h1 id="artwork-heading">Artwork unavailable</h1>
+      <p role="alert" id="${mode === 'online' ? 'network-charselect-error' : 'artwork-error'}"></p>
+      <div class="artwork-actions">
+        <button type="button" class="menu-quiet workspace-primary" id="artwork-retry" data-art-action="retry">Retry</button>
+        <button type="button" class="menu-quiet" id="${mode === 'online' ? 'online-change-fighter' : 'artwork-back'}"
+          data-art-action="back">${mode === 'rejoin' ? 'Leave match' : mode === 'online' ? 'Back to fighters' : 'Back'}</button>
+      </div></section>`;
+    this.overlay.querySelector('[role="alert"]')!.textContent = message + ' Check your connection and retry.';
+    this.artworkControls(back, retry);
+  }
+
   /**
    * Show the countdown overlay (3, 2, 1, GO!).
    *
@@ -907,13 +1007,27 @@ export class UIManager {
 
   showCountdown(count: number | null, intro?: MatchIntro): void {
     let panel = this.overlay.querySelector<HTMLElement>('.match-intro');
-    if (this.phase !== 'countdown' || !panel || !intro) {
+    const reuse = panel && intro && intro === this.currentIntro;
+    if (this.phase !== 'countdown' || !reuse || (count !== null && panel?.hasAttribute('data-loading'))) {
       this.stopMenuNav();
+      this.currentIntro = intro;
       this.phase = 'countdown';
       this.overlay.dataset.menuSurface = 'game';
       this.hudPanel.style.display = 'none';
-      this.overlay.innerHTML = intro ? matchIntro(intro) : '<div class="overlay-center match-countdown-fallback" role="status"></div>';
-      panel = this.overlay.querySelector('.match-intro');
+      if (reuse) {
+        panel?.querySelector('.artwork-actions')?.remove();
+      } else {
+        this.overlay.innerHTML = intro ? matchIntro(intro) : '<div class="overlay-center match-countdown-fallback" role="status"></div>';
+        panel = this.overlay.querySelector('.match-intro');
+      }
+      // Promote the preview only after the match artwork gate has succeeded.
+      if (panel && intro && count !== null) {
+        panel.style.setProperty('--arena-art', 'url("' + arenaArtwork(intro.stage) + '")');
+      }
+    }
+    if (panel) {
+      panel.toggleAttribute('data-loading', count === null);
+      panel.toggleAttribute('data-go', count === 0);
     }
     const countNode = panel?.querySelector('.match-intro-count') ?? this.overlay.querySelector('.match-countdown-fallback');
     if (countNode) {
@@ -1046,8 +1160,10 @@ export class UIManager {
     this.stopMenuNav();
     this.phase = 'result';
     this.hudPanel.style.display = 'none';
-    this.overlay.innerHTML = matchResult(message, winnerId, online, result, !online && Boolean(this.onLocalChangeFighters)) +
-      `<div class="menu-hint">↑↓ Navigate · Enter / ${this.prompt('confirm')} Select</div>` + this.versionTag();
+    this.overlay.innerHTML = matchResult(message, winnerId, online, result,
+      !online && Boolean(this.onLocalChangeFighters), this.prompt('confirm')) + this.versionTag();
+    const canvas = this.overlay.querySelector<HTMLCanvasElement>('.result-pose canvas');
+    if (canvas) result?.playWinner?.(canvas);
 
     const entries = this.bindMenuActions(online
       ? { 'play-again-btn': () => this.onPlayAgain?.() }
@@ -1057,7 +1173,21 @@ export class UIManager {
     }
     entries.push(...this.bindMenuActions({ 'main-menu-btn': () => this.onMainMenu?.() }));
     this.startEntryNav(entries);
+    entries[0]?.element.focus({ preventScroll: true });
   }
+
+  updateRematch(total: number, ready: number, mine: boolean, error?: string): void {
+    const button = this.overlay.querySelector<HTMLButtonElement>('#play-again-btn');
+    const status = this.overlay.querySelector('.rematch-status');
+    if (!button || !status) return;
+    const alone = total < 2;
+    const waiting = !alone && mine;
+    button.textContent = alone ? 'Online Play' : waiting ? 'Ready · Waiting' : 'Ready for Rematch';
+    button.setAttribute('aria-disabled', String(waiting));
+    status.textContent = error ?? (alone ? 'Opponent left the room.' :
+      ready + ' / ' + total + ' ready · Same fighters and world');
+  }
+
   private interpolateDamageColor(percent: number): string {
     // 0% = white, 75% = yellow, 150%+ = red
     let r: number, g: number, b: number;
@@ -1089,22 +1219,7 @@ export class UIManager {
   updateHUD(state: RenderState, myPlayerId: PlayerId | null): void {
     if (this.phase !== 'match') return;
 
-    const players = [...state.players.values()].sort((a, b) => a.slotIndex - b.slotIndex);
-
-    this.hudPanel.innerHTML = players.map((p) => {
-      const isMe = p.id === myPlayerId;
-      const stocks = p.stocks ?? 0;
-      const maxStocks = 3;
-      const stockBar = '■'.repeat(Math.max(0, stocks)) + '□'.repeat(Math.max(0, maxStocks - stocks));
-      const percent = Math.floor(p.percent ?? 0);
-      const damageColor = this.interpolateDamageColor(percent);
-
-      return `<div style="text-align:center;${isMe ? 'text-shadow:0 0 8px #fff' : ''}">
-        <div style="font-size:12px;margin-bottom:4px">P${p.slotIndex + 1}${isMe ? ' ★' : ''}</div>
-        <div style="font-size:32px;font-weight:bold;color:${damageColor}">${percent}%</div>
-        <div style="font-size:18px;letter-spacing:2px;margin-top:4px">${stockBar}</div>
-      </div>`;
-    }).join('');
+    this.combatHUD.update(this.hudPanel, state.players.values(), myPlayerId, this.interpolateDamageColor);
 
     let roomDisplay = document.getElementById('room-code-display');
     if (!roomDisplay) {
@@ -1117,9 +1232,13 @@ export class UIManager {
       document.body.appendChild(roomDisplay);
     }
     if (this.roomCode) {
-      roomDisplay.textContent = `Room: ${this.roomCode}`;
+      const code = `Room: ${this.roomCode}`;
+      if (roomDisplay.textContent !== code) roomDisplay.textContent = code;
       roomDisplay.style.display = 'block';
-    }else{roomDisplay.style.display='none';roomDisplay.textContent='';}
+    } else if (roomDisplay.style.display !== 'none') {
+      roomDisplay.style.display = 'none';
+      roomDisplay.textContent = '';
+    }
   }
 
   /** Hide the room code display element. */
@@ -1163,13 +1282,14 @@ export class UIManager {
 
     const statusRowsHtml = otherPlayerIds.map((playerId, index) => `
       <div id="network-charselect-row-${escapeHtml(playerId)}" class="network-seat-status">
-        <strong>Player ${index >= myPlayerIndex ? index + 2 : index + 1}</strong>
+        <strong>${seatBadge(index >= myPlayerIndex ? index+1 : index)}Player ${index >= myPlayerIndex ? index + 2 : index + 1}</strong>
         <span id="network-charselect-status-${escapeHtml(playerId)}">Choosing…</span>
       </div>
     `).join('');
     this.overlay.innerHTML = `
       <section class="fighter-picker fighter-picker-faceoff fighter-picker-online" aria-label="Online fighter selection">
-        <header class="picker-header"><div><span class="menu-kicker">Online / ${fighters.length} fighters</span><h1>Choose your fighter</h1></div></header>
+        <header class="picker-header"><div><span class="menu-kicker">${seatBadge(myPlayerIndex)}Online / ${fighters.length} fighters</span><h1>Choose your fighter</h1></div>
+          ${onBack ? '<button type="button" id="network-charselect-back-btn" class="menu-quiet">← Back</button>' : ''}</header>
         <div class="fighter-comparison"></div>
         <div id="network-charselect-panel" class="fighter-roster fighter-roster-shared">
           ${fighters.map(f => `<button type="button" id="network-fighter-${escapeHtml(f.id)}" class="network-fighter-option" data-id="${escapeHtml(f.id)}">${fighterTile(f, true)}<span class="fighter-cursors"></span></button>`).join('')}
@@ -1185,25 +1305,33 @@ export class UIManager {
     const choices = new Map<PlayerId, { fighter: string; ready: boolean }>();
     const options = [...this.overlay.querySelectorAll<HTMLButtonElement>('.network-fighter-option')];
     let previewId = fighters[0]?.id;
-    const renderChoices = () => {
+    const renderChoices = (replay = false) => {
       const fighter = fighters.find(f => f.id === previewId);
       const rival = fighters.find(f => f.id === (opponentId && choices.get(opponentId)?.fighter));
-      if (fighter) comparison.show(fighter, rival);
+      if (fighter) comparison.show(fighter, rival, selectionState.confirmed,
+        Boolean(opponentId && choices.get(opponentId)?.ready), replay);
       for (const option of options) {
         option.setAttribute('aria-pressed', String(option.dataset.id === selectedCharacterId));
         option.querySelector('.fighter-cursors')!.innerHTML = playerIds.map((id, slot) => {
           const choice = choices.get(id);
           if (!choice || choice.fighter !== option.dataset.id) return '';
-          return `<span data-seat="${slot}" data-locked="${choice.ready}" aria-label="Player ${slot+1}${choice.ready ? ' ready' : ''}">P${slot+1}${choice.ready ? ' ✓' : ''}</span>`;
+          return `<span data-seat="${slot}" data-locked="${choice.ready}" aria-label="Player ${slot+1}${choice.ready ? ' ready' : ''}">P${slot+1}</span>`;
         }).join('');
       }
     };
-    const preview = (id?: string) => {
+    const preview = (id?: string, replay = false) => {
       if (selectionState.confirmed || selectionState.pending || !id) return;
       previewId = id;
-      renderChoices();
+      renderChoices(replay);
     };
-    this.networkRestoreChoice = id => { selectedCharacterId = id; previewId = id; };
+    this.networkRestoreChoice = id => {
+      const restoring = selectedCharacterId === null;
+      selectedCharacterId = id;
+      previewId = id;
+      if (restoring && document.activeElement === options[0]) {
+        options.find(option => option.dataset.id === id)?.focus({ preventScroll: true });
+      }
+    };
     this.networkRosterUpdate = (id, fighter, ready) => {
       choices.set(id, { fighter, ready });
       renderChoices();
@@ -1214,7 +1342,7 @@ export class UIManager {
       if (!fighterId) return;
       selectedCharacterId = fighterId;
       choices.set(myPlayerId, { fighter: fighterId, ready: false });
-      preview(fighterId);
+      preview(fighterId, previewId === fighterId);
       onSelect(fighterId);
     });
 
@@ -1226,6 +1354,7 @@ export class UIManager {
         if (selectionState.pending || !selectedCharacterId) return;
 
         selectionState.pending = true;
+        if (document.activeElement === confirmBtn) confirmBtn.dataset.restoreFocus = 'true';
         confirmBtn.disabled = true;
         confirmBtn.textContent = 'Confirming...';
 
@@ -1238,15 +1367,19 @@ export class UIManager {
     }));
     if(confirmBtn)entries.push({id:'network-ready',element:confirmBtn,onActivate:()=>confirmBtn.click()});
     entries.push({id:'fighter-compare-next',element:comparison.next,onActivate:()=>comparison.cycle(),onAdjust:comparison.cycle});
-    this.overlay.querySelector('.fighter-picker')?.addEventListener('focusin', event => {
-      this.menuNav?.selectIndex(entries.findIndex(entry => entry.element === event.target));
-    });
-    this.menuNav.setButtons(entries);
-    this.menuNav.start(() => {
+    const back = () => {
       if (selectionState.pending) return;
       if (selectionState.confirmed) onUnconfirm?.();
       else onBack?.();
-    });
+    };
+    const backButton = this.overlay.querySelector<HTMLButtonElement>('#network-charselect-back-btn');
+    if (backButton) {
+      backButton.addEventListener('click', back);
+      entries.push({ id: 'network-back', element: backButton, onActivate: back });
+    }
+    this.menuNav.setButtons(entries);
+    this.menuNav.start(back);
+    options[0]?.focus({ preventScroll: true });
   }
 
 
@@ -1288,9 +1421,11 @@ export class UIManager {
       const confirmBtn = document.getElementById('network-charselect-confirm-btn') as HTMLButtonElement | null;
       if (confirmBtn) {
         if (confirmed) {
+          if (this.networkSelectionState?.pending && !this.networkSelectionState.confirmed) this.onFighterLock?.();
           if(this.networkSelectionState){this.networkSelectionState.pending=false;this.networkSelectionState.confirmed=true;}
           confirmBtn.disabled = false;
           confirmBtn.innerHTML = 'Change fighter · '+this.prompt('cancel');
+          this.restoreConfirmFocus(confirmBtn);
         }
         // If not confirmed, button state is already managed by showNetworkCharacterSelect
       }
@@ -1302,14 +1437,17 @@ export class UIManager {
     // Update for other players: update their status row
     const statusEl = document.getElementById(`network-charselect-status-${playerId}`);
     if (statusEl) {
-      if (confirmed) {
-        statusEl.textContent = (confirmed ? 'Ready · ' : 'Selected · ') + (FIGHTER_PRESENTATION[characterId]?.name ?? characterId);
-        statusEl.style.color = 'rgba(0,255,0,0.8)';
-      } else {
-        statusEl.textContent = (confirmed ? 'Ready · ' : 'Selected · ') + (FIGHTER_PRESENTATION[characterId]?.name ?? characterId);
-        statusEl.style.color = 'rgba(255,255,255,0.7)';
-      }
+      statusEl.textContent = (confirmed ? 'Ready · ' : 'Selected · ') + (FIGHTER_PRESENTATION[characterId]?.name ?? characterId);
+      statusEl.dataset.ready = String(confirmed);
     }
+  }
+
+  private restoreConfirmFocus(button: HTMLButtonElement): void {
+    // Disabling a focused button while the server replies drops focus to the body.
+    if (button.dataset.restoreFocus && document.activeElement === document.body) {
+      button.focus({ preventScroll: true });
+    }
+    delete button.dataset.restoreFocus;
   }
 
   showNetworkCharacterSelectConfirmError(message: string): void {
@@ -1320,6 +1458,7 @@ export class UIManager {
     if (confirmBtn) {
       confirmBtn.disabled = false;
       confirmBtn.textContent = 'Confirm';
+      this.restoreConfirmFocus(confirmBtn);
     }
 
     // Render error message

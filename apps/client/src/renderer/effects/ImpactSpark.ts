@@ -1,110 +1,92 @@
-/**
- * @fileoverview Procedural impact spark effect.
- *
- * A radial burst of small white circles that radiate outward from a hit
- * position and fade over {@link SPARK_DURATION} frames. The caller manages
- * the lifecycle: create once, call {@link ImpactSpark.start} on each hit,
- * call {@link ImpactSpark.tick} every render frame, and check
- * {@link ImpactSpark.done} to know when to remove the container from the scene.
- */
-import { Container, Graphics } from 'pixi.js';
+import { Graphics } from 'pixi.js';
+import type { HitEventData } from '@smash/shared';
 
-/** Number of particles in the radial burst. */
-const PARTICLE_COUNT = 6;
+export type Contact = NonNullable<HitEventData['contact']>;
+const LIFE = 10;
+const stampSize: Record<Contact, number> = { light:0.69, heavy:0.61, block:1, parry:0.78 };
+const ink = 0x2a152a;
+const paper = 0xfff9da;
 
-/** Duration of the burst in render frames (10 frames = ~167ms at 60fps). */
-const SPARK_DURATION = 10;
+// The silhouette identifies the contact even with colour and sound turned off.
+function stamp(g: Graphics, kind: Contact): void {
+  const shape = (points: number[], color: number, border = 2) => {
+    g.poly(points).fill(color).stroke({color: ink, width: border, join: 'round'});
+  };
+  const diamond = (x: number, y: number, r: number, color: number) =>
+    shape([x, y-r, x+r*0.55, y, x, y+r, x-r*0.55, y], color, 1.5);
+  if (kind === 'block') {
+    // Broken hexagonal rim leaves the guard and its health colour visible.
+    for (const sign of [-1, 1]) {
+      const bracket = [sign*6,-39, sign*34,-22, sign*34,20, sign*8,38,
+        sign*8,31, sign*26,16, sign*26,-18, sign*6,-32];
+      shape(bracket, 0x68f2ed);
+      g.moveTo(sign*9,-36).lineTo(sign*31,-21).lineTo(sign*31,-6)
+        .stroke({color:paper, width:2, cap:'round'});
+    }
+  } else if (kind === 'parry') {
+    g.circle(0,0,32).stroke({color:ink,width:5});
+    g.circle(0,0,32).stroke({color:paper,width:2.5});
+    shape([0,-51, 7,-9, 46,0, 7,9, 0,51, -7,9, -46,0, -7,-9], 0xffbd34);
+    g.poly([0,-32, 4,-4, 29,0, 4,4, 0,32, -4,4, -29,0, -4,-4]).fill(0xffffff);
+    diamond(25,-25,8,paper);
+    diamond(-25,25,8,paper);
+  } else if (kind === 'heavy') {
+    shape([-53,26,-19,-2,-32,-14,-10,-12,-6,-40,5,-17,42,-36,22,-10,
+      52,-5,17,7,24,27,4,15,-17,38,-12,14], 0xff563b, 2.5);
+    shape([-33,16,-8,-3,-16,-9,-1,-7,1,-21,5,-8,27,-21,12,-5,
+      29,-3,8,4,13,14,1,8,-9,22,-5,8],0xffd341,1.4);
+    g.poly([-15,8,-3,-1,-6,-6,2,-3,15,-10,5,0,8,6,1,3,-4,10,-3,4]).fill(paper);
+    shape([-48,-18,-27,-16,-37,-10],paper,1.5);
+    shape([33,14,53,26,39,24],0xffb434,1.5);
+  } else {
+    shape([-19,5,-8,-3,-12,-15,0,-9,11,-20,10,-5,22,0,9,6,10,17,-2,10,-15,16,-11,7],paper);
+    g.circle(0,0,6).fill(0xffba3a);
+    diamond(21,-15,5,0xffce51);
+    diamond(-22,14,4,paper);
+  }
+}
 
-/** Maximum outward travel distance in pixels. */
-const MAX_RADIUS = 40;
-
-/** Radius of each particle circle. */
-const PARTICLE_SIZE = 3;
-
-/** Angle step between particles: 360deg / PARTICLE_COUNT. */
-const ANGLE_STEP = (Math.PI * 2) / PARTICLE_COUNT;
-
-/**
- * Procedural impact spark: a radial burst of small white circles
- * that radiate outward from the hit position and fade over SPARK_DURATION frames.
- *
- * Lifecycle:
- *   1. Caller creates an ImpactSpark and calls start(worldX, worldY)
- *   2. Caller adds spark.container to the scene (game layer)
- *   3. Each render frame, caller calls tick()
- *   4. When done === true, caller removes container from scene and calls destroy()
- */
+/** A confirmed contact advances once per tick. Predicted contacts can rewind silently. */
 export class ImpactSpark {
-  readonly container: Container;
-  private readonly particles: Graphics[] = [];
+  readonly container = new Graphics();
   private frame = 0;
-  private _active = false;
-  private _done = false;
+  private kind?: Contact;
+  private running = false;
 
-  constructor() {
-    this.container = new Container();
+  constructor(private readonly motion = true) {}
 
-    for (let i = 0; i < PARTICLE_COUNT; i++) {
-      const p = new Graphics();
-      p.circle(0, 0, PARTICLE_SIZE);
-      p.fill({ color: 0xffffff });
-      p.stroke({ color: 0x000000, width: 1 });
-      p.visible = false;
-      this.container.addChild(p);
-      this.particles.push(p);
+  get active(): boolean { return this.running; }
+  get done(): boolean { return this.frame >= LIFE; }
+
+  start(x: number, y: number, kind: Contact = 'light'): void {
+    this.present(x, y, 0, kind);
+  }
+
+  present(x: number, y: number, age: number, kind: Contact = 'light'): void {
+    if (this.kind !== kind) {
+      this.kind = kind;
+      this.container.label = 'impact-' + kind;
+      stamp(this.container.clear(), kind);
     }
+    this.container.position.set(x, y);
+    this.frame = Math.max(0, Math.min(LIFE, age));
+    this.sample();
   }
 
-  get active(): boolean {
-    return this._active;
-  }
-
-  get done(): boolean {
-    return this._done;
-  }
-
-  /** Position the spark and begin the burst animation. */
-  start(worldX: number, worldY: number): void {
-    this.container.x = worldX;
-    this.container.y = worldY;
-    this.frame = 0;
-    this._active = true;
-    this._done = false;
-
-    for (const p of this.particles) {
-      p.visible = true;
-      p.alpha = 1.0;
-      p.x = 0;
-      p.y = 0;
-    }
-  }
-
-  /** Advance one render frame. Call once per requestAnimationFrame tick. */
   tick(): void {
-    if (!this._active) return;
-
+    if (!this.running) return;
     this.frame++;
-    const progress = this.frame / SPARK_DURATION; // 0 → 1
-
-    for (let i = 0; i < this.particles.length; i++) {
-      const p = this.particles[i]!;
-      const angle = i * ANGLE_STEP;
-      const dist = progress * MAX_RADIUS;
-      p.x = Math.cos(angle) * dist;
-      p.y = Math.sin(angle) * dist;
-      p.alpha = 1.0 - progress;
-    }
-
-    if (this.frame >= SPARK_DURATION) {
-      this._active = false;
-      this._done = true;
-      for (const p of this.particles) {
-        p.visible = false;
-      }
-    }
+    this.sample();
   }
 
-  destroy(): void {
-    this.container.destroy({ children: true });
+  private sample(): void {
+    this.running = !this.done;
+    this.container.visible = this.running;
+    const t = this.frame / LIFE;
+    this.container.alpha = Math.min(1, (1 - t) / 0.7);
+    const size = this.kind ? stampSize[this.kind] : 1;
+    this.container.scale.set(size * (this.motion ? 0.72 + 0.4 * (1 - (1 - t) ** 5) : 1));
   }
+
+  destroy(): void { this.container.destroy(); }
 }

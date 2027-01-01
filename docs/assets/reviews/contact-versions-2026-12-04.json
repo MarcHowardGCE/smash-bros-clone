@@ -1,0 +1,3851 @@
+{
+  "date": "2026-12-04",
+  "productionChanged": false,
+  "qualification": {
+    "date": "2026-12-04T23:31:22.518Z",
+    "productionChanged": false,
+    "runtimeChanges": [],
+    "reusedBuild": "test-results-frame-input-native-2026-12-04",
+    "beforeMismatches": [],
+    "jobs": [
+      {
+        "name": "analysis-tests",
+        "status": 0,
+        "ms": 160
+      },
+      {
+        "name": "combat-4p-83",
+        "status": 0,
+        "ms": 330714
+      }
+    ],
+    "afterMismatches": [],
+    "functionalPassed": true
+  },
+  "raw": {
+    "passed": true,
+    "visual": {
+      "passed": true,
+      "missed": [],
+      "unknown": [],
+      "deferred": []
+    },
+    "contactVersions": {
+      "passed": true,
+      "missed": [],
+      "unknown": []
+    },
+    "convergence": {
+      "passed": true,
+      "tick": 17184,
+      "clients": 4,
+      "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+    },
+    "control": {
+      "passed": true,
+      "total": 755,
+      "unaccepted": []
+    },
+    "frozen": {
+      "passed": true,
+      "completed": 8,
+      "failed": 0,
+      "unavailable": 0,
+      "expectedArms": 8,
+      "views": [
+        {
+          "arms": [
+            {
+              "id": "r0-s0-heavy0-actor0",
+              "phase": "r0-s0-heavy0",
+              "stage": 3,
+              "completed": true,
+              "unavailable": false,
+              "reason": "completed",
+              "frozenSamples": 4,
+              "observations": [
+                {
+                  "tick": 1891,
+                  "seq": 1891,
+                  "head": 1891,
+                  "hitlag": 17,
+                  "pressed": 0,
+                  "released": 0
+                },
+                {
+                  "tick": 1892,
+                  "seq": 1892,
+                  "head": 1892,
+                  "hitlag": 16,
+                  "pressed": 64,
+                  "released": 0
+                },
+                {
+                  "tick": 1893,
+                  "seq": 1893,
+                  "head": 1893,
+                  "hitlag": 15,
+                  "pressed": 0,
+                  "released": 64
+                },
+                {
+                  "tick": 1894,
+                  "seq": 1894,
+                  "head": 1894,
+                  "hitlag": 14,
+                  "pressed": 64,
+                  "released": 0
+                }
+              ],
+              "matched": [
+                {
+                  "head": 1892,
+                  "tick": 1892,
+                  "seq": 1892,
+                  "hitlag": 17,
+                  "postTickHitlag": 16,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                },
+                {
+                  "head": 1893,
+                  "tick": 1893,
+                  "seq": 1893,
+                  "hitlag": 16,
+                  "postTickHitlag": 15,
+                  "boundary": "command-entry",
+                  "type": "keyup",
+                  "accepted": true
+                },
+                {
+                  "head": 1894,
+                  "tick": 1894,
+                  "seq": 1894,
+                  "hitlag": 15,
+                  "postTickHitlag": 14,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                }
+              ]
+            },
+            {
+              "id": "r0-s2-heavy0-actor1",
+              "phase": "r0-s2-heavy0",
+              "stage": 3,
+              "completed": true,
+              "unavailable": false,
+              "reason": "completed",
+              "frozenSamples": 4,
+              "observations": [
+                {
+                  "tick": 4129,
+                  "seq": 4129,
+                  "head": 4129,
+                  "hitlag": 8,
+                  "pressed": 0,
+                  "released": 0
+                },
+                {
+                  "tick": 4130,
+                  "seq": 4130,
+                  "head": 4130,
+                  "hitlag": 7,
+                  "pressed": 64,
+                  "released": 0
+                },
+                {
+                  "tick": 4131,
+                  "seq": 4131,
+                  "head": 4131,
+                  "hitlag": 6,
+                  "pressed": 0,
+                  "released": 64
+                },
+                {
+                  "tick": 4132,
+                  "seq": 4132,
+                  "head": 4132,
+                  "hitlag": 5,
+                  "pressed": 64,
+                  "released": 0
+                }
+              ],
+              "matched": [
+                {
+                  "head": 4130,
+                  "tick": 4130,
+                  "seq": 4130,
+                  "hitlag": 8,
+                  "postTickHitlag": 7,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                },
+                {
+                  "head": 4131,
+                  "tick": 4131,
+                  "seq": 4131,
+                  "hitlag": 7,
+                  "postTickHitlag": 6,
+                  "boundary": "command-entry",
+                  "type": "keyup",
+                  "accepted": true
+                },
+                {
+                  "head": 4132,
+                  "tick": 4132,
+                  "seq": 4132,
+                  "hitlag": 6,
+                  "postTickHitlag": 5,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                }
+              ]
+            }
+          ],
+          "completed": 2,
+          "unavailable": 0,
+          "failed": 0
+        },
+        {
+          "arms": [
+            {
+              "id": "r1-s3-heavy0-actor1",
+              "phase": "r1-s3-heavy0",
+              "stage": 3,
+              "completed": true,
+              "unavailable": false,
+              "reason": "completed",
+              "frozenSamples": 4,
+              "observations": [
+                {
+                  "tick": 7667,
+                  "seq": 7667,
+                  "head": 7667,
+                  "hitlag": 17,
+                  "pressed": 0,
+                  "released": 0
+                },
+                {
+                  "tick": 7668,
+                  "seq": 7668,
+                  "head": 7668,
+                  "hitlag": 16,
+                  "pressed": 64,
+                  "released": 0
+                },
+                {
+                  "tick": 7669,
+                  "seq": 7669,
+                  "head": 7669,
+                  "hitlag": 15,
+                  "pressed": 0,
+                  "released": 64
+                },
+                {
+                  "tick": 7670,
+                  "seq": 7670,
+                  "head": 7670,
+                  "hitlag": 14,
+                  "pressed": 64,
+                  "released": 0
+                }
+              ],
+              "matched": [
+                {
+                  "head": 7668,
+                  "tick": 7668,
+                  "seq": 7668,
+                  "hitlag": 17,
+                  "postTickHitlag": 16,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                },
+                {
+                  "head": 7669,
+                  "tick": 7669,
+                  "seq": 7669,
+                  "hitlag": 16,
+                  "postTickHitlag": 15,
+                  "boundary": "command-entry",
+                  "type": "keyup",
+                  "accepted": true
+                },
+                {
+                  "head": 7670,
+                  "tick": 7670,
+                  "seq": 7670,
+                  "hitlag": 15,
+                  "postTickHitlag": 14,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                }
+              ]
+            },
+            {
+              "id": "r1-s1-heavy0-actor0",
+              "phase": "r1-s1-heavy0",
+              "stage": 3,
+              "completed": true,
+              "unavailable": false,
+              "reason": "completed",
+              "frozenSamples": 4,
+              "observations": [
+                {
+                  "tick": 9958,
+                  "seq": 9958,
+                  "head": 9958,
+                  "hitlag": 16,
+                  "pressed": 0,
+                  "released": 0
+                },
+                {
+                  "tick": 9959,
+                  "seq": 9959,
+                  "head": 9959,
+                  "hitlag": 15,
+                  "pressed": 64,
+                  "released": 0
+                },
+                {
+                  "tick": 9960,
+                  "seq": 9960,
+                  "head": 9960,
+                  "hitlag": 14,
+                  "pressed": 0,
+                  "released": 64
+                },
+                {
+                  "tick": 9961,
+                  "seq": 9961,
+                  "head": 9961,
+                  "hitlag": 13,
+                  "pressed": 64,
+                  "released": 0
+                }
+              ],
+              "matched": [
+                {
+                  "head": 9959,
+                  "tick": 9959,
+                  "seq": 9959,
+                  "hitlag": 16,
+                  "postTickHitlag": 15,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                },
+                {
+                  "head": 9960,
+                  "tick": 9960,
+                  "seq": 9960,
+                  "hitlag": 15,
+                  "postTickHitlag": 14,
+                  "boundary": "command-entry",
+                  "type": "keyup",
+                  "accepted": true
+                },
+                {
+                  "head": 9961,
+                  "tick": 9961,
+                  "seq": 9961,
+                  "hitlag": 14,
+                  "postTickHitlag": 13,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                }
+              ]
+            }
+          ],
+          "completed": 2,
+          "unavailable": 0,
+          "failed": 0
+        },
+        {
+          "arms": [
+            {
+              "id": "r0-s0-heavy0-actor1",
+              "phase": "r0-s0-heavy0",
+              "stage": 3,
+              "completed": true,
+              "unavailable": false,
+              "reason": "completed",
+              "frozenSamples": 4,
+              "observations": [
+                {
+                  "tick": 1894,
+                  "seq": 1894,
+                  "head": 1894,
+                  "hitlag": 14,
+                  "pressed": 0,
+                  "released": 0
+                },
+                {
+                  "tick": 1895,
+                  "seq": 1895,
+                  "head": 1895,
+                  "hitlag": 13,
+                  "pressed": 64,
+                  "released": 0
+                },
+                {
+                  "tick": 1896,
+                  "seq": 1896,
+                  "head": 1896,
+                  "hitlag": 12,
+                  "pressed": 0,
+                  "released": 64
+                },
+                {
+                  "tick": 1897,
+                  "seq": 1897,
+                  "head": 1897,
+                  "hitlag": 11,
+                  "pressed": 64,
+                  "released": 0
+                }
+              ],
+              "matched": [
+                {
+                  "head": 1895,
+                  "tick": 1895,
+                  "seq": 1895,
+                  "hitlag": 14,
+                  "postTickHitlag": 13,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                },
+                {
+                  "head": 1896,
+                  "tick": 1896,
+                  "seq": 1896,
+                  "hitlag": 13,
+                  "postTickHitlag": 12,
+                  "boundary": "command-entry",
+                  "type": "keyup",
+                  "accepted": true
+                },
+                {
+                  "head": 1897,
+                  "tick": 1897,
+                  "seq": 1897,
+                  "hitlag": 12,
+                  "postTickHitlag": 11,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                }
+              ]
+            },
+            {
+              "id": "r0-s2-heavy0-actor0",
+              "phase": "r0-s2-heavy0",
+              "stage": 3,
+              "completed": true,
+              "unavailable": false,
+              "reason": "completed",
+              "frozenSamples": 4,
+              "observations": [
+                {
+                  "tick": 4121,
+                  "seq": 4121,
+                  "head": 4121,
+                  "hitlag": 16,
+                  "pressed": 0,
+                  "released": 0
+                },
+                {
+                  "tick": 4122,
+                  "seq": 4122,
+                  "head": 4122,
+                  "hitlag": 15,
+                  "pressed": 64,
+                  "released": 0
+                },
+                {
+                  "tick": 4123,
+                  "seq": 4123,
+                  "head": 4123,
+                  "hitlag": 14,
+                  "pressed": 0,
+                  "released": 64
+                },
+                {
+                  "tick": 4124,
+                  "seq": 4124,
+                  "head": 4124,
+                  "hitlag": 13,
+                  "pressed": 64,
+                  "released": 0
+                }
+              ],
+              "matched": [
+                {
+                  "head": 4122,
+                  "tick": 4122,
+                  "seq": 4122,
+                  "hitlag": 16,
+                  "postTickHitlag": 15,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                },
+                {
+                  "head": 4123,
+                  "tick": 4123,
+                  "seq": 4123,
+                  "hitlag": 15,
+                  "postTickHitlag": 14,
+                  "boundary": "command-entry",
+                  "type": "keyup",
+                  "accepted": true
+                },
+                {
+                  "head": 4124,
+                  "tick": 4124,
+                  "seq": 4124,
+                  "hitlag": 14,
+                  "postTickHitlag": 13,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                }
+              ]
+            }
+          ],
+          "completed": 2,
+          "unavailable": 0,
+          "failed": 0
+        },
+        {
+          "arms": [
+            {
+              "id": "r1-s3-heavy0-actor0",
+              "phase": "r1-s3-heavy0",
+              "stage": 3,
+              "completed": true,
+              "unavailable": false,
+              "reason": "completed",
+              "frozenSamples": 4,
+              "observations": [
+                {
+                  "tick": 7667,
+                  "seq": 7667,
+                  "head": 7667,
+                  "hitlag": 17,
+                  "pressed": 0,
+                  "released": 0
+                },
+                {
+                  "tick": 7668,
+                  "seq": 7668,
+                  "head": 7668,
+                  "hitlag": 16,
+                  "pressed": 64,
+                  "released": 0
+                },
+                {
+                  "tick": 7669,
+                  "seq": 7669,
+                  "head": 7669,
+                  "hitlag": 15,
+                  "pressed": 0,
+                  "released": 64
+                },
+                {
+                  "tick": 7670,
+                  "seq": 7670,
+                  "head": 7670,
+                  "hitlag": 14,
+                  "pressed": 64,
+                  "released": 0
+                }
+              ],
+              "matched": [
+                {
+                  "head": 7668,
+                  "tick": 7668,
+                  "seq": 7668,
+                  "hitlag": 17,
+                  "postTickHitlag": 16,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                },
+                {
+                  "head": 7669,
+                  "tick": 7669,
+                  "seq": 7669,
+                  "hitlag": 16,
+                  "postTickHitlag": 15,
+                  "boundary": "command-entry",
+                  "type": "keyup",
+                  "accepted": true
+                },
+                {
+                  "head": 7670,
+                  "tick": 7670,
+                  "seq": 7670,
+                  "hitlag": 15,
+                  "postTickHitlag": 14,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                }
+              ]
+            },
+            {
+              "id": "r1-s1-heavy0-actor1",
+              "phase": "r1-s1-heavy0",
+              "stage": 3,
+              "completed": true,
+              "unavailable": false,
+              "reason": "completed",
+              "frozenSamples": 4,
+              "observations": [
+                {
+                  "tick": 9958,
+                  "seq": 9958,
+                  "head": 9958,
+                  "hitlag": 16,
+                  "pressed": 0,
+                  "released": 0
+                },
+                {
+                  "tick": 9959,
+                  "seq": 9959,
+                  "head": 9959,
+                  "hitlag": 15,
+                  "pressed": 64,
+                  "released": 0
+                },
+                {
+                  "tick": 9960,
+                  "seq": 9960,
+                  "head": 9960,
+                  "hitlag": 14,
+                  "pressed": 0,
+                  "released": 64
+                },
+                {
+                  "tick": 9961,
+                  "seq": 9961,
+                  "head": 9961,
+                  "hitlag": 13,
+                  "pressed": 64,
+                  "released": 0
+                }
+              ],
+              "matched": [
+                {
+                  "head": 9959,
+                  "tick": 9959,
+                  "seq": 9959,
+                  "hitlag": 16,
+                  "postTickHitlag": 15,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                },
+                {
+                  "head": 9960,
+                  "tick": 9960,
+                  "seq": 9960,
+                  "hitlag": 15,
+                  "postTickHitlag": 14,
+                  "boundary": "command-entry",
+                  "type": "keyup",
+                  "accepted": true
+                },
+                {
+                  "head": 9961,
+                  "tick": 9961,
+                  "seq": 9961,
+                  "hitlag": 14,
+                  "postTickHitlag": 13,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                }
+              ]
+            }
+          ],
+          "completed": 2,
+          "unavailable": 0,
+          "failed": 0
+        }
+      ]
+    },
+    "checks": 36,
+    "expectedPerObserver": 58,
+    "views": [
+      {
+        "paired": {
+          "uniqueContacts": 58,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 764,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 0,
+          "overlapFrames": 0,
+          "passed": true
+        },
+        "confirmed": 58,
+        "played": 58,
+        "artMissing": 0,
+        "recoveries": []
+      },
+      {
+        "paired": {
+          "uniqueContacts": 58,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 761,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 0,
+          "overlapFrames": 0,
+          "passed": true
+        },
+        "confirmed": 58,
+        "played": 58,
+        "artMissing": 0,
+        "recoveries": []
+      },
+      {
+        "paired": {
+          "uniqueContacts": 58,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 749,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 0,
+          "overlapFrames": 0,
+          "passed": true
+        },
+        "confirmed": 58,
+        "played": 58,
+        "artMissing": 0,
+        "recoveries": []
+      },
+      {
+        "paired": {
+          "uniqueContacts": 58,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 770,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 0,
+          "overlapFrames": 0,
+          "passed": true
+        },
+        "confirmed": 58,
+        "played": 58,
+        "artMissing": 0,
+        "recoveries": []
+      }
+    ]
+  },
+  "finalAnalysis": {
+    "sourceChanges": [
+      "scripts/bench/contact-version-analysis.cjs",
+      "scripts/bench/contact-version-analysis.test.cjs"
+    ],
+    "analysisHashes": {
+      "scripts/bench/contact-version-analysis.cjs": "39269ac52687730c5427bfbfd50ee898f4ffac4e068fbd69b531215c7969f31b",
+      "scripts/bench/contact-version-analysis.test.cjs": "8f5e6387e9f0cb14f4bc8f967a166015290f9a7aa7b32b06c011576ff0ef1e29"
+    },
+    "verification": {
+      "passed": true,
+      "missed": [],
+      "unknown": []
+    },
+    "contacts": [
+      {
+        "seat": 0,
+        "contacts": [
+          {
+            "tick": 717,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 3.1500000000000004,
+            "knockbackMagnitude": 7.73372675,
+            "classification": "version-shown",
+            "firstAvailableAt": 29214.200000047684,
+            "shownAt": 29217.799999952316,
+            "shownHead": 717,
+            "geometryChanged": false,
+            "versionCount": 9
+          },
+          {
+            "tick": 717,
+            "ordinal": 1,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 3.1500000000000004,
+            "knockbackMagnitude": 7.73372675,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 894,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.1,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 895,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.1,
+            "knockbackMagnitude": 0,
+            "classification": "version-shown",
+            "firstAvailableAt": 32179.200000047684,
+            "shownAt": 32193.099999904633,
+            "shownHead": 895,
+            "geometryChanged": false,
+            "versionCount": 10
+          },
+          {
+            "tick": 946,
+            "ordinal": 0,
+            "move": "FORWARD_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 25.985279000000002,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 2
+          },
+          {
+            "tick": 947,
+            "ordinal": 0,
+            "move": "FORWARD_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 23.325099400000003,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 1891,
+            "ordinal": 0,
+            "move": "FORWARD_SMASH",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 19.656,
+            "knockbackMagnitude": 79.441685136,
+            "classification": "version-shown",
+            "firstAvailableAt": 48784.09999990463,
+            "shownAt": 48792.90000009537,
+            "shownHead": 1891,
+            "geometryChanged": false,
+            "versionCount": 18
+          },
+          {
+            "tick": 2271,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.7963,
+            "knockbackMagnitude": 11.144411057387,
+            "classification": "version-shown",
+            "firstAvailableAt": 55114.59999990463,
+            "shownAt": 55129.40000009537,
+            "shownHead": 2271,
+            "geometryChanged": false,
+            "versionCount": 8
+          },
+          {
+            "tick": 2463,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.55165,
+            "knockbackMagnitude": 11.34948260956025,
+            "classification": "version-shown",
+            "firstAvailableAt": 58312.59999990463,
+            "shownAt": 58314.09999990463,
+            "shownHead": 2463,
+            "geometryChanged": false,
+            "versionCount": 9
+          },
+          {
+            "tick": 2662,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.3226,
+            "knockbackMagnitude": 11.527665405689,
+            "classification": "version-shown",
+            "firstAvailableAt": 61634.59999990463,
+            "shownAt": 61636,
+            "shownHead": 2662,
+            "geometryChanged": false,
+            "versionCount": 10
+          },
+          {
+            "tick": 2705,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.15745,
+            "knockbackMagnitude": 11.468567436058999,
+            "classification": "version-shown",
+            "firstAvailableAt": 62351.799999952316,
+            "shownAt": 62365.799999952316,
+            "shownHead": 2705,
+            "geometryChanged": false,
+            "versionCount": 10
+          },
+          {
+            "tick": 2842,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.9149,
+            "knockbackMagnitude": 0,
+            "classification": "version-shown",
+            "firstAvailableAt": 64631.700000047684,
+            "shownAt": 64633.700000047684,
+            "shownHead": 2842,
+            "geometryChanged": false,
+            "versionCount": 9
+          },
+          {
+            "tick": 2874,
+            "ordinal": 0,
+            "move": "FORWARD_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 7.6596,
+            "knockbackMagnitude": 37.334943661331806,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 3161,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.7791000000000001,
+            "knockbackMagnitude": 0,
+            "classification": "version-shown",
+            "firstAvailableAt": 69947.59999990463,
+            "shownAt": 69953,
+            "shownHead": 3161,
+            "geometryChanged": false,
+            "versionCount": 7
+          },
+          {
+            "tick": 3195,
+            "ordinal": 0,
+            "move": "BACK_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 9.450000000000001,
+            "knockbackMagnitude": 54.04093114325,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 3508,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.6933,
+            "knockbackMagnitude": 0,
+            "classification": "version-shown",
+            "firstAvailableAt": 75739.29999995232,
+            "shownAt": 75741.29999995232,
+            "shownHead": 3508,
+            "geometryChanged": false,
+            "versionCount": 8
+          },
+          {
+            "tick": 3542,
+            "ordinal": 0,
+            "move": "UP_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 47.36189328400001,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 3800,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.5926,
+            "knockbackMagnitude": 0,
+            "classification": "version-shown",
+            "firstAvailableAt": 80598.29999995232,
+            "shownAt": 80607.59999990463,
+            "shownHead": 3800,
+            "geometryChanged": false,
+            "versionCount": 7
+          },
+          {
+            "tick": 3835,
+            "ordinal": 0,
+            "move": "DOWN_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 6.300000000000001,
+            "knockbackMagnitude": 31.83530158075001,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 4121,
+            "ordinal": 0,
+            "move": "FORWARD_SMASH",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 19.404,
+            "knockbackMagnitude": 60.67368947418454,
+            "classification": "version-shown",
+            "firstAvailableAt": 86078.09999990463,
+            "shownAt": 86079.70000004768,
+            "shownHead": 4128,
+            "geometryChanged": false,
+            "versionCount": 11
+          },
+          {
+            "tick": 4434,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 3.1500000000000004,
+            "knockbackMagnitude": 10.150787403679463,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 4607,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.73,
+            "knockbackMagnitude": 10.381321340753177,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 4827,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.47365,
+            "knockbackMagnitude": 10.599794429674827,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 4870,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.2851,
+            "knockbackMagnitude": 10.545957281238593,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 5008,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.1,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 5041,
+            "ordinal": 0,
+            "move": "FORWARD_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 37.51230147665984,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 2
+          },
+          {
+            "tick": 5397,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.8291,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 5430,
+            "ordinal": 0,
+            "move": "BACK_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 9.450000000000001,
+            "knockbackMagnitude": 49.02325119848067,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 2
+          },
+          {
+            "tick": 5741,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.6933,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 5775,
+            "ordinal": 0,
+            "move": "UP_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 43.64732515944672,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 6015,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.5926,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 6050,
+            "ordinal": 0,
+            "move": "DOWN_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 6.300000000000001,
+            "knockbackMagnitude": 29.735145141522796,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 7667,
+            "ordinal": 0,
+            "move": "FORWARD_SMASH",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 19.656,
+            "knockbackMagnitude": 79.441685136,
+            "classification": "version-shown",
+            "firstAvailableAt": 145129,
+            "shownAt": 145129,
+            "shownHead": 7670,
+            "geometryChanged": false,
+            "versionCount": 15
+          },
+          {
+            "tick": 8055,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.7963,
+            "knockbackMagnitude": 11.144411057387,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 8224,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.55165,
+            "knockbackMagnitude": 11.34948260956025,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 8421,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.3226,
+            "knockbackMagnitude": 11.527665405689,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 8463,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.15745,
+            "knockbackMagnitude": 11.468567436058999,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 8601,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.9149,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 8633,
+            "ordinal": 0,
+            "move": "FORWARD_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 7.6596,
+            "knockbackMagnitude": 41.419853186213004,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 2
+          },
+          {
+            "tick": 9055,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.7791000000000001,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 9088,
+            "ordinal": 0,
+            "move": "BACK_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 9.450000000000001,
+            "knockbackMagnitude": 54.04093114325,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 9385,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.6933,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 9418,
+            "ordinal": 0,
+            "move": "UP_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 47.36189328400001,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 9655,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.5926,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 9691,
+            "ordinal": 0,
+            "move": "DOWN_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 6.300000000000001,
+            "knockbackMagnitude": 31.83530158075001,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 9958,
+            "ordinal": 0,
+            "move": "FORWARD_SMASH",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 19.53,
+            "knockbackMagnitude": 64.04632673568574,
+            "classification": "version-shown",
+            "firstAvailableAt": 183262.90000009537,
+            "shownAt": 183262.90000009537,
+            "shownHead": 9959,
+            "geometryChanged": false,
+            "versionCount": 17
+          },
+          {
+            "tick": 10241,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 3.1500000000000004,
+            "knockbackMagnitude": 10.41104270197465,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 10429,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.73,
+            "knockbackMagnitude": 10.663996807811548,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 10625,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.47365,
+            "knockbackMagnitude": 10.903845256154616,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 10667,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.2851,
+            "knockbackMagnitude": 10.844513010676021,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 10806,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.1,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 10838,
+            "ordinal": 0,
+            "move": "FORWARD_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 39.26815823955393,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 11165,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.8291,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 11199,
+            "ordinal": 0,
+            "move": "BACK_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 9.450000000000001,
+            "knockbackMagnitude": 51.73493196904655,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 3
+          },
+          {
+            "tick": 11495,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.6933,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 11528,
+            "ordinal": 0,
+            "move": "UP_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 46.199704618371925,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 11785,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.5926,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 11820,
+            "ordinal": 0,
+            "move": "DOWN_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 6.300000000000001,
+            "knockbackMagnitude": 31.47170034672756,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          }
+        ]
+      },
+      {
+        "seat": 1,
+        "contacts": [
+          {
+            "tick": 717,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 3.1500000000000004,
+            "knockbackMagnitude": 7.73372675,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 717,
+            "ordinal": 1,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 3.1500000000000004,
+            "knockbackMagnitude": 7.73372675,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 894,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.1,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 895,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.1,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 946,
+            "ordinal": 0,
+            "move": "FORWARD_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 25.985279000000002,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 2
+          },
+          {
+            "tick": 947,
+            "ordinal": 0,
+            "move": "FORWARD_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 23.325099400000003,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 2
+          },
+          {
+            "tick": 1891,
+            "ordinal": 0,
+            "move": "FORWARD_SMASH",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 19.656,
+            "knockbackMagnitude": 79.441685136,
+            "classification": "version-shown",
+            "firstAvailableAt": 43006.5,
+            "shownAt": 43006.5,
+            "shownHead": 1893,
+            "geometryChanged": false,
+            "versionCount": 16
+          },
+          {
+            "tick": 2271,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.7963,
+            "knockbackMagnitude": 11.144411057387,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 2463,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.55165,
+            "knockbackMagnitude": 11.34948260956025,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 2662,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.3226,
+            "knockbackMagnitude": 11.527665405689,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 2705,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.15745,
+            "knockbackMagnitude": 11.468567436058999,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 2842,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.9149,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 2874,
+            "ordinal": 0,
+            "move": "FORWARD_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 7.6596,
+            "knockbackMagnitude": 37.334943661331806,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 3161,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.7791000000000001,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 3195,
+            "ordinal": 0,
+            "move": "BACK_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 9.450000000000001,
+            "knockbackMagnitude": 54.04093114325,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 2
+          },
+          {
+            "tick": 3508,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.6933,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 3542,
+            "ordinal": 0,
+            "move": "UP_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 47.36189328400001,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 3800,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.5926,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 3835,
+            "ordinal": 0,
+            "move": "DOWN_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 6.300000000000001,
+            "knockbackMagnitude": 31.83530158075001,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 4121,
+            "ordinal": 0,
+            "move": "FORWARD_SMASH",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 19.404,
+            "knockbackMagnitude": 60.67368947418454,
+            "classification": "version-shown",
+            "firstAvailableAt": 80154.90000009537,
+            "shownAt": 80154.90000009537,
+            "shownHead": 4122,
+            "geometryChanged": false,
+            "versionCount": 16
+          },
+          {
+            "tick": 4434,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 3.1500000000000004,
+            "knockbackMagnitude": 10.150787403679463,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 4607,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.73,
+            "knockbackMagnitude": 10.381321340753177,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 4827,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.47365,
+            "knockbackMagnitude": 10.599794429674827,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 4870,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.2851,
+            "knockbackMagnitude": 10.545957281238593,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 5008,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.1,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 5041,
+            "ordinal": 0,
+            "move": "FORWARD_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 37.51230147665984,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 2
+          },
+          {
+            "tick": 5397,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.8291,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 5430,
+            "ordinal": 0,
+            "move": "BACK_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 9.450000000000001,
+            "knockbackMagnitude": 49.02325119848067,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 2
+          },
+          {
+            "tick": 5741,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.6933,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 5775,
+            "ordinal": 0,
+            "move": "UP_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 43.64732515944672,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 6015,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.5926,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 6050,
+            "ordinal": 0,
+            "move": "DOWN_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 6.300000000000001,
+            "knockbackMagnitude": 29.735145141522796,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 7667,
+            "ordinal": 0,
+            "move": "FORWARD_SMASH",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 19.656,
+            "knockbackMagnitude": 79.441685136,
+            "classification": "version-shown",
+            "firstAvailableAt": 139218.20000004768,
+            "shownAt": 139226.10000014305,
+            "shownHead": 7667,
+            "geometryChanged": false,
+            "versionCount": 18
+          },
+          {
+            "tick": 8055,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.7963,
+            "knockbackMagnitude": 11.144411057387,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 8224,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.55165,
+            "knockbackMagnitude": 11.34948260956025,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 8421,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.3226,
+            "knockbackMagnitude": 11.527665405689,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 8463,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.15745,
+            "knockbackMagnitude": 11.468567436058999,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 8601,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.9149,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 8633,
+            "ordinal": 0,
+            "move": "FORWARD_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 7.6596,
+            "knockbackMagnitude": 41.419853186213004,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 9055,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.7791000000000001,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 9088,
+            "ordinal": 0,
+            "move": "BACK_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 9.450000000000001,
+            "knockbackMagnitude": 54.04093114325,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 2
+          },
+          {
+            "tick": 9385,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.6933,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 9418,
+            "ordinal": 0,
+            "move": "UP_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 47.36189328400001,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 9655,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.5926,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 9691,
+            "ordinal": 0,
+            "move": "DOWN_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 6.300000000000001,
+            "knockbackMagnitude": 31.83530158075001,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 9958,
+            "ordinal": 0,
+            "move": "FORWARD_SMASH",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 19.53,
+            "knockbackMagnitude": 64.04632673568574,
+            "classification": "version-shown",
+            "firstAvailableAt": 177403.5,
+            "shownAt": 177418,
+            "shownHead": 9958,
+            "geometryChanged": false,
+            "versionCount": 17
+          },
+          {
+            "tick": 10241,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 3.1500000000000004,
+            "knockbackMagnitude": 10.41104270197465,
+            "classification": "version-shown",
+            "firstAvailableAt": 182137.5,
+            "shownAt": 182138.80000019073,
+            "shownHead": 10242,
+            "geometryChanged": false,
+            "versionCount": 8
+          },
+          {
+            "tick": 10429,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.73,
+            "knockbackMagnitude": 10.663996807811548,
+            "classification": "version-shown",
+            "firstAvailableAt": 185251,
+            "shownAt": 185264.20000004768,
+            "shownHead": 10429,
+            "geometryChanged": false,
+            "versionCount": 9
+          },
+          {
+            "tick": 10625,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.47365,
+            "knockbackMagnitude": 10.903845256154616,
+            "classification": "version-shown",
+            "firstAvailableAt": 188515.10000014305,
+            "shownAt": 188516.80000019073,
+            "shownHead": 10625,
+            "geometryChanged": false,
+            "versionCount": 12
+          },
+          {
+            "tick": 10667,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.2851,
+            "knockbackMagnitude": 10.844513010676021,
+            "classification": "version-shown",
+            "firstAvailableAt": 189216.80000019073,
+            "shownAt": 189237.10000014305,
+            "shownHead": 10667,
+            "geometryChanged": false,
+            "versionCount": 18
+          },
+          {
+            "tick": 10806,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.1,
+            "knockbackMagnitude": 0,
+            "classification": "version-shown",
+            "firstAvailableAt": 191547.5,
+            "shownAt": 191550.30000019073,
+            "shownHead": 10807,
+            "geometryChanged": false,
+            "versionCount": 8
+          },
+          {
+            "tick": 10838,
+            "ordinal": 0,
+            "move": "FORWARD_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 39.26815823955393,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 11165,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.8291,
+            "knockbackMagnitude": 0,
+            "classification": "version-shown",
+            "firstAvailableAt": 197519.90000009537,
+            "shownAt": 197521.30000019073,
+            "shownHead": 11165,
+            "geometryChanged": false,
+            "versionCount": 9
+          },
+          {
+            "tick": 11199,
+            "ordinal": 0,
+            "move": "BACK_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 9.450000000000001,
+            "knockbackMagnitude": 51.73493196904655,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 11495,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.6933,
+            "knockbackMagnitude": 0,
+            "classification": "version-shown",
+            "firstAvailableAt": 203024.80000019073,
+            "shownAt": 203026.20000004768,
+            "shownHead": 11495,
+            "geometryChanged": false,
+            "versionCount": 7
+          },
+          {
+            "tick": 11528,
+            "ordinal": 0,
+            "move": "UP_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 46.199704618371925,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 11785,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.5926,
+            "knockbackMagnitude": 0,
+            "classification": "version-shown",
+            "firstAvailableAt": 207848.5,
+            "shownAt": 207863.30000019073,
+            "shownHead": 11785,
+            "geometryChanged": false,
+            "versionCount": 8
+          },
+          {
+            "tick": 11820,
+            "ordinal": 0,
+            "move": "DOWN_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 6.300000000000001,
+            "knockbackMagnitude": 31.47170034672756,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          }
+        ]
+      },
+      {
+        "seat": 2,
+        "contacts": [
+          {
+            "tick": 717,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 3.1500000000000004,
+            "knockbackMagnitude": 7.73372675,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 717,
+            "ordinal": 1,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 3.1500000000000004,
+            "knockbackMagnitude": 7.73372675,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 894,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.1,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 895,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.1,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 946,
+            "ordinal": 0,
+            "move": "FORWARD_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 25.985279000000002,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 3
+          },
+          {
+            "tick": 947,
+            "ordinal": 0,
+            "move": "FORWARD_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 23.325099400000003,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 2
+          },
+          {
+            "tick": 1891,
+            "ordinal": 0,
+            "move": "FORWARD_SMASH",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 19.656,
+            "knockbackMagnitude": 79.441685136,
+            "classification": "version-shown",
+            "firstAvailableAt": 40840.5,
+            "shownAt": 40840.5,
+            "shownHead": 1893,
+            "geometryChanged": false,
+            "versionCount": 16
+          },
+          {
+            "tick": 2271,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.7963,
+            "knockbackMagnitude": 11.144411057387,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 2463,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.55165,
+            "knockbackMagnitude": 11.34948260956025,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 2662,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.3226,
+            "knockbackMagnitude": 11.527665405689,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 2705,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.15745,
+            "knockbackMagnitude": 11.468567436058999,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 2842,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.9149,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 2874,
+            "ordinal": 0,
+            "move": "FORWARD_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 7.6596,
+            "knockbackMagnitude": 37.334943661331806,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 2
+          },
+          {
+            "tick": 3161,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.7791000000000001,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 3195,
+            "ordinal": 0,
+            "move": "BACK_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 9.450000000000001,
+            "knockbackMagnitude": 54.04093114325,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 3
+          },
+          {
+            "tick": 3508,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.6933,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 3542,
+            "ordinal": 0,
+            "move": "UP_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 47.36189328400001,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 3800,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.5926,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 3835,
+            "ordinal": 0,
+            "move": "DOWN_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 6.300000000000001,
+            "knockbackMagnitude": 31.83530158075001,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 4121,
+            "ordinal": 0,
+            "move": "FORWARD_SMASH",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 19.404,
+            "knockbackMagnitude": 60.67368947418454,
+            "classification": "version-shown",
+            "firstAvailableAt": 77960.59999990463,
+            "shownAt": 77967.5,
+            "shownHead": 4121,
+            "geometryChanged": false,
+            "versionCount": 17
+          },
+          {
+            "tick": 4434,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 3.1500000000000004,
+            "knockbackMagnitude": 10.150787403679463,
+            "classification": "version-shown",
+            "firstAvailableAt": 83173.59999990463,
+            "shownAt": 83186.39999985695,
+            "shownHead": 4434,
+            "geometryChanged": false,
+            "versionCount": 9
+          },
+          {
+            "tick": 4607,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.73,
+            "knockbackMagnitude": 10.381321340753177,
+            "classification": "version-shown",
+            "firstAvailableAt": 86055.39999985695,
+            "shownAt": 86078.69999980927,
+            "shownHead": 4607,
+            "geometryChanged": false,
+            "versionCount": 8
+          },
+          {
+            "tick": 4827,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.47365,
+            "knockbackMagnitude": 10.599794429674827,
+            "classification": "version-shown",
+            "firstAvailableAt": 89730.59999990463,
+            "shownAt": 89739.5,
+            "shownHead": 4827,
+            "geometryChanged": false,
+            "versionCount": 11
+          },
+          {
+            "tick": 4870,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.2851,
+            "knockbackMagnitude": 10.545957281238593,
+            "classification": "version-shown",
+            "firstAvailableAt": 90440.5,
+            "shownAt": 90456.29999995232,
+            "shownHead": 4870,
+            "geometryChanged": false,
+            "versionCount": 6
+          },
+          {
+            "tick": 5008,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.1,
+            "knockbackMagnitude": 0,
+            "classification": "version-shown",
+            "firstAvailableAt": 92741.89999985695,
+            "shownAt": 92751.79999995232,
+            "shownHead": 5008,
+            "geometryChanged": false,
+            "versionCount": 7
+          },
+          {
+            "tick": 5041,
+            "ordinal": 0,
+            "move": "FORWARD_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 37.51230147665984,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 5397,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.8291,
+            "knockbackMagnitude": 0,
+            "classification": "version-shown",
+            "firstAvailableAt": 99223.59999990463,
+            "shownAt": 99226.79999995232,
+            "shownHead": 5397,
+            "geometryChanged": false,
+            "versionCount": 9
+          },
+          {
+            "tick": 5430,
+            "ordinal": 0,
+            "move": "BACK_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 9.450000000000001,
+            "knockbackMagnitude": 49.02325119848067,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 5741,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.6933,
+            "knockbackMagnitude": 0,
+            "classification": "version-shown",
+            "firstAvailableAt": 104966.39999985695,
+            "shownAt": 104980.19999980927,
+            "shownHead": 5741,
+            "geometryChanged": false,
+            "versionCount": 7
+          },
+          {
+            "tick": 5775,
+            "ordinal": 0,
+            "move": "UP_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 43.64732515944672,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 6015,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.5926,
+            "knockbackMagnitude": 0,
+            "classification": "version-shown",
+            "firstAvailableAt": 109545.79999995232,
+            "shownAt": 109548.69999980927,
+            "shownHead": 6016,
+            "geometryChanged": false,
+            "versionCount": 6
+          },
+          {
+            "tick": 6050,
+            "ordinal": 0,
+            "move": "DOWN_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 6.300000000000001,
+            "knockbackMagnitude": 29.735145141522796,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 7667,
+            "ordinal": 0,
+            "move": "FORWARD_SMASH",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 19.656,
+            "knockbackMagnitude": 79.441685136,
+            "classification": "version-shown",
+            "firstAvailableAt": 137134,
+            "shownAt": 137135.29999995232,
+            "shownHead": 7671,
+            "geometryChanged": false,
+            "versionCount": 15
+          },
+          {
+            "tick": 8055,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.7963,
+            "knockbackMagnitude": 11.144411057387,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 8224,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.55165,
+            "knockbackMagnitude": 11.34948260956025,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 8421,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.3226,
+            "knockbackMagnitude": 11.527665405689,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 8463,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.15745,
+            "knockbackMagnitude": 11.468567436058999,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 8601,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.9149,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 8633,
+            "ordinal": 0,
+            "move": "FORWARD_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 7.6596,
+            "knockbackMagnitude": 41.419853186213004,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 2
+          },
+          {
+            "tick": 9055,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.7791000000000001,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 9088,
+            "ordinal": 0,
+            "move": "BACK_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 9.450000000000001,
+            "knockbackMagnitude": 54.04093114325,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 2
+          },
+          {
+            "tick": 9385,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.6933,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 9418,
+            "ordinal": 0,
+            "move": "UP_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 47.36189328400001,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 9655,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.5926,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 9691,
+            "ordinal": 0,
+            "move": "DOWN_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 6.300000000000001,
+            "knockbackMagnitude": 31.83530158075001,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 9958,
+            "ordinal": 0,
+            "move": "FORWARD_SMASH",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 19.53,
+            "knockbackMagnitude": 64.04632673568574,
+            "classification": "version-shown",
+            "firstAvailableAt": 175270.09999990463,
+            "shownAt": 175279,
+            "shownHead": 9959,
+            "geometryChanged": false,
+            "versionCount": 15
+          },
+          {
+            "tick": 10241,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 3.1500000000000004,
+            "knockbackMagnitude": 10.41104270197465,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 10429,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.73,
+            "knockbackMagnitude": 10.663996807811548,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 10625,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.47365,
+            "knockbackMagnitude": 10.903845256154616,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 10667,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.2851,
+            "knockbackMagnitude": 10.844513010676021,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 10806,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.1,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 10838,
+            "ordinal": 0,
+            "move": "FORWARD_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 39.26815823955393,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 11165,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.8291,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 11199,
+            "ordinal": 0,
+            "move": "BACK_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 9.450000000000001,
+            "knockbackMagnitude": 51.73493196904655,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 3
+          },
+          {
+            "tick": 11495,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.6933,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 11528,
+            "ordinal": 0,
+            "move": "UP_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 46.199704618371925,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 11785,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.5926,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 11820,
+            "ordinal": 0,
+            "move": "DOWN_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 6.300000000000001,
+            "knockbackMagnitude": 31.47170034672756,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          }
+        ]
+      },
+      {
+        "seat": 3,
+        "contacts": [
+          {
+            "tick": 717,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 3.1500000000000004,
+            "knockbackMagnitude": 7.73372675,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 717,
+            "ordinal": 1,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 3.1500000000000004,
+            "knockbackMagnitude": 7.73372675,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 894,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.1,
+            "knockbackMagnitude": 0,
+            "classification": "version-shown",
+            "firstAvailableAt": 22048.699999809265,
+            "shownAt": 22071.699999809265,
+            "shownHead": 894,
+            "geometryChanged": false,
+            "versionCount": 8
+          },
+          {
+            "tick": 895,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.1,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 946,
+            "ordinal": 0,
+            "move": "FORWARD_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 25.985279000000002,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 947,
+            "ordinal": 0,
+            "move": "FORWARD_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 23.325099400000003,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 2
+          },
+          {
+            "tick": 1891,
+            "ordinal": 0,
+            "move": "FORWARD_SMASH",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 19.656,
+            "knockbackMagnitude": 79.441685136,
+            "classification": "version-shown",
+            "firstAvailableAt": 38762.09999990463,
+            "shownAt": 38762.09999990463,
+            "shownHead": 1896,
+            "geometryChanged": false,
+            "versionCount": 13
+          },
+          {
+            "tick": 2271,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.7963,
+            "knockbackMagnitude": 11.144411057387,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 2463,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.55165,
+            "knockbackMagnitude": 11.34948260956025,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 2662,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.3226,
+            "knockbackMagnitude": 11.527665405689,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 2705,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.15745,
+            "knockbackMagnitude": 11.468567436058999,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 2842,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.9149,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 2874,
+            "ordinal": 0,
+            "move": "FORWARD_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 7.6596,
+            "knockbackMagnitude": 37.334943661331806,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 2
+          },
+          {
+            "tick": 3161,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.7791000000000001,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 3195,
+            "ordinal": 0,
+            "move": "BACK_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 9.450000000000001,
+            "knockbackMagnitude": 54.04093114325,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 3
+          },
+          {
+            "tick": 3508,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.6933,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 3542,
+            "ordinal": 0,
+            "move": "UP_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 47.36189328400001,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 3800,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.5926,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 3835,
+            "ordinal": 0,
+            "move": "DOWN_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 6.300000000000001,
+            "knockbackMagnitude": 31.83530158075001,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 4121,
+            "ordinal": 0,
+            "move": "FORWARD_SMASH",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 19.404,
+            "knockbackMagnitude": 60.67368947418454,
+            "classification": "version-shown",
+            "firstAvailableAt": 75895.39999985695,
+            "shownAt": 75895.39999985695,
+            "shownHead": 4124,
+            "geometryChanged": false,
+            "versionCount": 13
+          },
+          {
+            "tick": 4434,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 3.1500000000000004,
+            "knockbackMagnitude": 10.150787403679463,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 4607,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.73,
+            "knockbackMagnitude": 10.381321340753177,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 4827,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.47365,
+            "knockbackMagnitude": 10.599794429674827,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 4870,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.2851,
+            "knockbackMagnitude": 10.545957281238593,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 5008,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.1,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 5041,
+            "ordinal": 0,
+            "move": "FORWARD_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 37.51230147665984,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 2
+          },
+          {
+            "tick": 5397,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.8291,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 5430,
+            "ordinal": 0,
+            "move": "BACK_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 9.450000000000001,
+            "knockbackMagnitude": 49.02325119848067,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 2
+          },
+          {
+            "tick": 5741,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.6933,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 5775,
+            "ordinal": 0,
+            "move": "UP_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 43.64732515944672,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 6015,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.5926,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 6050,
+            "ordinal": 0,
+            "move": "DOWN_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 6.300000000000001,
+            "knockbackMagnitude": 29.735145141522796,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 7667,
+            "ordinal": 0,
+            "move": "FORWARD_SMASH",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 19.656,
+            "knockbackMagnitude": 79.441685136,
+            "classification": "version-shown",
+            "firstAvailableAt": 134917.5,
+            "shownAt": 134932.5,
+            "shownHead": 7667,
+            "geometryChanged": false,
+            "versionCount": 19
+          },
+          {
+            "tick": 8055,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.7963,
+            "knockbackMagnitude": 11.144411057387,
+            "classification": "version-shown",
+            "firstAvailableAt": 141392.59999990463,
+            "shownAt": 141401.69999980927,
+            "shownHead": 8055,
+            "geometryChanged": false,
+            "versionCount": 9
+          },
+          {
+            "tick": 8224,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.55165,
+            "knockbackMagnitude": 11.34948260956025,
+            "classification": "version-shown",
+            "firstAvailableAt": 144203.79999995232,
+            "shownAt": 144219.79999995232,
+            "shownHead": 8224,
+            "geometryChanged": false,
+            "versionCount": 8
+          },
+          {
+            "tick": 8421,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.3226,
+            "knockbackMagnitude": 11.527665405689,
+            "classification": "version-shown",
+            "firstAvailableAt": 147488.69999980927,
+            "shownAt": 147504.5,
+            "shownHead": 8421,
+            "geometryChanged": false,
+            "versionCount": 9
+          },
+          {
+            "tick": 8463,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.15745,
+            "knockbackMagnitude": 11.468567436058999,
+            "classification": "version-shown",
+            "firstAvailableAt": 148189.39999985695,
+            "shownAt": 148205.5,
+            "shownHead": 8463,
+            "geometryChanged": false,
+            "versionCount": 11
+          },
+          {
+            "tick": 8601,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.9149,
+            "knockbackMagnitude": 0,
+            "classification": "version-shown",
+            "firstAvailableAt": 150488.59999990463,
+            "shownAt": 150490,
+            "shownHead": 8601,
+            "geometryChanged": false,
+            "versionCount": 9
+          },
+          {
+            "tick": 8633,
+            "ordinal": 0,
+            "move": "FORWARD_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 7.6596,
+            "knockbackMagnitude": 41.419853186213004,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 9055,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.7791000000000001,
+            "knockbackMagnitude": 0,
+            "classification": "version-shown",
+            "firstAvailableAt": 158052.29999995232,
+            "shownAt": 158059.39999985695,
+            "shownHead": 9055,
+            "geometryChanged": false,
+            "versionCount": 8
+          },
+          {
+            "tick": 9088,
+            "ordinal": 0,
+            "move": "BACK_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 9.450000000000001,
+            "knockbackMagnitude": 54.04093114325,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 9385,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.6933,
+            "knockbackMagnitude": 0,
+            "classification": "version-shown",
+            "firstAvailableAt": 163562.89999985695,
+            "shownAt": 163573.89999985695,
+            "shownHead": 9385,
+            "geometryChanged": false,
+            "versionCount": 8
+          },
+          {
+            "tick": 9418,
+            "ordinal": 0,
+            "move": "UP_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 47.36189328400001,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 9655,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.5926,
+            "knockbackMagnitude": 0,
+            "classification": "version-shown",
+            "firstAvailableAt": 168063.5,
+            "shownAt": 168065.09999990463,
+            "shownHead": 9655,
+            "geometryChanged": false,
+            "versionCount": 7
+          },
+          {
+            "tick": 9691,
+            "ordinal": 0,
+            "move": "DOWN_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 6.300000000000001,
+            "knockbackMagnitude": 31.83530158075001,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 9958,
+            "ordinal": 0,
+            "move": "FORWARD_SMASH",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 19.53,
+            "knockbackMagnitude": 64.04632673568574,
+            "classification": "version-shown",
+            "firstAvailableAt": 173109.89999985695,
+            "shownAt": 173116.69999980927,
+            "shownHead": 9958,
+            "geometryChanged": false,
+            "versionCount": 17
+          },
+          {
+            "tick": 10241,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 3.1500000000000004,
+            "knockbackMagnitude": 10.41104270197465,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 10429,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.73,
+            "knockbackMagnitude": 10.663996807811548,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 10625,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.47365,
+            "knockbackMagnitude": 10.903845256154616,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 10667,
+            "ordinal": 0,
+            "move": "JAB",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.2851,
+            "knockbackMagnitude": 10.844513010676021,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 10806,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 2.1,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 10838,
+            "ordinal": 0,
+            "move": "FORWARD_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 39.26815823955393,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 11165,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.8291,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 11199,
+            "ordinal": 0,
+            "move": "BACK_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 9.450000000000001,
+            "knockbackMagnitude": 51.73493196904655,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 2
+          },
+          {
+            "tick": 11495,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.6933,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 11528,
+            "ordinal": 0,
+            "move": "UP_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 8.4,
+            "knockbackMagnitude": 46.199704618371925,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 11785,
+            "ordinal": 0,
+            "move": "PUMMEL",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 1.5926,
+            "knockbackMagnitude": 0,
+            "classification": "expired-before-discovery",
+            "geometryChanged": false,
+            "versionCount": 1
+          },
+          {
+            "tick": 11820,
+            "ordinal": 0,
+            "move": "DOWN_THROW",
+            "epoch": "a7d26b0f-d43e-4fe4-9ca3-373257e4b738",
+            "damage": 6.300000000000001,
+            "knockbackMagnitude": 31.47170034672756,
+            "classification": "no-hitlag",
+            "geometryChanged": false,
+            "versionCount": 1
+          }
+        ]
+      }
+    ],
+    "revisions": [
+      {
+        "seat": 0,
+        "tick": 2662,
+        "ordinal": 0,
+        "move": "JAB",
+        "classification": "version-shown",
+        "sequence": [
+          {
+            "key": "2.3226|11.527665405689",
+            "time": 61634.59999990463,
+            "source": "prepare",
+            "head": 2662,
+            "damage": 2.3226,
+            "knockbackMagnitude": 11.527665405689,
+            "remaining": [
+              7,
+              7
+            ]
+          },
+          {
+            "key": "0|11.527665405689",
+            "time": 61758.59999990463,
+            "source": "frame",
+            "head": 2668,
+            "damage": 0,
+            "knockbackMagnitude": 11.527665405689,
+            "remaining": [
+              10,
+              7
+            ]
+          },
+          {
+            "key": "2.3226|11.527665405689",
+            "time": 62148,
+            "source": "settled",
+            "damage": 2.3226,
+            "knockbackMagnitude": 11.527665405689
+          }
+        ],
+        "aba": true
+      },
+      {
+        "seat": 0,
+        "tick": 2705,
+        "ordinal": 0,
+        "move": "JAB",
+        "classification": "version-shown",
+        "sequence": [
+          {
+            "key": "2.15745|11.468567436058999",
+            "time": 62351.799999952316,
+            "source": "prepare",
+            "head": 2705,
+            "damage": 2.15745,
+            "knockbackMagnitude": 11.468567436058999,
+            "remaining": [
+              7,
+              7
+            ]
+          },
+          {
+            "key": "0|11.468567436058999",
+            "time": 62455.700000047684,
+            "source": "frame",
+            "head": 2710,
+            "damage": 0,
+            "knockbackMagnitude": 11.468567436058999,
+            "remaining": [
+              2,
+              2
+            ]
+          },
+          {
+            "key": "2.15745|11.468567436058999",
+            "time": 62524.299999952316,
+            "source": "frame",
+            "head": 2715,
+            "damage": 2.15745,
+            "knockbackMagnitude": 11.468567436058999,
+            "remaining": [
+              5,
+              2
+            ]
+          }
+        ],
+        "aba": true
+      },
+      {
+        "seat": 1,
+        "tick": 10625,
+        "ordinal": 0,
+        "move": "JAB",
+        "classification": "version-shown",
+        "sequence": [
+          {
+            "key": "2.47365|10.903845256154616",
+            "time": 188515.10000014305,
+            "source": "prepare",
+            "head": 10625,
+            "damage": 2.47365,
+            "knockbackMagnitude": 10.903845256154616,
+            "remaining": [
+              7,
+              7
+            ]
+          },
+          {
+            "key": "0|10.903845256154616",
+            "time": 188552.20000004768,
+            "source": "authority",
+            "head": 10626,
+            "damage": 0,
+            "knockbackMagnitude": 10.903845256154616,
+            "remaining": [
+              15,
+              12
+            ]
+          },
+          {
+            "key": "2.47365|10.903845256154616",
+            "time": 188995,
+            "source": "settled",
+            "damage": 2.47365,
+            "knockbackMagnitude": 10.903845256154616
+          }
+        ],
+        "aba": true
+      },
+      {
+        "seat": 1,
+        "tick": 10667,
+        "ordinal": 0,
+        "move": "JAB",
+        "classification": "version-shown",
+        "sequence": [
+          {
+            "key": "2.2851|10.844513010676021",
+            "time": 189216.80000019073,
+            "source": "prepare",
+            "head": 10667,
+            "damage": 2.2851,
+            "knockbackMagnitude": 10.844513010676021,
+            "remaining": [
+              7,
+              7
+            ]
+          },
+          {
+            "key": "0|10.844513010676021",
+            "time": 189304.80000019073,
+            "source": "frame",
+            "head": 10671,
+            "damage": 0,
+            "knockbackMagnitude": 10.844513010676021,
+            "remaining": [
+              12,
+              9
+            ]
+          },
+          {
+            "key": "2.2851|10.844513010676021",
+            "time": 189705.70000004768,
+            "source": "settled",
+            "damage": 2.2851,
+            "knockbackMagnitude": 10.844513010676021
+          }
+        ],
+        "aba": true
+      },
+      {
+        "seat": 2,
+        "tick": 4827,
+        "ordinal": 0,
+        "move": "JAB",
+        "classification": "version-shown",
+        "sequence": [
+          {
+            "key": "2.47365|10.599794429674827",
+            "time": 89730.59999990463,
+            "source": "prepare",
+            "head": 4827,
+            "damage": 2.47365,
+            "knockbackMagnitude": 10.599794429674827,
+            "remaining": [
+              7,
+              7
+            ]
+          },
+          {
+            "key": "0|10.599794429674827",
+            "time": 89780.19999980927,
+            "source": "frame",
+            "head": 4829,
+            "damage": 0,
+            "knockbackMagnitude": 10.599794429674827,
+            "remaining": [
+              5,
+              5
+            ]
+          },
+          {
+            "key": "2.47365|10.599794429674827",
+            "time": 90181.79999995232,
+            "source": "settled",
+            "damage": 2.47365,
+            "knockbackMagnitude": 10.599794429674827
+          }
+        ],
+        "aba": true
+      },
+      {
+        "seat": 3,
+        "tick": 8421,
+        "ordinal": 0,
+        "move": "JAB",
+        "classification": "version-shown",
+        "sequence": [
+          {
+            "key": "2.3226|11.527665405689",
+            "time": 147488.69999980927,
+            "source": "prepare",
+            "head": 8421,
+            "damage": 2.3226,
+            "knockbackMagnitude": 11.527665405689,
+            "remaining": [
+              7,
+              7
+            ]
+          },
+          {
+            "key": "0|11.527665405689",
+            "time": 147595.89999985695,
+            "source": "frame",
+            "head": 8426,
+            "damage": 0,
+            "knockbackMagnitude": 11.527665405689,
+            "remaining": [
+              2,
+              2
+            ]
+          },
+          {
+            "key": "2.3226|11.527665405689",
+            "time": 147989.79999995232,
+            "source": "settled",
+            "damage": 2.3226,
+            "knockbackMagnitude": 11.527665405689
+          }
+        ],
+        "aba": true
+      },
+      {
+        "seat": 3,
+        "tick": 8463,
+        "ordinal": 0,
+        "move": "JAB",
+        "classification": "version-shown",
+        "sequence": [
+          {
+            "key": "2.15745|11.468567436058999",
+            "time": 148189.39999985695,
+            "source": "prepare",
+            "head": 8463,
+            "damage": 2.15745,
+            "knockbackMagnitude": 11.468567436058999,
+            "remaining": [
+              7,
+              7
+            ]
+          },
+          {
+            "key": "0|11.468567436058999",
+            "time": 148229,
+            "source": "frame",
+            "head": 8464,
+            "damage": 0,
+            "knockbackMagnitude": 11.468567436058999,
+            "remaining": [
+              14,
+              11
+            ]
+          },
+          {
+            "key": "2.15745|11.468567436058999",
+            "time": 148708.79999995232,
+            "source": "settled",
+            "damage": 2.15745,
+            "knockbackMagnitude": 11.468567436058999
+          }
+        ],
+        "aba": true
+      }
+    ]
+  },
+  "legacy": {
+    "source": "test-results-slot-wake-native-2026-12-04/combat-4p-83/sustained-seat1.json",
+    "target": {
+      "tick": 10669,
+      "ordinal": 0,
+      "move": "JAB",
+      "epoch": "c8e7d313-685b-4ff0-bc1e-f2672ea6bc04",
+      "damage": 2.47365,
+      "knockbackMagnitude": 10.900388779030415,
+      "classification": "unmeasured-frame-versions",
+      "versions": [
+        {
+          "time": 189915.09999990463,
+          "source": "prepare",
+          "head": 10669,
+          "damage": 2.47365,
+          "knockbackMagnitude": 10.900388779030415,
+          "remaining": [
+            7,
+            7
+          ]
+        },
+        {
+          "time": 189928.09999990463,
+          "source": "authority",
+          "head": 10669,
+          "damage": 0,
+          "knockbackMagnitude": 10.900388779030415,
+          "remaining": [
+            16,
+            13
+          ]
+        }
+      ],
+      "firstAvailableAt": 189915.09999990463,
+      "geometryChanged": false
+    },
+    "passed": false,
+    "reason": "Legacy frames lack contactVersionSchema and cannot be retroactively qualified"
+  }
+}

@@ -154,3 +154,34 @@ it('Hoagie tips back and recedes before clearing the same lower edge', () => {
   expect(read().y - read().height / 2).toBeCloseTo(STAGE.HEIGHT);
   expect(read().blastVisible).toBe(true);
 });
+
+it.each([
+  [-320, 350, 0, 302],
+  [1600, 350, 1280, 302],
+  [944, 840, 944, 720],
+])('keeps the launch at the exit after the camera reframes (%i, %i)', (x,y,edgeX,edgeY) => {
+  const root = new Container();
+  const world = root.addChild(new Container());
+  const ui = root.addChild(new Container());
+  const frame = { texture: Texture.WHITE, root: [0,0] as [number,number], offsetY: 0 };
+  const assets: FullBodyPilotAssets = { characters: { 'all-rounder': { ko_launch: {scale:1,frames:[frame]} } } };
+  for (const motion of [true,false]) {
+    const presenter = new KOPresentation(world, ui, assets, undefined, undefined, () => motion);
+    const fighter = {id:'p2',slotIndex:1,koVisual:{id:12,kind:'launch' as const,x,y,facing:-1 as const}};
+    presenter.update([fighter],0);
+    const first = presenter.getDiagnostics()[0]!;
+    expect(first.exit).toMatchObject({x:edgeX,y:edgeY});
+    expect(first.exit!.seatY).toBeLessThan(625);
+    expect(first).toMatchObject({x,y});
+    world.position.set(200,100);
+    presenter.update([fighter],at(7));
+    const next = presenter.getDiagnostics()[0]!;
+    expect(next.exit).toEqual(first.exit);
+    expect(Math.abs(next.x - x) + Math.abs(next.y - y)).toBe(motion ? 98 : 0);
+    expect(ui.children).toHaveLength(1);
+    expect(presenter.hasSpecialKO()).toBe(false);
+    presenter.update([fighter],at(25));
+    expect(ui.children).toHaveLength(0);
+    world.position.set(0,0);
+  }
+});

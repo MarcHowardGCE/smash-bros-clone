@@ -1,3 +1,4 @@
+import { seatBadge, seatEmblem } from '../SeatIdentity';
 import { getControllerProfile } from '../input/controllerProfiles';
 import { escapeHtml } from './selectionContent';
 import { controllerPrompt, type PromptRenderer } from './controllerPrompts';
@@ -39,7 +40,7 @@ const CPU_OPTIONS: SeatConfig[] = [
 ];
 
 function seatLabel(config: SeatConfig): string {
-  if (config.kind === 'human-gamepad') return '2nd Human (Gamepad)';
+  if (config.kind === 'human-gamepad') return 'Human · Gamepad';
   const cap = config.difficulty.charAt(0).toUpperCase() + config.difficulty.slice(1);
   return `CPU: ${cap}`;
 }
@@ -162,7 +163,9 @@ export function renderLocalPlaySetupScreen(
   }
 
   function updateSeatLabel(index: number): void {
-    container.querySelector('#lps-cycle-'+index)!.textContent = seatLabel(seats[index]!);
+    const button = container.querySelector('#lps-cycle-'+index)!;
+    button.textContent = seatLabel(seats[index]!);
+    button.closest('.setup-seat')?.toggleAttribute('data-human', seats[index]!.kind === 'human-gamepad');
     container.querySelector('#lps-seat-device-'+index)!.textContent = seatDevice(index);
   }
 
@@ -180,8 +183,8 @@ export function renderLocalPlaySetupScreen(
           ${([2,3,4] as const).map(count => `<button class="menu-quiet lps-count-btn" data-count="${count}" aria-pressed="${count===participantCount}">${count} Players</button>`).join('')}
         </div></div>
         <div id="lps-seats">
-          <section class="setup-seat"><span class="room-seat-number">P1</span><h2>Seat 1</h2><strong>You</strong><small>${escapeHtml(device)}</small></section>
-          ${seats.map((config,i) => `<section class="setup-seat"><span class="room-seat-number">P${i+2}</span><h2>Seat ${i+2}</h2>
+          <section class="setup-seat" data-human style="--seat:${seatEmblem(0).color}"><span class="room-seat-number">${seatBadge(0)}</span><h2>Player 1</h2><strong>You</strong><small>${escapeHtml(device)}</small></section>
+          ${seats.map((config,i) => `<section class="setup-seat" ${config.kind === 'human-gamepad' ? 'data-human' : ''} style="--seat:${seatEmblem(i+1).color}"><span class="room-seat-number">${seatBadge(i+1)}</span><h2>Player ${i+2}</h2>
             <button id="lps-cycle-${i}" class="menu-quiet${i===focusedSeatIndex?' seat-focused':''}">${seatLabel(config)}</button>
             <small id="lps-seat-device-${i}">${escapeHtml(seatDevice(i))}</small></section>`).join('')}
         </div>

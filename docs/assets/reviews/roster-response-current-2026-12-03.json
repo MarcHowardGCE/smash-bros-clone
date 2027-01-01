@@ -1,0 +1,4345 @@
+{
+  "date": "2026-12-03",
+  "productionChanged": false,
+  "sourceRun": "test-results-roster-current-2026-12-03/report.json",
+  "method": "Actual LocalMatch vs canonical GameClient with native keyboard and shipped Pixi artwork. Equivalent per-seat browser/render load; no main menu/camera/HUD/audio. Ordered packet/probe/ack jitter and asymmetric uplinks. Loopback injection is not WAN or scanout latency.",
+  "browser": "158.0.8127.37",
+  "roster": [
+    "all-rounder",
+    "abe-lincoln",
+    "swift",
+    "moonshine",
+    "hulk-hoagie",
+    "mr-wrong",
+    "loopy",
+    "mrs-tasselbottom",
+    "zane-corvo",
+    "velvet-reply"
+  ],
+  "seeds": [
+    17,
+    83,
+    211,
+    84
+  ],
+  "sizes": [
+    2,
+    3,
+    4
+  ],
+  "cases": 60,
+  "localCases": 12,
+  "onlineCases": 48,
+  "passed": true,
+  "coverageComplete": true,
+  "missing": [],
+  "errors": [],
+  "failedCases": [],
+  "samples": 1360,
+  "groups": [
+    {
+      "mode": "local",
+      "action": "Move",
+      "n": 68,
+      "median": 9,
+      "p95": 14.600000143051147,
+      "max": 16.299999952316284
+    },
+    {
+      "mode": "local",
+      "action": "Attack",
+      "n": 68,
+      "median": 11.399999856948853,
+      "p95": 16.800000190734863,
+      "max": 25.700000047683716
+    },
+    {
+      "mode": "local",
+      "action": "Shield",
+      "n": 68,
+      "median": 7,
+      "p95": 15.299999952316284,
+      "max": 16.200000047683716
+    },
+    {
+      "mode": "local",
+      "action": "Jump",
+      "n": 68,
+      "median": 9.699999809265137,
+      "p95": 16.899999856948853,
+      "max": 17.09999990463257
+    },
+    {
+      "mode": "online",
+      "action": "Move",
+      "n": 272,
+      "median": 8.900000095367432,
+      "p95": 16.59999990463257,
+      "max": 30.399999856948853
+    },
+    {
+      "mode": "online",
+      "action": "Attack",
+      "n": 272,
+      "median": 9.899999856948853,
+      "p95": 21.899999856948853,
+      "max": 30.40000009536743
+    },
+    {
+      "mode": "online",
+      "action": "Shield",
+      "n": 272,
+      "median": 10,
+      "p95": 16.59999990463257,
+      "max": 34.700000047683716
+    },
+    {
+      "mode": "online",
+      "action": "Jump",
+      "n": 272,
+      "median": 9.199999809265137,
+      "p95": 16.700000047683716,
+      "max": 34.299999952316284
+    }
+  ],
+  "baselineGroups": [
+    {
+      "mode": "local",
+      "action": "Move",
+      "n": 68,
+      "median": 8.200000047683716,
+      "p95": 16.399999856948853,
+      "max": 16.5
+    },
+    {
+      "mode": "local",
+      "action": "Attack",
+      "n": 68,
+      "median": 9.200000047683716,
+      "p95": 17.40000009536743,
+      "max": 18.700000047683716
+    },
+    {
+      "mode": "local",
+      "action": "Shield",
+      "n": 68,
+      "median": 10.200000047683716,
+      "p95": 16.40000009536743,
+      "max": 16.600000143051147
+    },
+    {
+      "mode": "local",
+      "action": "Jump",
+      "n": 68,
+      "median": 9.200000047683716,
+      "p95": 16.299999952316284,
+      "max": 16.799999952316284
+    },
+    {
+      "mode": "online",
+      "action": "Move",
+      "n": 272,
+      "median": 8.5,
+      "p95": 18.799999952316284,
+      "max": 51.299999952316284
+    },
+    {
+      "mode": "online",
+      "action": "Attack",
+      "n": 272,
+      "median": 10,
+      "p95": 19.90000009536743,
+      "max": 38.39999985694885
+    },
+    {
+      "mode": "online",
+      "action": "Shield",
+      "n": 272,
+      "median": 8.400000095367432,
+      "p95": 16.800000190734863,
+      "max": 78.10000014305115
+    },
+    {
+      "mode": "online",
+      "action": "Jump",
+      "n": 272,
+      "median": 9.599999904632568,
+      "p95": 17.100000143051147,
+      "max": 46.299999952316284
+    }
+  ],
+  "comparisons": [
+    {
+      "seats": 2,
+      "character": "all-rounder",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.899999856948853,
+      "onlineMedian": 5.599999904632568,
+      "deltaMedian": -5.299999952316284
+    },
+    {
+      "seats": 2,
+      "character": "all-rounder",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 12.5,
+      "onlineMedian": 11.600000143051147,
+      "deltaMedian": -0.8999998569488525
+    },
+    {
+      "seats": 2,
+      "character": "all-rounder",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 6,
+      "onlineMedian": 15,
+      "deltaMedian": 9
+    },
+    {
+      "seats": 2,
+      "character": "all-rounder",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 17.09999990463257,
+      "onlineMedian": 1.7000000476837158,
+      "deltaMedian": -15.399999856948853
+    },
+    {
+      "seats": 2,
+      "character": "all-rounder",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 9,
+      "onlineMedian": 16.700000047683716,
+      "deltaMedian": 7.700000047683716
+    },
+    {
+      "seats": 2,
+      "character": "all-rounder",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 5.400000095367432,
+      "onlineMedian": 12.200000047683716,
+      "deltaMedian": 6.799999952316284
+    },
+    {
+      "seats": 2,
+      "character": "all-rounder",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.200000047683716,
+      "onlineMedian": 14,
+      "deltaMedian": 3.799999952316284
+    },
+    {
+      "seats": 2,
+      "character": "all-rounder",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 13.700000047683716,
+      "onlineMedian": 6.700000047683716,
+      "deltaMedian": -7
+    },
+    {
+      "seats": 2,
+      "character": "abe-lincoln",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.799999952316284,
+      "onlineMedian": 6.099999904632568,
+      "deltaMedian": -4.700000047683716
+    },
+    {
+      "seats": 2,
+      "character": "abe-lincoln",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 12.5,
+      "onlineMedian": 10.5,
+      "deltaMedian": -2
+    },
+    {
+      "seats": 2,
+      "character": "abe-lincoln",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 5.8999998569488525,
+      "onlineMedian": 14.600000143051147,
+      "deltaMedian": 8.700000286102295
+    },
+    {
+      "seats": 2,
+      "character": "abe-lincoln",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.799999952316284,
+      "onlineMedian": 1.7000000476837158,
+      "deltaMedian": -15.099999904632568
+    },
+    {
+      "seats": 2,
+      "character": "abe-lincoln",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 8.799999952316284,
+      "onlineMedian": 16.59999990463257,
+      "deltaMedian": 7.799999952316284
+    },
+    {
+      "seats": 2,
+      "character": "abe-lincoln",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 5.299999952316284,
+      "onlineMedian": 12.099999904632568,
+      "deltaMedian": 6.799999952316284
+    },
+    {
+      "seats": 2,
+      "character": "abe-lincoln",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.200000047683716,
+      "onlineMedian": 10.200000047683716,
+      "deltaMedian": 0
+    },
+    {
+      "seats": 2,
+      "character": "abe-lincoln",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 13.700000047683716,
+      "onlineMedian": 6.700000047683716,
+      "deltaMedian": -7
+    },
+    {
+      "seats": 2,
+      "character": "swift",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 12.299999952316284,
+      "onlineMedian": 5.599999904632568,
+      "deltaMedian": -6.700000047683716
+    },
+    {
+      "seats": 2,
+      "character": "swift",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 12.5,
+      "onlineMedian": 10.200000047683716,
+      "deltaMedian": -2.299999952316284
+    },
+    {
+      "seats": 2,
+      "character": "swift",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 6.8999998569488525,
+      "onlineMedian": 14.099999904632568,
+      "deltaMedian": 7.200000047683716
+    },
+    {
+      "seats": 2,
+      "character": "swift",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 11.899999856948853,
+      "onlineMedian": 9.399999856948853,
+      "deltaMedian": -2.5
+    },
+    {
+      "seats": 2,
+      "character": "swift",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 5.299999952316284,
+      "onlineMedian": 8.299999952316284,
+      "deltaMedian": 3
+    },
+    {
+      "seats": 2,
+      "character": "swift",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 3.0999999046325684,
+      "onlineMedian": 15.399999856948853,
+      "deltaMedian": 12.299999952316284
+    },
+    {
+      "seats": 2,
+      "character": "swift",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 13.200000047683716,
+      "onlineMedian": 14.100000143051147,
+      "deltaMedian": 0.9000000953674316
+    },
+    {
+      "seats": 2,
+      "character": "swift",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 2,
+      "onlineMedian": 15.099999904632568,
+      "deltaMedian": 13.099999904632568
+    },
+    {
+      "seats": 2,
+      "character": "moonshine",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 12.400000095367432,
+      "onlineMedian": 5.700000047683716,
+      "deltaMedian": -6.700000047683716
+    },
+    {
+      "seats": 2,
+      "character": "moonshine",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 12.5,
+      "onlineMedian": 9.099999904632568,
+      "deltaMedian": -3.4000000953674316
+    },
+    {
+      "seats": 2,
+      "character": "moonshine",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 6.799999952316284,
+      "onlineMedian": 12.899999856948853,
+      "deltaMedian": 6.099999904632568
+    },
+    {
+      "seats": 2,
+      "character": "moonshine",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 11.400000095367432,
+      "onlineMedian": 9.399999856948853,
+      "deltaMedian": -2.000000238418579
+    },
+    {
+      "seats": 2,
+      "character": "moonshine",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 5.3999998569488525,
+      "onlineMedian": 8.300000190734863,
+      "deltaMedian": 2.9000003337860107
+    },
+    {
+      "seats": 2,
+      "character": "moonshine",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 3.1000001430511475,
+      "onlineMedian": 10.800000190734863,
+      "deltaMedian": 7.700000047683716
+    },
+    {
+      "seats": 2,
+      "character": "moonshine",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 13.200000047683716,
+      "onlineMedian": 11.700000047683716,
+      "deltaMedian": -1.5
+    },
+    {
+      "seats": 2,
+      "character": "moonshine",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 2.1000001430511475,
+      "onlineMedian": 14.5,
+      "deltaMedian": 12.399999856948853
+    },
+    {
+      "seats": 2,
+      "character": "hulk-hoagie",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 7.700000047683716,
+      "onlineMedian": 3.799999952316284,
+      "deltaMedian": -3.9000000953674316
+    },
+    {
+      "seats": 2,
+      "character": "hulk-hoagie",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 7.1000001430511475,
+      "onlineMedian": 10.699999809265137,
+      "deltaMedian": 3.5999996662139893
+    },
+    {
+      "seats": 2,
+      "character": "hulk-hoagie",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 15.299999952316284,
+      "onlineMedian": 13.399999856948853,
+      "deltaMedian": -1.9000000953674316
+    },
+    {
+      "seats": 2,
+      "character": "hulk-hoagie",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 2.700000047683716,
+      "onlineMedian": 11.899999856948853,
+      "deltaMedian": 9.199999809265137
+    },
+    {
+      "seats": 2,
+      "character": "hulk-hoagie",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 13,
+      "onlineMedian": 8.700000047683716,
+      "deltaMedian": -4.299999952316284
+    },
+    {
+      "seats": 2,
+      "character": "hulk-hoagie",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 12.099999904632568,
+      "onlineMedian": 10.900000095367432,
+      "deltaMedian": -1.1999998092651367
+    },
+    {
+      "seats": 2,
+      "character": "hulk-hoagie",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 6.5,
+      "onlineMedian": 13.400000095367432,
+      "deltaMedian": 6.900000095367432
+    },
+    {
+      "seats": 2,
+      "character": "hulk-hoagie",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 9.900000095367432,
+      "onlineMedian": 2.9000000953674316,
+      "deltaMedian": -7
+    },
+    {
+      "seats": 2,
+      "character": "mr-wrong",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 7.800000190734863,
+      "onlineMedian": 4.900000095367432,
+      "deltaMedian": -2.9000000953674316
+    },
+    {
+      "seats": 2,
+      "character": "mr-wrong",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 7,
+      "onlineMedian": 11,
+      "deltaMedian": 4
+    },
+    {
+      "seats": 2,
+      "character": "mr-wrong",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 15.200000047683716,
+      "onlineMedian": 13.799999952316284,
+      "deltaMedian": -1.4000000953674316
+    },
+    {
+      "seats": 2,
+      "character": "mr-wrong",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 2.700000047683716,
+      "onlineMedian": 10.799999952316284,
+      "deltaMedian": 8.099999904632568
+    },
+    {
+      "seats": 2,
+      "character": "mr-wrong",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 13,
+      "onlineMedian": 10.5,
+      "deltaMedian": -2.5
+    },
+    {
+      "seats": 2,
+      "character": "mr-wrong",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 11.900000095367432,
+      "onlineMedian": 10.599999904632568,
+      "deltaMedian": -1.3000001907348633
+    },
+    {
+      "seats": 2,
+      "character": "mr-wrong",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 6.5,
+      "onlineMedian": 13.5,
+      "deltaMedian": 7
+    },
+    {
+      "seats": 2,
+      "character": "mr-wrong",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 9.799999952316284,
+      "onlineMedian": 8.800000190734863,
+      "deltaMedian": -0.9999997615814209
+    },
+    {
+      "seats": 2,
+      "character": "loopy",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 11.900000095367432,
+      "onlineMedian": 2.200000047683716,
+      "deltaMedian": -9.700000047683716
+    },
+    {
+      "seats": 2,
+      "character": "loopy",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 9.700000047683716,
+      "onlineMedian": 9.700000047683716,
+      "deltaMedian": 0
+    },
+    {
+      "seats": 2,
+      "character": "loopy",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 1.7999999523162842,
+      "onlineMedian": 10.399999856948853,
+      "deltaMedian": 8.599999904632568
+    },
+    {
+      "seats": 2,
+      "character": "loopy",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 4,
+      "onlineMedian": 14.799999952316284,
+      "deltaMedian": 10.799999952316284
+    },
+    {
+      "seats": 2,
+      "character": "loopy",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 3.1000001430511475,
+      "onlineMedian": 8.900000095367432,
+      "deltaMedian": 5.799999952316284
+    },
+    {
+      "seats": 2,
+      "character": "loopy",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 0.5999999046325684,
+      "onlineMedian": 14.099999904632568,
+      "deltaMedian": 13.5
+    },
+    {
+      "seats": 2,
+      "character": "loopy",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.599999904632568,
+      "onlineMedian": 13.100000143051147,
+      "deltaMedian": 2.500000238418579
+    },
+    {
+      "seats": 2,
+      "character": "loopy",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 12.599999904632568,
+      "onlineMedian": 9.299999952316284,
+      "deltaMedian": -3.299999952316284
+    },
+    {
+      "seats": 2,
+      "character": "mrs-tasselbottom",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 11.799999952316284,
+      "onlineMedian": 4.5,
+      "deltaMedian": -7.299999952316284
+    },
+    {
+      "seats": 2,
+      "character": "mrs-tasselbottom",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 9.599999904632568,
+      "onlineMedian": 9.5,
+      "deltaMedian": -0.09999990463256836
+    },
+    {
+      "seats": 2,
+      "character": "mrs-tasselbottom",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 1.9000000953674316,
+      "onlineMedian": 10.400000095367432,
+      "deltaMedian": 8.5
+    },
+    {
+      "seats": 2,
+      "character": "mrs-tasselbottom",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 4,
+      "onlineMedian": 15.799999952316284,
+      "deltaMedian": 11.799999952316284
+    },
+    {
+      "seats": 2,
+      "character": "mrs-tasselbottom",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 3,
+      "onlineMedian": 8.300000190734863,
+      "deltaMedian": 5.300000190734863
+    },
+    {
+      "seats": 2,
+      "character": "mrs-tasselbottom",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 0.5,
+      "onlineMedian": 10.200000047683716,
+      "deltaMedian": 9.700000047683716
+    },
+    {
+      "seats": 2,
+      "character": "mrs-tasselbottom",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.799999952316284,
+      "onlineMedian": 12.200000047683716,
+      "deltaMedian": 1.4000000953674316
+    },
+    {
+      "seats": 2,
+      "character": "mrs-tasselbottom",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 12.599999904632568,
+      "onlineMedian": 9.199999809265137,
+      "deltaMedian": -3.4000000953674316
+    },
+    {
+      "seats": 2,
+      "character": "zane-corvo",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 0.5999999046325684,
+      "onlineMedian": 8.400000095367432,
+      "deltaMedian": 7.800000190734863
+    },
+    {
+      "seats": 2,
+      "character": "zane-corvo",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 13.299999952316284,
+      "onlineMedian": 10.900000095367432,
+      "deltaMedian": -2.3999998569488525
+    },
+    {
+      "seats": 2,
+      "character": "zane-corvo",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 6.1000001430511475,
+      "onlineMedian": 13.099999904632568,
+      "deltaMedian": 6.999999761581421
+    },
+    {
+      "seats": 2,
+      "character": "zane-corvo",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 12.600000143051147,
+      "onlineMedian": 16.40000009536743,
+      "deltaMedian": 3.799999952316284
+    },
+    {
+      "seats": 2,
+      "character": "zane-corvo",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.600000143051147,
+      "onlineMedian": 11.200000047683716,
+      "deltaMedian": 0.5999999046325684
+    },
+    {
+      "seats": 2,
+      "character": "zane-corvo",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 9,
+      "onlineMedian": 14.5,
+      "deltaMedian": 5.5
+    },
+    {
+      "seats": 2,
+      "character": "zane-corvo",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 1.3999998569488525,
+      "onlineMedian": 10.399999856948853,
+      "deltaMedian": 9
+    },
+    {
+      "seats": 2,
+      "character": "zane-corvo",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 3.700000047683716,
+      "onlineMedian": 9.400000095367432,
+      "deltaMedian": 5.700000047683716
+    },
+    {
+      "seats": 2,
+      "character": "velvet-reply",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 0.7000000476837158,
+      "onlineMedian": 8.300000190734863,
+      "deltaMedian": 7.6000001430511475
+    },
+    {
+      "seats": 2,
+      "character": "velvet-reply",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 13.200000047683716,
+      "onlineMedian": 11,
+      "deltaMedian": -2.200000047683716
+    },
+    {
+      "seats": 2,
+      "character": "velvet-reply",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 6.1000001430511475,
+      "onlineMedian": 12.100000143051147,
+      "deltaMedian": 6
+    },
+    {
+      "seats": 2,
+      "character": "velvet-reply",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 12.5,
+      "onlineMedian": 16.200000047683716,
+      "deltaMedian": 3.700000047683716
+    },
+    {
+      "seats": 2,
+      "character": "velvet-reply",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.600000143051147,
+      "onlineMedian": 11.100000143051147,
+      "deltaMedian": 0.5
+    },
+    {
+      "seats": 2,
+      "character": "velvet-reply",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 9,
+      "onlineMedian": 15.700000047683716,
+      "deltaMedian": 6.700000047683716
+    },
+    {
+      "seats": 2,
+      "character": "velvet-reply",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 1.3999998569488525,
+      "onlineMedian": 10,
+      "deltaMedian": 8.600000143051147
+    },
+    {
+      "seats": 2,
+      "character": "velvet-reply",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 3.700000047683716,
+      "onlineMedian": 9.5,
+      "deltaMedian": 5.799999952316284
+    },
+    {
+      "seats": 3,
+      "character": "all-rounder",
+      "facing": 1,
+      "action": "Move",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 16.100000143051147,
+      "onlineMedian": 12.100000143051147,
+      "deltaMedian": -4
+    },
+    {
+      "seats": 3,
+      "character": "all-rounder",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 13.700000047683716,
+      "onlineMedian": 11.899999856948853,
+      "deltaMedian": -1.8000001907348633
+    },
+    {
+      "seats": 3,
+      "character": "all-rounder",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 8.700000047683716,
+      "onlineMedian": 10.900000095367432,
+      "deltaMedian": 2.200000047683716
+    },
+    {
+      "seats": 3,
+      "character": "all-rounder",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 9.600000143051147,
+      "onlineMedian": 10.799999952316284,
+      "deltaMedian": 1.1999998092651367
+    },
+    {
+      "seats": 3,
+      "character": "all-rounder",
+      "facing": -1,
+      "action": "Move",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 10.700000047683716,
+      "onlineMedian": 11.899999856948853,
+      "deltaMedian": 1.1999998092651367
+    },
+    {
+      "seats": 3,
+      "character": "all-rounder",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 11.599999904632568,
+      "onlineMedian": 11.399999856948853,
+      "deltaMedian": -0.20000004768371582
+    },
+    {
+      "seats": 3,
+      "character": "all-rounder",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 5.200000047683716,
+      "onlineMedian": 10.599999904632568,
+      "deltaMedian": 5.3999998569488525
+    },
+    {
+      "seats": 3,
+      "character": "all-rounder",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 6.900000095367432,
+      "onlineMedian": 11.799999952316284,
+      "deltaMedian": 4.8999998569488525
+    },
+    {
+      "seats": 3,
+      "character": "abe-lincoln",
+      "facing": 1,
+      "action": "Move",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 16.200000047683716,
+      "onlineMedian": 11,
+      "deltaMedian": -5.200000047683716
+    },
+    {
+      "seats": 3,
+      "character": "abe-lincoln",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 13.600000143051147,
+      "onlineMedian": 11.899999856948853,
+      "deltaMedian": -1.700000286102295
+    },
+    {
+      "seats": 3,
+      "character": "abe-lincoln",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 8.5,
+      "onlineMedian": 11.600000143051147,
+      "deltaMedian": 3.1000001430511475
+    },
+    {
+      "seats": 3,
+      "character": "abe-lincoln",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 9.799999952316284,
+      "onlineMedian": 9.900000095367432,
+      "deltaMedian": 0.10000014305114746
+    },
+    {
+      "seats": 3,
+      "character": "abe-lincoln",
+      "facing": -1,
+      "action": "Move",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 10.599999904632568,
+      "onlineMedian": 9.900000095367432,
+      "deltaMedian": -0.6999998092651367
+    },
+    {
+      "seats": 3,
+      "character": "abe-lincoln",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 11.700000047683716,
+      "onlineMedian": 11.099999904632568,
+      "deltaMedian": -0.6000001430511475
+    },
+    {
+      "seats": 3,
+      "character": "abe-lincoln",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 5.1000001430511475,
+      "onlineMedian": 12.699999809265137,
+      "deltaMedian": 7.599999666213989
+    },
+    {
+      "seats": 3,
+      "character": "abe-lincoln",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 7,
+      "onlineMedian": 10.5,
+      "deltaMedian": 3.5
+    },
+    {
+      "seats": 3,
+      "character": "swift",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 9.200000047683716,
+      "onlineMedian": 15.100000143051147,
+      "deltaMedian": 5.900000095367432
+    },
+    {
+      "seats": 3,
+      "character": "swift",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 11.199999809265137,
+      "onlineMedian": 11.099999904632568,
+      "deltaMedian": -0.09999990463256836
+    },
+    {
+      "seats": 3,
+      "character": "swift",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 4.799999952316284,
+      "onlineMedian": 13.900000095367432,
+      "deltaMedian": 9.100000143051147
+    },
+    {
+      "seats": 3,
+      "character": "swift",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 9.599999904632568,
+      "onlineMedian": 12.5,
+      "deltaMedian": 2.9000000953674316
+    },
+    {
+      "seats": 3,
+      "character": "swift",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 8.199999809265137,
+      "onlineMedian": 9.900000095367432,
+      "deltaMedian": 1.700000286102295
+    },
+    {
+      "seats": 3,
+      "character": "swift",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 11.700000047683716,
+      "onlineMedian": 11.900000095367432,
+      "deltaMedian": 0.20000004768371582
+    },
+    {
+      "seats": 3,
+      "character": "swift",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 5,
+      "onlineMedian": 12.799999952316284,
+      "deltaMedian": 7.799999952316284
+    },
+    {
+      "seats": 3,
+      "character": "swift",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 6.900000095367432,
+      "onlineMedian": 12.200000047683716,
+      "deltaMedian": 5.299999952316284
+    },
+    {
+      "seats": 3,
+      "character": "moonshine",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 14.600000143051147,
+      "onlineMedian": 6.099999904632568,
+      "deltaMedian": -8.500000238418579
+    },
+    {
+      "seats": 3,
+      "character": "moonshine",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 11.5,
+      "onlineMedian": 9.200000047683716,
+      "deltaMedian": -2.299999952316284
+    },
+    {
+      "seats": 3,
+      "character": "moonshine",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 3.3999998569488525,
+      "onlineMedian": 8.399999856948853,
+      "deltaMedian": 5
+    },
+    {
+      "seats": 3,
+      "character": "moonshine",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 5.700000047683716,
+      "onlineMedian": 10.200000047683716,
+      "deltaMedian": 4.5
+    },
+    {
+      "seats": 3,
+      "character": "moonshine",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 1.5,
+      "onlineMedian": 7.200000047683716,
+      "deltaMedian": 5.700000047683716
+    },
+    {
+      "seats": 3,
+      "character": "moonshine",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.09999990463257,
+      "onlineMedian": 10.700000047683716,
+      "deltaMedian": -5.3999998569488525
+    },
+    {
+      "seats": 3,
+      "character": "moonshine",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 12.5,
+      "onlineMedian": 12.300000190734863,
+      "deltaMedian": -0.19999980926513672
+    },
+    {
+      "seats": 3,
+      "character": "moonshine",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 11.800000190734863,
+      "onlineMedian": 9.799999952316284,
+      "deltaMedian": -2.000000238418579
+    },
+    {
+      "seats": 3,
+      "character": "hulk-hoagie",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 14.5,
+      "onlineMedian": 6.099999904632568,
+      "deltaMedian": -8.400000095367432
+    },
+    {
+      "seats": 3,
+      "character": "hulk-hoagie",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 11.5,
+      "onlineMedian": 9.299999952316284,
+      "deltaMedian": -2.200000047683716
+    },
+    {
+      "seats": 3,
+      "character": "hulk-hoagie",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 3.5999999046325684,
+      "onlineMedian": 10.700000047683716,
+      "deltaMedian": 7.1000001430511475
+    },
+    {
+      "seats": 3,
+      "character": "hulk-hoagie",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 6.200000047683716,
+      "onlineMedian": 7.900000095367432,
+      "deltaMedian": 1.7000000476837158
+    },
+    {
+      "seats": 3,
+      "character": "hulk-hoagie",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 1.5,
+      "onlineMedian": 6.900000095367432,
+      "deltaMedian": 5.400000095367432
+    },
+    {
+      "seats": 3,
+      "character": "hulk-hoagie",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.09999990463257,
+      "onlineMedian": 10.700000047683716,
+      "deltaMedian": -5.3999998569488525
+    },
+    {
+      "seats": 3,
+      "character": "hulk-hoagie",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 12.900000095367432,
+      "onlineMedian": 8.599999904632568,
+      "deltaMedian": -4.300000190734863
+    },
+    {
+      "seats": 3,
+      "character": "hulk-hoagie",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 11.799999952316284,
+      "onlineMedian": 9.400000095367432,
+      "deltaMedian": -2.3999998569488525
+    },
+    {
+      "seats": 3,
+      "character": "mr-wrong",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 14.5,
+      "onlineMedian": 7.200000047683716,
+      "deltaMedian": -7.299999952316284
+    },
+    {
+      "seats": 3,
+      "character": "mr-wrong",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 11.600000143051147,
+      "onlineMedian": 10.900000095367432,
+      "deltaMedian": -0.7000000476837158
+    },
+    {
+      "seats": 3,
+      "character": "mr-wrong",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 4,
+      "onlineMedian": 8.5,
+      "deltaMedian": 4.5
+    },
+    {
+      "seats": 3,
+      "character": "mr-wrong",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 5.700000047683716,
+      "onlineMedian": 10.099999904632568,
+      "deltaMedian": 4.3999998569488525
+    },
+    {
+      "seats": 3,
+      "character": "mr-wrong",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 1.4000000953674316,
+      "onlineMedian": 7,
+      "deltaMedian": 5.599999904632568
+    },
+    {
+      "seats": 3,
+      "character": "mr-wrong",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.100000143051147,
+      "onlineMedian": 21.899999856948853,
+      "deltaMedian": 5.799999713897705
+    },
+    {
+      "seats": 3,
+      "character": "mr-wrong",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 12.400000095367432,
+      "onlineMedian": 15.400000095367432,
+      "deltaMedian": 3
+    },
+    {
+      "seats": 3,
+      "character": "mr-wrong",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 11.700000047683716,
+      "onlineMedian": 11.799999952316284,
+      "deltaMedian": 0.09999990463256836
+    },
+    {
+      "seats": 3,
+      "character": "loopy",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 9.200000047683716,
+      "onlineMedian": 5,
+      "deltaMedian": -4.200000047683716
+    },
+    {
+      "seats": 3,
+      "character": "loopy",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 3.200000047683716,
+      "onlineMedian": 8.899999856948853,
+      "deltaMedian": 5.699999809265137
+    },
+    {
+      "seats": 3,
+      "character": "loopy",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 11.5,
+      "onlineMedian": 8.299999952316284,
+      "deltaMedian": -3.200000047683716
+    },
+    {
+      "seats": 3,
+      "character": "loopy",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 15.099999904632568,
+      "onlineMedian": 8.5,
+      "deltaMedian": -6.599999904632568
+    },
+    {
+      "seats": 3,
+      "character": "loopy",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 7.700000047683716,
+      "onlineMedian": 13.299999952316284,
+      "deltaMedian": 5.599999904632568
+    },
+    {
+      "seats": 3,
+      "character": "loopy",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 7.299999952316284,
+      "onlineMedian": 10.700000047683716,
+      "deltaMedian": 3.4000000953674316
+    },
+    {
+      "seats": 3,
+      "character": "loopy",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16,
+      "onlineMedian": 8.400000095367432,
+      "deltaMedian": -7.599999904632568
+    },
+    {
+      "seats": 3,
+      "character": "loopy",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 3.5,
+      "onlineMedian": 12.200000047683716,
+      "deltaMedian": 8.700000047683716
+    },
+    {
+      "seats": 3,
+      "character": "mrs-tasselbottom",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 9.100000143051147,
+      "onlineMedian": 6.1000001430511475,
+      "deltaMedian": -3
+    },
+    {
+      "seats": 3,
+      "character": "mrs-tasselbottom",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 3.200000047683716,
+      "onlineMedian": 7.799999952316284,
+      "deltaMedian": 4.599999904632568
+    },
+    {
+      "seats": 3,
+      "character": "mrs-tasselbottom",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 11.600000143051147,
+      "onlineMedian": 8.099999904632568,
+      "deltaMedian": -3.500000238418579
+    },
+    {
+      "seats": 3,
+      "character": "mrs-tasselbottom",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 15,
+      "onlineMedian": 8.5,
+      "deltaMedian": -6.5
+    },
+    {
+      "seats": 3,
+      "character": "mrs-tasselbottom",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 7.699999809265137,
+      "onlineMedian": 10.799999952316284,
+      "deltaMedian": 3.1000001430511475
+    },
+    {
+      "seats": 3,
+      "character": "mrs-tasselbottom",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 7.200000047683716,
+      "onlineMedian": 8.200000047683716,
+      "deltaMedian": 1
+    },
+    {
+      "seats": 3,
+      "character": "mrs-tasselbottom",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16,
+      "onlineMedian": 8.400000095367432,
+      "deltaMedian": -7.599999904632568
+    },
+    {
+      "seats": 3,
+      "character": "mrs-tasselbottom",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 3.9000000953674316,
+      "onlineMedian": 11.799999952316284,
+      "deltaMedian": 7.8999998569488525
+    },
+    {
+      "seats": 3,
+      "character": "zane-corvo",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 9.100000143051147,
+      "onlineMedian": 10.799999952316284,
+      "deltaMedian": 1.6999998092651367
+    },
+    {
+      "seats": 3,
+      "character": "zane-corvo",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 3.200000047683716,
+      "onlineMedian": 7.799999952316284,
+      "deltaMedian": 4.599999904632568
+    },
+    {
+      "seats": 3,
+      "character": "zane-corvo",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 12.700000047683716,
+      "onlineMedian": 8.100000143051147,
+      "deltaMedian": -4.599999904632568
+    },
+    {
+      "seats": 3,
+      "character": "zane-corvo",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 15.099999904632568,
+      "onlineMedian": 8.299999952316284,
+      "deltaMedian": -6.799999952316284
+    },
+    {
+      "seats": 3,
+      "character": "zane-corvo",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 7.8999998569488525,
+      "onlineMedian": 13.099999904632568,
+      "deltaMedian": 5.200000047683716
+    },
+    {
+      "seats": 3,
+      "character": "zane-corvo",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 7.200000047683716,
+      "onlineMedian": 8,
+      "deltaMedian": 0.7999999523162842
+    },
+    {
+      "seats": 3,
+      "character": "zane-corvo",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.200000047683716,
+      "onlineMedian": 12.100000143051147,
+      "deltaMedian": -4.099999904632568
+    },
+    {
+      "seats": 3,
+      "character": "zane-corvo",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 3.5999999046325684,
+      "onlineMedian": 8.599999904632568,
+      "deltaMedian": 5
+    },
+    {
+      "seats": 3,
+      "character": "velvet-reply",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.299999952316284,
+      "onlineMedian": 12.299999952316284,
+      "deltaMedian": -4
+    },
+    {
+      "seats": 3,
+      "character": "velvet-reply",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 13.600000143051147,
+      "onlineMedian": 14.700000047683716,
+      "deltaMedian": 1.0999999046325684
+    },
+    {
+      "seats": 3,
+      "character": "velvet-reply",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 8.700000047683716,
+      "onlineMedian": 10.599999904632568,
+      "deltaMedian": 1.8999998569488525
+    },
+    {
+      "seats": 3,
+      "character": "velvet-reply",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 8.200000047683716,
+      "onlineMedian": 10.199999809265137,
+      "deltaMedian": 1.999999761581421
+    },
+    {
+      "seats": 3,
+      "character": "velvet-reply",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.799999952316284,
+      "onlineMedian": 11.5,
+      "deltaMedian": 0.7000000476837158
+    },
+    {
+      "seats": 3,
+      "character": "velvet-reply",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10,
+      "onlineMedian": 11.400000095367432,
+      "deltaMedian": 1.4000000953674316
+    },
+    {
+      "seats": 3,
+      "character": "velvet-reply",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 0.39999985694885254,
+      "onlineMedian": 12.899999856948853,
+      "deltaMedian": 12.5
+    },
+    {
+      "seats": 3,
+      "character": "velvet-reply",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 5,
+      "onlineMedian": 13.700000047683716,
+      "deltaMedian": 8.700000047683716
+    },
+    {
+      "seats": 4,
+      "character": "all-rounder",
+      "facing": 1,
+      "action": "Move",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 7.1000001430511475,
+      "onlineMedian": 11.200000047683716,
+      "deltaMedian": 4.099999904632568
+    },
+    {
+      "seats": 4,
+      "character": "all-rounder",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 11.299999952316284,
+      "onlineMedian": 9.400000095367432,
+      "deltaMedian": -1.8999998569488525
+    },
+    {
+      "seats": 4,
+      "character": "all-rounder",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 6.799999952316284,
+      "onlineMedian": 7.700000047683716,
+      "deltaMedian": 0.9000000953674316
+    },
+    {
+      "seats": 4,
+      "character": "all-rounder",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 9.699999809265137,
+      "onlineMedian": 9,
+      "deltaMedian": -0.6999998092651367
+    },
+    {
+      "seats": 4,
+      "character": "all-rounder",
+      "facing": -1,
+      "action": "Move",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 8,
+      "onlineMedian": 11.299999952316284,
+      "deltaMedian": 3.299999952316284
+    },
+    {
+      "seats": 4,
+      "character": "all-rounder",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 10.200000047683716,
+      "onlineMedian": 10.700000047683716,
+      "deltaMedian": 0.5
+    },
+    {
+      "seats": 4,
+      "character": "all-rounder",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 13.299999952316284,
+      "onlineMedian": 8.799999952316284,
+      "deltaMedian": -4.5
+    },
+    {
+      "seats": 4,
+      "character": "all-rounder",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 14.200000047683716,
+      "onlineMedian": 9.299999952316284,
+      "deltaMedian": -4.900000095367432
+    },
+    {
+      "seats": 4,
+      "character": "abe-lincoln",
+      "facing": 1,
+      "action": "Move",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 7,
+      "onlineMedian": 11.100000143051147,
+      "deltaMedian": 4.1000001430511475
+    },
+    {
+      "seats": 4,
+      "character": "abe-lincoln",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 11.5,
+      "onlineMedian": 9.299999952316284,
+      "deltaMedian": -2.200000047683716
+    },
+    {
+      "seats": 4,
+      "character": "abe-lincoln",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 7,
+      "onlineMedian": 10.299999952316284,
+      "deltaMedian": 3.299999952316284
+    },
+    {
+      "seats": 4,
+      "character": "abe-lincoln",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 9.900000095367432,
+      "onlineMedian": 9,
+      "deltaMedian": -0.9000000953674316
+    },
+    {
+      "seats": 4,
+      "character": "abe-lincoln",
+      "facing": -1,
+      "action": "Move",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 7.900000095367432,
+      "onlineMedian": 11.200000047683716,
+      "deltaMedian": 3.299999952316284
+    },
+    {
+      "seats": 4,
+      "character": "abe-lincoln",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 10.5,
+      "onlineMedian": 14.299999952316284,
+      "deltaMedian": 3.799999952316284
+    },
+    {
+      "seats": 4,
+      "character": "abe-lincoln",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 13.299999952316284,
+      "onlineMedian": 8.099999904632568,
+      "deltaMedian": -5.200000047683716
+    },
+    {
+      "seats": 4,
+      "character": "abe-lincoln",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 14.299999952316284,
+      "onlineMedian": 11.400000095367432,
+      "deltaMedian": -2.8999998569488525
+    },
+    {
+      "seats": 4,
+      "character": "swift",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 6.700000047683716,
+      "onlineMedian": 7.700000047683716,
+      "deltaMedian": 1
+    },
+    {
+      "seats": 4,
+      "character": "swift",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 25.700000047683716,
+      "onlineMedian": 5.400000095367432,
+      "deltaMedian": -20.299999952316284
+    },
+    {
+      "seats": 4,
+      "character": "swift",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 5.200000047683716,
+      "onlineMedian": 13.100000143051147,
+      "deltaMedian": 7.900000095367432
+    },
+    {
+      "seats": 4,
+      "character": "swift",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 9.599999904632568,
+      "onlineMedian": 5.799999952316284,
+      "deltaMedian": -3.799999952316284
+    },
+    {
+      "seats": 4,
+      "character": "swift",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 3.9000000953674316,
+      "onlineMedian": 9.599999904632568,
+      "deltaMedian": 5.699999809265137
+    },
+    {
+      "seats": 4,
+      "character": "swift",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 1.2999999523162842,
+      "onlineMedian": 14.700000047683716,
+      "deltaMedian": 13.400000095367432
+    },
+    {
+      "seats": 4,
+      "character": "swift",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 13.400000095367432,
+      "onlineMedian": 7.699999809265137,
+      "deltaMedian": -5.700000286102295
+    },
+    {
+      "seats": 4,
+      "character": "swift",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 14.200000047683716,
+      "onlineMedian": 16.09999990463257,
+      "deltaMedian": 1.8999998569488525
+    },
+    {
+      "seats": 4,
+      "character": "moonshine",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 6.700000047683716,
+      "onlineMedian": 10,
+      "deltaMedian": 3.299999952316284
+    },
+    {
+      "seats": 4,
+      "character": "moonshine",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 8.700000047683716,
+      "onlineMedian": 8.5,
+      "deltaMedian": -0.20000004768371582
+    },
+    {
+      "seats": 4,
+      "character": "moonshine",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 5.099999904632568,
+      "onlineMedian": 15.700000047683716,
+      "deltaMedian": 10.600000143051147
+    },
+    {
+      "seats": 4,
+      "character": "moonshine",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 9.699999809265137,
+      "onlineMedian": 8.700000047683716,
+      "deltaMedian": -0.9999997615814209
+    },
+    {
+      "seats": 4,
+      "character": "moonshine",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 4,
+      "onlineMedian": 11.299999952316284,
+      "deltaMedian": 7.299999952316284
+    },
+    {
+      "seats": 4,
+      "character": "moonshine",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 1.2999999523162842,
+      "onlineMedian": 10.400000095367432,
+      "deltaMedian": 9.100000143051147
+    },
+    {
+      "seats": 4,
+      "character": "moonshine",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 13.299999952316284,
+      "onlineMedian": 7.5,
+      "deltaMedian": -5.799999952316284
+    },
+    {
+      "seats": 4,
+      "character": "moonshine",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 14,
+      "onlineMedian": 10.699999809265137,
+      "deltaMedian": -3.3000001907348633
+    },
+    {
+      "seats": 4,
+      "character": "hulk-hoagie",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 12,
+      "onlineMedian": 7.199999809265137,
+      "deltaMedian": -4.800000190734863
+    },
+    {
+      "seats": 4,
+      "character": "hulk-hoagie",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.799999952316284,
+      "onlineMedian": 7.799999952316284,
+      "deltaMedian": -9
+    },
+    {
+      "seats": 4,
+      "character": "hulk-hoagie",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.300000190734863,
+      "onlineMedian": 9.199999809265137,
+      "deltaMedian": -1.1000003814697266
+    },
+    {
+      "seats": 4,
+      "character": "hulk-hoagie",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.59999990463257,
+      "onlineMedian": 6.200000047683716,
+      "deltaMedian": -10.399999856948853
+    },
+    {
+      "seats": 4,
+      "character": "hulk-hoagie",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 13.900000095367432,
+      "onlineMedian": 13.200000047683716,
+      "deltaMedian": -0.7000000476837158
+    },
+    {
+      "seats": 4,
+      "character": "hulk-hoagie",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 14.900000095367432,
+      "onlineMedian": 12.099999904632568,
+      "deltaMedian": -2.8000001907348633
+    },
+    {
+      "seats": 4,
+      "character": "hulk-hoagie",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 8.600000143051147,
+      "onlineMedian": 10.899999856948853,
+      "deltaMedian": 2.299999713897705
+    },
+    {
+      "seats": 4,
+      "character": "hulk-hoagie",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.299999952316284,
+      "onlineMedian": 11.300000190734863,
+      "deltaMedian": -4.999999761581421
+    },
+    {
+      "seats": 4,
+      "character": "mr-wrong",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 12,
+      "onlineMedian": 7.299999952316284,
+      "deltaMedian": -4.700000047683716
+    },
+    {
+      "seats": 4,
+      "character": "mr-wrong",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 17,
+      "onlineMedian": 8,
+      "deltaMedian": -9
+    },
+    {
+      "seats": 4,
+      "character": "mr-wrong",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.099999904632568,
+      "onlineMedian": 6.799999952316284,
+      "deltaMedian": -3.299999952316284
+    },
+    {
+      "seats": 4,
+      "character": "mr-wrong",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.90000009536743,
+      "onlineMedian": 10.5,
+      "deltaMedian": -6.400000095367432
+    },
+    {
+      "seats": 4,
+      "character": "mr-wrong",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 13.799999952316284,
+      "onlineMedian": 12.200000047683716,
+      "deltaMedian": -1.5999999046325684
+    },
+    {
+      "seats": 4,
+      "character": "mr-wrong",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 14.900000095367432,
+      "onlineMedian": 18.100000143051147,
+      "deltaMedian": 3.200000047683716
+    },
+    {
+      "seats": 4,
+      "character": "mr-wrong",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 8.5,
+      "onlineMedian": 10.799999952316284,
+      "deltaMedian": 2.299999952316284
+    },
+    {
+      "seats": 4,
+      "character": "mr-wrong",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.700000047683716,
+      "onlineMedian": 6.300000190734863,
+      "deltaMedian": -10.399999856948853
+    },
+    {
+      "seats": 4,
+      "character": "loopy",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 12,
+      "onlineMedian": 7.099999904632568,
+      "deltaMedian": -4.900000095367432
+    },
+    {
+      "seats": 4,
+      "character": "loopy",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.800000190734863,
+      "onlineMedian": 10.200000047683716,
+      "deltaMedian": -6.6000001430511475
+    },
+    {
+      "seats": 4,
+      "character": "loopy",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.100000143051147,
+      "onlineMedian": 5.799999952316284,
+      "deltaMedian": -4.300000190734863
+    },
+    {
+      "seats": 4,
+      "character": "loopy",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.600000143051147,
+      "onlineMedian": 7.900000095367432,
+      "deltaMedian": -8.700000047683716
+    },
+    {
+      "seats": 4,
+      "character": "loopy",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 13.900000095367432,
+      "onlineMedian": 9.400000095367432,
+      "deltaMedian": -4.5
+    },
+    {
+      "seats": 4,
+      "character": "loopy",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 14.700000047683716,
+      "onlineMedian": 13,
+      "deltaMedian": -1.7000000476837158
+    },
+    {
+      "seats": 4,
+      "character": "loopy",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 8.5,
+      "onlineMedian": 10.700000047683716,
+      "deltaMedian": 2.200000047683716
+    },
+    {
+      "seats": 4,
+      "character": "loopy",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 17,
+      "onlineMedian": 4.700000047683716,
+      "deltaMedian": -12.299999952316284
+    },
+    {
+      "seats": 4,
+      "character": "mrs-tasselbottom",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 11.799999952316284,
+      "onlineMedian": 7,
+      "deltaMedian": -4.799999952316284
+    },
+    {
+      "seats": 4,
+      "character": "mrs-tasselbottom",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.90000009536743,
+      "onlineMedian": 9.799999952316284,
+      "deltaMedian": -7.1000001430511475
+    },
+    {
+      "seats": 4,
+      "character": "mrs-tasselbottom",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10,
+      "onlineMedian": 6.199999809265137,
+      "deltaMedian": -3.8000001907348633
+    },
+    {
+      "seats": 4,
+      "character": "mrs-tasselbottom",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.899999856948853,
+      "onlineMedian": 6.1000001430511475,
+      "deltaMedian": -10.799999713897705
+    },
+    {
+      "seats": 4,
+      "character": "mrs-tasselbottom",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 14.100000143051147,
+      "onlineMedian": 12,
+      "deltaMedian": -2.1000001430511475
+    },
+    {
+      "seats": 4,
+      "character": "mrs-tasselbottom",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 14.799999952316284,
+      "onlineMedian": 19.399999856948853,
+      "deltaMedian": 4.599999904632568
+    },
+    {
+      "seats": 4,
+      "character": "mrs-tasselbottom",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 8.399999856948853,
+      "onlineMedian": 10.400000095367432,
+      "deltaMedian": 2.000000238418579
+    },
+    {
+      "seats": 4,
+      "character": "mrs-tasselbottom",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.600000143051147,
+      "onlineMedian": 8.5,
+      "deltaMedian": -8.100000143051147
+    },
+    {
+      "seats": 4,
+      "character": "zane-corvo",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 7.1000001430511475,
+      "onlineMedian": 11.799999952316284,
+      "deltaMedian": 4.699999809265137
+    },
+    {
+      "seats": 4,
+      "character": "zane-corvo",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 11.599999904632568,
+      "onlineMedian": 14.099999904632568,
+      "deltaMedian": 2.5
+    },
+    {
+      "seats": 4,
+      "character": "zane-corvo",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 7,
+      "onlineMedian": 10.599999904632568,
+      "deltaMedian": 3.5999999046325684
+    },
+    {
+      "seats": 4,
+      "character": "zane-corvo",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 9.599999904632568,
+      "onlineMedian": 10.299999952316284,
+      "deltaMedian": 0.7000000476837158
+    },
+    {
+      "seats": 4,
+      "character": "zane-corvo",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 8,
+      "onlineMedian": 12.800000190734863,
+      "deltaMedian": 4.800000190734863
+    },
+    {
+      "seats": 4,
+      "character": "zane-corvo",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.100000143051147,
+      "onlineMedian": 12.799999952316284,
+      "deltaMedian": 2.6999998092651367
+    },
+    {
+      "seats": 4,
+      "character": "zane-corvo",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 6.599999904632568,
+      "onlineMedian": 9.599999904632568,
+      "deltaMedian": 3
+    },
+    {
+      "seats": 4,
+      "character": "zane-corvo",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 7.599999904632568,
+      "onlineMedian": 11.799999952316284,
+      "deltaMedian": 4.200000047683716
+    },
+    {
+      "seats": 4,
+      "character": "velvet-reply",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 7,
+      "onlineMedian": 11.5,
+      "deltaMedian": 4.5
+    },
+    {
+      "seats": 4,
+      "character": "velvet-reply",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 11.5,
+      "onlineMedian": 13.299999952316284,
+      "deltaMedian": 1.7999999523162842
+    },
+    {
+      "seats": 4,
+      "character": "velvet-reply",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 6.900000095367432,
+      "onlineMedian": 10.5,
+      "deltaMedian": 3.5999999046325684
+    },
+    {
+      "seats": 4,
+      "character": "velvet-reply",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 9.599999904632568,
+      "onlineMedian": 8.700000047683716,
+      "deltaMedian": -0.8999998569488525
+    },
+    {
+      "seats": 4,
+      "character": "velvet-reply",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 7.900000095367432,
+      "onlineMedian": 11.200000047683716,
+      "deltaMedian": 3.299999952316284
+    },
+    {
+      "seats": 4,
+      "character": "velvet-reply",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.100000143051147,
+      "onlineMedian": 21.5,
+      "deltaMedian": 11.399999856948853
+    },
+    {
+      "seats": 4,
+      "character": "velvet-reply",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 6.599999904632568,
+      "onlineMedian": 7,
+      "deltaMedian": 0.40000009536743164
+    },
+    {
+      "seats": 4,
+      "character": "velvet-reply",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 7.5,
+      "onlineMedian": 16.700000047683716,
+      "deltaMedian": 9.200000047683716
+    }
+  ],
+  "orderingViolations": [],
+  "unrecoveredEdges": [],
+  "convergence": {
+    "passed": 48,
+    "total": 48
+  },
+  "recovery": {
+    "resyncs": 0,
+    "hardRecoveries": 0
+  },
+  "preupload": [
+    {
+      "case": "local-0-2p-0",
+      "seat": 0,
+      "count": 9,
+      "ms": 113
+    },
+    {
+      "case": "local-0-2p-0",
+      "seat": 1,
+      "count": 9,
+      "ms": 85.70000004768372
+    },
+    {
+      "case": "local-0-2p-2",
+      "seat": 0,
+      "count": 6,
+      "ms": 56
+    },
+    {
+      "case": "local-0-2p-2",
+      "seat": 1,
+      "count": 6,
+      "ms": 52.5
+    },
+    {
+      "case": "local-0-2p-4",
+      "seat": 0,
+      "count": 5,
+      "ms": 34.799999952316284
+    },
+    {
+      "case": "local-0-2p-4",
+      "seat": 1,
+      "count": 5,
+      "ms": 61
+    },
+    {
+      "case": "local-0-2p-6",
+      "seat": 0,
+      "count": 7,
+      "ms": 57.299999952316284
+    },
+    {
+      "case": "local-0-2p-6",
+      "seat": 1,
+      "count": 7,
+      "ms": 59.19999980926514
+    },
+    {
+      "case": "local-0-2p-8",
+      "seat": 0,
+      "count": 4,
+      "ms": 43.299999952316284
+    },
+    {
+      "case": "local-0-2p-8",
+      "seat": 1,
+      "count": 4,
+      "ms": 41.299999952316284
+    },
+    {
+      "case": "local-0-3p-0",
+      "seat": 0,
+      "count": 13,
+      "ms": 95.79999995231628
+    },
+    {
+      "case": "local-0-3p-0",
+      "seat": 1,
+      "count": 13,
+      "ms": 92.79999995231628
+    },
+    {
+      "case": "local-0-3p-0",
+      "seat": 2,
+      "count": 13,
+      "ms": 92.20000004768372
+    },
+    {
+      "case": "local-0-3p-3",
+      "seat": 0,
+      "count": 7,
+      "ms": 51.700000047683716
+    },
+    {
+      "case": "local-0-3p-3",
+      "seat": 1,
+      "count": 7,
+      "ms": 60.5
+    },
+    {
+      "case": "local-0-3p-3",
+      "seat": 2,
+      "count": 7,
+      "ms": 56.80000019073486
+    },
+    {
+      "case": "local-0-3p-6",
+      "seat": 0,
+      "count": 9,
+      "ms": 74.40000009536743
+    },
+    {
+      "case": "local-0-3p-6",
+      "seat": 1,
+      "count": 9,
+      "ms": 69.59999990463257
+    },
+    {
+      "case": "local-0-3p-6",
+      "seat": 2,
+      "count": 9,
+      "ms": 72.70000004768372
+    },
+    {
+      "case": "local-0-3p-9",
+      "seat": 0,
+      "count": 11,
+      "ms": 84.79999995231628
+    },
+    {
+      "case": "local-0-3p-9",
+      "seat": 1,
+      "count": 11,
+      "ms": 82.59999990463257
+    },
+    {
+      "case": "local-0-3p-9",
+      "seat": 2,
+      "count": 11,
+      "ms": 67.79999995231628
+    },
+    {
+      "case": "local-0-4p-0",
+      "seat": 0,
+      "count": 15,
+      "ms": 94
+    },
+    {
+      "case": "local-0-4p-0",
+      "seat": 1,
+      "count": 15,
+      "ms": 103.09999990463257
+    },
+    {
+      "case": "local-0-4p-0",
+      "seat": 2,
+      "count": 15,
+      "ms": 116.40000009536743
+    },
+    {
+      "case": "local-0-4p-0",
+      "seat": 3,
+      "count": 15,
+      "ms": 121.79999995231628
+    },
+    {
+      "case": "local-0-4p-4",
+      "seat": 0,
+      "count": 12,
+      "ms": 85.10000014305115
+    },
+    {
+      "case": "local-0-4p-4",
+      "seat": 1,
+      "count": 12,
+      "ms": 92.09999990463257
+    },
+    {
+      "case": "local-0-4p-4",
+      "seat": 2,
+      "count": 12,
+      "ms": 78.10000014305115
+    },
+    {
+      "case": "local-0-4p-4",
+      "seat": 3,
+      "count": 12,
+      "ms": 102.09999990463257
+    },
+    {
+      "case": "local-0-4p-8",
+      "seat": 0,
+      "count": 13,
+      "ms": 90.20000004768372
+    },
+    {
+      "case": "local-0-4p-8",
+      "seat": 1,
+      "count": 13,
+      "ms": 83
+    },
+    {
+      "case": "local-0-4p-8",
+      "seat": 2,
+      "count": 13,
+      "ms": 78.89999985694885
+    },
+    {
+      "case": "local-0-4p-8",
+      "seat": 3,
+      "count": 13,
+      "ms": 109.09999990463257
+    },
+    {
+      "case": "online-17-2p-0",
+      "seat": 0,
+      "count": 9,
+      "ms": 78.09999990463257
+    },
+    {
+      "case": "online-17-2p-0",
+      "seat": 1,
+      "count": 9,
+      "ms": 53.700000047683716
+    },
+    {
+      "case": "online-17-2p-2",
+      "seat": 0,
+      "count": 6,
+      "ms": 68.20000004768372
+    },
+    {
+      "case": "online-17-2p-2",
+      "seat": 1,
+      "count": 6,
+      "ms": 39
+    },
+    {
+      "case": "online-17-2p-4",
+      "seat": 0,
+      "count": 5,
+      "ms": 51.09999990463257
+    },
+    {
+      "case": "online-17-2p-4",
+      "seat": 1,
+      "count": 5,
+      "ms": 55.200000047683716
+    },
+    {
+      "case": "online-17-2p-6",
+      "seat": 0,
+      "count": 7,
+      "ms": 53.89999985694885
+    },
+    {
+      "case": "online-17-2p-6",
+      "seat": 1,
+      "count": 7,
+      "ms": 56.89999985694885
+    },
+    {
+      "case": "online-17-2p-8",
+      "seat": 0,
+      "count": 4,
+      "ms": 44
+    },
+    {
+      "case": "online-17-2p-8",
+      "seat": 1,
+      "count": 4,
+      "ms": 43.39999985694885
+    },
+    {
+      "case": "online-17-3p-0",
+      "seat": 0,
+      "count": 13,
+      "ms": 126.5
+    },
+    {
+      "case": "online-17-3p-0",
+      "seat": 1,
+      "count": 13,
+      "ms": 116.79999995231628
+    },
+    {
+      "case": "online-17-3p-0",
+      "seat": 2,
+      "count": 13,
+      "ms": 143.29999995231628
+    },
+    {
+      "case": "online-17-3p-3",
+      "seat": 0,
+      "count": 7,
+      "ms": 76.30000019073486
+    },
+    {
+      "case": "online-17-3p-3",
+      "seat": 1,
+      "count": 7,
+      "ms": 68.89999985694885
+    },
+    {
+      "case": "online-17-3p-3",
+      "seat": 2,
+      "count": 7,
+      "ms": 84.5
+    },
+    {
+      "case": "online-17-3p-6",
+      "seat": 0,
+      "count": 9,
+      "ms": 63.299999952316284
+    },
+    {
+      "case": "online-17-3p-6",
+      "seat": 1,
+      "count": 9,
+      "ms": 67.29999995231628
+    },
+    {
+      "case": "online-17-3p-6",
+      "seat": 2,
+      "count": 9,
+      "ms": 81.70000004768372
+    },
+    {
+      "case": "online-17-3p-9",
+      "seat": 0,
+      "count": 11,
+      "ms": 71.39999985694885
+    },
+    {
+      "case": "online-17-3p-9",
+      "seat": 1,
+      "count": 11,
+      "ms": 73.20000004768372
+    },
+    {
+      "case": "online-17-3p-9",
+      "seat": 2,
+      "count": 11,
+      "ms": 76.79999995231628
+    },
+    {
+      "case": "online-17-4p-0",
+      "seat": 0,
+      "count": 15,
+      "ms": 84.90000009536743
+    },
+    {
+      "case": "online-17-4p-0",
+      "seat": 1,
+      "count": 15,
+      "ms": 102.89999985694885
+    },
+    {
+      "case": "online-17-4p-0",
+      "seat": 2,
+      "count": 15,
+      "ms": 121.40000009536743
+    },
+    {
+      "case": "online-17-4p-0",
+      "seat": 3,
+      "count": 15,
+      "ms": 170.70000004768372
+    },
+    {
+      "case": "online-17-4p-4",
+      "seat": 0,
+      "count": 12,
+      "ms": 84.20000004768372
+    },
+    {
+      "case": "online-17-4p-4",
+      "seat": 1,
+      "count": 12,
+      "ms": 88.10000014305115
+    },
+    {
+      "case": "online-17-4p-4",
+      "seat": 2,
+      "count": 12,
+      "ms": 78
+    },
+    {
+      "case": "online-17-4p-4",
+      "seat": 3,
+      "count": 12,
+      "ms": 91.20000004768372
+    },
+    {
+      "case": "online-17-4p-8",
+      "seat": 0,
+      "count": 13,
+      "ms": 81.70000004768372
+    },
+    {
+      "case": "online-17-4p-8",
+      "seat": 1,
+      "count": 13,
+      "ms": 85.19999980926514
+    },
+    {
+      "case": "online-17-4p-8",
+      "seat": 2,
+      "count": 13,
+      "ms": 90.29999995231628
+    },
+    {
+      "case": "online-17-4p-8",
+      "seat": 3,
+      "count": 13,
+      "ms": 96.29999995231628
+    },
+    {
+      "case": "online-83-2p-0",
+      "seat": 0,
+      "count": 9,
+      "ms": 79.70000004768372
+    },
+    {
+      "case": "online-83-2p-0",
+      "seat": 1,
+      "count": 9,
+      "ms": 64
+    },
+    {
+      "case": "online-83-2p-2",
+      "seat": 0,
+      "count": 6,
+      "ms": 53.39999985694885
+    },
+    {
+      "case": "online-83-2p-2",
+      "seat": 1,
+      "count": 6,
+      "ms": 47.5
+    },
+    {
+      "case": "online-83-2p-4",
+      "seat": 0,
+      "count": 5,
+      "ms": 49.09999990463257
+    },
+    {
+      "case": "online-83-2p-4",
+      "seat": 1,
+      "count": 5,
+      "ms": 53
+    },
+    {
+      "case": "online-83-2p-6",
+      "seat": 0,
+      "count": 7,
+      "ms": 50.799999952316284
+    },
+    {
+      "case": "online-83-2p-6",
+      "seat": 1,
+      "count": 7,
+      "ms": 62.5
+    },
+    {
+      "case": "online-83-2p-8",
+      "seat": 0,
+      "count": 4,
+      "ms": 33.59999990463257
+    },
+    {
+      "case": "online-83-2p-8",
+      "seat": 1,
+      "count": 4,
+      "ms": 38.60000014305115
+    },
+    {
+      "case": "online-83-3p-0",
+      "seat": 0,
+      "count": 13,
+      "ms": 87.69999980926514
+    },
+    {
+      "case": "online-83-3p-0",
+      "seat": 1,
+      "count": 13,
+      "ms": 74.20000004768372
+    },
+    {
+      "case": "online-83-3p-0",
+      "seat": 2,
+      "count": 13,
+      "ms": 96.29999995231628
+    },
+    {
+      "case": "online-83-3p-3",
+      "seat": 0,
+      "count": 7,
+      "ms": 67.89999985694885
+    },
+    {
+      "case": "online-83-3p-3",
+      "seat": 1,
+      "count": 7,
+      "ms": 52.5
+    },
+    {
+      "case": "online-83-3p-3",
+      "seat": 2,
+      "count": 7,
+      "ms": 49.40000009536743
+    },
+    {
+      "case": "online-83-3p-6",
+      "seat": 0,
+      "count": 9,
+      "ms": 74.5
+    },
+    {
+      "case": "online-83-3p-6",
+      "seat": 1,
+      "count": 9,
+      "ms": 72.90000009536743
+    },
+    {
+      "case": "online-83-3p-6",
+      "seat": 2,
+      "count": 9,
+      "ms": 76.29999995231628
+    },
+    {
+      "case": "online-83-3p-9",
+      "seat": 0,
+      "count": 11,
+      "ms": 75.29999995231628
+    },
+    {
+      "case": "online-83-3p-9",
+      "seat": 1,
+      "count": 11,
+      "ms": 79.20000004768372
+    },
+    {
+      "case": "online-83-3p-9",
+      "seat": 2,
+      "count": 11,
+      "ms": 75.20000004768372
+    },
+    {
+      "case": "online-83-4p-0",
+      "seat": 0,
+      "count": 15,
+      "ms": 100.09999990463257
+    },
+    {
+      "case": "online-83-4p-0",
+      "seat": 1,
+      "count": 15,
+      "ms": 92.59999990463257
+    },
+    {
+      "case": "online-83-4p-0",
+      "seat": 2,
+      "count": 15,
+      "ms": 111.09999990463257
+    },
+    {
+      "case": "online-83-4p-0",
+      "seat": 3,
+      "count": 15,
+      "ms": 110.09999990463257
+    },
+    {
+      "case": "online-83-4p-4",
+      "seat": 0,
+      "count": 12,
+      "ms": 79.89999985694885
+    },
+    {
+      "case": "online-83-4p-4",
+      "seat": 1,
+      "count": 12,
+      "ms": 90.59999990463257
+    },
+    {
+      "case": "online-83-4p-4",
+      "seat": 2,
+      "count": 12,
+      "ms": 77.5
+    },
+    {
+      "case": "online-83-4p-4",
+      "seat": 3,
+      "count": 12,
+      "ms": 84.79999995231628
+    },
+    {
+      "case": "online-83-4p-8",
+      "seat": 0,
+      "count": 13,
+      "ms": 94.5
+    },
+    {
+      "case": "online-83-4p-8",
+      "seat": 1,
+      "count": 13,
+      "ms": 78.59999990463257
+    },
+    {
+      "case": "online-83-4p-8",
+      "seat": 2,
+      "count": 13,
+      "ms": 89
+    },
+    {
+      "case": "online-83-4p-8",
+      "seat": 3,
+      "count": 13,
+      "ms": 87.89999985694885
+    },
+    {
+      "case": "online-211-2p-0",
+      "seat": 0,
+      "count": 9,
+      "ms": 69.70000004768372
+    },
+    {
+      "case": "online-211-2p-0",
+      "seat": 1,
+      "count": 9,
+      "ms": 72.10000014305115
+    },
+    {
+      "case": "online-211-2p-2",
+      "seat": 0,
+      "count": 6,
+      "ms": 51.200000047683716
+    },
+    {
+      "case": "online-211-2p-2",
+      "seat": 1,
+      "count": 6,
+      "ms": 50.39999985694885
+    },
+    {
+      "case": "online-211-2p-4",
+      "seat": 0,
+      "count": 5,
+      "ms": 47.700000047683716
+    },
+    {
+      "case": "online-211-2p-4",
+      "seat": 1,
+      "count": 5,
+      "ms": 49.799999952316284
+    },
+    {
+      "case": "online-211-2p-6",
+      "seat": 0,
+      "count": 7,
+      "ms": 46.799999952316284
+    },
+    {
+      "case": "online-211-2p-6",
+      "seat": 1,
+      "count": 7,
+      "ms": 61.200000047683716
+    },
+    {
+      "case": "online-211-2p-8",
+      "seat": 0,
+      "count": 4,
+      "ms": 50.299999952316284
+    },
+    {
+      "case": "online-211-2p-8",
+      "seat": 1,
+      "count": 4,
+      "ms": 44.90000009536743
+    },
+    {
+      "case": "online-211-3p-0",
+      "seat": 0,
+      "count": 13,
+      "ms": 82.30000019073486
+    },
+    {
+      "case": "online-211-3p-0",
+      "seat": 1,
+      "count": 13,
+      "ms": 95
+    },
+    {
+      "case": "online-211-3p-0",
+      "seat": 2,
+      "count": 13,
+      "ms": 99.59999990463257
+    },
+    {
+      "case": "online-211-3p-3",
+      "seat": 0,
+      "count": 7,
+      "ms": 53.40000009536743
+    },
+    {
+      "case": "online-211-3p-3",
+      "seat": 1,
+      "count": 7,
+      "ms": 53
+    },
+    {
+      "case": "online-211-3p-3",
+      "seat": 2,
+      "count": 7,
+      "ms": 55.69999980926514
+    },
+    {
+      "case": "online-211-3p-6",
+      "seat": 0,
+      "count": 9,
+      "ms": 70
+    },
+    {
+      "case": "online-211-3p-6",
+      "seat": 1,
+      "count": 9,
+      "ms": 57.799999952316284
+    },
+    {
+      "case": "online-211-3p-6",
+      "seat": 2,
+      "count": 9,
+      "ms": 58.200000047683716
+    },
+    {
+      "case": "online-211-3p-9",
+      "seat": 0,
+      "count": 11,
+      "ms": 76.20000004768372
+    },
+    {
+      "case": "online-211-3p-9",
+      "seat": 1,
+      "count": 11,
+      "ms": 70.39999985694885
+    },
+    {
+      "case": "online-211-3p-9",
+      "seat": 2,
+      "count": 11,
+      "ms": 80.59999990463257
+    },
+    {
+      "case": "online-211-4p-0",
+      "seat": 0,
+      "count": 15,
+      "ms": 105.20000004768372
+    },
+    {
+      "case": "online-211-4p-0",
+      "seat": 1,
+      "count": 15,
+      "ms": 103.60000014305115
+    },
+    {
+      "case": "online-211-4p-0",
+      "seat": 2,
+      "count": 15,
+      "ms": 108.69999980926514
+    },
+    {
+      "case": "online-211-4p-0",
+      "seat": 3,
+      "count": 15,
+      "ms": 96.90000009536743
+    },
+    {
+      "case": "online-211-4p-4",
+      "seat": 0,
+      "count": 12,
+      "ms": 79.89999985694885
+    },
+    {
+      "case": "online-211-4p-4",
+      "seat": 1,
+      "count": 12,
+      "ms": 85.19999980926514
+    },
+    {
+      "case": "online-211-4p-4",
+      "seat": 2,
+      "count": 12,
+      "ms": 77.20000004768372
+    },
+    {
+      "case": "online-211-4p-4",
+      "seat": 3,
+      "count": 12,
+      "ms": 93.5
+    },
+    {
+      "case": "online-211-4p-8",
+      "seat": 0,
+      "count": 13,
+      "ms": 76.5
+    },
+    {
+      "case": "online-211-4p-8",
+      "seat": 1,
+      "count": 13,
+      "ms": 89.59999990463257
+    },
+    {
+      "case": "online-211-4p-8",
+      "seat": 2,
+      "count": 13,
+      "ms": 94.89999985694885
+    },
+    {
+      "case": "online-211-4p-8",
+      "seat": 3,
+      "count": 13,
+      "ms": 87.69999980926514
+    },
+    {
+      "case": "online-84-2p-0",
+      "seat": 0,
+      "count": 9,
+      "ms": 67.30000019073486
+    },
+    {
+      "case": "online-84-2p-0",
+      "seat": 1,
+      "count": 9,
+      "ms": 61.10000014305115
+    },
+    {
+      "case": "online-84-2p-2",
+      "seat": 0,
+      "count": 6,
+      "ms": 57.10000014305115
+    },
+    {
+      "case": "online-84-2p-2",
+      "seat": 1,
+      "count": 6,
+      "ms": 48.299999952316284
+    },
+    {
+      "case": "online-84-2p-4",
+      "seat": 0,
+      "count": 5,
+      "ms": 54.700000047683716
+    },
+    {
+      "case": "online-84-2p-4",
+      "seat": 1,
+      "count": 5,
+      "ms": 44.700000047683716
+    },
+    {
+      "case": "online-84-2p-6",
+      "seat": 0,
+      "count": 7,
+      "ms": 51.299999952316284
+    },
+    {
+      "case": "online-84-2p-6",
+      "seat": 1,
+      "count": 7,
+      "ms": 61.19999980926514
+    },
+    {
+      "case": "online-84-2p-8",
+      "seat": 0,
+      "count": 4,
+      "ms": 50.5
+    },
+    {
+      "case": "online-84-2p-8",
+      "seat": 1,
+      "count": 4,
+      "ms": 36
+    },
+    {
+      "case": "online-84-3p-0",
+      "seat": 0,
+      "count": 13,
+      "ms": 89.20000004768372
+    },
+    {
+      "case": "online-84-3p-0",
+      "seat": 1,
+      "count": 13,
+      "ms": 83.59999990463257
+    },
+    {
+      "case": "online-84-3p-0",
+      "seat": 2,
+      "count": 13,
+      "ms": 92.79999995231628
+    },
+    {
+      "case": "online-84-3p-3",
+      "seat": 0,
+      "count": 7,
+      "ms": 48.09999990463257
+    },
+    {
+      "case": "online-84-3p-3",
+      "seat": 1,
+      "count": 7,
+      "ms": 57.799999952316284
+    },
+    {
+      "case": "online-84-3p-3",
+      "seat": 2,
+      "count": 7,
+      "ms": 51.799999952316284
+    },
+    {
+      "case": "online-84-3p-6",
+      "seat": 0,
+      "count": 9,
+      "ms": 72.40000009536743
+    },
+    {
+      "case": "online-84-3p-6",
+      "seat": 1,
+      "count": 9,
+      "ms": 62
+    },
+    {
+      "case": "online-84-3p-6",
+      "seat": 2,
+      "count": 9,
+      "ms": 69.29999995231628
+    },
+    {
+      "case": "online-84-3p-9",
+      "seat": 0,
+      "count": 11,
+      "ms": 75.20000004768372
+    },
+    {
+      "case": "online-84-3p-9",
+      "seat": 1,
+      "count": 11,
+      "ms": 68.39999985694885
+    },
+    {
+      "case": "online-84-3p-9",
+      "seat": 2,
+      "count": 11,
+      "ms": 83.20000004768372
+    },
+    {
+      "case": "online-84-4p-0",
+      "seat": 0,
+      "count": 15,
+      "ms": 95.39999985694885
+    },
+    {
+      "case": "online-84-4p-0",
+      "seat": 1,
+      "count": 15,
+      "ms": 101.89999985694885
+    },
+    {
+      "case": "online-84-4p-0",
+      "seat": 2,
+      "count": 15,
+      "ms": 102.5
+    },
+    {
+      "case": "online-84-4p-0",
+      "seat": 3,
+      "count": 15,
+      "ms": 90.09999990463257
+    },
+    {
+      "case": "online-84-4p-4",
+      "seat": 0,
+      "count": 12,
+      "ms": 80
+    },
+    {
+      "case": "online-84-4p-4",
+      "seat": 1,
+      "count": 12,
+      "ms": 83.60000014305115
+    },
+    {
+      "case": "online-84-4p-4",
+      "seat": 2,
+      "count": 12,
+      "ms": 82.39999985694885
+    },
+    {
+      "case": "online-84-4p-4",
+      "seat": 3,
+      "count": 12,
+      "ms": 72.20000004768372
+    },
+    {
+      "case": "online-84-4p-8",
+      "seat": 0,
+      "count": 13,
+      "ms": 78.70000004768372
+    },
+    {
+      "case": "online-84-4p-8",
+      "seat": 1,
+      "count": 13,
+      "ms": 90.59999990463257
+    },
+    {
+      "case": "online-84-4p-8",
+      "seat": 2,
+      "count": 13,
+      "ms": 84.79999995231628
+    },
+    {
+      "case": "online-84-4p-8",
+      "seat": 3,
+      "count": 13,
+      "ms": 101.59999990463257
+    }
+  ],
+  "gpu": [
+    "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  ],
+  "missingArt": 0,
+  "jumpTakeoff": [
+    {
+      "mode": "local",
+      "n": 68,
+      "median": 59.59999990463257,
+      "p95": 66.70000004768372,
+      "max": 67
+    },
+    {
+      "mode": "online",
+      "n": 272,
+      "median": 59.299999952316284,
+      "p95": 70.29999995231628,
+      "max": 92.60000014305115
+    }
+  ],
+  "worstResponses": [
+    {
+      "case": "online-83-3p-0",
+      "mode": "online",
+      "seed": 83,
+      "seats": 3,
+      "character": "swift",
+      "seat": 2,
+      "facing": -1,
+      "action": "Shield",
+      "responseMs": 34.700000047683716,
+      "passed": true
+    },
+    {
+      "case": "online-211-4p-8",
+      "mode": "online",
+      "seed": 211,
+      "seats": 4,
+      "character": "velvet-reply",
+      "seat": 1,
+      "facing": -1,
+      "action": "Jump",
+      "responseMs": 34.299999952316284,
+      "takeoffMs": 83.5,
+      "passed": true
+    },
+    {
+      "case": "online-17-3p-6",
+      "mode": "online",
+      "seed": 17,
+      "seats": 3,
+      "character": "loopy",
+      "seat": 0,
+      "facing": -1,
+      "action": "Shield",
+      "responseMs": 31,
+      "passed": true
+    },
+    {
+      "case": "online-83-3p-3",
+      "mode": "online",
+      "seed": 83,
+      "seats": 3,
+      "character": "mr-wrong",
+      "seat": 2,
+      "facing": -1,
+      "action": "Shield",
+      "responseMs": 30.799999952316284,
+      "passed": true
+    },
+    {
+      "case": "online-17-2p-2",
+      "mode": "online",
+      "seed": 17,
+      "seats": 2,
+      "character": "swift",
+      "seat": 0,
+      "facing": -1,
+      "action": "Attack",
+      "responseMs": 30.40000009536743,
+      "passed": true
+    },
+    {
+      "case": "online-211-4p-4",
+      "mode": "online",
+      "seed": 211,
+      "seats": 4,
+      "character": "mrs-tasselbottom",
+      "seat": 3,
+      "facing": -1,
+      "action": "Move",
+      "responseMs": 30.399999856948853,
+      "passed": true
+    },
+    {
+      "case": "online-17-3p-9",
+      "mode": "online",
+      "seed": 17,
+      "seats": 3,
+      "character": "all-rounder",
+      "seat": 1,
+      "facing": 1,
+      "action": "Jump",
+      "responseMs": 29.90000009536743,
+      "takeoffMs": 79.60000014305115,
+      "passed": true
+    },
+    {
+      "case": "online-83-4p-8",
+      "mode": "online",
+      "seed": 83,
+      "seats": 4,
+      "character": "velvet-reply",
+      "seat": 1,
+      "facing": -1,
+      "action": "Move",
+      "responseMs": 29.90000009536743,
+      "passed": true
+    },
+    {
+      "case": "online-84-2p-6",
+      "mode": "online",
+      "seed": 84,
+      "seats": 2,
+      "character": "loopy",
+      "seat": 0,
+      "facing": -1,
+      "action": "Attack",
+      "responseMs": 29.90000009536743,
+      "passed": true
+    },
+    {
+      "case": "online-17-4p-0",
+      "mode": "online",
+      "seed": 17,
+      "seats": 4,
+      "character": "abe-lincoln",
+      "seat": 1,
+      "facing": -1,
+      "action": "Attack",
+      "responseMs": 28.5,
+      "passed": true
+    },
+    {
+      "case": "online-211-4p-8",
+      "mode": "online",
+      "seed": 211,
+      "seats": 4,
+      "character": "velvet-reply",
+      "seat": 1,
+      "facing": -1,
+      "action": "Attack",
+      "responseMs": 28.09999990463257,
+      "passed": true
+    },
+    {
+      "case": "online-84-3p-3",
+      "mode": "online",
+      "seed": 84,
+      "seats": 3,
+      "character": "mr-wrong",
+      "seat": 2,
+      "facing": -1,
+      "action": "Attack",
+      "responseMs": 27.899999856948853,
+      "passed": true
+    },
+    {
+      "case": "online-211-4p-4",
+      "mode": "online",
+      "seed": 211,
+      "seats": 4,
+      "character": "mrs-tasselbottom",
+      "seat": 3,
+      "facing": -1,
+      "action": "Attack",
+      "responseMs": 27.5,
+      "passed": true
+    },
+    {
+      "case": "online-17-2p-8",
+      "mode": "online",
+      "seed": 17,
+      "seats": 2,
+      "character": "zane-corvo",
+      "seat": 0,
+      "facing": -1,
+      "action": "Attack",
+      "responseMs": 27.40000009536743,
+      "passed": true
+    },
+    {
+      "case": "online-17-3p-9",
+      "mode": "online",
+      "seed": 17,
+      "seats": 3,
+      "character": "all-rounder",
+      "seat": 1,
+      "facing": -1,
+      "action": "Jump",
+      "responseMs": 26.899999856948853,
+      "takeoffMs": 76.79999995231628,
+      "passed": true
+    },
+    {
+      "case": "online-211-4p-4",
+      "mode": "online",
+      "seed": 211,
+      "seats": 4,
+      "character": "mr-wrong",
+      "seat": 1,
+      "facing": -1,
+      "action": "Attack",
+      "responseMs": 26.59999990463257,
+      "passed": true
+    },
+    {
+      "case": "online-84-4p-8",
+      "mode": "online",
+      "seed": 84,
+      "seats": 4,
+      "character": "zane-corvo",
+      "seat": 0,
+      "facing": 1,
+      "action": "Attack",
+      "responseMs": 26.200000047683716,
+      "passed": true
+    },
+    {
+      "case": "online-84-3p-0",
+      "mode": "online",
+      "seed": 84,
+      "seats": 3,
+      "character": "swift",
+      "seat": 2,
+      "facing": 1,
+      "action": "Attack",
+      "responseMs": 26,
+      "passed": true
+    },
+    {
+      "case": "online-84-2p-6",
+      "mode": "online",
+      "seed": 84,
+      "seats": 2,
+      "character": "loopy",
+      "seat": 0,
+      "facing": -1,
+      "action": "Jump",
+      "responseMs": 25.90000009536743,
+      "takeoffMs": 92.60000014305115,
+      "passed": true
+    },
+    {
+      "case": "local-0-4p-0",
+      "mode": "local",
+      "seed": 0,
+      "seats": 4,
+      "character": "swift",
+      "seat": 2,
+      "facing": 1,
+      "action": "Attack",
+      "responseMs": 25.700000047683716,
+      "passed": true
+    },
+    {
+      "case": "online-17-4p-0",
+      "mode": "online",
+      "seed": 17,
+      "seats": 4,
+      "character": "abe-lincoln",
+      "seat": 1,
+      "facing": -1,
+      "action": "Shield",
+      "responseMs": 25.299999952316284,
+      "passed": true
+    },
+    {
+      "case": "online-83-3p-6",
+      "mode": "online",
+      "seed": 83,
+      "seats": 3,
+      "character": "zane-corvo",
+      "seat": 2,
+      "facing": -1,
+      "action": "Move",
+      "responseMs": 25,
+      "passed": true
+    },
+    {
+      "case": "online-83-4p-8",
+      "mode": "online",
+      "seed": 83,
+      "seats": 4,
+      "character": "abe-lincoln",
+      "seat": 3,
+      "facing": -1,
+      "action": "Attack",
+      "responseMs": 24.100000143051147,
+      "passed": true
+    },
+    {
+      "case": "online-84-4p-4",
+      "mode": "online",
+      "seed": 84,
+      "seats": 4,
+      "character": "hulk-hoagie",
+      "seat": 0,
+      "facing": -1,
+      "action": "Jump",
+      "responseMs": 23.200000047683716,
+      "takeoffMs": 74.70000004768372,
+      "passed": true
+    }
+  ],
+  "preservedRoutes": [
+    {
+      "case": "online-83-4p-4",
+      "mode": "online",
+      "seed": 83,
+      "seats": 4,
+      "character": "loopy",
+      "seat": 2,
+      "facing": -1,
+      "action": "Move",
+      "responseMs": 9.799999952316284,
+      "passed": true
+    },
+    {
+      "case": "online-84-4p-4",
+      "mode": "online",
+      "seed": 84,
+      "seats": 4,
+      "character": "mr-wrong",
+      "seat": 1,
+      "facing": -1,
+      "action": "Shield",
+      "responseMs": 9.400000095367432,
+      "passed": true
+    }
+  ],
+  "perFighter": [
+    {
+      "character": "all-rounder",
+      "local": {
+        "n": 40,
+        "median": 9,
+        "p95": 16.100000143051147,
+        "max": 17.09999990463257
+      },
+      "online": {
+        "n": 160,
+        "median": 10,
+        "p95": 17,
+        "max": 29.90000009536743
+      }
+    },
+    {
+      "character": "abe-lincoln",
+      "local": {
+        "n": 40,
+        "median": 9.200000047683716,
+        "p95": 16.200000047683716,
+        "max": 16.799999952316284
+      },
+      "online": {
+        "n": 160,
+        "median": 10.299999952316284,
+        "p95": 16.899999856948853,
+        "max": 28.5
+      }
+    },
+    {
+      "character": "swift",
+      "local": {
+        "n": 24,
+        "median": 9.200000047683716,
+        "p95": 14.200000047683716,
+        "max": 25.700000047683716
+      },
+      "online": {
+        "n": 96,
+        "median": 10.400000095367432,
+        "p95": 18,
+        "max": 34.700000047683716
+      }
+    },
+    {
+      "character": "moonshine",
+      "local": {
+        "n": 24,
+        "median": 9.699999809265137,
+        "p95": 14.600000143051147,
+        "max": 16.09999990463257
+      },
+      "online": {
+        "n": 96,
+        "median": 9,
+        "p95": 15.700000047683716,
+        "max": 17.09999990463257
+      }
+    },
+    {
+      "character": "hulk-hoagie",
+      "local": {
+        "n": 24,
+        "median": 12,
+        "p95": 16.59999990463257,
+        "max": 16.799999952316284
+      },
+      "online": {
+        "n": 96,
+        "median": 8.599999904632568,
+        "p95": 15.299999952316284,
+        "max": 23.200000047683716
+      }
+    },
+    {
+      "character": "mr-wrong",
+      "local": {
+        "n": 24,
+        "median": 11.900000095367432,
+        "p95": 16.90000009536743,
+        "max": 17
+      },
+      "online": {
+        "n": 96,
+        "median": 9.299999952316284,
+        "p95": 21.899999856948853,
+        "max": 30.799999952316284
+      }
+    },
+    {
+      "character": "loopy",
+      "local": {
+        "n": 24,
+        "median": 10.599999904632568,
+        "p95": 16.800000190734863,
+        "max": 17
+      },
+      "online": {
+        "n": 96,
+        "median": 8.400000095367432,
+        "p95": 15.600000143051147,
+        "max": 31
+      }
+    },
+    {
+      "character": "mrs-tasselbottom",
+      "local": {
+        "n": 24,
+        "median": 10.799999952316284,
+        "p95": 16.899999856948853,
+        "max": 16.90000009536743
+      },
+      "online": {
+        "n": 96,
+        "median": 8.5,
+        "p95": 16.699999809265137,
+        "max": 30.399999856948853
+      }
+    },
+    {
+      "character": "zane-corvo",
+      "local": {
+        "n": 24,
+        "median": 8,
+        "p95": 15.099999904632568,
+        "max": 16.200000047683716
+      },
+      "online": {
+        "n": 96,
+        "median": 9.599999904632568,
+        "p95": 18.5,
+        "max": 27.40000009536743
+      }
+    },
+    {
+      "character": "velvet-reply",
+      "local": {
+        "n": 24,
+        "median": 8.700000047683716,
+        "p95": 13.600000143051147,
+        "max": 16.299999952316284
+      },
+      "online": {
+        "n": 96,
+        "median": 10.099999904632568,
+        "p95": 18.59999990463257,
+        "max": 34.299999952316284
+      }
+    }
+  ],
+  "performanceSignoff": false,
+  "limits": [
+    "Single loopback trial per lineup/seed; not a statistical performance guarantee.",
+    "Native keydown to completed Pixi callback; excludes display scanout and independent-machine WAN.",
+    "Custom shipped-art scene excludes main menu, camera, HUD and audio.",
+    "Previous78.1ms Shield and51.3ms Move tails remain historical findings; a smaller new sample does not establish their complete cause."
+  ]
+}

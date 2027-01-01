@@ -24,7 +24,7 @@ import{isDamageImmune}from'./immunity.js';
  *   collision is detected, avoiding `null` checks at call sites.
  */
 
-import { isActiveShield, circleOverlap, INPUT_BITS, knockbackAngleToVelocity, PHYSICS, getCharacterStats } from '@smash/shared';
+import { isActiveShield, circleOverlap, MoveId, INPUT_BITS, knockbackAngleToVelocity, PHYSICS, getCharacterStats } from '@smash/shared';
 import type { PlayerState, HitboxData, Circle, InputEvent } from '@smash/shared';
 
 /**
@@ -144,6 +144,27 @@ function overlapsDamageHurtbox(hit:Circle,player:PlayerState):boolean{
  return (hit.x-body.x)**2+(hit.y-nearY)**2<(hit.radius+body.radius)**2;
 }
 
+// Derive the connection from existing move identity. Adding metadata to
+// an active hitbox would change the checkpoint and network payload.
+function joinsStrikeToBody({characterId, currentMoveId}: PlayerState): boolean {
+  return (characterId === 'abe-lincoln' && currentMoveId === MoveId.NEUTRAL_SPECIAL)
+    || (characterId === 'mr-wrong' && currentMoveId === MoveId.FORWARD_TILT)
+    || (characterId === 'velvet-reply' && (currentMoveId === MoveId.JAB || currentMoveId === MoveId.JAB_2));
+}
+
+/** Keep the original base circle. Only selected strikes join it to the tip.
+ * Test at the grounded defender's X within the span. This leaves
+ * airborne, rear, overhead and maximum-range checks alone. */
+function closeContact(attacker: PlayerState, defender: PlayerState, hitbox: HitboxData, tip: Circle): boolean {
+  if (!attacker.isGrounded || hitbox.offsetX === 0) return false;
+  const radius = Math.min(tip.radius, 6);
+  const between = (defender.x - attacker.x) * (defender.x - tip.x) <= 0;
+  if (defender.isGrounded && between && joinsStrikeToBody(attacker)) {
+    return overlapsDamageHurtbox({ x: defender.x, y: tip.y, radius }, defender);
+  }
+  return Math.abs(hitbox.offsetY) <= 20 && overlapsDamageHurtbox({ x: attacker.x, y: tip.y, radius }, defender);
+}
+
 /**
  * Returns the legacy physics/shield bounding circle. Body damage uses getDamageHurtbox.
  *
@@ -188,9 +209,10 @@ export function resolveHit(
 ): HitResult {
   if(isDamageImmune(defender))return NO_HIT;
   const hitboxCircle = getActiveHitboxWorldPos(attacker, hitbox);
-  const hurtboxCircle = getHurtbox(defender);
-
-  if (!(attacker.currentMoveId&&!isHeldContact(attacker)?(overlapsDamageHurtbox(hitboxCircle,defender)||(attacker.isGrounded&&hitbox.offsetX!==0&&Math.abs(hitbox.offsetY)<=20&&overlapsDamageHurtbox({x:attacker.x,y:hitboxCircle.y,radius:Math.min(hitboxCircle.radius,6)},defender))):circleOverlap(hitboxCircle, hurtboxCircle))) {
+  const touches = attacker.currentMoveId && !isHeldContact(attacker)
+    ? overlapsDamageHurtbox(hitboxCircle, defender) || closeContact(attacker, defender, hitbox, hitboxCircle)
+    : circleOverlap(hitboxCircle, getHurtbox(defender));
+  if (!touches) {
     return NO_HIT;
   }
 

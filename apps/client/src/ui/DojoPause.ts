@@ -7,7 +7,7 @@ const descriptions = [
   'Set the conditions for your next repetition.',
   'Slow the fight down, step one tick, or inspect contact and launch behavior.',
   'Record your inputs and play them back through the training partner.',
-  'Adjust presentation for this session.',
+  'Use left and right to mix music and effects. Mute keeps both levels saved.',
 ];
 const sessionIds = ['dojo-lab-fatigue', 'dojo-launch-percent-you', 'dojo-launch-percent-partner'];
 const recordingIds = ['slot', 'record', 'play', 'mirror', 'loop', 'delay'].map(id => 'dojo-lab-' + id);

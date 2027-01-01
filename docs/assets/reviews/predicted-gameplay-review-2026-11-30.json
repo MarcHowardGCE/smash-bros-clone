@@ -1,0 +1,746 @@
+{
+  "date": "2026-11-30",
+  "scope": "Local opt-in pilot only; production unchanged",
+  "method": "Isolated Pixi FighterRenderer with shipped atlas artwork and fixed stage; actual LocalMatch vs actual GameClient; native keyboard, 60Hz gameplay, loopback + deterministic ordered selective-packet jitter. Excludes main menu/camera/audio integration.",
+  "browser": "158.0.8127.37",
+  "jitterPolicy": {
+    "upstreamBaseMs": 30,
+    "authorityBaseMs": 70,
+    "otherDownstreamBaseMs": 30,
+    "patternMs": [
+      0,
+      35,
+      80,
+      15,
+      120,
+      40
+    ],
+    "extraEvery43PacketsMs": 90,
+    "orderedWithinEachDirection": true,
+    "controlPacketsDelayed": false
+  },
+  "primary": [
+    {
+      "name": "local baseline",
+      "jitter": false,
+      "summary": {
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 441,
+        "frameGapP50": 16.699999928474426,
+        "frameGapP95": 16.899999976158142,
+        "frameGapMax": 23.299999952316284,
+        "renderCostP95": 0.3999999761581421,
+        "actions": [
+          {
+            "key": "Space",
+            "shownMs": 20.600000023841858,
+            "confirmedMs": null
+          },
+          {
+            "key": "KeyZ",
+            "shownMs": 11.799999952316284,
+            "confirmedMs": null
+          },
+          {
+            "key": "Space",
+            "shownMs": 2.5,
+            "confirmedMs": null
+          },
+          {
+            "key": "KeyZ",
+            "shownMs": 7,
+            "confirmedMs": null
+          },
+          {
+            "key": "Space",
+            "shownMs": 12,
+            "confirmedMs": null
+          },
+          {
+            "key": "KeyZ",
+            "shownMs": 3.700000047683716,
+            "confirmedMs": null
+          }
+        ],
+        "actionP95": 20.600000023841858,
+        "corrections": 0,
+        "correctionP95": null,
+        "correctionMax": 0,
+        "longTasks": [],
+        "missingArtFrames": 0,
+        "effectCallbacks": 0,
+        "confirmationWindowMs": 500
+      }
+    },
+    {
+      "name": "2 players",
+      "jitter": false,
+      "summary": {
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 430,
+        "frameGapP50": 16.699999928474426,
+        "frameGapP95": 17,
+        "frameGapMax": 17.600000023841858,
+        "renderCostP95": 0.30000007152557373,
+        "actions": [
+          {
+            "key": "Space",
+            "shownMs": 18.600000023841858,
+            "confirmedMs": 63.39999997615814
+          },
+          {
+            "key": "KeyZ",
+            "shownMs": 3.1999999284744263,
+            "confirmedMs": 52.89999997615814
+          },
+          {
+            "key": "Space",
+            "shownMs": 14.200000047683716,
+            "confirmedMs": 64.60000002384186
+          },
+          {
+            "key": "KeyZ",
+            "shownMs": 14.699999928474426,
+            "confirmedMs": 81.60000002384186
+          },
+          {
+            "key": "Space",
+            "shownMs": 11.600000023841858,
+            "confirmedMs": 62
+          },
+          {
+            "key": "KeyZ",
+            "shownMs": 11.600000023841858,
+            "confirmedMs": 62
+          }
+        ],
+        "actionP95": 18.600000023841858,
+        "corrections": 0,
+        "correctionP95": null,
+        "correctionMax": 0,
+        "longTasks": [],
+        "missingArtFrames": 0,
+        "effectCallbacks": 0,
+        "confirmationWindowMs": 500
+      },
+      "participants": [
+        {
+          "slot": 0,
+          "mode": "canonical",
+          "tick": 632,
+          "resyncs": 0,
+          "paused": false,
+          "recentResync": []
+        },
+        {
+          "slot": 1,
+          "mode": "canonical",
+          "tick": 632,
+          "resyncs": 0,
+          "paused": false,
+          "recentResync": []
+        }
+      ],
+      "peers": [
+        {
+          "frames": 631,
+          "states": [
+            "AIRBORNE",
+            "IDLE",
+            "JUMPSQUAT",
+            "ATTACK",
+            "WALK",
+            "DASH"
+          ],
+          "art": 0
+        },
+        {
+          "frames": 631,
+          "states": [
+            "AIRBORNE",
+            "IDLE",
+            "JUMPSQUAT",
+            "ATTACK",
+            "DASH"
+          ],
+          "art": 0
+        }
+      ]
+    },
+    {
+      "name": "3 players",
+      "jitter": true,
+      "summary": {
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 190,
+        "frameGapP50": 17.300000071525574,
+        "frameGapP95": 109,
+        "frameGapMax": 114.60000002384186,
+        "renderCostP95": 0.30000007152557373,
+        "actions": [
+          {
+            "key": "Space",
+            "shownMs": 25.699999928474426,
+            "confirmedMs": 235.59999990463257
+          },
+          {
+            "key": "KeyZ",
+            "shownMs": 1.399999976158142,
+            "confirmedMs": null
+          },
+          {
+            "key": "Space",
+            "shownMs": 2.1999999284744263,
+            "confirmedMs": 103.89999997615814
+          },
+          {
+            "key": "KeyZ",
+            "shownMs": 61,
+            "confirmedMs": null
+          },
+          {
+            "key": "Space",
+            "shownMs": 1.899999976158142,
+            "confirmedMs": null
+          },
+          {
+            "key": "KeyZ",
+            "shownMs": 2.1999999284744263,
+            "confirmedMs": null
+          }
+        ],
+        "actionP95": 61,
+        "corrections": 4,
+        "correctionP95": 168.1215313517465,
+        "correctionMax": 168.1215313517465,
+        "longTasks": [],
+        "missingArtFrames": 0,
+        "effectCallbacks": 0,
+        "confirmationWindowMs": 500
+      },
+      "participants": [
+        {
+          "slot": 0,
+          "mode": "canonical",
+          "tick": 793,
+          "resyncs": 23,
+          "paused": false,
+          "recentResync": [
+            {
+              "time": 19575.5,
+              "reason": "command replay budget",
+              "head": 721
+            },
+            {
+              "time": 19947.600000023842,
+              "reason": "authority replay budget",
+              "head": 739
+            },
+            {
+              "time": 20079.700000047684,
+              "reason": "command replay budget",
+              "head": 751
+            },
+            {
+              "time": 20322.300000071526,
+              "reason": "command replay budget",
+              "head": 763
+            },
+            {
+              "time": 20538,
+              "reason": "command replay budget",
+              "head": 775
+            }
+          ]
+        },
+        {
+          "slot": 1,
+          "mode": "canonical",
+          "tick": 798,
+          "resyncs": 0,
+          "paused": false,
+          "recentResync": []
+        },
+        {
+          "slot": 2,
+          "mode": "canonical",
+          "tick": 799,
+          "resyncs": 0,
+          "paused": false,
+          "recentResync": []
+        }
+      ],
+      "peers": [
+        {
+          "frames": 305,
+          "states": [
+            "AIRBORNE",
+            "IDLE",
+            "JUMPSQUAT",
+            "ATTACK",
+            "DASH"
+          ],
+          "art": 0
+        },
+        {
+          "frames": 817,
+          "states": [
+            "AIRBORNE",
+            "IDLE",
+            "JUMPSQUAT",
+            "ATTACK"
+          ],
+          "art": 0
+        },
+        {
+          "frames": 806,
+          "states": [
+            "AIRBORNE",
+            "IDLE",
+            "JUMPSQUAT",
+            "ATTACK"
+          ],
+          "art": 0
+        }
+      ]
+    },
+    {
+      "name": "4 players",
+      "jitter": true,
+      "summary": {
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 125,
+        "frameGapP50": 64.10000002384186,
+        "frameGapP95": 116.5,
+        "frameGapMax": 119.30000007152557,
+        "renderCostP95": 0.3999999761581421,
+        "actions": [
+          {
+            "key": "Space",
+            "shownMs": 26.199999928474426,
+            "confirmedMs": 318
+          },
+          {
+            "key": "KeyZ",
+            "shownMs": 3.399999976158142,
+            "confirmedMs": null
+          },
+          {
+            "key": "Space",
+            "shownMs": 1,
+            "confirmedMs": null
+          },
+          {
+            "key": "KeyZ",
+            "shownMs": 2.600000023841858,
+            "confirmedMs": null
+          },
+          {
+            "key": "Space",
+            "shownMs": 1.2999999523162842,
+            "confirmedMs": null
+          },
+          {
+            "key": "KeyZ",
+            "shownMs": 1.5999999046325684,
+            "confirmedMs": null
+          }
+        ],
+        "actionP95": 26.199999928474426,
+        "corrections": 3,
+        "correctionP95": 206.31582996167555,
+        "correctionMax": 206.31582996167555,
+        "longTasks": [],
+        "missingArtFrames": 0,
+        "effectCallbacks": 0,
+        "confirmationWindowMs": 500
+      },
+      "participants": [
+        {
+          "slot": 0,
+          "mode": "canonical",
+          "tick": 905,
+          "resyncs": 59,
+          "paused": false,
+          "recentResync": [
+            {
+              "time": 24537.399999976158,
+              "reason": "authority replay budget",
+              "head": 875
+            },
+            {
+              "time": 24766.599999904633,
+              "reason": "command replay budget",
+              "head": 887
+            },
+            {
+              "time": 24884.299999952316,
+              "reason": "command replay budget",
+              "head": 893
+            },
+            {
+              "time": 24998.799999952316,
+              "reason": "command replay budget",
+              "head": 899
+            },
+            {
+              "time": 25105.699999928474,
+              "reason": "command replay budget",
+              "head": 905
+            }
+          ]
+        },
+        {
+          "slot": 1,
+          "mode": "canonical",
+          "tick": 942,
+          "resyncs": 0,
+          "paused": false,
+          "recentResync": []
+        },
+        {
+          "slot": 2,
+          "mode": "canonical",
+          "tick": 942,
+          "resyncs": 0,
+          "paused": false,
+          "recentResync": []
+        },
+        {
+          "slot": 3,
+          "mode": "canonical",
+          "tick": 920,
+          "resyncs": 45,
+          "paused": false,
+          "recentResync": [
+            {
+              "time": 19892.300000071526,
+              "reason": "command replay budget",
+              "head": 878
+            },
+            {
+              "time": 20006.700000047684,
+              "reason": "authority replay budget",
+              "head": 884
+            },
+            {
+              "time": 20232.5,
+              "reason": "command replay budget",
+              "head": 896
+            },
+            {
+              "time": 20444.700000047684,
+              "reason": "command replay budget",
+              "head": 908
+            },
+            {
+              "time": 20675.5,
+              "reason": "command replay budget",
+              "head": 920
+            }
+          ]
+        }
+      ],
+      "peers": [
+        {
+          "frames": 242,
+          "states": [
+            "AIRBORNE",
+            "IDLE",
+            "JUMPSQUAT",
+            "ATTACK",
+            "DASH",
+            "WALK"
+          ],
+          "art": 0
+        },
+        {
+          "frames": 899,
+          "states": [
+            "AIRBORNE",
+            "IDLE",
+            "JUMPSQUAT",
+            "ATTACK"
+          ],
+          "art": 0
+        },
+        {
+          "frames": 910,
+          "states": [
+            "AIRBORNE",
+            "IDLE",
+            "JUMPSQUAT",
+            "ATTACK"
+          ],
+          "art": 0
+        },
+        {
+          "frames": 307,
+          "states": [
+            "AIRBORNE",
+            "IDLE",
+            "JUMPSQUAT",
+            "HITSTUN",
+            "ATTACK"
+          ],
+          "art": 0
+        }
+      ]
+    }
+  ],
+  "focusedFourPlayer": {
+    "name": "4 players",
+    "jitter": true,
+    "summary": {
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 375,
+      "frameGapP50": 16.700000047683716,
+      "frameGapP95": 55.299999952316284,
+      "frameGapMax": 97.79999995231628,
+      "renderCostP95": 0.3999999761581421,
+      "actions": [
+        {
+          "key": "Space",
+          "shownMs": 18.399999976158142,
+          "confirmedMs": null
+        },
+        {
+          "key": "KeyZ",
+          "shownMs": 2.399999976158142,
+          "confirmedMs": 189.5
+        },
+        {
+          "key": "Space",
+          "shownMs": 2.100000023841858,
+          "confirmedMs": 192.89999997615814
+        },
+        {
+          "key": "KeyZ",
+          "shownMs": 15.700000047683716,
+          "confirmedMs": 232.20000004768372
+        },
+        {
+          "key": "Space",
+          "shownMs": 16.700000047683716,
+          "confirmedMs": 238.70000004768372
+        },
+        {
+          "key": "KeyZ",
+          "shownMs": 13.600000023841858,
+          "confirmedMs": null
+        }
+      ],
+      "actionP95": 18.399999976158142,
+      "corrections": 2,
+      "correctionP95": 188.99999999999994,
+      "correctionMax": 188.99999999999994,
+      "longTasks": [],
+      "missingArtFrames": 0,
+      "effectCallbacks": 0,
+      "confirmationWindowMs": 500
+    },
+    "participants": [
+      {
+        "slot": 0,
+        "mode": "canonical",
+        "tick": 916,
+        "resyncs": 0,
+        "paused": false,
+        "recentResync": []
+      },
+      {
+        "slot": 1,
+        "mode": "canonical",
+        "tick": 882,
+        "resyncs": 52,
+        "paused": false,
+        "recentResync": [
+          {
+            "time": 22277,
+            "reason": "authority replay budget",
+            "head": 828,
+            "confirmed": 759,
+            "bases": [
+              759,
+              760
+            ]
+          },
+          {
+            "time": 22481.799999952316,
+            "reason": "command replay budget",
+            "head": 840,
+            "dirty": 779,
+            "confirmed": 771,
+            "bases": [
+              771,
+              772
+            ]
+          },
+          {
+            "time": 22706.5,
+            "reason": "command replay budget",
+            "head": 852,
+            "dirty": 790,
+            "confirmed": 783,
+            "bases": [
+              783,
+              784
+            ]
+          },
+          {
+            "time": 22817.100000023842,
+            "reason": "command replay budget",
+            "head": 858,
+            "dirty": 798,
+            "confirmed": 795,
+            "bases": [
+              795,
+              796
+            ]
+          },
+          {
+            "time": 23149.600000023842,
+            "reason": "authority replay budget",
+            "head": 876,
+            "confirmed": 801,
+            "bases": [
+              801,
+              802
+            ]
+          }
+        ]
+      },
+      {
+        "slot": 2,
+        "mode": "canonical",
+        "tick": 916,
+        "resyncs": 0,
+        "paused": false,
+        "recentResync": []
+      },
+      {
+        "slot": 3,
+        "mode": "canonical",
+        "tick": 866,
+        "resyncs": 68,
+        "paused": false,
+        "recentResync": [
+          {
+            "time": 19417.5,
+            "reason": "command replay budget",
+            "head": 818,
+            "dirty": 757,
+            "confirmed": 753,
+            "bases": [
+              753,
+              754
+            ]
+          },
+          {
+            "time": 19524.399999976158,
+            "reason": "command replay budget",
+            "head": 824,
+            "dirty": 763,
+            "confirmed": 759,
+            "bases": [
+              759,
+              760
+            ]
+          },
+          {
+            "time": 19740.899999976158,
+            "reason": "command replay budget",
+            "head": 836,
+            "dirty": 773,
+            "confirmed": 765,
+            "bases": [
+              765,
+              766
+            ]
+          },
+          {
+            "time": 19991.799999952316,
+            "reason": "command replay budget",
+            "head": 848,
+            "dirty": 788,
+            "confirmed": 783,
+            "bases": [
+              783,
+              784
+            ]
+          },
+          {
+            "time": 20297.600000023842,
+            "reason": "command replay budget",
+            "head": 866,
+            "dirty": 806,
+            "confirmed": 801,
+            "bases": [
+              801,
+              802
+            ]
+          }
+        ]
+      }
+    ],
+    "peers": [
+      {
+        "frames": 777,
+        "states": [
+          "AIRBORNE",
+          "IDLE",
+          "JUMPSQUAT",
+          "ATTACK",
+          "DASH",
+          "WALK"
+        ],
+        "art": 0
+      },
+      {
+        "frames": 252,
+        "states": [
+          "AIRBORNE",
+          "IDLE",
+          "ATTACK"
+        ],
+        "art": 0
+      },
+      {
+        "frames": 880,
+        "states": [
+          "AIRBORNE",
+          "IDLE",
+          "JUMPSQUAT",
+          "ATTACK"
+        ],
+        "art": 0
+      },
+      {
+        "frames": 194,
+        "states": [
+          "AIRBORNE",
+          "IDLE",
+          "JUMPSQUAT",
+          "ATTACK",
+          "HITSTUN"
+        ],
+        "art": 0
+      }
+    ]
+  },
+  "harnessCompleted": true,
+  "releaseGatePassed": false,
+  "findings": [
+    "Two-player loopback predicted owner startup comparable with local in this small sample",
+    "Three/four-player jitter causes repeated over-budget replay resyncs and large corrections",
+    "Missing 500ms authoritative action observations are failures to confirm in this sampling window; state-snapshot observations do not prove packet loss",
+    "No missing-art frames in sampled fixture",
+    "Timing is key event to app.render submission, not display scanout or physical-controller latency"
+  ],
+  "limits": [
+    "Six owner jump/attack samples per condition; exploratory, not statistical signoff",
+    "Fixed-stage fixture excludes main camera, menus, audio and full HUD integration",
+    "Four isolated contexts on one Windows machine; not independent devices or a Linux soak",
+    "No combat contacts in measured owner response sequence; prior hit tests remain separate"
+  ]
+}

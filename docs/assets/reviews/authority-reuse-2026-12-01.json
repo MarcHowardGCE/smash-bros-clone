@@ -1,0 +1,547 @@
+{
+  "date": "2026-12-01",
+  "productionChanged": false,
+  "tests": {
+    "packages": [
+      {
+        "package": "packages/shared",
+        "passed": 33,
+        "skipped": 0
+      },
+      {
+        "package": "packages/gamepad-input",
+        "passed": 76,
+        "skipped": 0
+      },
+      {
+        "package": "packages/engine",
+        "passed": 1257,
+        "skipped": 1
+      },
+      {
+        "package": "apps/server",
+        "passed": 905,
+        "skipped": 16
+      },
+      {
+        "package": "apps/client",
+        "passed": 1617,
+        "skipped": 0
+      }
+    ],
+    "passed": 3888,
+    "skipped": 17,
+    "focusedRollback": 55,
+    "sourceOnlyRetryFollowup": 30
+  },
+  "baseline": {
+    "passed": true,
+    "views": [
+      {
+        "phaseP95": {
+          "wireDecodeMs": 0.20000004768371582,
+          "graphDecodeMs": 0.20000004768371582,
+          "diagnosticCaptureMs": 0,
+          "reconcileMs": 7.099999904632568,
+          "committedCloneMs": 0.10000002384185791,
+          "diagnosticCompareMs": 0
+        },
+        "frameGapP95": 16.799999999999272,
+        "authorityP95Ms": 7.399999976158142,
+        "authorityMaxMs": 7.700000047683716,
+        "packetBytes": 1668239,
+        "packetsByType": {
+          "canonical:command": {
+            "count": 1581,
+            "bytes": 346470
+          },
+          "canonical:authority": {
+            "count": 53,
+            "bytes": 669014
+          },
+          "canonical:events": {
+            "count": 0,
+            "bytes": 0
+          },
+          "game:state": {
+            "count": 151,
+            "bytes": 652755
+          }
+        },
+        "effects": 0,
+        "ackPackets": 445,
+        "ackBytes": 19731
+      },
+      {
+        "phaseP95": {
+          "wireDecodeMs": 0.20000004768371582,
+          "graphDecodeMs": 0.20000004768371582,
+          "diagnosticCaptureMs": 0,
+          "reconcileMs": 7.600000023841858,
+          "committedCloneMs": 0.10000002384185791,
+          "diagnosticCompareMs": 0
+        },
+        "frameGapP95": 16.800000000000182,
+        "authorityP95Ms": 7.700000047683716,
+        "authorityMaxMs": 8.599999904632568,
+        "packetBytes": 1651388,
+        "packetsByType": {
+          "canonical:command": {
+            "count": 1581,
+            "bytes": 346470
+          },
+          "canonical:authority": {
+            "count": 52,
+            "bytes": 656452
+          },
+          "canonical:events": {
+            "count": 0,
+            "bytes": 0
+          },
+          "game:state": {
+            "count": 150,
+            "bytes": 648466
+          }
+        },
+        "effects": 0,
+        "ackPackets": 432,
+        "ackBytes": 19247
+      },
+      {
+        "phaseP95": {
+          "wireDecodeMs": 0.20000004768371582,
+          "graphDecodeMs": 0.20000004768371582,
+          "diagnosticCaptureMs": 0,
+          "reconcileMs": 7.200000047683716,
+          "committedCloneMs": 0.10000002384185791,
+          "diagnosticCompareMs": 0
+        },
+        "frameGapP95": 16.800000000000182,
+        "authorityP95Ms": 7.399999976158142,
+        "authorityMaxMs": 8,
+        "packetBytes": 1651388,
+        "packetsByType": {
+          "canonical:command": {
+            "count": 1581,
+            "bytes": 346470
+          },
+          "canonical:authority": {
+            "count": 52,
+            "bytes": 656452
+          },
+          "canonical:events": {
+            "count": 0,
+            "bytes": 0
+          },
+          "game:state": {
+            "count": 150,
+            "bytes": 648466
+          }
+        },
+        "effects": 0,
+        "ackPackets": 439,
+        "ackBytes": 19515
+      },
+      {
+        "phaseP95": {
+          "wireDecodeMs": 0.20000004768371582,
+          "graphDecodeMs": 0.20000004768371582,
+          "diagnosticCaptureMs": 0,
+          "reconcileMs": 6.899999976158142,
+          "committedCloneMs": 0.10000002384185791,
+          "diagnosticCompareMs": 0
+        },
+        "frameGapP95": 16.800000000000182,
+        "authorityP95Ms": 7.199999928474426,
+        "authorityMaxMs": 7.5,
+        "packetBytes": 1651388,
+        "packetsByType": {
+          "canonical:command": {
+            "count": 1581,
+            "bytes": 346470
+          },
+          "canonical:authority": {
+            "count": 52,
+            "bytes": 656452
+          },
+          "canonical:events": {
+            "count": 0,
+            "bytes": 0
+          },
+          "game:state": {
+            "count": 150,
+            "bytes": 648466
+          }
+        },
+        "effects": 0,
+        "ackPackets": 425,
+        "ackBytes": 18872
+      }
+    ],
+    "status": {
+      "commands": 1202,
+      "inputReplays": 387,
+      "authorities": 54,
+      "authorityReuses": 0,
+      "predictedMatches": 0,
+      "predictedMismatches": 0,
+      "anchorBytes": 679961,
+      "resyncs": 0,
+      "hardRecoveries": 0,
+      "pacingWaits": 37,
+      "unissuedSlots": 42,
+      "checkpointDiagnostics": false,
+      "commandRetry": {
+        "retried": 12,
+        "exhausted": 0,
+        "expired": 0,
+        "untracked": 0,
+        "pending": 1
+      },
+      "mismatches": [],
+      "tick": 454,
+      "needsResync": false,
+      "percents": {
+        "player_1796136251371_unzcho": 0,
+        "player_1796136251376_c2cjdh": 0,
+        "player_1796136251378_14lguh": 0,
+        "player_1796136251387_763gyc": 0
+      },
+      "positions": {
+        "player_1796136251371_unzcho": {
+          "x": 415,
+          "y": 322
+        },
+        "player_1796136251376_c2cjdh": {
+          "x": 865,
+          "y": 472
+        },
+        "player_1796136251378_14lguh": {
+          "x": 640,
+          "y": 472
+        },
+        "player_1796136251387_763gyc": {
+          "x": 640,
+          "y": 472
+        }
+      }
+    }
+  },
+  "enabled": {
+    "passed": true,
+    "views": [
+      {
+        "phaseP95": {
+          "wireDecodeMs": 0.20000004768371582,
+          "graphDecodeMs": 0.20000004768371582,
+          "diagnosticCaptureMs": 0,
+          "reconcileMs": 6.199999928474426,
+          "committedCloneMs": 0.10000002384185791,
+          "diagnosticCompareMs": 0
+        },
+        "frameGapP95": 16.799999999999272,
+        "authorityP95Ms": 6.399999976158142,
+        "authorityMaxMs": 6.5,
+        "packetBytes": 1672253,
+        "packetsByType": {
+          "canonical:command": {
+            "count": 1675,
+            "bytes": 366630
+          },
+          "canonical:authority": {
+            "count": 52,
+            "bytes": 656227
+          },
+          "canonical:events": {
+            "count": 0,
+            "bytes": 0
+          },
+          "game:state": {
+            "count": 150,
+            "bytes": 649396
+          }
+        },
+        "effects": 0,
+        "ackPackets": 464,
+        "ackBytes": 20442
+      },
+      {
+        "phaseP95": {
+          "wireDecodeMs": 0.20000004768371582,
+          "graphDecodeMs": 0.19999992847442627,
+          "diagnosticCaptureMs": 0,
+          "reconcileMs": 6.600000023841858,
+          "committedCloneMs": 0.10000002384185791,
+          "diagnosticCompareMs": 0
+        },
+        "frameGapP95": 16.799999999999272,
+        "authorityP95Ms": 6.899999976158142,
+        "authorityMaxMs": 7.699999928474426,
+        "packetBytes": 1672253,
+        "packetsByType": {
+          "canonical:command": {
+            "count": 1675,
+            "bytes": 366630
+          },
+          "canonical:authority": {
+            "count": 52,
+            "bytes": 656227
+          },
+          "canonical:events": {
+            "count": 0,
+            "bytes": 0
+          },
+          "game:state": {
+            "count": 150,
+            "bytes": 649396
+          }
+        },
+        "effects": 0,
+        "ackPackets": 461,
+        "ackBytes": 20323
+      },
+      {
+        "phaseP95": {
+          "wireDecodeMs": 0.19999992847442627,
+          "graphDecodeMs": 0.20000004768371582,
+          "diagnosticCaptureMs": 0,
+          "reconcileMs": 6.300000071525574,
+          "committedCloneMs": 0.10000002384185791,
+          "diagnosticCompareMs": 0
+        },
+        "frameGapP95": 16.799999999999272,
+        "authorityP95Ms": 6.5,
+        "authorityMaxMs": 7.399999976158142,
+        "packetBytes": 1672253,
+        "packetsByType": {
+          "canonical:command": {
+            "count": 1675,
+            "bytes": 366630
+          },
+          "canonical:authority": {
+            "count": 52,
+            "bytes": 656227
+          },
+          "canonical:events": {
+            "count": 0,
+            "bytes": 0
+          },
+          "game:state": {
+            "count": 150,
+            "bytes": 649396
+          }
+        },
+        "effects": 0,
+        "ackPackets": 461,
+        "ackBytes": 20348
+      },
+      {
+        "phaseP95": {
+          "wireDecodeMs": 0.20000004768371582,
+          "graphDecodeMs": 0.20000004768371582,
+          "diagnosticCaptureMs": 0,
+          "reconcileMs": 6.600000023841858,
+          "committedCloneMs": 0.10000002384185791,
+          "diagnosticCompareMs": 0
+        },
+        "frameGapP95": 16.799999999999272,
+        "authorityP95Ms": 6.800000071525574,
+        "authorityMaxMs": 7,
+        "packetBytes": 1672253,
+        "packetsByType": {
+          "canonical:command": {
+            "count": 1675,
+            "bytes": 366630
+          },
+          "canonical:authority": {
+            "count": 52,
+            "bytes": 656227
+          },
+          "canonical:events": {
+            "count": 0,
+            "bytes": 0
+          },
+          "game:state": {
+            "count": 150,
+            "bytes": 649396
+          }
+        },
+        "effects": 0,
+        "ackPackets": 471,
+        "ackBytes": 20725
+      }
+    ],
+    "status": {
+      "commands": 1275,
+      "inputReplays": 456,
+      "authorities": 53,
+      "authorityReuses": 34,
+      "predictedMatches": 0,
+      "predictedMismatches": 0,
+      "anchorBytes": 667174,
+      "resyncs": 0,
+      "hardRecoveries": 0,
+      "pacingWaits": 29,
+      "unissuedSlots": 33,
+      "checkpointDiagnostics": false,
+      "commandRetry": {
+        "retried": 14,
+        "exhausted": 0,
+        "expired": 0,
+        "untracked": 0,
+        "pending": 0
+      },
+      "mismatches": [],
+      "tick": 460,
+      "needsResync": false,
+      "percents": {
+        "player_1796136340145_tcj51l": 0,
+        "player_1796136340149_z8z765": 0,
+        "player_1796136340151_puv5lg": 0,
+        "player_1796136340156_sbp98a": 0
+      },
+      "positions": {
+        "player_1796136340145_tcj51l": {
+          "x": 415,
+          "y": 322
+        },
+        "player_1796136340149_z8z765": {
+          "x": 865,
+          "y": 472
+        },
+        "player_1796136340151_puv5lg": {
+          "x": 640,
+          "y": 472
+        },
+        "player_1796136340156_sbp98a": {
+          "x": 640,
+          "y": 472
+        }
+      }
+    },
+    "phases": [
+      {
+        "seat": 0,
+        "reused": {
+          "count": 34,
+          "p50": 1.2000000476837158,
+          "p95": 1.899999976158142
+        },
+        "restored": {
+          "count": 18,
+          "p50": 3.100000023841858,
+          "p95": 6.399999976158142
+        }
+      },
+      {
+        "seat": 1,
+        "reused": {
+          "count": 28,
+          "p50": 1.2999999523162842,
+          "p95": 1.5
+        },
+        "restored": {
+          "count": 24,
+          "p50": 4.200000047683716,
+          "p95": 7.100000023841858
+        }
+      },
+      {
+        "seat": 2,
+        "reused": {
+          "count": 31,
+          "p50": 1.2000000476837158,
+          "p95": 1.5
+        },
+        "restored": {
+          "count": 21,
+          "p50": 3.3000000715255737,
+          "p95": 6.300000071525574
+        }
+      },
+      {
+        "seat": 3,
+        "reused": {
+          "count": 28,
+          "p50": 1.2000000476837158,
+          "p95": 1.9000000953674316
+        },
+        "restored": {
+          "count": 24,
+          "p50": 4.100000023841858,
+          "p95": 6.600000023841858
+        }
+      }
+    ]
+  },
+  "combat": {
+    "passed": true,
+    "cases": [
+      {
+        "seats": 2,
+        "views": [
+          {
+            "seat": 0,
+            "confirmedContacts": 26,
+            "unique": 26,
+            "unmatched": 0,
+            "expiredRestarts": 0,
+            "resyncs": 0
+          },
+          {
+            "seat": 1,
+            "confirmedContacts": 26,
+            "unique": 26,
+            "unmatched": 0,
+            "expiredRestarts": 0,
+            "resyncs": 0
+          }
+        ]
+      },
+      {
+        "seats": 4,
+        "views": [
+          {
+            "seat": 0,
+            "confirmedContacts": 26,
+            "unique": 26,
+            "unmatched": 0,
+            "expiredRestarts": 0,
+            "resyncs": 0
+          },
+          {
+            "seat": 1,
+            "confirmedContacts": 26,
+            "unique": 26,
+            "unmatched": 0,
+            "expiredRestarts": 0,
+            "resyncs": 0
+          },
+          {
+            "seat": 2,
+            "confirmedContacts": 26,
+            "unique": 26,
+            "unmatched": 0,
+            "expiredRestarts": 0,
+            "resyncs": 0
+          },
+          {
+            "seat": 3,
+            "confirmedContacts": 26,
+            "unique": 26,
+            "unmatched": 0,
+            "expiredRestarts": 0,
+            "resyncs": 0
+          }
+        ]
+      }
+    ]
+  },
+  "limits": [
+    "Exact lossless representation equality, not approximate position or short-hash equality. Mandatory validation and budget guards precede reuse.",
+    "One short main-scene run per condition; different publication/replay workloads, not a deterministic A/B or statistical latency guarantee.",
+    "Reused and restored cases have different histories; their phase distributions establish bounded observed work, not identical-workload speedups.",
+    "No raw snapshot traffic removed and no WAN/production change.",
+    "Full workspace gate initially failed on an earlier cross-package test import; source-only loading fixed the compiler root and all tests passed afterward."
+  ]
+}

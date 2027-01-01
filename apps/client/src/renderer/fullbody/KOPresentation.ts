@@ -1,3 +1,4 @@
+import { seatEmblem } from '../../SeatIdentity.js';
 import { Container, Graphics, Point, Sprite } from 'pixi.js';
 import { STAGE, type CharacterId, type PlayerState } from '@smash/shared';
 import type { FullBodyPilotAssets } from './FullBodyPilot.js';
@@ -23,6 +24,7 @@ type Ghost = {
   origin: Point;
   screenLead: number;
   star?: StarHandoff;
+  exit?: { rays: Graphics; badge: Graphics; side: number; zoom: number; motion: boolean };
 };
 
 const clamp = (value: number, min: number, max: number) => Math.min(max, Math.max(min, value));
@@ -75,6 +77,26 @@ function createBottomBlast(): Graphics {
     .fill(0xf3fbff);
 }
 
+// A small inked burst marks the exit even when the camera has already
+// lost the fighter. Keep the number upright and above the bottom score strip.
+function launchArt(slot: number, side: number) {
+  const { color, outline, digit } = seatEmblem(slot);
+  const ink = 0x1a1221;
+  const cream = 0xfff0cc;
+  const rays = new Graphics()
+    .poly([-55,2,-23,-54,-53,-98,-20,-80,0,-171,20,-80,53,-98,23,-54,55,2])
+    .fill(color).stroke({color:ink, width:4, join:'round'})
+    .poly([-33,2,-9,-53,-22,-77,0,-67,22,-77,9,-53,33,2])
+    .fill(cream);
+  rays.rotation = -side * Math.PI / 2;
+  const badge = new Graphics()
+    .poly(outline).stroke({color:cream, width:5, join:'round'})
+    .poly(outline).fill(color).stroke({color:ink, width:2.5, join:'round'})
+    .poly(digit, false).stroke({color:ink, width:2.5, cap:'round', join:'round'});
+  badge.scale.set(1.65);
+  return { rays, badge };
+}
+
 /** Cosmetic copies driven by authoritative KO cues or the Dojo preview. */
 export class KOPresentation {
   private seen = new Map<string, number>();
@@ -86,6 +108,7 @@ export class KOPresentation {
     private assets: FullBodyPilotAssets | undefined,
     private viewportSize: { width: number; height: number } = { width: STAGE.WIDTH, height: STAGE.HEIGHT },
     private outgoingTumble?: (id: string) => Sprite | undefined,
+    private motionEnabled = () => true,
   ) {}
 
   setAssets(assets?: FullBodyPilotAssets): void { this.assets = assets; }
@@ -94,7 +117,7 @@ export class KOPresentation {
     return this.assets?.characters[character];
   }
 
-  private spawn(id: string, character: CharacterId, cue: Cue, now: number, source?: Sprite, preview = false): boolean {
+  private spawn(id: string, character: CharacterId, cue: Cue, now: number, source?: Sprite, preview = false, slot = 0): boolean {
     const clip = cue.kind === 'star' ? 'ko_star' : cue.kind === 'screen' ? 'ko_screen' : 'ko_launch';
     if (!this.clips(character)?.[clip]?.frames.length) return false;
     this.ghosts.get(id)?.layer.destroy({ children: true });
@@ -111,10 +134,16 @@ export class KOPresentation {
       layer.addChild(blast);
     }
     const origin = new Point(cue.x, cue.y);
-    if (cue.kind === 'launch') this.world.addChild(layer);
-    else {
-      this.viewport.toLocal(origin, this.world, origin);
-      this.viewport.addChild(layer);
+    this.viewport.toLocal(origin, this.world, origin);
+    this.viewport.addChild(layer);
+    let exit: Ghost['exit'];
+    if (cue.kind === 'launch') {
+      // Project once, before the camera reframes the survivors. A world-space
+      // copy would move back towards the stage as the camera zooms in.
+      const side = cue.x < STAGE.BLAST_LEFT ? -1 : cue.x > STAGE.BLAST_RIGHT ? 1 : 0;
+      const zoom = this.viewport.toLocal(new Point(cue.x + 1, cue.y), this.world).x - origin.x;
+      exit = { ...launchArt(slot, side), side, zoom, motion: this.motionEnabled() };
+      layer.addChild(exit.rays, exit.badge);
     }
     const screenLead = cue.kind === 'screen' && cue.exitVelocity && origin.y >= -STAGE.HEIGHT * 0.06
       ? Math.max(5, Math.min(12, Math.ceil((origin.y + STAGE.HEIGHT * 0.14) / 22))) : 0;
@@ -146,17 +175,17 @@ export class KOPresentation {
         star = { frameIndex: 0, velocityY, rotation: 0, scale, mirror: cue.facing };
       }
     }
-    this.ghosts.set(id, { layer, sprite, accent, blast, start: now, cue, character, clip, origin, screenLead, star });
+    this.ghosts.set(id, { layer, sprite, accent, blast, start: now, cue, character, clip, origin, screenLead, star, exit });
     return true;
   }
 
-  update(players: Iterable<{ id: string; characterId?: CharacterId; koVisual?: PlayerState['koVisual'] }>, now = performance.now()): void {
+  update(players: Iterable<{ id: string; slotIndex?: number; characterId?: CharacterId; koVisual?: PlayerState['koVisual'] }>, now = performance.now()): void {
     for (const player of players) {
       const cue = player.koVisual;
       if (!cue || this.seen.get(player.id) === cue.id) continue;
       this.seen.set(player.id, cue.id);
       this.spawn(player.id, player.characterId ?? 'all-rounder', cue, now,
-        cue.kind === 'star' ? this.outgoingTumble?.(player.id) : undefined);
+        cue.kind === 'star' ? this.outgoingTumble?.(player.id) : undefined, false, player.slotIndex);
     }
     this.tick(now);
   }
@@ -182,17 +211,26 @@ export class KOPresentation {
         continue;
       }
 
-      if (cue.kind === 'launch') {
+      const { width, height } = this.viewportSize;
+      if (ghost.exit) {
+        const { rays, badge, side, zoom, motion } = ghost.exit;
         const frame = clip.frames[Math.min(clip.frames.length - 1, Math.floor(age / 4))]!;
         sprite.texture = frame.texture;
         sprite.pivot.set(frame.root[0], frame.root[1]);
-        sprite.scale.set(clip.scale * cue.facing * (clip.mirrorSource ? -1 : 1) * (frame.mirrorSource ? -1 : 1), clip.scale);
-        sprite.position.set(cue.x + cue.facing * 50 * age / duration, cue.y + frame.offsetY);
-        sprite.alpha = 1 - age / duration * 0.85;
+        const scale = clip.scale * zoom;
+        sprite.scale.set(scale * cue.facing * (clip.mirrorSource ? -1 : 1) * (frame.mirrorSource ? -1 : 1), scale);
+        const distance = motion ? 14 * age : 0;
+        sprite.position.set(origin.x + side * distance, origin.y + frame.offsetY * zoom + (side ? 0 : distance));
+        sprite.alpha = 1 - progress(age, 10);
+        const x = side ? (side > 0 ? width : 0) : clamp(origin.x, 58, width - 58);
+        const y = side ? clamp(origin.y - 48 * zoom, 58, height - 148) : height;
+        rays.position.set(x, y);
+        badge.position.set(x - side * 116, side ? y : y - 124);
+        rays.scale.set(motion ? 0.75 + 0.25 * smooth(progress(age, 4)) : 1);
+        ghost.layer.alpha = 1 - smooth(progress(age - 13, duration - 13));
         continue;
       }
 
-      const { width, height } = this.viewportSize;
       const portraitHeight = Math.min(height, STAGE.HEIGHT);
       let poses = clip;
       let frameIndex: number;
@@ -296,9 +334,10 @@ export class KOPresentation {
   }
 
   getDiagnostics() {
-    return [...this.ghosts.values()].map(({ clip, cue, sprite, accent, blast, character }) => ({
+    return [...this.ghosts.values()].map(({ clip, cue, sprite, accent, blast, character, exit }) => ({
       clip, character, kind: cue.kind, visible: sprite.visible, frameRect: [sprite.texture.frame.x, sprite.texture.frame.y].join(','),
       x: sprite.x, y: sprite.y, width: sprite.width, height: sprite.height, alpha: sprite.alpha, scale: sprite.scale.y,
+      exit: exit ? { x: exit.rays.x, y: exit.rays.y, seatX: exit.badge.x, seatY: exit.badge.y } : undefined,
       accentVisible: accent?.visible ?? false, blastVisible: blast?.visible ?? false, blastY: blast?.y,
     }));
   }

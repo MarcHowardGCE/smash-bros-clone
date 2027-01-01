@@ -1,0 +1,1611 @@
+{
+  "date": "2026-12-03",
+  "productionChanged": false,
+  "productSourceChangedThisPass": false,
+  "serverLateTicks": 12,
+  "method": "Actual LocalMatch vs canonical GameClient with native keyboard and shipped Pixi artwork. Equivalent per-seat browser/render load; no main menu/camera/HUD/audio. Ordered packet/probe/ack jitter and asymmetric uplinks. Loopback injection is not WAN or scanout latency.",
+  "browser": "158.0.8127.37",
+  "fullMatrix": {
+    "raw": "test-results-roster-calibrated-2026-12-03/report.json",
+    "summary": "test-results-roster-calibrated-2026-12-03/summary.json",
+    "passed": true,
+    "cases": 60,
+    "samples": 1360,
+    "matchedCells": 240,
+    "missingCells": 0,
+    "orderingViolations": 0,
+    "convergences": 48,
+    "unrecoveredMeasuredEdges": 0,
+    "browserErrors": 0,
+    "groups": [
+      {
+        "mode": "local",
+        "action": "Move",
+        "n": 68,
+        "median": 9.799999952316284,
+        "p95": 16.100000143051147,
+        "max": 16.5
+      },
+      {
+        "mode": "local",
+        "action": "Attack",
+        "n": 68,
+        "median": 10.799999952316284,
+        "p95": 17,
+        "max": 17.399999856948853
+      },
+      {
+        "mode": "local",
+        "action": "Shield",
+        "n": 68,
+        "median": 9.799999952316284,
+        "p95": 16.09999990463257,
+        "max": 16.300000190734863
+      },
+      {
+        "mode": "local",
+        "action": "Jump",
+        "n": 68,
+        "median": 5.8999998569488525,
+        "p95": 16.09999990463257,
+        "max": 16.59999990463257
+      },
+      {
+        "mode": "online",
+        "action": "Move",
+        "n": 272,
+        "median": 8.400000095367432,
+        "p95": 15.200000047683716,
+        "max": 31
+      },
+      {
+        "mode": "online",
+        "action": "Attack",
+        "n": 272,
+        "median": 9.799999952316284,
+        "p95": 16.5,
+        "max": 30.299999952316284
+      },
+      {
+        "mode": "online",
+        "action": "Shield",
+        "n": 272,
+        "median": 9.400000095367432,
+        "p95": 16.699999809265137,
+        "max": 32
+      },
+      {
+        "mode": "online",
+        "action": "Jump",
+        "n": 272,
+        "median": 9.200000047683716,
+        "p95": 16.90000009536743,
+        "max": 227.40000009536743
+      }
+    ],
+    "outliersOver50ms": [
+      {
+        "case": "online-211-4p-0",
+        "mode": "online",
+        "seed": 211,
+        "seats": 4,
+        "character": "all-rounder",
+        "seat": 0,
+        "facing": 1,
+        "action": "Jump",
+        "responseMs": 226.20000004768372,
+        "takeoffMs": 271,
+        "passed": true
+      },
+      {
+        "case": "online-211-4p-0",
+        "mode": "online",
+        "seed": 211,
+        "seats": 4,
+        "character": "abe-lincoln",
+        "seat": 1,
+        "facing": 1,
+        "action": "Jump",
+        "responseMs": 226.10000014305115,
+        "takeoffMs": 270.40000009536743,
+        "passed": true
+      },
+      {
+        "case": "online-211-4p-0",
+        "mode": "online",
+        "seed": 211,
+        "seats": 4,
+        "character": "swift",
+        "seat": 2,
+        "facing": 1,
+        "action": "Jump",
+        "responseMs": 226.20000004768372,
+        "takeoffMs": 270.80000019073486,
+        "passed": true
+      },
+      {
+        "case": "online-211-4p-0",
+        "mode": "online",
+        "seed": 211,
+        "seats": 4,
+        "character": "moonshine",
+        "seat": 3,
+        "facing": 1,
+        "action": "Jump",
+        "responseMs": 227.40000009536743,
+        "takeoffMs": 270.60000014305115,
+        "passed": true
+      }
+    ],
+    "wholeCaptureTooOldEdgeReceiptRecords": 24,
+    "wholeCaptureReceiptNote": "Includes setup/outside measured windows and repeated acknowledgements; not unique measured losses. Startup is separately failed."
+  },
+  "slowSeat": {
+    "raw": "test-results-roster-calibrated-slow-seat-2026-12-03/report.json",
+    "passed": true,
+    "cases": 3,
+    "onlineSamples": 96,
+    "matchedCells": 80,
+    "convergences": 3,
+    "localBaselineReused": true
+  },
+  "startup": {
+    "passed": false,
+    "cases": [
+      {
+        "name": "online-84-2p-0",
+        "roomPassed": false,
+        "convergence": {
+          "passed": true,
+          "tick": 157
+        },
+        "views": [
+          {
+            "seat": 0,
+            "character": "all-rounder",
+            "action": "Move",
+            "code": "ArrowRight",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "keyDelayMs": 0.5,
+            "responseMs": 25.299999952316284,
+            "functionalPassed": false,
+            "responseOver50ms": false,
+            "lost": [
+              {
+                "time": 5854.600000143051,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 2,
+                "pressed": 2,
+                "released": 0,
+                "playerId": "player_1796319088679_xnmw51",
+                "tick": 5,
+                "seq": 5
+              }
+            ],
+            "lostReceipts": [
+              {
+                "receivedWallMs": 1796319092036.1536,
+                "receivedLogical": 18,
+                "ackWallMs": 1796319092036.2922,
+                "epoch": "84239322-b913-433b-96b6-6bca3360184f",
+                "owner": "player_1796319088679_xnmw51",
+                "tick": 5,
+                "seq": 5,
+                "pressed": 2,
+                "released": 0,
+                "ok": false,
+                "result": "too-old",
+                "serverTick": 19
+              },
+              {
+                "receivedWallMs": 1796319092036.7986,
+                "receivedLogical": 18,
+                "ackWallMs": 1796319092036.99,
+                "epoch": "84239322-b913-433b-96b6-6bca3360184f",
+                "owner": "player_1796319088679_xnmw51",
+                "tick": 5,
+                "seq": 5,
+                "pressed": 2,
+                "released": 0,
+                "ok": false,
+                "result": "too-old",
+                "serverTick": 19
+              }
+            ],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 1,
+            "character": "abe-lincoln",
+            "action": "Jump",
+            "code": "Space",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "keyDelayMs": 0.39999985694885254,
+            "responseMs": 19.800000190734863,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          }
+        ],
+        "passed": false
+      },
+      {
+        "name": "online-86-2p-8",
+        "roomPassed": true,
+        "convergence": {
+          "passed": true,
+          "tick": 159
+        },
+        "views": [
+          {
+            "seat": 0,
+            "character": "zane-corvo",
+            "action": "Attack",
+            "code": "KeyZ",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "keyDelayMs": 0.40000009536743164,
+            "responseMs": 18.200000047683716,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 1,
+            "character": "velvet-reply",
+            "action": "Shield",
+            "code": "ShiftLeft",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "keyDelayMs": 0.40000009536743164,
+            "responseMs": 29.09999990463257,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "online-84-3p-3",
+        "roomPassed": false,
+        "convergence": {
+          "passed": true,
+          "tick": 159
+        },
+        "views": [
+          {
+            "seat": 0,
+            "character": "moonshine",
+            "action": "Shield",
+            "code": "ShiftLeft",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "keyDelayMs": 0.2999999523162842,
+            "responseMs": 27.5,
+            "functionalPassed": false,
+            "responseOver50ms": false,
+            "lost": [
+              {
+                "time": 7304.800000190735,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 64,
+                "pressed": 64,
+                "released": 0,
+                "playerId": "player_1796319118433_kcwqlh",
+                "tick": 5,
+                "seq": 6
+              }
+            ],
+            "lostReceipts": [
+              {
+                "receivedWallMs": 1796319121791.1333,
+                "receivedLogical": 17,
+                "ackWallMs": 1796319121791.2588,
+                "epoch": "1315a7e3-ce37-40fd-a15b-f82f0ea58b14",
+                "owner": "player_1796319118433_kcwqlh",
+                "tick": 5,
+                "seq": 6,
+                "pressed": 64,
+                "released": 0,
+                "ok": false,
+                "result": "too-old",
+                "serverTick": 18
+              },
+              {
+                "receivedWallMs": 1796319121791.1804,
+                "receivedLogical": 17,
+                "ackWallMs": 1796319121791.6687,
+                "epoch": "1315a7e3-ce37-40fd-a15b-f82f0ea58b14",
+                "owner": "player_1796319118433_kcwqlh",
+                "tick": 5,
+                "seq": 6,
+                "pressed": 64,
+                "released": 0,
+                "ok": false,
+                "result": "too-old",
+                "serverTick": 18
+              }
+            ],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 1,
+            "character": "hulk-hoagie",
+            "action": "Jump",
+            "code": "Space",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "keyDelayMs": 0.5999999046325684,
+            "responseMs": 17.700000047683716,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 2,
+            "character": "mr-wrong",
+            "action": "Move",
+            "code": "ArrowLeft",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "keyDelayMs": 1.1999998092651367,
+            "responseMs": 27,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          }
+        ],
+        "passed": false
+      },
+      {
+        "name": "online-86-3p-6",
+        "roomPassed": true,
+        "convergence": {
+          "passed": true,
+          "tick": 156
+        },
+        "views": [
+          {
+            "seat": 0,
+            "character": "loopy",
+            "action": "Attack",
+            "code": "KeyZ",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "keyDelayMs": 0.5,
+            "responseMs": 18.5,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 1,
+            "character": "mrs-tasselbottom",
+            "action": "Move",
+            "code": "ArrowLeft",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "keyDelayMs": 0.40000009536743164,
+            "responseMs": 31.59999990463257,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 2,
+            "character": "zane-corvo",
+            "action": "Shield",
+            "code": "ShiftLeft",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "keyDelayMs": 0.40000009536743164,
+            "responseMs": 23.5,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "online-84-4p-0",
+        "roomPassed": false,
+        "convergence": {
+          "passed": true,
+          "tick": 158
+        },
+        "views": [
+          {
+            "seat": 0,
+            "character": "all-rounder",
+            "action": "Jump",
+            "code": "Space",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "keyDelayMs": 0.5,
+            "responseMs": 19.40000009536743,
+            "functionalPassed": false,
+            "responseOver50ms": false,
+            "lost": [
+              {
+                "time": 8595.400000095367,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 4,
+                "pressed": 4,
+                "released": 0,
+                "playerId": "player_1796319150773_99hkjt",
+                "tick": 5,
+                "seq": 5
+              },
+              {
+                "time": 8708.900000095367,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 4,
+                "playerId": "player_1796319150773_99hkjt",
+                "tick": 6,
+                "seq": 6
+              }
+            ],
+            "lostReceipts": [
+              {
+                "receivedWallMs": 1796319154122.9663,
+                "receivedLogical": 17,
+                "ackWallMs": 1796319154123.0723,
+                "epoch": "8772cfda-3df7-41ea-afc2-6f1426042be2",
+                "owner": "player_1796319150773_99hkjt",
+                "tick": 5,
+                "seq": 5,
+                "pressed": 4,
+                "released": 0,
+                "ok": false,
+                "result": "too-old",
+                "serverTick": 18
+              },
+              {
+                "receivedWallMs": 1796319154123.0005,
+                "receivedLogical": 17,
+                "ackWallMs": 1796319154123.1838,
+                "epoch": "8772cfda-3df7-41ea-afc2-6f1426042be2",
+                "owner": "player_1796319150773_99hkjt",
+                "tick": 5,
+                "seq": 5,
+                "pressed": 4,
+                "released": 0,
+                "ok": false,
+                "result": "too-old",
+                "serverTick": 18
+              },
+              {
+                "receivedWallMs": 1796319154154.401,
+                "receivedLogical": 19,
+                "ackWallMs": 1796319154154.4905,
+                "epoch": "8772cfda-3df7-41ea-afc2-6f1426042be2",
+                "owner": "player_1796319150773_99hkjt",
+                "tick": 6,
+                "seq": 6,
+                "pressed": 0,
+                "released": 4,
+                "ok": false,
+                "result": "too-old",
+                "serverTick": 20
+              },
+              {
+                "receivedWallMs": 1796319154214.5176,
+                "receivedLogical": 22,
+                "ackWallMs": 1796319154214.6096,
+                "epoch": "8772cfda-3df7-41ea-afc2-6f1426042be2",
+                "owner": "player_1796319150773_99hkjt",
+                "tick": 6,
+                "seq": 6,
+                "pressed": 0,
+                "released": 4,
+                "ok": false,
+                "result": "too-old",
+                "serverTick": 23
+              }
+            ],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 1,
+            "character": "abe-lincoln",
+            "action": "Move",
+            "code": "ArrowLeft",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "keyDelayMs": 0.40000009536743164,
+            "responseMs": null,
+            "functionalPassed": false,
+            "responseOver50ms": true,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 2,
+            "character": "swift",
+            "action": "Attack",
+            "code": "KeyZ",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "keyDelayMs": 0.5,
+            "responseMs": 20.699999809265137,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 3,
+            "character": "moonshine",
+            "action": "Shield",
+            "code": "ShiftLeft",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "keyDelayMs": 0.5,
+            "responseMs": 27.700000047683716,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          }
+        ],
+        "passed": false
+      },
+      {
+        "name": "online-86-4p-4",
+        "roomPassed": true,
+        "convergence": {
+          "passed": true,
+          "tick": 156
+        },
+        "views": [
+          {
+            "seat": 0,
+            "character": "hulk-hoagie",
+            "action": "Shield",
+            "code": "ShiftLeft",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "keyDelayMs": 0.5,
+            "responseMs": 24.700000047683716,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 1,
+            "character": "mr-wrong",
+            "action": "Jump",
+            "code": "Space",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "keyDelayMs": 0.5,
+            "responseMs": 18.399999856948853,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 2,
+            "character": "loopy",
+            "action": "Move",
+            "code": "ArrowLeft",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "keyDelayMs": 0.40000009536743164,
+            "responseMs": 26.799999952316284,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 3,
+            "character": "mrs-tasselbottom",
+            "action": "Attack",
+            "code": "KeyZ",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "keyDelayMs": 0.5,
+            "responseMs": 181.60000014305115,
+            "functionalPassed": true,
+            "responseOver50ms": true,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "online-17-4p-8",
+        "roomPassed": false,
+        "convergence": {
+          "passed": true,
+          "tick": 158
+        },
+        "views": [
+          {
+            "seat": 0,
+            "character": "zane-corvo",
+            "action": "Move",
+            "code": "ArrowRight",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "keyDelayMs": 0.5,
+            "responseMs": 26.5,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 1,
+            "character": "velvet-reply",
+            "action": "Attack",
+            "code": "KeyZ",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "keyDelayMs": 0.5999999046325684,
+            "responseMs": 21.799999952316284,
+            "functionalPassed": false,
+            "responseOver50ms": false,
+            "lost": [
+              {
+                "time": 7771,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 16,
+                "playerId": "player_1796319186549_xbxgnu",
+                "tick": 6,
+                "seq": 7
+              }
+            ],
+            "lostReceipts": [
+              {
+                "receivedWallMs": 1796319189949.228,
+                "receivedLogical": 20,
+                "ackWallMs": 1796319189949.2893,
+                "epoch": "7979e551-1669-4dd6-a584-3506f3d58564",
+                "owner": "player_1796319186549_xbxgnu",
+                "tick": 6,
+                "seq": 7,
+                "pressed": 0,
+                "released": 16,
+                "ok": false,
+                "result": "too-old",
+                "serverTick": 21
+              },
+              {
+                "receivedWallMs": 1796319189979.2822,
+                "receivedLogical": 22,
+                "ackWallMs": 1796319189979.488,
+                "epoch": "7979e551-1669-4dd6-a584-3506f3d58564",
+                "owner": "player_1796319186549_xbxgnu",
+                "tick": 6,
+                "seq": 7,
+                "pressed": 0,
+                "released": 16,
+                "ok": false,
+                "result": "too-old",
+                "serverTick": 23
+              }
+            ],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 2,
+            "character": "all-rounder",
+            "action": "Shield",
+            "code": "ShiftLeft",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "keyDelayMs": 0.5,
+            "responseMs": 26.700000047683716,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 3,
+            "character": "abe-lincoln",
+            "action": "Jump",
+            "code": "Space",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "keyDelayMs": 0.5999999046325684,
+            "responseMs": 142.69999980926514,
+            "functionalPassed": false,
+            "responseOver50ms": true,
+            "lost": [
+              {
+                "time": 4688.5,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 4,
+                "released": 4,
+                "playerId": "player_1796319186551_55swbn",
+                "tick": 5,
+                "seq": 6
+              }
+            ],
+            "lostReceipts": [
+              {
+                "receivedWallMs": 1796319189924.9375,
+                "receivedLogical": 18,
+                "ackWallMs": 1796319189925.0637,
+                "epoch": "7979e551-1669-4dd6-a584-3506f3d58564",
+                "owner": "player_1796319186551_55swbn",
+                "tick": 5,
+                "seq": 6,
+                "pressed": 4,
+                "released": 4,
+                "ok": false,
+                "result": "too-old",
+                "serverTick": 19
+              },
+              {
+                "receivedWallMs": 1796319189971.9858,
+                "receivedLogical": 21,
+                "ackWallMs": 1796319189972.0864,
+                "epoch": "7979e551-1669-4dd6-a584-3506f3d58564",
+                "owner": "player_1796319186551_55swbn",
+                "tick": 5,
+                "seq": 6,
+                "pressed": 4,
+                "released": 4,
+                "ok": false,
+                "result": "too-old",
+                "serverTick": 22
+              }
+            ],
+            "presses": 1,
+            "releases": 1
+          }
+        ],
+        "passed": false
+      },
+      {
+        "name": "online-83-4p-0",
+        "roomPassed": false,
+        "convergence": {
+          "passed": true,
+          "tick": 158
+        },
+        "views": [
+          {
+            "seat": 0,
+            "character": "all-rounder",
+            "action": "Attack",
+            "code": "KeyZ",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "keyDelayMs": 0.5,
+            "responseMs": 146.5,
+            "functionalPassed": true,
+            "responseOver50ms": true,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 1,
+            "character": "abe-lincoln",
+            "action": "Shield",
+            "code": "ShiftLeft",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "keyDelayMs": 0.39999985694885254,
+            "responseMs": 20.300000190734863,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 2,
+            "character": "swift",
+            "action": "Jump",
+            "code": "Space",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "keyDelayMs": 0.5,
+            "responseMs": 28.100000143051147,
+            "functionalPassed": false,
+            "responseOver50ms": false,
+            "lost": [
+              {
+                "time": 6279.899999856949,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 4,
+                "playerId": "player_1796319204337_7s7l34",
+                "tick": 6,
+                "seq": 6
+              }
+            ],
+            "lostReceipts": [
+              {
+                "receivedWallMs": 1796319207742.586,
+                "receivedLogical": 20,
+                "ackWallMs": 1796319207742.8494,
+                "epoch": "5f81e184-a2f4-4dc0-81e9-784044ef7574",
+                "owner": "player_1796319204337_7s7l34",
+                "tick": 6,
+                "seq": 6,
+                "pressed": 0,
+                "released": 4,
+                "ok": false,
+                "result": "too-old",
+                "serverTick": 21
+              },
+              {
+                "receivedWallMs": 1796319207770.029,
+                "receivedLogical": 22,
+                "ackWallMs": 1796319207770.3347,
+                "epoch": "5f81e184-a2f4-4dc0-81e9-784044ef7574",
+                "owner": "player_1796319204337_7s7l34",
+                "tick": 6,
+                "seq": 6,
+                "pressed": 0,
+                "released": 4,
+                "ok": false,
+                "result": "too-old",
+                "serverTick": 23
+              }
+            ],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 3,
+            "character": "moonshine",
+            "action": "Move",
+            "code": "ArrowLeft",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "keyDelayMs": 0.5,
+            "responseMs": 27.899999856948853,
+            "functionalPassed": false,
+            "responseOver50ms": false,
+            "lost": [
+              {
+                "time": 4731.899999856949,
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 1,
+                "playerId": "player_1796319204338_q6sgbl",
+                "tick": 6,
+                "seq": 6
+              }
+            ],
+            "lostReceipts": [
+              {
+                "receivedWallMs": 1796319207802.0085,
+                "receivedLogical": 24,
+                "ackWallMs": 1796319207802.2393,
+                "epoch": "5f81e184-a2f4-4dc0-81e9-784044ef7574",
+                "owner": "player_1796319204338_q6sgbl",
+                "tick": 6,
+                "seq": 6,
+                "pressed": 0,
+                "released": 1,
+                "ok": false,
+                "result": "too-old",
+                "serverTick": 25
+              },
+              {
+                "receivedWallMs": 1796319207836.7673,
+                "receivedLogical": 26,
+                "ackWallMs": 1796319207836.828,
+                "epoch": "5f81e184-a2f4-4dc0-81e9-784044ef7574",
+                "owner": "player_1796319204338_q6sgbl",
+                "tick": 6,
+                "seq": 6,
+                "pressed": 0,
+                "released": 1,
+                "ok": false,
+                "result": "too-old",
+                "serverTick": 27
+              }
+            ],
+            "presses": 1,
+            "releases": 1
+          }
+        ],
+        "passed": false
+      }
+    ],
+    "controls": 26,
+    "failed": [
+      {
+        "seat": 0,
+        "character": "all-rounder",
+        "action": "Move",
+        "code": "ArrowRight",
+        "firstState": "AIRBORNE",
+        "grounded": false,
+        "keyDelayMs": 0.5,
+        "responseMs": 25.299999952316284,
+        "functionalPassed": false,
+        "responseOver50ms": false,
+        "lost": [
+          {
+            "time": 5854.600000143051,
+            "faceAttackHeld": false,
+            "rightStickHeld": false,
+            "held": 2,
+            "pressed": 2,
+            "released": 0,
+            "playerId": "player_1796319088679_xnmw51",
+            "tick": 5,
+            "seq": 5
+          }
+        ],
+        "lostReceipts": [
+          {
+            "receivedWallMs": 1796319092036.1536,
+            "receivedLogical": 18,
+            "ackWallMs": 1796319092036.2922,
+            "epoch": "84239322-b913-433b-96b6-6bca3360184f",
+            "owner": "player_1796319088679_xnmw51",
+            "tick": 5,
+            "seq": 5,
+            "pressed": 2,
+            "released": 0,
+            "ok": false,
+            "result": "too-old",
+            "serverTick": 19
+          },
+          {
+            "receivedWallMs": 1796319092036.7986,
+            "receivedLogical": 18,
+            "ackWallMs": 1796319092036.99,
+            "epoch": "84239322-b913-433b-96b6-6bca3360184f",
+            "owner": "player_1796319088679_xnmw51",
+            "tick": 5,
+            "seq": 5,
+            "pressed": 2,
+            "released": 0,
+            "ok": false,
+            "result": "too-old",
+            "serverTick": 19
+          }
+        ],
+        "presses": 1,
+        "releases": 1
+      },
+      {
+        "seat": 0,
+        "character": "moonshine",
+        "action": "Shield",
+        "code": "ShiftLeft",
+        "firstState": "AIRBORNE",
+        "grounded": false,
+        "keyDelayMs": 0.2999999523162842,
+        "responseMs": 27.5,
+        "functionalPassed": false,
+        "responseOver50ms": false,
+        "lost": [
+          {
+            "time": 7304.800000190735,
+            "faceAttackHeld": false,
+            "rightStickHeld": false,
+            "held": 64,
+            "pressed": 64,
+            "released": 0,
+            "playerId": "player_1796319118433_kcwqlh",
+            "tick": 5,
+            "seq": 6
+          }
+        ],
+        "lostReceipts": [
+          {
+            "receivedWallMs": 1796319121791.1333,
+            "receivedLogical": 17,
+            "ackWallMs": 1796319121791.2588,
+            "epoch": "1315a7e3-ce37-40fd-a15b-f82f0ea58b14",
+            "owner": "player_1796319118433_kcwqlh",
+            "tick": 5,
+            "seq": 6,
+            "pressed": 64,
+            "released": 0,
+            "ok": false,
+            "result": "too-old",
+            "serverTick": 18
+          },
+          {
+            "receivedWallMs": 1796319121791.1804,
+            "receivedLogical": 17,
+            "ackWallMs": 1796319121791.6687,
+            "epoch": "1315a7e3-ce37-40fd-a15b-f82f0ea58b14",
+            "owner": "player_1796319118433_kcwqlh",
+            "tick": 5,
+            "seq": 6,
+            "pressed": 64,
+            "released": 0,
+            "ok": false,
+            "result": "too-old",
+            "serverTick": 18
+          }
+        ],
+        "presses": 1,
+        "releases": 1
+      },
+      {
+        "seat": 0,
+        "character": "all-rounder",
+        "action": "Jump",
+        "code": "Space",
+        "firstState": "AIRBORNE",
+        "grounded": false,
+        "keyDelayMs": 0.5,
+        "responseMs": 19.40000009536743,
+        "functionalPassed": false,
+        "responseOver50ms": false,
+        "lost": [
+          {
+            "time": 8595.400000095367,
+            "faceAttackHeld": false,
+            "rightStickHeld": false,
+            "held": 4,
+            "pressed": 4,
+            "released": 0,
+            "playerId": "player_1796319150773_99hkjt",
+            "tick": 5,
+            "seq": 5
+          },
+          {
+            "time": 8708.900000095367,
+            "faceAttackHeld": false,
+            "rightStickHeld": false,
+            "held": 0,
+            "pressed": 0,
+            "released": 4,
+            "playerId": "player_1796319150773_99hkjt",
+            "tick": 6,
+            "seq": 6
+          }
+        ],
+        "lostReceipts": [
+          {
+            "receivedWallMs": 1796319154122.9663,
+            "receivedLogical": 17,
+            "ackWallMs": 1796319154123.0723,
+            "epoch": "8772cfda-3df7-41ea-afc2-6f1426042be2",
+            "owner": "player_1796319150773_99hkjt",
+            "tick": 5,
+            "seq": 5,
+            "pressed": 4,
+            "released": 0,
+            "ok": false,
+            "result": "too-old",
+            "serverTick": 18
+          },
+          {
+            "receivedWallMs": 1796319154123.0005,
+            "receivedLogical": 17,
+            "ackWallMs": 1796319154123.1838,
+            "epoch": "8772cfda-3df7-41ea-afc2-6f1426042be2",
+            "owner": "player_1796319150773_99hkjt",
+            "tick": 5,
+            "seq": 5,
+            "pressed": 4,
+            "released": 0,
+            "ok": false,
+            "result": "too-old",
+            "serverTick": 18
+          },
+          {
+            "receivedWallMs": 1796319154154.401,
+            "receivedLogical": 19,
+            "ackWallMs": 1796319154154.4905,
+            "epoch": "8772cfda-3df7-41ea-afc2-6f1426042be2",
+            "owner": "player_1796319150773_99hkjt",
+            "tick": 6,
+            "seq": 6,
+            "pressed": 0,
+            "released": 4,
+            "ok": false,
+            "result": "too-old",
+            "serverTick": 20
+          },
+          {
+            "receivedWallMs": 1796319154214.5176,
+            "receivedLogical": 22,
+            "ackWallMs": 1796319154214.6096,
+            "epoch": "8772cfda-3df7-41ea-afc2-6f1426042be2",
+            "owner": "player_1796319150773_99hkjt",
+            "tick": 6,
+            "seq": 6,
+            "pressed": 0,
+            "released": 4,
+            "ok": false,
+            "result": "too-old",
+            "serverTick": 23
+          }
+        ],
+        "presses": 1,
+        "releases": 1
+      },
+      {
+        "seat": 1,
+        "character": "abe-lincoln",
+        "action": "Move",
+        "code": "ArrowLeft",
+        "firstState": "AIRBORNE",
+        "grounded": false,
+        "keyDelayMs": 0.40000009536743164,
+        "responseMs": null,
+        "functionalPassed": false,
+        "responseOver50ms": true,
+        "lost": [],
+        "lostReceipts": [],
+        "presses": 1,
+        "releases": 1
+      },
+      {
+        "seat": 1,
+        "character": "velvet-reply",
+        "action": "Attack",
+        "code": "KeyZ",
+        "firstState": "AIRBORNE",
+        "grounded": false,
+        "keyDelayMs": 0.5999999046325684,
+        "responseMs": 21.799999952316284,
+        "functionalPassed": false,
+        "responseOver50ms": false,
+        "lost": [
+          {
+            "time": 7771,
+            "faceAttackHeld": false,
+            "rightStickHeld": false,
+            "held": 0,
+            "pressed": 0,
+            "released": 16,
+            "playerId": "player_1796319186549_xbxgnu",
+            "tick": 6,
+            "seq": 7
+          }
+        ],
+        "lostReceipts": [
+          {
+            "receivedWallMs": 1796319189949.228,
+            "receivedLogical": 20,
+            "ackWallMs": 1796319189949.2893,
+            "epoch": "7979e551-1669-4dd6-a584-3506f3d58564",
+            "owner": "player_1796319186549_xbxgnu",
+            "tick": 6,
+            "seq": 7,
+            "pressed": 0,
+            "released": 16,
+            "ok": false,
+            "result": "too-old",
+            "serverTick": 21
+          },
+          {
+            "receivedWallMs": 1796319189979.2822,
+            "receivedLogical": 22,
+            "ackWallMs": 1796319189979.488,
+            "epoch": "7979e551-1669-4dd6-a584-3506f3d58564",
+            "owner": "player_1796319186549_xbxgnu",
+            "tick": 6,
+            "seq": 7,
+            "pressed": 0,
+            "released": 16,
+            "ok": false,
+            "result": "too-old",
+            "serverTick": 23
+          }
+        ],
+        "presses": 1,
+        "releases": 1
+      },
+      {
+        "seat": 3,
+        "character": "abe-lincoln",
+        "action": "Jump",
+        "code": "Space",
+        "firstState": "AIRBORNE",
+        "grounded": false,
+        "keyDelayMs": 0.5999999046325684,
+        "responseMs": 142.69999980926514,
+        "functionalPassed": false,
+        "responseOver50ms": true,
+        "lost": [
+          {
+            "time": 4688.5,
+            "faceAttackHeld": false,
+            "rightStickHeld": false,
+            "held": 0,
+            "pressed": 4,
+            "released": 4,
+            "playerId": "player_1796319186551_55swbn",
+            "tick": 5,
+            "seq": 6
+          }
+        ],
+        "lostReceipts": [
+          {
+            "receivedWallMs": 1796319189924.9375,
+            "receivedLogical": 18,
+            "ackWallMs": 1796319189925.0637,
+            "epoch": "7979e551-1669-4dd6-a584-3506f3d58564",
+            "owner": "player_1796319186551_55swbn",
+            "tick": 5,
+            "seq": 6,
+            "pressed": 4,
+            "released": 4,
+            "ok": false,
+            "result": "too-old",
+            "serverTick": 19
+          },
+          {
+            "receivedWallMs": 1796319189971.9858,
+            "receivedLogical": 21,
+            "ackWallMs": 1796319189972.0864,
+            "epoch": "7979e551-1669-4dd6-a584-3506f3d58564",
+            "owner": "player_1796319186551_55swbn",
+            "tick": 5,
+            "seq": 6,
+            "pressed": 4,
+            "released": 4,
+            "ok": false,
+            "result": "too-old",
+            "serverTick": 22
+          }
+        ],
+        "presses": 1,
+        "releases": 1
+      },
+      {
+        "seat": 2,
+        "character": "swift",
+        "action": "Jump",
+        "code": "Space",
+        "firstState": "AIRBORNE",
+        "grounded": false,
+        "keyDelayMs": 0.5,
+        "responseMs": 28.100000143051147,
+        "functionalPassed": false,
+        "responseOver50ms": false,
+        "lost": [
+          {
+            "time": 6279.899999856949,
+            "faceAttackHeld": false,
+            "rightStickHeld": false,
+            "held": 0,
+            "pressed": 0,
+            "released": 4,
+            "playerId": "player_1796319204337_7s7l34",
+            "tick": 6,
+            "seq": 6
+          }
+        ],
+        "lostReceipts": [
+          {
+            "receivedWallMs": 1796319207742.586,
+            "receivedLogical": 20,
+            "ackWallMs": 1796319207742.8494,
+            "epoch": "5f81e184-a2f4-4dc0-81e9-784044ef7574",
+            "owner": "player_1796319204337_7s7l34",
+            "tick": 6,
+            "seq": 6,
+            "pressed": 0,
+            "released": 4,
+            "ok": false,
+            "result": "too-old",
+            "serverTick": 21
+          },
+          {
+            "receivedWallMs": 1796319207770.029,
+            "receivedLogical": 22,
+            "ackWallMs": 1796319207770.3347,
+            "epoch": "5f81e184-a2f4-4dc0-81e9-784044ef7574",
+            "owner": "player_1796319204337_7s7l34",
+            "tick": 6,
+            "seq": 6,
+            "pressed": 0,
+            "released": 4,
+            "ok": false,
+            "result": "too-old",
+            "serverTick": 23
+          }
+        ],
+        "presses": 1,
+        "releases": 1
+      },
+      {
+        "seat": 3,
+        "character": "moonshine",
+        "action": "Move",
+        "code": "ArrowLeft",
+        "firstState": "AIRBORNE",
+        "grounded": false,
+        "keyDelayMs": 0.5,
+        "responseMs": 27.899999856948853,
+        "functionalPassed": false,
+        "responseOver50ms": false,
+        "lost": [
+          {
+            "time": 4731.899999856949,
+            "faceAttackHeld": false,
+            "rightStickHeld": false,
+            "held": 0,
+            "pressed": 0,
+            "released": 1,
+            "playerId": "player_1796319204338_q6sgbl",
+            "tick": 6,
+            "seq": 6
+          }
+        ],
+        "lostReceipts": [
+          {
+            "receivedWallMs": 1796319207802.0085,
+            "receivedLogical": 24,
+            "ackWallMs": 1796319207802.2393,
+            "epoch": "5f81e184-a2f4-4dc0-81e9-784044ef7574",
+            "owner": "player_1796319204338_q6sgbl",
+            "tick": 6,
+            "seq": 6,
+            "pressed": 0,
+            "released": 1,
+            "ok": false,
+            "result": "too-old",
+            "serverTick": 25
+          },
+          {
+            "receivedWallMs": 1796319207836.7673,
+            "receivedLogical": 26,
+            "ackWallMs": 1796319207836.828,
+            "epoch": "5f81e184-a2f4-4dc0-81e9-784044ef7574",
+            "owner": "player_1796319204338_q6sgbl",
+            "tick": 6,
+            "seq": 6,
+            "pressed": 0,
+            "released": 1,
+            "ok": false,
+            "result": "too-old",
+            "serverTick": 27
+          }
+        ],
+        "presses": 1,
+        "releases": 1
+      }
+    ],
+    "latencyFlags": [
+      {
+        "seat": 1,
+        "character": "abe-lincoln",
+        "action": "Move",
+        "code": "ArrowLeft",
+        "firstState": "AIRBORNE",
+        "grounded": false,
+        "keyDelayMs": 0.40000009536743164,
+        "responseMs": null,
+        "functionalPassed": false,
+        "responseOver50ms": true,
+        "lost": [],
+        "lostReceipts": [],
+        "presses": 1,
+        "releases": 1
+      },
+      {
+        "seat": 3,
+        "character": "mrs-tasselbottom",
+        "action": "Attack",
+        "code": "KeyZ",
+        "firstState": "AIRBORNE",
+        "grounded": false,
+        "keyDelayMs": 0.5,
+        "responseMs": 181.60000014305115,
+        "functionalPassed": true,
+        "responseOver50ms": true,
+        "lost": [],
+        "lostReceipts": [],
+        "presses": 1,
+        "releases": 1
+      },
+      {
+        "seat": 3,
+        "character": "abe-lincoln",
+        "action": "Jump",
+        "code": "Space",
+        "firstState": "AIRBORNE",
+        "grounded": false,
+        "keyDelayMs": 0.5999999046325684,
+        "responseMs": 142.69999980926514,
+        "functionalPassed": false,
+        "responseOver50ms": true,
+        "lost": [
+          {
+            "time": 4688.5,
+            "faceAttackHeld": false,
+            "rightStickHeld": false,
+            "held": 0,
+            "pressed": 4,
+            "released": 4,
+            "playerId": "player_1796319186551_55swbn",
+            "tick": 5,
+            "seq": 6
+          }
+        ],
+        "lostReceipts": [
+          {
+            "receivedWallMs": 1796319189924.9375,
+            "receivedLogical": 18,
+            "ackWallMs": 1796319189925.0637,
+            "epoch": "7979e551-1669-4dd6-a584-3506f3d58564",
+            "owner": "player_1796319186551_55swbn",
+            "tick": 5,
+            "seq": 6,
+            "pressed": 4,
+            "released": 4,
+            "ok": false,
+            "result": "too-old",
+            "serverTick": 19
+          },
+          {
+            "receivedWallMs": 1796319189971.9858,
+            "receivedLogical": 21,
+            "ackWallMs": 1796319189972.0864,
+            "epoch": "7979e551-1669-4dd6-a584-3506f3d58564",
+            "owner": "player_1796319186551_55swbn",
+            "tick": 5,
+            "seq": 6,
+            "pressed": 4,
+            "released": 4,
+            "ok": false,
+            "result": "too-old",
+            "serverTick": 22
+          }
+        ],
+        "presses": 1,
+        "releases": 1
+      },
+      {
+        "seat": 0,
+        "character": "all-rounder",
+        "action": "Attack",
+        "code": "KeyZ",
+        "firstState": "AIRBORNE",
+        "grounded": false,
+        "keyDelayMs": 0.5,
+        "responseMs": 146.5,
+        "functionalPassed": true,
+        "responseOver50ms": true,
+        "lost": [],
+        "lostReceipts": [],
+        "presses": 1,
+        "releases": 1
+      }
+    ],
+    "expectedCases": 8,
+    "errors": [],
+    "rawReports": [
+      "test-results-startup-validated-2026-12-03/2p-84-0/report.json",
+      "test-results-startup-validated-2026-12-03/2p-86-8/report.json",
+      "test-results-startup-validated-2026-12-03/3p-84-3/report.json",
+      "test-results-startup-validated-2026-12-03/3p-86-6/report.json",
+      "test-results-startup-validated-2026-12-03/4p-17-8/report.json",
+      "test-results-startup-validated-2026-12-03/4p-83-0/report.json",
+      "test-results-startup-validated-2026-12-03/4p-84-0/report.json",
+      "test-results-startup-validated-2026-12-03/4p-86-4/report.json"
+    ],
+    "roomsPassed": 3,
+    "roster": [
+      "all-rounder",
+      "abe-lincoln",
+      "zane-corvo",
+      "velvet-reply",
+      "moonshine",
+      "hulk-hoagie",
+      "mr-wrong",
+      "loopy",
+      "mrs-tasselbottom",
+      "swift"
+    ],
+    "rejectedControls": 7,
+    "rejectedOriginalCommands": 8,
+    "browserErrors": 0,
+    "missingArt": 0,
+    "resyncs": 0,
+    "hardRecoveries": 0,
+    "scope": "26 first-canonical-frame DOM keyboard controls across 8 fresh 2/3/4-player rooms; all ten fighters represented, not every fighter/action/facing combination. Airborne Attack/Shield are aerial attack/air dodge. Not physical hardware or full main-screen startup."
+  },
+  "retainedAttempt": {
+    "path": "test-results-startup-calibrated-2026-12-03",
+    "reason": "First fixture used grounded-only Attack/Shield matching and two invalid three-seat offsets. Six actual cases, two empty reports retained. Initial rejected direction press remains real; do not combine raw pass rates with corrected eight-case run."
+  },
+  "validation": {
+    "startupCheckerTests": 4,
+    "rosterCheckerPassed": true,
+    "syntaxPassed": true,
+    "productSuites": "No application code changed this pass; prior full suites/builds remain historical, not rerun."
+  },
+  "sourceHashes": {
+    "packages/engine/src/CanonicalInputClock.ts": "1eb8831e88ab117ef6b37efbb008321bfb8b0fb0a67e7d4454335a076dd09d8c",
+    "apps/client/src/network/CanonicalReceiptClock.ts": "494e90e3ef2b738429ea1007548c21c92772627d10d9042e3497a3c9d02b1365",
+    "apps/client/src/network/CanonicalClientPilot.ts": "b4e3a99de0d32d5ea0782ee596d07ea61a75b10b528ad86ba4a112fa65ec846e",
+    "apps/server/src/CanonicalInputTransport.ts": "3d907efda61ab586d89584bd88f0dc7b4a84d99a65f25145b5afadd2b75f9ccc",
+    "apps/server/src/CanonicalServerAuthority.ts": "f48c20d136b8abe325fd6bde85ef987e6eb105f741b1b7bc99a6e4f7cde4f25b",
+    "scripts/bench/roster-response.cjs": "be7b183493ca3c330ab11659b98ff688a85766404d1f63b9e3d2963695852071",
+    "scripts/bench/roster-response.browser.ts": "ae1a74660bcf7517a9fa2da338941ce288ad7600e091a51508f9fcb215803e00",
+    "scripts/bench/startup-response.browser.ts": "ad1e0dfec97e8bf7cbfca0823b7e1f20913fb496c5e35874ca69ba07dd233556",
+    "scripts/bench/startup-response-analysis.cjs": "da91e1f8450f036efffdb176082f455da363067e5f806fcccd672ccc1294f517",
+    "scripts/bench/startup-response.cjs": "54c469752e80598377120dca89029cdee5b1c9787ff6001399878c41dd9510f7",
+    "test-results-roster-calibrated-2026-12-03/bundle/response.js": "c56d6a12b0616175e7f068f19e1040065e1bd1d420da4bfb599a4a287f59ef76"
+  },
+  "next": [
+    "Fix first-live command pacing/readiness and preserve brief direction holds without re-dating issued inputs or widening the deadline.",
+    "Trace the seed211 four-player 226–227ms Jump response outlier with timing enabled; do not infer cause from this untraced run.",
+    "Rerun full matrix, slower-seat and startup gates after product changes; Linux, independent-machine WAN and controlled staging remain later gates."
+  ]
+}

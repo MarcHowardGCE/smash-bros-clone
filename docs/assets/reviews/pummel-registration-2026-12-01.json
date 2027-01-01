@@ -1,0 +1,2531 @@
+{
+  "date": "2026-12-01",
+  "productionChanged": false,
+  "beforePassed": true,
+  "afterPassed": true,
+  "cases": [
+    {
+      "seats": 2,
+      "views": [
+        {
+          "seat": 0,
+          "before": {
+            "pummel": {
+              "residual": {
+                "n": 115,
+                "max": 15.03202606252588,
+                "p95": 12.96055668608633
+              },
+              "x": {
+                "n": 115,
+                "max": 2.8173598553346437,
+                "p95": 2.81735985533453
+              },
+              "y": {
+                "n": 115,
+                "max": 14.76564563403872,
+                "p95": 12.65063291139245
+              },
+              "footRootRange": [
+                500,
+                500
+              ]
+            },
+            "hold": {
+              "residual": {
+                "n": 184,
+                "max": 2.6520918475140323,
+                "p95": 2.6520918475140323
+              },
+              "x": {
+                "n": 184,
+                "max": 2.4965185595062125,
+                "p95": 2.4965185595062125
+              }
+            },
+            "lateTransitions": [
+              {
+                "tick": 3010,
+                "maxShift": 21.36396345975095,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "FORWARD_THROW"
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131018168_34e6oi",
+                    "tick": 2994,
+                    "pressed": 1,
+                    "ageAtReceipt": 16
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 3309,
+                "maxShift": 56.91619661932623,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "BACK_THROW"
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131018168_34e6oi",
+                    "tick": 3288,
+                    "pressed": 2,
+                    "ageAtReceipt": 20
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 3596,
+                "maxShift": 9.313888964481679,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "UP_THROW"
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131018168_34e6oi",
+                    "tick": 3581,
+                    "pressed": 2048,
+                    "ageAtReceipt": 15
+                  }
+                ],
+                "methods": [
+                  "authority"
+                ]
+              }
+            ],
+            "events": 26,
+            "rejected": 0
+          },
+          "after": {
+            "pummel": {
+              "residual": {
+                "n": 115,
+                "max": 14.76564563403872,
+                "p95": 14.76564563403872
+              },
+              "x": {
+                "n": 115,
+                "max": 1.1368683772161603e-13,
+                "p95": 1.1368683772161603e-13
+              },
+              "y": {
+                "n": 115,
+                "max": 14.76564563403872,
+                "p95": 14.76564563403872
+              },
+              "footRootRange": [
+                500,
+                500
+              ]
+            },
+            "hold": {
+              "residual": {
+                "n": 183,
+                "max": 1.1368683772161603e-13,
+                "p95": 1.1368683772161603e-13
+              },
+              "x": {
+                "n": 183,
+                "max": 1.1368683772161603e-13,
+                "p95": 1.1368683772161603e-13
+              }
+            },
+            "lateTransitions": [
+              {
+                "tick": 3136,
+                "maxShift": 29.688384823094452,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "FORWARD_THROW"
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131241674_bxyut8",
+                    "tick": 3116,
+                    "pressed": 1,
+                    "ageAtReceipt": 18
+                  }
+                ],
+                "methods": [
+                  "authority",
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 3463,
+                "maxShift": 25.559613870528437,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "BACK_THROW"
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131241674_bxyut8",
+                    "tick": 3441,
+                    "pressed": 2,
+                    "ageAtReceipt": 20
+                  }
+                ],
+                "methods": [
+                  "authority"
+                ]
+              },
+              {
+                "tick": 3726,
+                "maxShift": 7.05869585049298,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "UP_THROW"
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131241674_bxyut8",
+                    "tick": 3711,
+                    "pressed": 2048,
+                    "ageAtReceipt": 14
+                  }
+                ],
+                "methods": [
+                  "authority"
+                ]
+              }
+            ],
+            "events": 26,
+            "rejected": 0
+          }
+        },
+        {
+          "seat": 1,
+          "before": {
+            "pummel": {
+              "residual": {
+                "n": 120,
+                "max": 12.96055668608633,
+                "p95": 12.960556686086305
+              },
+              "x": {
+                "n": 120,
+                "max": 2.8173598553346437,
+                "p95": 2.81735985533453
+              },
+              "y": {
+                "n": 120,
+                "max": 12.65063291139245,
+                "p95": 12.65063291139245
+              },
+              "footRootRange": [
+                500,
+                500
+              ]
+            },
+            "hold": {
+              "residual": {
+                "n": 177,
+                "max": 2.6520918475140323,
+                "p95": 2.652091847513925
+              },
+              "x": {
+                "n": 177,
+                "max": 2.4965185595062125,
+                "p95": 2.4965185595061117
+              }
+            },
+            "lateTransitions": [
+              {
+                "tick": 1242,
+                "maxShift": 27.089755445193873,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "FORWARD_THROW"
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131018165_1nzkh0",
+                    "tick": 1225,
+                    "pressed": 2,
+                    "ageAtReceipt": 16
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 1517,
+                "maxShift": 28.961503065082304,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "BACK_THROW"
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131018165_1nzkh0",
+                    "tick": 1500,
+                    "pressed": 1,
+                    "ageAtReceipt": 16
+                  }
+                ],
+                "methods": [
+                  "authority",
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 1834,
+                "maxShift": 10.842342777374633,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "UP_THROW"
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131018165_1nzkh0",
+                    "tick": 1816,
+                    "pressed": 2048,
+                    "ageAtReceipt": 17
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              }
+            ],
+            "events": 26,
+            "rejected": 0
+          },
+          "after": {
+            "pummel": {
+              "residual": {
+                "n": 124,
+                "max": 12.65063291139245,
+                "p95": 12.65063291139245
+              },
+              "x": {
+                "n": 124,
+                "max": 1.1368683772161603e-13,
+                "p95": 1.1368683772161603e-13
+              },
+              "y": {
+                "n": 124,
+                "max": 12.65063291139245,
+                "p95": 12.65063291139245
+              },
+              "footRootRange": [
+                500,
+                500
+              ]
+            },
+            "hold": {
+              "residual": {
+                "n": 158,
+                "max": 1.1459911147177103e-13,
+                "p95": 1.1459911147177103e-13
+              },
+              "x": {
+                "n": 158,
+                "max": 1.1368683772161603e-13,
+                "p95": 1.0835776720341528e-13
+              }
+            },
+            "lateTransitions": [
+              {
+                "tick": 1219,
+                "maxShift": 34.80844758753271,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "FORWARD_THROW"
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131241670_3fvysa",
+                    "tick": 1204,
+                    "pressed": 2,
+                    "ageAtReceipt": 13
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 1603,
+                "maxShift": 43.41777246515287,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "BACK_THROW"
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131241670_3fvysa",
+                    "tick": 1588,
+                    "pressed": 1,
+                    "ageAtReceipt": 14
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 1899,
+                "maxShift": 9.046362455555117,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "UP_THROW"
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131241670_3fvysa",
+                    "tick": 1883,
+                    "pressed": 2048,
+                    "ageAtReceipt": 15
+                  }
+                ],
+                "methods": [
+                  "authority"
+                ]
+              }
+            ],
+            "events": 26,
+            "rejected": 0
+          }
+        }
+      ]
+    },
+    {
+      "seats": 4,
+      "views": [
+        {
+          "seat": 0,
+          "before": {
+            "pummel": {
+              "residual": {
+                "n": 111,
+                "max": 15.03202606252588,
+                "p95": 12.96055668608633
+              },
+              "x": {
+                "n": 111,
+                "max": 2.8173598553346437,
+                "p95": 2.81735985533453
+              },
+              "y": {
+                "n": 111,
+                "max": 14.76564563403872,
+                "p95": 12.65063291139245
+              },
+              "footRootRange": [
+                500,
+                500
+              ]
+            },
+            "hold": {
+              "residual": {
+                "n": 195,
+                "max": 2.6520918475140323,
+                "p95": 2.6520918475140323
+              },
+              "x": {
+                "n": 195,
+                "max": 2.4965185595062125,
+                "p95": 2.4965185595062125
+              }
+            },
+            "lateTransitions": [
+              {
+                "tick": 3620,
+                "maxShift": 35.54405230040305,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "FORWARD_THROW"
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131096706_crxu0w",
+                    "tick": 3606,
+                    "pressed": 1,
+                    "ageAtReceipt": 13
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 3963,
+                "maxShift": 31.86707967482141,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "BACK_THROW"
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131096706_crxu0w",
+                    "tick": 3943,
+                    "pressed": 2,
+                    "ageAtReceipt": 19
+                  }
+                ],
+                "methods": [
+                  "authority",
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 4312,
+                "maxShift": 8.835362250760822,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "UP_THROW"
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131096706_crxu0w",
+                    "tick": 4292,
+                    "pressed": 2048,
+                    "ageAtReceipt": 18
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              }
+            ],
+            "events": 26,
+            "rejected": 0
+          },
+          "after": {
+            "pummel": {
+              "residual": {
+                "n": 107,
+                "max": 14.76564563403872,
+                "p95": 12.65063291139245
+              },
+              "x": {
+                "n": 107,
+                "max": 1.1368683772161603e-13,
+                "p95": 1.1368683772161603e-13
+              },
+              "y": {
+                "n": 107,
+                "max": 14.76564563403872,
+                "p95": 12.65063291139245
+              },
+              "footRootRange": [
+                500,
+                500
+              ]
+            },
+            "hold": {
+              "residual": {
+                "n": 269,
+                "max": 1.1459911147177103e-13,
+                "p95": 1.1368683772161603e-13
+              },
+              "x": {
+                "n": 269,
+                "max": 1.1368683772161603e-13,
+                "p95": 1.1368683772161603e-13
+              }
+            },
+            "lateTransitions": [
+              {
+                "tick": 4379,
+                "maxShift": 35.54405230040305,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "FORWARD_THROW"
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131322161_hqs5nd",
+                    "tick": 4365,
+                    "pressed": 1,
+                    "ageAtReceipt": 13
+                  }
+                ],
+                "methods": [
+                  "authority"
+                ]
+              },
+              {
+                "tick": 4733,
+                "maxShift": 40.12678864534579,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "BACK_THROW"
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131322161_hqs5nd",
+                    "tick": 4717,
+                    "pressed": 1,
+                    "ageAtReceipt": 15
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 5199,
+                "maxShift": 8.835362250760822,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "UP_THROW"
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131322161_hqs5nd",
+                    "tick": 5180,
+                    "pressed": 2048,
+                    "ageAtReceipt": 18
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 5489,
+                "maxShift": 7.340482736678155,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "DOWN_THROW"
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131322161_hqs5nd",
+                    "tick": 5467,
+                    "pressed": 8,
+                    "ageAtReceipt": 20
+                  }
+                ],
+                "methods": [
+                  "authority"
+                ]
+              }
+            ],
+            "events": 26,
+            "rejected": 1
+          }
+        },
+        {
+          "seat": 1,
+          "before": {
+            "pummel": {
+              "residual": {
+                "n": 108,
+                "max": 12.96055668608633,
+                "p95": 11.78333333333336
+              },
+              "x": {
+                "n": 108,
+                "max": 2.8173598553346437,
+                "p95": 2.1512304987936504
+              },
+              "y": {
+                "n": 108,
+                "max": 12.65063291139245,
+                "p95": 11.78333333333336
+              },
+              "footRootRange": [
+                500,
+                500
+              ]
+            },
+            "hold": {
+              "residual": {
+                "n": 182,
+                "max": 2.6520918475140323,
+                "p95": 2.290334115865409
+              },
+              "x": {
+                "n": 182,
+                "max": 2.4965185595062125,
+                "p95": 2.1512304987936504
+              }
+            },
+            "lateTransitions": [
+              {
+                "tick": 1795,
+                "maxShift": 38.77186403052701,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "FORWARD_THROW"
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131096703_fafbvh",
+                    "tick": 1777,
+                    "pressed": 2,
+                    "ageAtReceipt": 15
+                  }
+                ],
+                "methods": [
+                  "authority"
+                ]
+              },
+              {
+                "tick": 2148,
+                "maxShift": 24.616364550932076,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "BACK_THROW"
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131096703_fafbvh",
+                    "tick": 2129,
+                    "pressed": 1,
+                    "ageAtReceipt": 18
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              }
+            ],
+            "events": 26,
+            "rejected": 0
+          },
+          "after": {
+            "pummel": {
+              "residual": {
+                "n": 110,
+                "max": 12.65063291139245,
+                "p95": 11.78333333333336
+              },
+              "x": {
+                "n": 110,
+                "max": 1.1368683772161603e-13,
+                "p95": 1.1368683772161603e-13
+              },
+              "y": {
+                "n": 110,
+                "max": 12.65063291139245,
+                "p95": 11.78333333333336
+              },
+              "footRootRange": [
+                500,
+                500
+              ]
+            },
+            "hold": {
+              "residual": {
+                "n": 269,
+                "max": 1.1459911147177103e-13,
+                "p95": 1.1459911147177103e-13
+              },
+              "x": {
+                "n": 269,
+                "max": 1.1368683772161603e-13,
+                "p95": 1.0835776720341528e-13
+              }
+            },
+            "lateTransitions": [
+              {
+                "tick": 1772,
+                "maxShift": 43.52416403052712,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "FORWARD_THROW"
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131322159_bfh2lc",
+                    "tick": 1756,
+                    "pressed": 2,
+                    "ageAtReceipt": 15
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 2161,
+                "maxShift": 47.11604018437647,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "BACK_THROW"
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131322159_bfh2lc",
+                    "tick": 2142,
+                    "pressed": 1,
+                    "ageAtReceipt": 17
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 2540,
+                "maxShift": 9.224932101837325,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "UP_THROW"
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131322159_bfh2lc",
+                    "tick": 2521,
+                    "pressed": 2048,
+                    "ageAtReceipt": 17
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 2894,
+                "maxShift": 5.830551261794861,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "DOWN_THROW"
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131322159_bfh2lc",
+                    "tick": 2875,
+                    "pressed": 8,
+                    "ageAtReceipt": 18
+                  }
+                ],
+                "methods": [
+                  "authority"
+                ]
+              }
+            ],
+            "events": 26,
+            "rejected": 1
+          }
+        },
+        {
+          "seat": 2,
+          "before": {
+            "pummel": {
+              "residual": {
+                "n": 33,
+                "max": 12.96055668608633,
+                "p95": 2.9422410473623586
+              },
+              "x": {
+                "n": 33,
+                "max": 2.8173598553346437,
+                "p95": 1.6906863623628885
+              },
+              "y": {
+                "n": 33,
+                "max": 12.65063291139245,
+                "p95": 2.9422410473623586
+              },
+              "footRootRange": [
+                500,
+                500
+              ]
+            },
+            "hold": {
+              "residual": {
+                "n": 282,
+                "max": 2.6520918475140323,
+                "p95": 1.78838024274239
+              },
+              "x": {
+                "n": 282,
+                "max": 2.4965185595062125,
+                "p95": 1.6906863623628885
+              }
+            },
+            "lateTransitions": [
+              {
+                "tick": 1794,
+                "maxShift": 45.64419381778612,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "FORWARD_THROW"
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131096703_fafbvh",
+                    "tick": 1777,
+                    "pressed": 2,
+                    "ageAtReceipt": 16
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 2148,
+                "maxShift": 24.616364550932076,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "BACK_THROW"
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131096703_fafbvh",
+                    "tick": 2129,
+                    "pressed": 1,
+                    "ageAtReceipt": 18
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 3622,
+                "maxShift": 42.890406635543286,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "FORWARD_THROW"
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131096706_crxu0w",
+                    "tick": 3606,
+                    "pressed": 1,
+                    "ageAtReceipt": 16
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 3958,
+                "maxShift": 36.651191814063935,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "BACK_THROW"
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131096706_crxu0w",
+                    "tick": 3943,
+                    "pressed": 2,
+                    "ageAtReceipt": 14
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 4311,
+                "maxShift": 9.46279974375755,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "UP_THROW"
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131096706_crxu0w",
+                    "tick": 4292,
+                    "pressed": 2048,
+                    "ageAtReceipt": 17
+                  }
+                ],
+                "methods": [
+                  "authority"
+                ]
+              }
+            ],
+            "events": 26,
+            "rejected": 0
+          },
+          "after": {
+            "pummel": {
+              "residual": {
+                "n": 34,
+                "max": 12.65063291139245,
+                "p95": 12.65063291139245
+              },
+              "x": {
+                "n": 34,
+                "max": 1.1368683772161603e-13,
+                "p95": 1.1368683772161603e-13
+              },
+              "y": {
+                "n": 34,
+                "max": 12.65063291139245,
+                "p95": 12.65063291139245
+              },
+              "footRootRange": [
+                500,
+                500
+              ]
+            },
+            "hold": {
+              "residual": {
+                "n": 363,
+                "max": 1.1459911147177103e-13,
+                "p95": 1.1459911147177103e-13
+              },
+              "x": {
+                "n": 363,
+                "max": 1.1368683772161603e-13,
+                "p95": 1.1368683772161603e-13
+              }
+            },
+            "lateTransitions": [
+              {
+                "tick": 1773,
+                "maxShift": 45.64419381778612,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "FORWARD_THROW"
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131322159_bfh2lc",
+                    "tick": 1756,
+                    "pressed": 2,
+                    "ageAtReceipt": 16
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 2158,
+                "maxShift": 43.911400538526,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "BACK_THROW"
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131322159_bfh2lc",
+                    "tick": 2142,
+                    "pressed": 1,
+                    "ageAtReceipt": 16
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 2538,
+                "maxShift": 9.06933178308458,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "UP_THROW"
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131322159_bfh2lc",
+                    "tick": 2521,
+                    "pressed": 2048,
+                    "ageAtReceipt": 16
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 2894,
+                "maxShift": 5.830551261794861,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "DOWN_THROW"
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131322159_bfh2lc",
+                    "tick": 2875,
+                    "pressed": 8,
+                    "ageAtReceipt": 18
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 4380,
+                "maxShift": 35.54405230040305,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "FORWARD_THROW"
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131322161_hqs5nd",
+                    "tick": 4365,
+                    "pressed": 1,
+                    "ageAtReceipt": 13
+                  }
+                ],
+                "methods": [
+                  "authority"
+                ]
+              },
+              {
+                "tick": 4734,
+                "maxShift": 43.369872799237406,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "BACK_THROW"
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131322161_hqs5nd",
+                    "tick": 4717,
+                    "pressed": 1,
+                    "ageAtReceipt": 16
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 5200,
+                "maxShift": 5.2714846901116506,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "UP_THROW"
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131322161_hqs5nd",
+                    "tick": 5180,
+                    "pressed": 2048,
+                    "ageAtReceipt": 20
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              }
+            ],
+            "events": 26,
+            "rejected": 2
+          }
+        },
+        {
+          "seat": 3,
+          "before": {
+            "pummel": {
+              "residual": {
+                "n": 38,
+                "max": 12.96055668608633,
+                "p95": 12.960556686086305
+              },
+              "x": {
+                "n": 38,
+                "max": 2.8173598553346437,
+                "p95": 2.81735985533453
+              },
+              "y": {
+                "n": 38,
+                "max": 12.65063291139245,
+                "p95": 12.65063291139245
+              },
+              "footRootRange": [
+                500,
+                500
+              ]
+            },
+            "hold": {
+              "residual": {
+                "n": 288,
+                "max": 2.6520918475140323,
+                "p95": 2.290334115865409
+              },
+              "x": {
+                "n": 288,
+                "max": 2.4965185595062125,
+                "p95": 2.1512304987936504
+              }
+            },
+            "lateTransitions": [
+              {
+                "tick": 1797,
+                "maxShift": 28.83674710956302,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "FORWARD_THROW"
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131096703_fafbvh",
+                    "tick": 1777,
+                    "pressed": 2,
+                    "ageAtReceipt": 19
+                  }
+                ],
+                "methods": [
+                  "authority",
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 2149,
+                "maxShift": 21.723543111696017,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "BACK_THROW"
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131096703_fafbvh",
+                    "tick": 2129,
+                    "pressed": 1,
+                    "ageAtReceipt": 18
+                  }
+                ],
+                "methods": [
+                  "authority"
+                ]
+              },
+              {
+                "tick": 2426,
+                "maxShift": 7.079307169293192,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "UP_THROW"
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131096703_fafbvh",
+                    "tick": 2406,
+                    "pressed": 2048,
+                    "ageAtReceipt": 19
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 3623,
+                "maxShift": 42.890406635543286,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "FORWARD_THROW"
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131096706_crxu0w",
+                    "tick": 3606,
+                    "pressed": 1,
+                    "ageAtReceipt": 16
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 3956,
+                "maxShift": 32.95437753339688,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "BACK_THROW"
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131096706_crxu0w",
+                    "tick": 3943,
+                    "pressed": 2,
+                    "ageAtReceipt": 13
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 4310,
+                "maxShift": 9.46279974375755,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "UP_THROW"
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131096706_crxu0w",
+                    "tick": 4292,
+                    "pressed": 2048,
+                    "ageAtReceipt": 17
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              }
+            ],
+            "events": 26,
+            "rejected": 0
+          },
+          "after": {
+            "pummel": {
+              "residual": {
+                "n": 42,
+                "max": 12.65063291139245,
+                "p95": 3.451763108114676
+              },
+              "x": {
+                "n": 42,
+                "max": 1.1368683772161603e-13,
+                "p95": 1.0835776720341528e-13
+              },
+              "y": {
+                "n": 42,
+                "max": 12.65063291139245,
+                "p95": 3.451763108114676
+              },
+              "footRootRange": [
+                500,
+                500
+              ]
+            },
+            "hold": {
+              "residual": {
+                "n": 359,
+                "max": 1.1459911147177103e-13,
+                "p95": 1.1459911147177103e-13
+              },
+              "x": {
+                "n": 359,
+                "max": 1.1368683772161603e-13,
+                "p95": 1.0835776720341528e-13
+              }
+            },
+            "lateTransitions": [
+              {
+                "tick": 1773,
+                "maxShift": 45.64419381778612,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "FORWARD_THROW"
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131322159_bfh2lc",
+                    "tick": 1756,
+                    "pressed": 2,
+                    "ageAtReceipt": 16
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 2163,
+                "maxShift": 53.25161914552348,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "BACK_THROW"
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131322159_bfh2lc",
+                    "tick": 2142,
+                    "pressed": 1,
+                    "ageAtReceipt": 19
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 2537,
+                "maxShift": 8.073164379366164,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "UP_THROW"
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131322159_bfh2lc",
+                    "tick": 2521,
+                    "pressed": 2048,
+                    "ageAtReceipt": 15
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 2894,
+                "maxShift": 5.830551261794861,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "DOWN_THROW"
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131322159_bfh2lc",
+                    "tick": 2875,
+                    "pressed": 8,
+                    "ageAtReceipt": 18
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 4383,
+                "maxShift": 45.3435218924285,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "FORWARD_THROW"
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131322161_hqs5nd",
+                    "tick": 4365,
+                    "pressed": 1,
+                    "ageAtReceipt": 17
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 4735,
+                "maxShift": 46.408773764620335,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "BACK_THROW"
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131322161_hqs5nd",
+                    "tick": 4717,
+                    "pressed": 1,
+                    "ageAtReceipt": 17
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              },
+              {
+                "tick": 5197,
+                "maxShift": 9.260052421285769,
+                "states": [
+                  {
+                    "slot": 0,
+                    "from": "GRAB_HOLDING",
+                    "to": "HITSTUN",
+                    "move": null
+                  },
+                  {
+                    "slot": 1,
+                    "from": "GRAB_HOLDING",
+                    "to": "ATTACK",
+                    "move": "UP_THROW"
+                  },
+                  {
+                    "slot": 2,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  },
+                  {
+                    "slot": 3,
+                    "from": "IDLE",
+                    "to": "IDLE",
+                    "move": null
+                  }
+                ],
+                "directionRelays": [
+                  {
+                    "player": "player_1796131322161_hqs5nd",
+                    "tick": 5180,
+                    "pressed": 2048,
+                    "ageAtReceipt": 16
+                  }
+                ],
+                "methods": [
+                  "batched-commands"
+                ]
+              }
+            ],
+            "events": 26,
+            "rejected": 1
+          }
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Zane/Velvet only, synthetic jitter with extra parked observers. Not all-roster visual signoff.",
+    "Pummel vertical separation is retained intentionally to keep grounded Pack 04 feet planted.",
+    "Small sloped-rail registration fix cannot remove late-command root corrections.",
+    "Some post-fix browser work overlapped client tests; correctness rather than frame-performance evidence."
+  ],
+  "tests": {
+    "client": 1604,
+    "focusedRenderer": 27,
+    "typecheck": "passed"
+  },
+  "afterRejectedCommands": [
+    {
+      "seats": 2,
+      "seat": 0,
+      "rejected": []
+    },
+    {
+      "seats": 2,
+      "seat": 1,
+      "rejected": []
+    },
+    {
+      "seats": 4,
+      "seat": 0,
+      "rejected": [
+        {
+          "time": 65593.20000004768,
+          "sampledAt": 65553.40000009537,
+          "sentAt": 65583.70000004768,
+          "sampleLead": 6,
+          "sendAgeTicks": -4,
+          "queueMs": 30.299999952316284,
+          "tick": 3380,
+          "seq": 3380,
+          "pressed": 0,
+          "held": 2,
+          "ok": false,
+          "result": "too-future"
+        }
+      ]
+    },
+    {
+      "seats": 4,
+      "seat": 1,
+      "rejected": [
+        {
+          "time": 64119.199999928474,
+          "sampledAt": 63980.799999952316,
+          "sentAt": 64091.199999928474,
+          "sampleLead": 6,
+          "sendAgeTicks": -6,
+          "queueMs": 110.39999997615814,
+          "tick": 3380,
+          "seq": 3380,
+          "pressed": 0,
+          "held": 0,
+          "ok": false,
+          "result": "too-future"
+        }
+      ]
+    },
+    {
+      "seats": 4,
+      "seat": 2,
+      "rejected": [
+        {
+          "time": 62597,
+          "sampledAt": 62386.5,
+          "sentAt": 62525.800000071526,
+          "sampleLead": 6,
+          "sendAgeTicks": -4,
+          "queueMs": 139.30000007152557,
+          "tick": 3374,
+          "seq": 3374,
+          "pressed": 0,
+          "held": 0,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 62597.60000002384,
+          "sampledAt": 62520.200000047684,
+          "sentAt": 62550.5,
+          "sampleLead": 6,
+          "sendAgeTicks": -4,
+          "queueMs": 30.299999952316284,
+          "tick": 3376,
+          "seq": 3376,
+          "pressed": 0,
+          "held": 0,
+          "ok": false,
+          "result": "too-future"
+        }
+      ]
+    },
+    {
+      "seats": 4,
+      "seat": 3,
+      "rejected": [
+        {
+          "time": 86213.90000009537,
+          "sampledAt": 85900.80000007153,
+          "sentAt": 86159.70000004768,
+          "sampleLead": 6,
+          "sendAgeTicks": 11,
+          "queueMs": 258.89999997615814,
+          "tick": 4839,
+          "seq": 4839,
+          "pressed": 0,
+          "held": 0,
+          "ok": false,
+          "result": "too-old"
+        }
+      ]
+    }
+  ]
+}

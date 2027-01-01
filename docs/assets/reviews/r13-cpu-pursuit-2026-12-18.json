@@ -1,0 +1,766 @@
+{
+  "date": "2026-12-18",
+  "base": "307e28f plus local working tree on audit/live-online-parity",
+  "scope": "Local CPU only. Real controller and GameEngine at 60 Hz. No changes to stats, physics or difficulty presets. No deployment.",
+  "command": "node scripts/bench/cpu-completion-audit.cjs --strict",
+  "definition": "Time in simulation ticks. Deadline 600 ticks, inclusive. Median is upper middle. Duels sample up to 1,800 ticks per ordered pair and difficulty on one world. Quiet = no damage or stock loss for 600 ticks.",
+  "before": {
+    "placements": 900,
+    "misses": 21,
+    "followup": 126,
+    "late": 126,
+    "missesAt1800": 124,
+    "duels": {
+      "count": 270,
+      "noDamage": 0,
+      "quiet": 0,
+      "quietTicks": {
+        "count": 270,
+        "min": 56,
+        "median": 181,
+        "p95": 282,
+        "max": 333
+      },
+      "stockLosses": 281,
+      "finished": 0
+    }
+  },
+  "after": {
+    "placements": {
+      "targetAbove": {
+        "count": 300,
+        "min": 19,
+        "median": 33,
+        "p95": 164,
+        "max": 285
+      },
+      "targetBelow": {
+        "count": 300,
+        "min": 12,
+        "median": 34,
+        "p95": 49,
+        "max": 59
+      },
+      "overlap": {
+        "count": 300,
+        "min": 4,
+        "median": 4,
+        "p95": 19,
+        "max": 69
+      }
+    },
+    "misses": 0,
+    "followup": {
+      "count": 126,
+      "min": 26,
+      "median": 177,
+      "p95": 282,
+      "max": 301
+    },
+    "late": 0,
+    "missesAt1800": 0,
+    "duels": {
+      "count": 270,
+      "noDamage": 0,
+      "quiet": 0,
+      "quietTicks": {
+        "count": 270,
+        "min": 56,
+        "median": 176,
+        "p95": 271,
+        "max": 305
+      },
+      "stockLosses": 288,
+      "finished": 1
+    }
+  },
+  "followupOrder": "Per difficulty, first damage ticks for seeds 1337, 17, 211 in order. Facing +1 then -1 for each seed.",
+  "worlds": [
+    {
+      "stageId": "stage2",
+      "fighter": "mrs-tasselbottom",
+      "byDifficulty": {
+        "easy": [
+          282,
+          282,
+          253,
+          253,
+          278,
+          278
+        ],
+        "medium": [
+          164,
+          164,
+          170,
+          170,
+          182,
+          182
+        ],
+        "hard": [
+          169,
+          169,
+          171,
+          171,
+          172,
+          172
+        ]
+      }
+    },
+    {
+      "stageId": "stage3",
+      "fighter": "abe-lincoln",
+      "byDifficulty": {
+        "easy": [
+          31,
+          31,
+          29,
+          29,
+          27,
+          27
+        ],
+        "medium": [
+          26,
+          26,
+          30,
+          30,
+          27,
+          27
+        ],
+        "hard": [
+          26,
+          26,
+          30,
+          30,
+          27,
+          27
+        ]
+      }
+    },
+    {
+      "stageId": "stage4",
+      "fighter": "mrs-tasselbottom",
+      "byDifficulty": {
+        "easy": [
+          285,
+          285,
+          301,
+          301,
+          268,
+          268
+        ],
+        "medium": [
+          186,
+          186,
+          187,
+          187,
+          214,
+          214
+        ],
+        "hard": [
+          176,
+          176,
+          172,
+          172,
+          214,
+          214
+        ]
+      }
+    },
+    {
+      "stageId": "stage6",
+      "fighter": "mrs-tasselbottom",
+      "byDifficulty": {
+        "easy": [
+          246,
+          246,
+          252,
+          252,
+          270,
+          270
+        ],
+        "medium": [
+          176,
+          176,
+          223,
+          223,
+          183,
+          183
+        ],
+        "hard": [
+          165,
+          165,
+          171,
+          171,
+          173,
+          173
+        ]
+      }
+    },
+    {
+      "stageId": "stage7",
+      "fighter": "mrs-tasselbottom",
+      "byDifficulty": {
+        "easy": [
+          281,
+          281,
+          250,
+          250,
+          197,
+          197
+        ],
+        "medium": [
+          214,
+          214,
+          235,
+          235,
+          170,
+          170
+        ],
+        "hard": [
+          164,
+          164,
+          167,
+          167,
+          165,
+          165
+        ]
+      }
+    },
+    {
+      "stageId": "stage9",
+      "fighter": "mrs-tasselbottom",
+      "byDifficulty": {
+        "easy": [
+          201,
+          201,
+          207,
+          207,
+          177,
+          177
+        ],
+        "medium": [
+          191,
+          191,
+          161,
+          161,
+          161,
+          161
+        ],
+        "hard": [
+          138,
+          138,
+          153,
+          153,
+          154,
+          154
+        ]
+      }
+    },
+    {
+      "stageId": "stage10",
+      "fighter": "mrs-tasselbottom",
+      "byDifficulty": {
+        "easy": [
+          283,
+          283,
+          272,
+          272,
+          280,
+          280
+        ],
+        "medium": [
+          178,
+          178,
+          182,
+          182,
+          180,
+          180
+        ],
+        "hard": [
+          176,
+          176,
+          173,
+          173,
+          177,
+          177
+        ]
+      }
+    }
+  ],
+  "challenges": {
+    "runs": 1260,
+    "failures": 0,
+    "method": "Each group covers 21 combinations of fighter, stage and difficulty in both facings with three seeds. Second group uses normal seat seeds 1001, 2001, 3001 and elevated-target priority. Both groups use just two actors. Repeats retain the CPU and clock through three re-racks. Jab requires confirmed hitstun. Stock-loss time includes the forced KO and respawn.",
+    "groups": [
+      {
+        "group": "original",
+        "samples": 630,
+        "firstDamage": {
+          "repeat": {
+            "count": 378,
+            "min": 26,
+            "median": 176,
+            "p95": 280,
+            "max": 332
+          },
+          "offsetLeft": {
+            "count": 126,
+            "min": 31,
+            "median": 177,
+            "p95": 280,
+            "max": 287
+          },
+          "offsetRight": {
+            "count": 126,
+            "min": 31,
+            "median": 182,
+            "p95": 293,
+            "max": 312
+          },
+          "jab": {
+            "count": 126,
+            "min": 38,
+            "median": 196,
+            "p95": 315,
+            "max": 349
+          },
+          "respawn": {
+            "count": 126,
+            "min": 145,
+            "median": 293,
+            "p95": 466,
+            "max": 494
+          }
+        },
+        "confirmedInterruptions": 126,
+        "afterRespawn": {
+          "count": 126,
+          "min": 20,
+          "median": 104,
+          "p95": 271,
+          "max": 289
+        }
+      },
+      {
+        "group": "seatSeeds",
+        "samples": 630,
+        "firstDamage": {
+          "repeat": {
+            "count": 378,
+            "min": 26,
+            "median": 179,
+            "p95": 291,
+            "max": 329
+          },
+          "offsetLeft": {
+            "count": 126,
+            "min": 31,
+            "median": 182,
+            "p95": 266,
+            "max": 329
+          },
+          "offsetRight": {
+            "count": 126,
+            "min": 31,
+            "median": 191,
+            "p95": 303,
+            "max": 329
+          },
+          "jab": {
+            "count": 126,
+            "min": 38,
+            "median": 198,
+            "p95": 311,
+            "max": 323
+          },
+          "respawn": {
+            "count": 126,
+            "min": 145,
+            "median": 277,
+            "p95": 434,
+            "max": 460
+          }
+        },
+        "confirmedInterruptions": 126,
+        "afterRespawn": {
+          "count": 126,
+          "min": 19,
+          "median": 96,
+          "p95": 243,
+          "max": 271
+        }
+      }
+    ]
+  },
+  "exceptions": [],
+  "browser": {
+    "platform": "Windows local Vite, headless Chrome at 1280 × 720 DPR 1. Medium CPU, All-Rounder target. Dev position hook at placement only. First observed damage may lag actual contact if a render spans several ticks. Steps sample state changes, feet are rounded Y coordinates.",
+    "startTime": "2026-12-18T18:50:01.567Z",
+    "duration": 96349.927,
+    "expected": 10,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0,
+    "trace": [
+      {
+        "fighter": "mrs-tasselbottom",
+        "stage": "stage2",
+        "tick": 169,
+        "damage": 3.7800000000000002,
+        "decisions": [
+          {
+            "tick": 51,
+            "state": "JUMPSQUAT",
+            "x": 437,
+            "feet": 510
+          },
+          {
+            "tick": 118,
+            "state": "JUMPSQUAT",
+            "x": 472,
+            "feet": 365
+          },
+          {
+            "tick": 131,
+            "state": "DOUBLE_JUMP",
+            "x": 490,
+            "feet": 313
+          },
+          {
+            "tick": 166,
+            "state": "ATTACK",
+            "x": 607,
+            "feet": 285
+          },
+          {
+            "tick": 169,
+            "state": "ATTACK",
+            "x": 612,
+            "feet": 285
+          }
+        ],
+        "supports": [
+          510,
+          365,
+          285
+        ]
+      },
+      {
+        "fighter": "abe-lincoln",
+        "stage": "stage3",
+        "tick": 31,
+        "damage": 10.08,
+        "decisions": [
+          {
+            "tick": 4,
+            "state": "JUMPSQUAT",
+            "x": 445,
+            "feet": 510
+          },
+          {
+            "tick": 26,
+            "state": "AIR_ATTACK",
+            "x": 445,
+            "feet": 349
+          },
+          {
+            "tick": 31,
+            "state": "AIR_ATTACK",
+            "x": 445,
+            "feet": 351
+          }
+        ],
+        "supports": [
+          510
+        ]
+      },
+      {
+        "fighter": "mrs-tasselbottom",
+        "stage": "stage4",
+        "tick": 226,
+        "damage": 3.7800000000000002,
+        "decisions": [
+          {
+            "tick": 58,
+            "state": "JUMPSQUAT",
+            "x": 400,
+            "feet": 520
+          },
+          {
+            "tick": 71,
+            "state": "DOUBLE_JUMP",
+            "x": 380,
+            "feet": 468
+          },
+          {
+            "tick": 87,
+            "state": "AIR_ATTACK",
+            "x": 363,
+            "feet": 396
+          },
+          {
+            "tick": 125,
+            "state": "HELPLESS",
+            "x": 363,
+            "feet": 310
+          },
+          {
+            "tick": 165,
+            "state": "JUMPSQUAT",
+            "x": 435,
+            "feet": 355
+          },
+          {
+            "tick": 189,
+            "state": "DOUBLE_JUMP",
+            "x": 482,
+            "feet": 251
+          },
+          {
+            "tick": 223,
+            "state": "ATTACK",
+            "x": 611,
+            "feet": 260
+          },
+          {
+            "tick": 226,
+            "state": "ATTACK",
+            "x": 615,
+            "feet": 260
+          }
+        ],
+        "supports": [
+          520,
+          355,
+          260
+        ]
+      },
+      {
+        "fighter": "mrs-tasselbottom",
+        "stage": "stage6",
+        "tick": 182,
+        "damage": 3.7800000000000002,
+        "decisions": [
+          {
+            "tick": 52,
+            "state": "JUMPSQUAT",
+            "x": 432,
+            "feet": 500
+          },
+          {
+            "tick": 70,
+            "state": "DOUBLE_JUMP",
+            "x": 401,
+            "feet": 389
+          },
+          {
+            "tick": 122,
+            "state": "JUMPSQUAT",
+            "x": 476,
+            "feet": 365
+          },
+          {
+            "tick": 147,
+            "state": "DOUBLE_JUMP",
+            "x": 514,
+            "feet": 264
+          },
+          {
+            "tick": 179,
+            "state": "ATTACK",
+            "x": 622,
+            "feet": 275
+          },
+          {
+            "tick": 182,
+            "state": "ATTACK",
+            "x": 626,
+            "feet": 275
+          }
+        ],
+        "supports": [
+          500,
+          365,
+          275
+        ]
+      },
+      {
+        "fighter": "mrs-tasselbottom",
+        "stage": "stage7",
+        "tick": 213,
+        "damage": 3.7800000000000002,
+        "decisions": [
+          {
+            "tick": 53,
+            "state": "JUMPSQUAT",
+            "x": 427,
+            "feet": 516
+          },
+          {
+            "tick": 71,
+            "state": "DOUBLE_JUMP",
+            "x": 398,
+            "feet": 405
+          },
+          {
+            "tick": 118,
+            "state": "JUMPSQUAT",
+            "x": 466,
+            "feet": 365
+          },
+          {
+            "tick": 131,
+            "state": "DOUBLE_JUMP",
+            "x": 484,
+            "feet": 313
+          },
+          {
+            "tick": 151,
+            "state": "AIR_ATTACK",
+            "x": 539,
+            "feet": 253
+          },
+          {
+            "tick": 189,
+            "state": "HELPLESS",
+            "x": 663,
+            "feet": 176
+          },
+          {
+            "tick": 210,
+            "state": "ATTACK",
+            "x": 674,
+            "feet": 258
+          },
+          {
+            "tick": 213,
+            "state": "ATTACK",
+            "x": 674,
+            "feet": 258
+          }
+        ],
+        "supports": [
+          516,
+          365
+        ]
+      },
+      {
+        "fighter": "mrs-tasselbottom",
+        "stage": "stage9",
+        "tick": 207,
+        "damage": 10.08,
+        "decisions": [
+          {
+            "tick": 42,
+            "state": "JUMPSQUAT",
+            "x": 374,
+            "feet": 518
+          },
+          {
+            "tick": 55,
+            "state": "DOUBLE_JUMP",
+            "x": 357,
+            "feet": 466
+          },
+          {
+            "tick": 71,
+            "state": "AIR_ATTACK",
+            "x": 340,
+            "feet": 394
+          },
+          {
+            "tick": 109,
+            "state": "HELPLESS",
+            "x": 338,
+            "feet": 308
+          },
+          {
+            "tick": 149,
+            "state": "JUMPSQUAT",
+            "x": 402,
+            "feet": 390
+          },
+          {
+            "tick": 167,
+            "state": "DOUBLE_JUMP",
+            "x": 436,
+            "feet": 279
+          },
+          {
+            "tick": 199,
+            "state": "ATTACK",
+            "x": 542,
+            "feet": 283
+          },
+          {
+            "tick": 207,
+            "state": "ATTACK",
+            "x": 546,
+            "feet": 283
+          }
+        ],
+        "supports": [
+          518,
+          390,
+          283
+        ]
+      },
+      {
+        "fighter": "mrs-tasselbottom",
+        "stage": "stage10",
+        "tick": 185,
+        "damage": 3.7800000000000002,
+        "decisions": [
+          {
+            "tick": 54,
+            "state": "JUMPSQUAT",
+            "x": 421,
+            "feet": 510
+          },
+          {
+            "tick": 72,
+            "state": "DOUBLE_JUMP",
+            "x": 391,
+            "feet": 399
+          },
+          {
+            "tick": 122,
+            "state": "JUMPSQUAT",
+            "x": 458,
+            "feet": 365
+          },
+          {
+            "tick": 147,
+            "state": "DOUBLE_JUMP",
+            "x": 497,
+            "feet": 264
+          },
+          {
+            "tick": 182,
+            "state": "ATTACK",
+            "x": 615,
+            "feet": 275
+          },
+          {
+            "tick": 185,
+            "state": "ATTACK",
+            "x": 618,
+            "feet": 275
+          }
+        ],
+        "supports": [
+          510,
+          365,
+          275
+        ]
+      }
+    ]
+  },
+  "tests": {
+    "client": 1889,
+    "engine": 1317,
+    "engineSkipped": 1,
+    "focusedServer": 56,
+    "focusedServerSkipped": 13
+  }
+}

@@ -1,3 +1,4 @@
+import {canonicalLaunchAngle} from './canonicalAngle.js';
 
 import { getCharacterStats, type PlayerState } from '@smash/shared';
 import { LAUNCH, remainingLaunchTicks, sampleLaunchTime } from './launchMotion.js';
@@ -76,7 +77,7 @@ export function bounceFromLaunchSurface(before:PlayerState, after:PlayerState, c
  return {
   ...after,x:contact.x,y:contact.y,vx,vy,launchVx:vx,launchVy:vy,launchFallVy:0,
   hitstunFramesRemaining:frames,launchTiming:clock,launchTechRestriction:undefined,isGrounded:false,
-  lastHitKnockbackAngle:(Math.atan2(-vy,vx)+2*Math.PI)%(2*Math.PI),
+  lastHitKnockbackAngle:canonicalLaunchAngle(Math.atan2(-vy,vx)),
   launchImpact:{surface:contact.surface,wall:contact.wall,freeze,remaining:freeze,before:before.hitstunFramesRemaining,
    after:frames,techable:!blockedByHitbox&&!groundedSpike&&speed<(floor?3:6),teched:false,
    blockedByHitbox:blockedByHitbox||undefined},

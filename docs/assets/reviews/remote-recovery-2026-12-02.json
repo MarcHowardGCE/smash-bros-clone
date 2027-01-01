@@ -1,0 +1,5880 @@
+{
+  "date": "2026-12-02",
+  "productionChanged": false,
+  "branch": "audit/live-online-parity",
+  "method": "Actual main.ts/private loopback Chrome, seed83, shared FIFO packet delay including probes/acks, uplink80ms slow seat vs20ms others, six-tick base adaptive capped8; one completed workload per profile. Not WAN signoff.",
+  "baseline": {
+    "source": "December1 retained main-scene trace, extracted before the fixture reused combat-seat1.json",
+    "before": {
+      "modelTick": 1171,
+      "y": 322,
+      "state": "IDLE",
+      "grounded": true
+    },
+    "after": {
+      "modelTick": 1173,
+      "y": 472,
+      "state": "IDLE",
+      "grounded": true
+    },
+    "renderedVerticalStep": 150,
+    "lateDropEdge": {
+      "tick": 1145,
+      "discoveredAtHead": 1171,
+      "pressed": 8
+    },
+    "priorEvidence": "canonical-clock-pacing-fix-2026-12-01.json"
+  },
+  "scope": "Remote actors only, at most24 ticks of actual checkpoint catch-up, <=2x locomotion, no new hitlag timer. Shared remote tick preserves pair states. Local proximity180, missing history, stock/KO changes and already-shown reactions keep/snap the live head.",
+  "main": [
+    {
+      "name": "2p-slow-host",
+      "passed": true,
+      "combatPassed": true,
+      "convergence": {
+        "passed": true,
+        "tick": 2538,
+        "clients": 2,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "replay": {
+        "pulses": 3,
+        "exactOneTickPulses": 3,
+        "acceptedEdges": 6,
+        "totalEdges": 6,
+        "finiteResponses": true,
+        "passed": true
+      },
+      "unrecoveredActiveEdgeAttempts": 0,
+      "attackResponseMs": [
+        16.5,
+        10.800000071525574,
+        2.899999976158142,
+        6.899999976158142,
+        16.09999990463257,
+        7.399999976158142,
+        6.799999952316284,
+        9.600000023841858,
+        11.199999928474426,
+        14.700000047683716,
+        12.099999904632568,
+        7.600000023841858
+      ],
+      "network": {
+        "seed": 83,
+        "uplinks": [
+          80,
+          20
+        ],
+        "packetDelay": true,
+        "replayDirections": true,
+        "adaptiveLead": true
+      },
+      "views": [
+        {
+          "seat": 0,
+          "platform": {
+            "maxRenderedVerticalStep": 13.5,
+            "frames": 61,
+            "remoteCorrectionSamples": 0,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 0,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 0
+          },
+          "hitlag": {
+            "contacts": [
+              {
+                "tick": 1094,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 8,
+                "remaining": 8,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1203,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1331,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1421,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1531,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1659,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1784,
+                "move": "JAB",
+                "ageTicks": 11,
+                "initial": 8,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 1894,
+                "move": "JAB",
+                "ageTicks": 15,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2003,
+                "move": "JAB",
+                "ageTicks": 19,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2132,
+                "move": "JAB",
+                "ageTicks": 15,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2261,
+                "move": "JAB",
+                "ageTicks": 15,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2370,
+                "move": "JAB",
+                "ageTicks": 17,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              }
+            ],
+            "counts": {
+              "recovery-shown": 0,
+              "available-shown": 6,
+              "available-missed": 0,
+              "expired-before-discovery": 6,
+              "no-hitlag": 0,
+              "unmeasured": 0,
+              "unobserved": 0
+            }
+          },
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "frameGapP95": 16.80000000000109,
+          "authorityP95Ms": 5.5,
+          "recovery": {
+            "drops": 0,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 0,
+            "tick": 2599
+          },
+          "resyncs": 0
+        },
+        {
+          "seat": 1,
+          "platform": {
+            "maxRenderedVerticalStep": 32.5,
+            "frames": 61,
+            "remoteCorrectionSamples": 1,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 78,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "hitlag": {
+            "contacts": [
+              {
+                "tick": 1094,
+                "move": "JAB",
+                "ageTicks": 15,
+                "initial": 8,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 1203,
+                "move": "JAB",
+                "ageTicks": 13,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 1331,
+                "move": "JAB",
+                "ageTicks": 11,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 1421,
+                "move": "JAB",
+                "ageTicks": 14,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 1531,
+                "move": "JAB",
+                "ageTicks": 9,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 1659,
+                "move": "JAB",
+                "ageTicks": 11,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 1784,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 8,
+                "remaining": 8,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1894,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2003,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2132,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2261,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2370,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              }
+            ],
+            "counts": {
+              "recovery-shown": 0,
+              "available-shown": 6,
+              "available-missed": 0,
+              "expired-before-discovery": 6,
+              "no-hitlag": 0,
+              "unmeasured": 0,
+              "unobserved": 0
+            }
+          },
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "frameGapP95": 16.80000000000109,
+          "authorityP95Ms": 5.100000023841858,
+          "recovery": {
+            "drops": 1,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 16,
+            "tick": 2599
+          },
+          "resyncs": 0
+        }
+      ]
+    },
+    {
+      "name": "2p-slow-guest",
+      "passed": true,
+      "combatPassed": true,
+      "convergence": {
+        "passed": true,
+        "tick": 2475,
+        "clients": 2,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "replay": {
+        "pulses": 3,
+        "exactOneTickPulses": 3,
+        "acceptedEdges": 6,
+        "totalEdges": 6,
+        "finiteResponses": true,
+        "passed": true
+      },
+      "unrecoveredActiveEdgeAttempts": 0,
+      "attackResponseMs": [
+        7.599999904632568,
+        4.400000095367432,
+        10.299999952316284,
+        11.600000023841858,
+        6,
+        6.700000047683716,
+        5,
+        6.400000095367432,
+        15.200000047683716,
+        2.899999976158142,
+        12,
+        3.299999952316284
+      ],
+      "network": {
+        "seed": 83,
+        "uplinks": [
+          20,
+          80
+        ],
+        "packetDelay": true,
+        "replayDirections": true,
+        "adaptiveLead": true
+      },
+      "views": [
+        {
+          "seat": 0,
+          "platform": {
+            "maxRenderedVerticalStep": 13.5,
+            "frames": 61,
+            "remoteCorrectionSamples": 0,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 0,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 0
+          },
+          "hitlag": {
+            "contacts": [
+              {
+                "tick": 1110,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 8,
+                "remaining": 8,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1219,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1328,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1418,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1546,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1655,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1751,
+                "move": "JAB",
+                "ageTicks": 11,
+                "initial": 8,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 1860,
+                "move": "JAB",
+                "ageTicks": 10,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 1969,
+                "move": "JAB",
+                "ageTicks": 14,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2078,
+                "move": "JAB",
+                "ageTicks": 11,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2188,
+                "move": "JAB",
+                "ageTicks": 12,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2316,
+                "move": "JAB",
+                "ageTicks": 13,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              }
+            ],
+            "counts": {
+              "recovery-shown": 0,
+              "available-shown": 6,
+              "available-missed": 0,
+              "expired-before-discovery": 6,
+              "no-hitlag": 0,
+              "unmeasured": 0,
+              "unobserved": 0
+            }
+          },
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "frameGapP95": 16.80000000000291,
+          "authorityP95Ms": 5.200000047683716,
+          "recovery": {
+            "drops": 0,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 0,
+            "tick": 2534
+          },
+          "resyncs": 0
+        },
+        {
+          "seat": 1,
+          "platform": {
+            "maxRenderedVerticalStep": 28.809687787549137,
+            "frames": 61,
+            "remoteCorrectionSamples": 6,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 88.39999999999998,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "hitlag": {
+            "contacts": [
+              {
+                "tick": 1110,
+                "move": "JAB",
+                "ageTicks": 19,
+                "initial": 8,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 1219,
+                "move": "JAB",
+                "ageTicks": 18,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 1328,
+                "move": "JAB",
+                "ageTicks": 16,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 1418,
+                "move": "JAB",
+                "ageTicks": 19,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 1546,
+                "move": "JAB",
+                "ageTicks": 18,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 1655,
+                "move": "JAB",
+                "ageTicks": 18,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 1751,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 8,
+                "remaining": 8,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1860,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1969,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2078,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2188,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2316,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              }
+            ],
+            "counts": {
+              "recovery-shown": 0,
+              "available-shown": 6,
+              "available-missed": 0,
+              "expired-before-discovery": 6,
+              "no-hitlag": 0,
+              "unmeasured": 0,
+              "unobserved": 0
+            }
+          },
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "frameGapP95": 16.80000000000109,
+          "authorityP95Ms": 6.100000023841858,
+          "recovery": {
+            "drops": 1,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 17,
+            "tick": 2532
+          },
+          "resyncs": 0
+        }
+      ]
+    },
+    {
+      "name": "4p-slow-host",
+      "passed": true,
+      "combatPassed": true,
+      "convergence": {
+        "passed": true,
+        "tick": 3272,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "replay": {
+        "pulses": 3,
+        "exactOneTickPulses": 3,
+        "acceptedEdges": 6,
+        "totalEdges": 6,
+        "finiteResponses": true,
+        "passed": true
+      },
+      "unrecoveredActiveEdgeAttempts": 0,
+      "attackResponseMs": [
+        4.899999976158142,
+        4.799999952316284,
+        9.400000095367432,
+        3.5,
+        7.400000095367432,
+        19.799999952316284,
+        3.6999999284744263,
+        4.900000095367432,
+        10.5,
+        14.799999952316284,
+        7.699999928474426,
+        6.899999976158142
+      ],
+      "network": {
+        "seed": 83,
+        "uplinks": [
+          80,
+          20,
+          20,
+          20
+        ],
+        "packetDelay": true,
+        "replayDirections": true,
+        "adaptiveLead": true
+      },
+      "views": [
+        {
+          "seat": 0,
+          "platform": {
+            "maxRenderedVerticalStep": 13.5,
+            "frames": 63,
+            "remoteCorrectionSamples": 0,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 0,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 0
+          },
+          "hitlag": {
+            "contacts": [
+              {
+                "tick": 1777,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1870,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1981,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2093,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2185,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2317,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2444,
+                "move": "JAB",
+                "ageTicks": 15,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2554,
+                "move": "JAB",
+                "ageTicks": 13,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2686,
+                "move": "JAB",
+                "ageTicks": 14,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2779,
+                "move": "JAB",
+                "ageTicks": 13,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2911,
+                "move": "JAB",
+                "ageTicks": 19,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 3022,
+                "move": "JAB",
+                "ageTicks": 15,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              }
+            ],
+            "counts": {
+              "recovery-shown": 0,
+              "available-shown": 6,
+              "available-missed": 0,
+              "expired-before-discovery": 6,
+              "no-hitlag": 0,
+              "unmeasured": 0,
+              "unobserved": 0
+            }
+          },
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "frameGapP95": 16.80000000000291,
+          "authorityP95Ms": 13.799999952316284,
+          "recovery": {
+            "drops": 0,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 0,
+            "tick": 3259
+          },
+          "resyncs": 0
+        },
+        {
+          "seat": 1,
+          "platform": {
+            "maxRenderedVerticalStep": 25.350000000000023,
+            "frames": 63,
+            "remoteCorrectionSamples": 22,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 68.25,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "hitlag": {
+            "contacts": [
+              {
+                "tick": 1777,
+                "move": "JAB",
+                "ageTicks": 13,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 1870,
+                "move": "JAB",
+                "ageTicks": 14,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 1981,
+                "move": "JAB",
+                "ageTicks": 19,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2093,
+                "move": "JAB",
+                "ageTicks": 15,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2185,
+                "move": "JAB",
+                "ageTicks": 12,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2317,
+                "move": "JAB",
+                "ageTicks": 16,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2444,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2554,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2686,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2779,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2911,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 3022,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              }
+            ],
+            "counts": {
+              "recovery-shown": 0,
+              "available-shown": 6,
+              "available-missed": 0,
+              "expired-before-discovery": 6,
+              "no-hitlag": 0,
+              "unmeasured": 0,
+              "unobserved": 0
+            }
+          },
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "frameGapP95": 16.80000000000109,
+          "authorityP95Ms": 12.899999976158142,
+          "recovery": {
+            "drops": 1,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 15,
+            "tick": 3309
+          },
+          "resyncs": 0
+        },
+        {
+          "seat": 2,
+          "platform": {
+            "maxRenderedVerticalStep": 25.350000000000023,
+            "frames": 63,
+            "remoteCorrectionSamples": 25,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 50.69999999999999,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "hitlag": {
+            "contacts": [
+              {
+                "tick": 1777,
+                "move": "JAB",
+                "ageTicks": 13,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 1870,
+                "move": "JAB",
+                "ageTicks": 11,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 1981,
+                "move": "JAB",
+                "ageTicks": 15,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2093,
+                "move": "JAB",
+                "ageTicks": 15,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2185,
+                "move": "JAB",
+                "ageTicks": 12,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2317,
+                "move": "JAB",
+                "ageTicks": 11,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2444,
+                "move": "JAB",
+                "ageTicks": 13,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2554,
+                "move": "JAB",
+                "ageTicks": 12,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2686,
+                "move": "JAB",
+                "ageTicks": 11,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2779,
+                "move": "JAB",
+                "ageTicks": 13,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2911,
+                "move": "JAB",
+                "ageTicks": 15,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 3022,
+                "move": "JAB",
+                "ageTicks": 12,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              }
+            ],
+            "counts": {
+              "recovery-shown": 12,
+              "available-shown": 0,
+              "available-missed": 0,
+              "expired-before-discovery": 0,
+              "no-hitlag": 0,
+              "unmeasured": 0,
+              "unobserved": 0
+            }
+          },
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "frameGapP95": 16.799999999999272,
+          "authorityP95Ms": 13,
+          "recovery": {
+            "drops": 1,
+            "contacts": 12,
+            "aborts": 0,
+            "maxLag": 15,
+            "tick": 3259
+          },
+          "resyncs": 0
+        },
+        {
+          "seat": 3,
+          "platform": {
+            "maxRenderedVerticalStep": 25.350000000000023,
+            "frames": 63,
+            "remoteCorrectionSamples": 1,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 42.89999999999998,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "hitlag": {
+            "contacts": [
+              {
+                "tick": 1777,
+                "move": "JAB",
+                "ageTicks": 11,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 1870,
+                "move": "JAB",
+                "ageTicks": 13,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 1981,
+                "move": "JAB",
+                "ageTicks": 16,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2093,
+                "move": "JAB",
+                "ageTicks": 16,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2185,
+                "move": "JAB",
+                "ageTicks": 11,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2317,
+                "move": "JAB",
+                "ageTicks": 13,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2444,
+                "move": "JAB",
+                "ageTicks": 14,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2554,
+                "move": "JAB",
+                "ageTicks": 10,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2686,
+                "move": "JAB",
+                "ageTicks": 11,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2779,
+                "move": "JAB",
+                "ageTicks": 10,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2911,
+                "move": "JAB",
+                "ageTicks": 17,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 3022,
+                "move": "JAB",
+                "ageTicks": 12,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              }
+            ],
+            "counts": {
+              "recovery-shown": 12,
+              "available-shown": 0,
+              "available-missed": 0,
+              "expired-before-discovery": 0,
+              "no-hitlag": 0,
+              "unmeasured": 0,
+              "unobserved": 0
+            }
+          },
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "frameGapP95": 16.800000000000182,
+          "authorityP95Ms": 12.199999928474426,
+          "recovery": {
+            "drops": 1,
+            "contacts": 12,
+            "aborts": 0,
+            "maxLag": 17,
+            "tick": 3259
+          },
+          "resyncs": 0
+        }
+      ]
+    },
+    {
+      "name": "4p-slow-guest",
+      "passed": true,
+      "combatPassed": true,
+      "convergence": {
+        "passed": true,
+        "tick": 3261,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "replay": {
+        "pulses": 3,
+        "exactOneTickPulses": 3,
+        "acceptedEdges": 6,
+        "totalEdges": 6,
+        "finiteResponses": true,
+        "passed": true
+      },
+      "unrecoveredActiveEdgeAttempts": 0,
+      "attackResponseMs": [
+        8,
+        15.100000023841858,
+        9.5,
+        3.700000047683716,
+        8.5,
+        2.5,
+        13.200000047683716,
+        6,
+        2.899999976158142,
+        12.799999952316284,
+        11.299999952316284,
+        9.800000071525574
+      ],
+      "network": {
+        "seed": 83,
+        "uplinks": [
+          20,
+          80,
+          20,
+          20
+        ],
+        "packetDelay": true,
+        "replayDirections": true,
+        "adaptiveLead": true
+      },
+      "views": [
+        {
+          "seat": 0,
+          "platform": {
+            "maxRenderedVerticalStep": 13.5,
+            "frames": 63,
+            "remoteCorrectionSamples": 0,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 0,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 0
+          },
+          "hitlag": {
+            "contacts": [
+              {
+                "tick": 1803,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1896,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1989,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2119,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2211,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2344,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2479,
+                "move": "JAB",
+                "ageTicks": 11,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2572,
+                "move": "JAB",
+                "ageTicks": 13,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2684,
+                "move": "JAB",
+                "ageTicks": 15,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2777,
+                "move": "JAB",
+                "ageTicks": 14,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2907,
+                "move": "JAB",
+                "ageTicks": 22,
+                "initial": null,
+                "remaining": null,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "unmeasured"
+              },
+              {
+                "tick": 3037,
+                "move": "JAB",
+                "ageTicks": 12,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              }
+            ],
+            "counts": {
+              "recovery-shown": 0,
+              "available-shown": 6,
+              "available-missed": 0,
+              "expired-before-discovery": 5,
+              "no-hitlag": 0,
+              "unmeasured": 1,
+              "unobserved": 0
+            }
+          },
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "frameGapP95": 16.799999999999272,
+          "authorityP95Ms": 12.299999952316284,
+          "recovery": {
+            "drops": 0,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 0,
+            "tick": 3298
+          },
+          "resyncs": 0
+        },
+        {
+          "seat": 1,
+          "platform": {
+            "maxRenderedVerticalStep": 25.350000000000023,
+            "frames": 63,
+            "remoteCorrectionSamples": 12,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 99.44999999999999,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "hitlag": {
+            "contacts": [
+              {
+                "tick": 1803,
+                "move": "JAB",
+                "ageTicks": 14,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 1896,
+                "move": "JAB",
+                "ageTicks": 17,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 1989,
+                "move": "JAB",
+                "ageTicks": 18,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2119,
+                "move": "JAB",
+                "ageTicks": 16,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2211,
+                "move": "JAB",
+                "ageTicks": 20,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2344,
+                "move": "JAB",
+                "ageTicks": 20,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "recoveryShown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2479,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2572,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2684,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2777,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2907,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 3037,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "available-shown"
+              }
+            ],
+            "counts": {
+              "recovery-shown": 0,
+              "available-shown": 6,
+              "available-missed": 0,
+              "expired-before-discovery": 6,
+              "no-hitlag": 0,
+              "unmeasured": 0,
+              "unobserved": 0
+            }
+          },
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "frameGapP95": 16.799999999999272,
+          "authorityP95Ms": 13.199999928474426,
+          "recovery": {
+            "drops": 1,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 18,
+            "tick": 3248
+          },
+          "resyncs": 0
+        },
+        {
+          "seat": 2,
+          "platform": {
+            "maxRenderedVerticalStep": 25.350000000000023,
+            "frames": 64,
+            "remoteCorrectionSamples": 13,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 50.69999999999999,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "hitlag": {
+            "contacts": [
+              {
+                "tick": 1803,
+                "move": "JAB",
+                "ageTicks": 13,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 1896,
+                "move": "JAB",
+                "ageTicks": 11,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 1989,
+                "move": "JAB",
+                "ageTicks": 16,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2119,
+                "move": "JAB",
+                "ageTicks": 13,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2211,
+                "move": "JAB",
+                "ageTicks": 16,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2344,
+                "move": "JAB",
+                "ageTicks": 18,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2479,
+                "move": "JAB",
+                "ageTicks": 12,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2572,
+                "move": "JAB",
+                "ageTicks": 17,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2684,
+                "move": "JAB",
+                "ageTicks": 17,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2777,
+                "move": "JAB",
+                "ageTicks": 16,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2907,
+                "move": "JAB",
+                "ageTicks": 15,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 3037,
+                "move": "JAB",
+                "ageTicks": 19,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              }
+            ],
+            "counts": {
+              "recovery-shown": 12,
+              "available-shown": 0,
+              "available-missed": 0,
+              "expired-before-discovery": 0,
+              "no-hitlag": 0,
+              "unmeasured": 0,
+              "unobserved": 0
+            }
+          },
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "frameGapP95": 16.799999999999272,
+          "authorityP95Ms": 12.100000023841858,
+          "recovery": {
+            "drops": 1,
+            "contacts": 12,
+            "aborts": 0,
+            "maxLag": 19,
+            "tick": 3248
+          },
+          "resyncs": 0
+        },
+        {
+          "seat": 3,
+          "platform": {
+            "maxRenderedVerticalStep": 25.350000000000023,
+            "frames": 64,
+            "remoteCorrectionSamples": 1,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 68.25,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "hitlag": {
+            "contacts": [
+              {
+                "tick": 1803,
+                "move": "JAB",
+                "ageTicks": 12,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 1896,
+                "move": "JAB",
+                "ageTicks": 12,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 1989,
+                "move": "JAB",
+                "ageTicks": 15,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2119,
+                "move": "JAB",
+                "ageTicks": 13,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2211,
+                "move": "JAB",
+                "ageTicks": 15,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2344,
+                "move": "JAB",
+                "ageTicks": 14,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2479,
+                "move": "JAB",
+                "ageTicks": 11,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2572,
+                "move": "JAB",
+                "ageTicks": 13,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2684,
+                "move": "JAB",
+                "ageTicks": 15,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2777,
+                "move": "JAB",
+                "ageTicks": 12,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 2907,
+                "move": "JAB",
+                "ageTicks": 17,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              },
+              {
+                "tick": 3037,
+                "move": "JAB",
+                "ageTicks": 13,
+                "initial": 7,
+                "remaining": 0,
+                "shown": true,
+                "recoveryShown": true,
+                "classification": "recovery-shown"
+              }
+            ],
+            "counts": {
+              "recovery-shown": 12,
+              "available-shown": 0,
+              "available-missed": 0,
+              "expired-before-discovery": 0,
+              "no-hitlag": 0,
+              "unmeasured": 0,
+              "unobserved": 0
+            }
+          },
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "frameGapP95": 16.800000000000182,
+          "authorityP95Ms": 12.299999952316284,
+          "recovery": {
+            "drops": 1,
+            "contacts": 12,
+            "aborts": 0,
+            "maxLag": 17,
+            "tick": 3248
+          },
+          "resyncs": 0
+        }
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "name": "2p-slow-host-attempt0",
+      "reason": "Unhandled transient EPERM opening stage1.mp3 before combat. Log retained; any copied JSON from this preflight is not a workload result. One unchanged preflight retry completed."
+    }
+  ],
+  "limits": [
+    "Underlying same-tick model correction remains; actual rendered steps are reported separately and not disguised as zero correction.",
+    "Local-involved or nearby contacts are not rewound; expired local/victim reactions remain at the live head.",
+    "Catch-up can visibly run at up to2x temporarily; remote timelines gain temporary lag rather than fixed whole-match buffering.",
+    "First main matrix used conservative jab eligibility; final paired gates exercise broadened hold/throw eligibility and head-rewind guards.",
+    "Extreme delay beyond24 ticks or absent historical output still snaps; no physical WAN/Linux or statistical guarantee."
+  ],
+  "pairedBeforeShieldFix": {
+    "date": "2026-12-02T12:52:31.963Z",
+    "passed": true,
+    "pairedPoseFixPassed": true,
+    "presentationSignoffPassed": true,
+    "cases": [
+      {
+        "seats": 2,
+        "checks": [
+          {
+            "kind": "hit",
+            "holder": 0,
+            "facing": 1,
+            "connected": true
+          },
+          {
+            "kind": "hit",
+            "holder": 0,
+            "facing": 1,
+            "connected": true
+          },
+          {
+            "kind": "hit",
+            "holder": 0,
+            "facing": 1,
+            "connected": true
+          },
+          {
+            "kind": "shield",
+            "holder": 0,
+            "damageBefore": 10.02438,
+            "damageAfter": 10.02438
+          },
+          {
+            "kind": "throw",
+            "holder": 0,
+            "direction": "forward",
+            "facing": 1
+          },
+          {
+            "kind": "throw",
+            "holder": 0,
+            "direction": "back",
+            "facing": 1
+          },
+          {
+            "kind": "throw",
+            "holder": 0,
+            "direction": "up",
+            "facing": 1
+          },
+          {
+            "kind": "throw",
+            "holder": 0,
+            "direction": "down",
+            "facing": 1
+          },
+          {
+            "kind": "hit",
+            "holder": 1,
+            "facing": -1,
+            "connected": true
+          },
+          {
+            "kind": "hit",
+            "holder": 1,
+            "facing": -1,
+            "connected": true
+          },
+          {
+            "kind": "hit",
+            "holder": 1,
+            "facing": -1,
+            "connected": true
+          },
+          {
+            "kind": "shield",
+            "holder": 1,
+            "damageBefore": 10.02438,
+            "damageAfter": 10.02438
+          },
+          {
+            "kind": "throw",
+            "holder": 1,
+            "direction": "forward",
+            "facing": -1
+          },
+          {
+            "kind": "throw",
+            "holder": 1,
+            "direction": "back",
+            "facing": -1
+          },
+          {
+            "kind": "throw",
+            "holder": 1,
+            "direction": "up",
+            "facing": -1
+          },
+          {
+            "kind": "throw",
+            "holder": 1,
+            "direction": "down",
+            "facing": -1
+          }
+        ],
+        "views": [
+          {
+            "seat": 0,
+            "played": 26,
+            "uniquePacketHits": 26,
+            "unmatchedCallbacks": 0,
+            "poseRestartsAfterMove": 0,
+            "idleReactionFrames": 0,
+            "freezeViolations": 0,
+            "hitlagFrames": 72,
+            "hitlag": {
+              "contacts": [
+                {
+                  "tick": 499,
+                  "move": "JAB",
+                  "ageTicks": 1,
+                  "initial": 8,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 658,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 818,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 960,
+                  "move": "JAB",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 1000,
+                  "move": "JAB",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 1141,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 1172,
+                  "move": "FORWARD_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 1497,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 1530,
+                  "move": "BACK_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 1766,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 1799,
+                  "move": "UP_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2011,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 2046,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2297,
+                  "move": "JAB",
+                  "ageTicks": 15,
+                  "initial": 8,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 2457,
+                  "move": "JAB",
+                  "ageTicks": 14,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 2617,
+                  "move": "JAB",
+                  "ageTicks": 14,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 2795,
+                  "move": "JAB",
+                  "ageTicks": 13,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 2834,
+                  "move": "JAB",
+                  "ageTicks": 13,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 2976,
+                  "move": "PUMMEL",
+                  "ageTicks": 11,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3007,
+                  "move": "FORWARD_THROW",
+                  "ageTicks": 12,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 3339,
+                  "move": "PUMMEL",
+                  "ageTicks": 12,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3372,
+                  "move": "BACK_THROW",
+                  "ageTicks": 5,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 3635,
+                  "move": "PUMMEL",
+                  "ageTicks": 12,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3668,
+                  "move": "UP_THROW",
+                  "ageTicks": 9,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 3897,
+                  "move": "PUMMEL",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 3932,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 3,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                }
+              ],
+              "counts": {
+                "recovery-shown": 0,
+                "available-shown": 7,
+                "available-missed": 0,
+                "expired-before-discovery": 8,
+                "no-hitlag": 8,
+                "unmeasured": 0,
+                "unobserved": 3
+              }
+            },
+            "socketResidualMax": 14.76564563403872,
+            "missingArtFrames": 0,
+            "frameGapP95": 20.800000071525574
+          },
+          {
+            "seat": 1,
+            "played": 26,
+            "uniquePacketHits": 26,
+            "unmatchedCallbacks": 0,
+            "poseRestartsAfterMove": 0,
+            "idleReactionFrames": 0,
+            "freezeViolations": 0,
+            "hitlagFrames": 70,
+            "hitlag": {
+              "contacts": [
+                {
+                  "tick": 499,
+                  "move": "JAB",
+                  "ageTicks": 12,
+                  "initial": 8,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 658,
+                  "move": "JAB",
+                  "ageTicks": 16,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 818,
+                  "move": "JAB",
+                  "ageTicks": 13,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 960,
+                  "move": "JAB",
+                  "ageTicks": 13,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1000,
+                  "move": "JAB",
+                  "ageTicks": 13,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1141,
+                  "move": "PUMMEL",
+                  "ageTicks": 13,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1172,
+                  "move": "FORWARD_THROW",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 1497,
+                  "move": "PUMMEL",
+                  "ageTicks": 14,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1530,
+                  "move": "BACK_THROW",
+                  "ageTicks": 6,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 1766,
+                  "move": "PUMMEL",
+                  "ageTicks": 13,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1799,
+                  "move": "UP_THROW",
+                  "ageTicks": 2,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2011,
+                  "move": "PUMMEL",
+                  "ageTicks": 13,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 2046,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 3,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2297,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 8,
+                  "remaining": 8,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 2457,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 2617,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 2795,
+                  "move": "JAB",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 2834,
+                  "move": "JAB",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 2976,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3007,
+                  "move": "FORWARD_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 3339,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3372,
+                  "move": "BACK_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 3635,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3668,
+                  "move": "UP_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 3897,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3932,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                }
+              ],
+              "counts": {
+                "recovery-shown": 0,
+                "available-shown": 7,
+                "available-missed": 0,
+                "expired-before-discovery": 9,
+                "no-hitlag": 7,
+                "unmeasured": 0,
+                "unobserved": 3
+              }
+            },
+            "socketResidualMax": 12.65063291139245,
+            "missingArtFrames": 0,
+            "frameGapP95": 21
+          }
+        ]
+      },
+      {
+        "seats": 4,
+        "checks": [
+          {
+            "kind": "hit",
+            "holder": 0,
+            "facing": 1,
+            "connected": true
+          },
+          {
+            "kind": "hit",
+            "holder": 0,
+            "facing": 1,
+            "connected": true
+          },
+          {
+            "kind": "hit",
+            "holder": 0,
+            "facing": 1,
+            "connected": true
+          },
+          {
+            "kind": "shield",
+            "holder": 0,
+            "damageBefore": 8.353650000000002,
+            "damageAfter": 8.353650000000002
+          },
+          {
+            "kind": "throw",
+            "holder": 0,
+            "direction": "forward",
+            "facing": 1
+          },
+          {
+            "kind": "throw",
+            "holder": 0,
+            "direction": "back",
+            "facing": 1
+          },
+          {
+            "kind": "throw",
+            "holder": 0,
+            "direction": "up",
+            "facing": 1
+          },
+          {
+            "kind": "throw",
+            "holder": 0,
+            "direction": "down",
+            "facing": 1
+          },
+          {
+            "kind": "hit",
+            "holder": 1,
+            "facing": -1,
+            "connected": true
+          },
+          {
+            "kind": "hit",
+            "holder": 1,
+            "facing": -1,
+            "connected": true
+          },
+          {
+            "kind": "hit",
+            "holder": 1,
+            "facing": -1,
+            "connected": true
+          },
+          {
+            "kind": "shield",
+            "holder": 1,
+            "damageBefore": 8.353650000000002,
+            "damageAfter": 8.353650000000002
+          },
+          {
+            "kind": "throw",
+            "holder": 1,
+            "direction": "forward",
+            "facing": -1
+          },
+          {
+            "kind": "throw",
+            "holder": 1,
+            "direction": "back",
+            "facing": -1
+          },
+          {
+            "kind": "throw",
+            "holder": 1,
+            "direction": "up",
+            "facing": -1
+          },
+          {
+            "kind": "throw",
+            "holder": 1,
+            "direction": "down",
+            "facing": -1
+          }
+        ],
+        "views": [
+          {
+            "seat": 0,
+            "played": 26,
+            "uniquePacketHits": 26,
+            "unmatchedCallbacks": 0,
+            "poseRestartsAfterMove": 0,
+            "idleReactionFrames": 0,
+            "freezeViolations": 0,
+            "hitlagFrames": 65,
+            "hitlag": {
+              "contacts": [
+                {
+                  "tick": 1038,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 1180,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 1322,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 1482,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 1522,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 1665,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 1696,
+                  "move": "FORWARD_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 1977,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 2011,
+                  "move": "BACK_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2296,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 6,
+                  "remaining": 6,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 2328,
+                  "move": "UP_THROW",
+                  "ageTicks": 1,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2533,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 6,
+                  "remaining": 6,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 2567,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2848,
+                  "move": "JAB",
+                  "ageTicks": 21,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 2991,
+                  "move": "JAB",
+                  "ageTicks": 14,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3135,
+                  "move": "JAB",
+                  "ageTicks": 14,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3296,
+                  "move": "JAB",
+                  "ageTicks": 13,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3336,
+                  "move": "JAB",
+                  "ageTicks": 14,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3479,
+                  "move": "PUMMEL",
+                  "ageTicks": 15,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3510,
+                  "move": "FORWARD_THROW",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 3858,
+                  "move": "PUMMEL",
+                  "ageTicks": 18,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3891,
+                  "move": "BACK_THROW",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 4127,
+                  "move": "PUMMEL",
+                  "ageTicks": 15,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 4159,
+                  "move": "UP_THROW",
+                  "ageTicks": 3,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 4387,
+                  "move": "PUMMEL",
+                  "ageTicks": 12,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 4421,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 4,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                }
+              ],
+              "counts": {
+                "recovery-shown": 0,
+                "available-shown": 9,
+                "available-missed": 0,
+                "expired-before-discovery": 9,
+                "no-hitlag": 6,
+                "unmeasured": 0,
+                "unobserved": 2
+              }
+            },
+            "socketResidualMax": 14.76564563403872,
+            "missingArtFrames": 0,
+            "frameGapP95": 25.200000047683716
+          },
+          {
+            "seat": 1,
+            "played": 26,
+            "uniquePacketHits": 26,
+            "unmatchedCallbacks": 0,
+            "poseRestartsAfterMove": 0,
+            "idleReactionFrames": 0,
+            "freezeViolations": 0,
+            "hitlagFrames": 65,
+            "hitlag": {
+              "contacts": [
+                {
+                  "tick": 1038,
+                  "move": "JAB",
+                  "ageTicks": 15,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1180,
+                  "move": "JAB",
+                  "ageTicks": 15,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1322,
+                  "move": "JAB",
+                  "ageTicks": 17,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1482,
+                  "move": "JAB",
+                  "ageTicks": 15,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1522,
+                  "move": "JAB",
+                  "ageTicks": 16,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1665,
+                  "move": "PUMMEL",
+                  "ageTicks": 14,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1696,
+                  "move": "FORWARD_THROW",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 1977,
+                  "move": "PUMMEL",
+                  "ageTicks": 15,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 2011,
+                  "move": "BACK_THROW",
+                  "ageTicks": 7,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2296,
+                  "move": "PUMMEL",
+                  "ageTicks": 13,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 2328,
+                  "move": "UP_THROW",
+                  "ageTicks": 4,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2533,
+                  "move": "PUMMEL",
+                  "ageTicks": 13,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 2567,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 3,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2848,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 2991,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3135,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3296,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3336,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3479,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3510,
+                  "move": "FORWARD_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 3858,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3891,
+                  "move": "BACK_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 4127,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 6,
+                  "remaining": 6,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 4159,
+                  "move": "UP_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 4387,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 6,
+                  "remaining": 6,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 4421,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                }
+              ],
+              "counts": {
+                "recovery-shown": 0,
+                "available-shown": 9,
+                "available-missed": 0,
+                "expired-before-discovery": 9,
+                "no-hitlag": 7,
+                "unmeasured": 0,
+                "unobserved": 1
+              }
+            },
+            "socketResidualMax": 12.65063291139245,
+            "missingArtFrames": 0,
+            "frameGapP95": 25.100000023841858
+          },
+          {
+            "seat": 2,
+            "played": 26,
+            "uniquePacketHits": 26,
+            "unmatchedCallbacks": 0,
+            "poseRestartsAfterMove": 0,
+            "idleReactionFrames": 0,
+            "freezeViolations": 0,
+            "hitlagFrames": 88,
+            "hitlag": {
+              "contacts": [
+                {
+                  "tick": 1038,
+                  "move": "JAB",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 1180,
+                  "move": "JAB",
+                  "ageTicks": 15,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1322,
+                  "move": "JAB",
+                  "ageTicks": 17,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1482,
+                  "move": "JAB",
+                  "ageTicks": 16,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1522,
+                  "move": "JAB",
+                  "ageTicks": 15,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1665,
+                  "move": "PUMMEL",
+                  "ageTicks": 18,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1696,
+                  "move": "FORWARD_THROW",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 1977,
+                  "move": "PUMMEL",
+                  "ageTicks": 14,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 2011,
+                  "move": "BACK_THROW",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 2296,
+                  "move": "PUMMEL",
+                  "ageTicks": 12,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 2328,
+                  "move": "UP_THROW",
+                  "ageTicks": 4,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2533,
+                  "move": "PUMMEL",
+                  "ageTicks": 13,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 2567,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 2,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2848,
+                  "move": "JAB",
+                  "ageTicks": 19,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 2991,
+                  "move": "JAB",
+                  "ageTicks": 13,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3135,
+                  "move": "JAB",
+                  "ageTicks": 14,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3296,
+                  "move": "JAB",
+                  "ageTicks": 13,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3336,
+                  "move": "JAB",
+                  "ageTicks": 11,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3479,
+                  "move": "PUMMEL",
+                  "ageTicks": 12,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3510,
+                  "move": "FORWARD_THROW",
+                  "ageTicks": 12,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 3858,
+                  "move": "PUMMEL",
+                  "ageTicks": 20,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3891,
+                  "move": "BACK_THROW",
+                  "ageTicks": 9,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 4127,
+                  "move": "PUMMEL",
+                  "ageTicks": 14,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 4159,
+                  "move": "UP_THROW",
+                  "ageTicks": 4,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 4387,
+                  "move": "PUMMEL",
+                  "ageTicks": 19,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 4421,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 4,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                }
+              ],
+              "counts": {
+                "recovery-shown": 14,
+                "available-shown": 0,
+                "available-missed": 0,
+                "expired-before-discovery": 3,
+                "no-hitlag": 6,
+                "unmeasured": 0,
+                "unobserved": 3
+              }
+            },
+            "socketResidualMax": 12.65063291139245,
+            "missingArtFrames": 0,
+            "frameGapP95": 25.399999976158142
+          },
+          {
+            "seat": 3,
+            "played": 26,
+            "uniquePacketHits": 26,
+            "unmatchedCallbacks": 0,
+            "poseRestartsAfterMove": 0,
+            "idleReactionFrames": 0,
+            "freezeViolations": 0,
+            "hitlagFrames": 107,
+            "hitlag": {
+              "contacts": [
+                {
+                  "tick": 1038,
+                  "move": "JAB",
+                  "ageTicks": 18,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1180,
+                  "move": "JAB",
+                  "ageTicks": 16,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1322,
+                  "move": "JAB",
+                  "ageTicks": 17,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1482,
+                  "move": "JAB",
+                  "ageTicks": 15,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1522,
+                  "move": "JAB",
+                  "ageTicks": 16,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1665,
+                  "move": "PUMMEL",
+                  "ageTicks": 15,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1696,
+                  "move": "FORWARD_THROW",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 1977,
+                  "move": "PUMMEL",
+                  "ageTicks": 14,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 2011,
+                  "move": "BACK_THROW",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 2296,
+                  "move": "PUMMEL",
+                  "ageTicks": 10,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 2328,
+                  "move": "UP_THROW",
+                  "ageTicks": 4,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2533,
+                  "move": "PUMMEL",
+                  "ageTicks": 13,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 2567,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 3,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2848,
+                  "move": "JAB",
+                  "ageTicks": 21,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 2991,
+                  "move": "JAB",
+                  "ageTicks": 17,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3135,
+                  "move": "JAB",
+                  "ageTicks": 14,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3296,
+                  "move": "JAB",
+                  "ageTicks": 13,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3336,
+                  "move": "JAB",
+                  "ageTicks": 13,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3479,
+                  "move": "PUMMEL",
+                  "ageTicks": 13,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3510,
+                  "move": "FORWARD_THROW",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 3858,
+                  "move": "PUMMEL",
+                  "ageTicks": 18,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3891,
+                  "move": "BACK_THROW",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 4127,
+                  "move": "PUMMEL",
+                  "ageTicks": 17,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 4159,
+                  "move": "UP_THROW",
+                  "ageTicks": 2,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 4387,
+                  "move": "PUMMEL",
+                  "ageTicks": 14,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 4421,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 5,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                }
+              ],
+              "counts": {
+                "recovery-shown": 17,
+                "available-shown": 0,
+                "available-missed": 0,
+                "expired-before-discovery": 1,
+                "no-hitlag": 4,
+                "unmeasured": 0,
+                "unobserved": 4
+              }
+            },
+            "socketResidualMax": 12.65063291139245,
+            "missingArtFrames": 0,
+            "frameGapP95": 25.200000047683716
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "finalPaired": {
+    "date": "2026-12-02T13:00:13.089Z",
+    "passed": true,
+    "pairedPoseFixPassed": true,
+    "presentationSignoffPassed": true,
+    "cases": [
+      {
+        "seats": 2,
+        "checks": [
+          {
+            "kind": "hit",
+            "holder": 0,
+            "facing": 1,
+            "connected": true
+          },
+          {
+            "kind": "hit",
+            "holder": 0,
+            "facing": 1,
+            "connected": true
+          },
+          {
+            "kind": "hit",
+            "holder": 0,
+            "facing": 1,
+            "connected": true
+          },
+          {
+            "kind": "shield",
+            "holder": 0,
+            "damageBefore": 10.02438,
+            "damageAfter": 10.02438
+          },
+          {
+            "kind": "throw",
+            "holder": 0,
+            "direction": "forward",
+            "facing": 1
+          },
+          {
+            "kind": "throw",
+            "holder": 0,
+            "direction": "back",
+            "facing": 1
+          },
+          {
+            "kind": "throw",
+            "holder": 0,
+            "direction": "up",
+            "facing": 1
+          },
+          {
+            "kind": "throw",
+            "holder": 0,
+            "direction": "down",
+            "facing": 1
+          },
+          {
+            "kind": "hit",
+            "holder": 1,
+            "facing": -1,
+            "connected": true
+          },
+          {
+            "kind": "hit",
+            "holder": 1,
+            "facing": -1,
+            "connected": true
+          },
+          {
+            "kind": "hit",
+            "holder": 1,
+            "facing": -1,
+            "connected": true
+          },
+          {
+            "kind": "shield",
+            "holder": 1,
+            "damageBefore": 10.02438,
+            "damageAfter": 10.02438
+          },
+          {
+            "kind": "throw",
+            "holder": 1,
+            "direction": "forward",
+            "facing": -1
+          },
+          {
+            "kind": "throw",
+            "holder": 1,
+            "direction": "back",
+            "facing": -1
+          },
+          {
+            "kind": "throw",
+            "holder": 1,
+            "direction": "up",
+            "facing": -1
+          },
+          {
+            "kind": "throw",
+            "holder": 1,
+            "direction": "down",
+            "facing": -1
+          }
+        ],
+        "views": [
+          {
+            "seat": 0,
+            "played": 26,
+            "uniquePacketHits": 26,
+            "unmatchedCallbacks": 0,
+            "poseRestartsAfterMove": 0,
+            "idleReactionFrames": 0,
+            "freezeViolations": 0,
+            "hitlagFrames": 71,
+            "hitlag": {
+              "contacts": [
+                {
+                  "tick": 519,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 8,
+                  "remaining": 8,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 679,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 820,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 998,
+                  "move": "JAB",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 1037,
+                  "move": "JAB",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 1178,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 1209,
+                  "move": "FORWARD_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 1500,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 1533,
+                  "move": "BACK_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 1811,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 1844,
+                  "move": "UP_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2075,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 2110,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2361,
+                  "move": "JAB",
+                  "ageTicks": 14,
+                  "initial": 8,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 2521,
+                  "move": "JAB",
+                  "ageTicks": 14,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 2663,
+                  "move": "JAB",
+                  "ageTicks": 15,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 2841,
+                  "move": "JAB",
+                  "ageTicks": 12,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 2880,
+                  "move": "JAB",
+                  "ageTicks": 13,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3021,
+                  "move": "PUMMEL",
+                  "ageTicks": 17,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3052,
+                  "move": "FORWARD_THROW",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 3329,
+                  "move": "PUMMEL",
+                  "ageTicks": 10,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3362,
+                  "move": "BACK_THROW",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 3616,
+                  "move": "PUMMEL",
+                  "ageTicks": 13,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3649,
+                  "move": "UP_THROW",
+                  "ageTicks": 6,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 3924,
+                  "move": "PUMMEL",
+                  "ageTicks": 13,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3959,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 5,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                }
+              ],
+              "counts": {
+                "recovery-shown": 0,
+                "available-shown": 7,
+                "available-missed": 0,
+                "expired-before-discovery": 9,
+                "no-hitlag": 6,
+                "unmeasured": 0,
+                "unobserved": 4
+              }
+            },
+            "socketResidualMax": 14.76564563403872,
+            "missingArtFrames": 0,
+            "frameGapP95": 20.90000009536743
+          },
+          {
+            "seat": 1,
+            "played": 26,
+            "uniquePacketHits": 26,
+            "unmatchedCallbacks": 0,
+            "poseRestartsAfterMove": 0,
+            "idleReactionFrames": 0,
+            "freezeViolations": 0,
+            "hitlagFrames": 70,
+            "hitlag": {
+              "contacts": [
+                {
+                  "tick": 519,
+                  "move": "JAB",
+                  "ageTicks": 14,
+                  "initial": 8,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 679,
+                  "move": "JAB",
+                  "ageTicks": 13,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 820,
+                  "move": "JAB",
+                  "ageTicks": 14,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 998,
+                  "move": "JAB",
+                  "ageTicks": 16,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1037,
+                  "move": "JAB",
+                  "ageTicks": 11,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1178,
+                  "move": "PUMMEL",
+                  "ageTicks": 14,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1209,
+                  "move": "FORWARD_THROW",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 1500,
+                  "move": "PUMMEL",
+                  "ageTicks": 14,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1533,
+                  "move": "BACK_THROW",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 1811,
+                  "move": "PUMMEL",
+                  "ageTicks": 15,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1844,
+                  "move": "UP_THROW",
+                  "ageTicks": 5,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2075,
+                  "move": "PUMMEL",
+                  "ageTicks": 10,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 2110,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 3,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2361,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 8,
+                  "remaining": 8,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 2521,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 2663,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 2841,
+                  "move": "JAB",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 2880,
+                  "move": "JAB",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 3021,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3052,
+                  "move": "FORWARD_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 3329,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3362,
+                  "move": "BACK_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 3616,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3649,
+                  "move": "UP_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 3924,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3959,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                }
+              ],
+              "counts": {
+                "recovery-shown": 0,
+                "available-shown": 7,
+                "available-missed": 0,
+                "expired-before-discovery": 9,
+                "no-hitlag": 6,
+                "unmeasured": 0,
+                "unobserved": 4
+              }
+            },
+            "socketResidualMax": 12.65063291139245,
+            "missingArtFrames": 0,
+            "frameGapP95": 21
+          }
+        ]
+      },
+      {
+        "seats": 4,
+        "checks": [
+          {
+            "kind": "hit",
+            "holder": 0,
+            "facing": 1,
+            "connected": true
+          },
+          {
+            "kind": "hit",
+            "holder": 0,
+            "facing": 1,
+            "connected": true
+          },
+          {
+            "kind": "hit",
+            "holder": 0,
+            "facing": 1,
+            "connected": true
+          },
+          {
+            "kind": "shield",
+            "holder": 0,
+            "damageBefore": 8.353650000000002,
+            "damageAfter": 8.353650000000002
+          },
+          {
+            "kind": "throw",
+            "holder": 0,
+            "direction": "forward",
+            "facing": 1
+          },
+          {
+            "kind": "throw",
+            "holder": 0,
+            "direction": "back",
+            "facing": 1
+          },
+          {
+            "kind": "throw",
+            "holder": 0,
+            "direction": "up",
+            "facing": 1
+          },
+          {
+            "kind": "throw",
+            "holder": 0,
+            "direction": "down",
+            "facing": 1
+          },
+          {
+            "kind": "hit",
+            "holder": 1,
+            "facing": -1,
+            "connected": true
+          },
+          {
+            "kind": "hit",
+            "holder": 1,
+            "facing": -1,
+            "connected": true
+          },
+          {
+            "kind": "hit",
+            "holder": 1,
+            "facing": -1,
+            "connected": true
+          },
+          {
+            "kind": "shield",
+            "holder": 1,
+            "damageBefore": 8.353650000000002,
+            "damageAfter": 8.353650000000002
+          },
+          {
+            "kind": "throw",
+            "holder": 1,
+            "direction": "forward",
+            "facing": -1
+          },
+          {
+            "kind": "throw",
+            "holder": 1,
+            "direction": "back",
+            "facing": -1
+          },
+          {
+            "kind": "throw",
+            "holder": 1,
+            "direction": "up",
+            "facing": -1
+          },
+          {
+            "kind": "throw",
+            "holder": 1,
+            "direction": "down",
+            "facing": -1
+          }
+        ],
+        "views": [
+          {
+            "seat": 0,
+            "played": 26,
+            "uniquePacketHits": 26,
+            "unmatchedCallbacks": 0,
+            "poseRestartsAfterMove": 0,
+            "idleReactionFrames": 0,
+            "freezeViolations": 0,
+            "hitlagFrames": 65,
+            "hitlag": {
+              "contacts": [
+                {
+                  "tick": 1097,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 1260,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 1436,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 1597,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 1637,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 1780,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 1811,
+                  "move": "FORWARD_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2105,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 2138,
+                  "move": "BACK_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2415,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 6,
+                  "remaining": 6,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 2447,
+                  "move": "UP_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2643,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 6,
+                  "remaining": 6,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 2678,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2897,
+                  "move": "JAB",
+                  "ageTicks": 15,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3040,
+                  "move": "JAB",
+                  "ageTicks": 14,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3184,
+                  "move": "JAB",
+                  "ageTicks": 20,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3345,
+                  "move": "JAB",
+                  "ageTicks": 15,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3384,
+                  "move": "JAB",
+                  "ageTicks": 12,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3528,
+                  "move": "PUMMEL",
+                  "ageTicks": 12,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3559,
+                  "move": "FORWARD_THROW",
+                  "ageTicks": 12,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 3857,
+                  "move": "PUMMEL",
+                  "ageTicks": 16,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3890,
+                  "move": "BACK_THROW",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 4108,
+                  "move": "PUMMEL",
+                  "ageTicks": 16,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 4140,
+                  "move": "UP_THROW",
+                  "ageTicks": 5,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 4400,
+                  "move": "PUMMEL",
+                  "ageTicks": 12,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 4434,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 5,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                }
+              ],
+              "counts": {
+                "recovery-shown": 0,
+                "available-shown": 9,
+                "available-missed": 0,
+                "expired-before-discovery": 9,
+                "no-hitlag": 7,
+                "unmeasured": 0,
+                "unobserved": 1
+              }
+            },
+            "socketResidualMax": 14.76564563403872,
+            "missingArtFrames": 0,
+            "frameGapP95": 25
+          },
+          {
+            "seat": 1,
+            "played": 26,
+            "uniquePacketHits": 26,
+            "unmatchedCallbacks": 0,
+            "poseRestartsAfterMove": 0,
+            "idleReactionFrames": 0,
+            "freezeViolations": 0,
+            "hitlagFrames": 69,
+            "hitlag": {
+              "contacts": [
+                {
+                  "tick": 1097,
+                  "move": "JAB",
+                  "ageTicks": 14,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1260,
+                  "move": "JAB",
+                  "ageTicks": 11,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1436,
+                  "move": "JAB",
+                  "ageTicks": 13,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1597,
+                  "move": "JAB",
+                  "ageTicks": 13,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1637,
+                  "move": "JAB",
+                  "ageTicks": 12,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1780,
+                  "move": "PUMMEL",
+                  "ageTicks": 14,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1811,
+                  "move": "FORWARD_THROW",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 2105,
+                  "move": "PUMMEL",
+                  "ageTicks": 12,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 2138,
+                  "move": "BACK_THROW",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 2415,
+                  "move": "PUMMEL",
+                  "ageTicks": 15,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 2447,
+                  "move": "UP_THROW",
+                  "ageTicks": 7,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2643,
+                  "move": "PUMMEL",
+                  "ageTicks": 14,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 2678,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 3,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2897,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3040,
+                  "move": "JAB",
+                  "ageTicks": 1,
+                  "initial": 7,
+                  "remaining": 6,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3184,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3345,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3384,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3528,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3559,
+                  "move": "FORWARD_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 3857,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3890,
+                  "move": "BACK_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 4108,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 6,
+                  "remaining": 6,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 4140,
+                  "move": "UP_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 4400,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 6,
+                  "remaining": 6,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 4434,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                }
+              ],
+              "counts": {
+                "recovery-shown": 0,
+                "available-shown": 9,
+                "available-missed": 0,
+                "expired-before-discovery": 9,
+                "no-hitlag": 6,
+                "unmeasured": 0,
+                "unobserved": 2
+              }
+            },
+            "socketResidualMax": 12.65063291139245,
+            "missingArtFrames": 0,
+            "frameGapP95": 25
+          },
+          {
+            "seat": 2,
+            "played": 26,
+            "uniquePacketHits": 26,
+            "unmatchedCallbacks": 0,
+            "poseRestartsAfterMove": 0,
+            "idleReactionFrames": 0,
+            "freezeViolations": 0,
+            "hitlagFrames": 109,
+            "hitlag": {
+              "contacts": [
+                {
+                  "tick": 1097,
+                  "move": "JAB",
+                  "ageTicks": 11,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1260,
+                  "move": "JAB",
+                  "ageTicks": 9,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1436,
+                  "move": "JAB",
+                  "ageTicks": 12,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1597,
+                  "move": "JAB",
+                  "ageTicks": 11,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1637,
+                  "move": "JAB",
+                  "ageTicks": 11,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1780,
+                  "move": "PUMMEL",
+                  "ageTicks": 13,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1811,
+                  "move": "FORWARD_THROW",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 2105,
+                  "move": "PUMMEL",
+                  "ageTicks": 13,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 2138,
+                  "move": "BACK_THROW",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 2415,
+                  "move": "PUMMEL",
+                  "ageTicks": 14,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 2447,
+                  "move": "UP_THROW",
+                  "ageTicks": 7,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2643,
+                  "move": "PUMMEL",
+                  "ageTicks": 17,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 2678,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 2,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2897,
+                  "move": "JAB",
+                  "ageTicks": 15,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3040,
+                  "move": "JAB",
+                  "ageTicks": 17,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3184,
+                  "move": "JAB",
+                  "ageTicks": 22,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3345,
+                  "move": "JAB",
+                  "ageTicks": 14,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3384,
+                  "move": "JAB",
+                  "ageTicks": 12,
+                  "initial": 15,
+                  "remaining": 3,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3528,
+                  "move": "PUMMEL",
+                  "ageTicks": 12,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3559,
+                  "move": "FORWARD_THROW",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 3857,
+                  "move": "PUMMEL",
+                  "ageTicks": 15,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3890,
+                  "move": "BACK_THROW",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 4108,
+                  "move": "PUMMEL",
+                  "ageTicks": 14,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 4140,
+                  "move": "UP_THROW",
+                  "ageTicks": 4,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 4400,
+                  "move": "PUMMEL",
+                  "ageTicks": 12,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 4434,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 6,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                }
+              ],
+              "counts": {
+                "recovery-shown": 17,
+                "available-shown": 1,
+                "available-missed": 0,
+                "expired-before-discovery": 0,
+                "no-hitlag": 4,
+                "unmeasured": 0,
+                "unobserved": 4
+              }
+            },
+            "socketResidualMax": 12.65063291139245,
+            "missingArtFrames": 0,
+            "frameGapP95": 25
+          },
+          {
+            "seat": 3,
+            "played": 26,
+            "uniquePacketHits": 26,
+            "unmatchedCallbacks": 0,
+            "poseRestartsAfterMove": 0,
+            "idleReactionFrames": 0,
+            "freezeViolations": 0,
+            "hitlagFrames": 115,
+            "hitlag": {
+              "contacts": [
+                {
+                  "tick": 1097,
+                  "move": "JAB",
+                  "ageTicks": 16,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1260,
+                  "move": "JAB",
+                  "ageTicks": 10,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1436,
+                  "move": "JAB",
+                  "ageTicks": 14,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1597,
+                  "move": "JAB",
+                  "ageTicks": 12,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1637,
+                  "move": "JAB",
+                  "ageTicks": 12,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1780,
+                  "move": "PUMMEL",
+                  "ageTicks": 14,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1811,
+                  "move": "FORWARD_THROW",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 2105,
+                  "move": "PUMMEL",
+                  "ageTicks": 14,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 2138,
+                  "move": "BACK_THROW",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 2415,
+                  "move": "PUMMEL",
+                  "ageTicks": 14,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 2447,
+                  "move": "UP_THROW",
+                  "ageTicks": 7,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2643,
+                  "move": "PUMMEL",
+                  "ageTicks": 16,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 2678,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 2,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2897,
+                  "move": "JAB",
+                  "ageTicks": 15,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3040,
+                  "move": "JAB",
+                  "ageTicks": 15,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3184,
+                  "move": "JAB",
+                  "ageTicks": 17,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3345,
+                  "move": "JAB",
+                  "ageTicks": 10,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3384,
+                  "move": "JAB",
+                  "ageTicks": 11,
+                  "initial": 15,
+                  "remaining": 4,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3528,
+                  "move": "PUMMEL",
+                  "ageTicks": 13,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3559,
+                  "move": "FORWARD_THROW",
+                  "ageTicks": 8,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 3857,
+                  "move": "PUMMEL",
+                  "ageTicks": 17,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3890,
+                  "move": "BACK_THROW",
+                  "classification": "unobserved"
+                },
+                {
+                  "tick": 4108,
+                  "move": "PUMMEL",
+                  "ageTicks": 15,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 4140,
+                  "move": "UP_THROW",
+                  "ageTicks": 6,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 4400,
+                  "move": "PUMMEL",
+                  "ageTicks": 12,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 4434,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 5,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "classification": "no-hitlag"
+                }
+              ],
+              "counts": {
+                "recovery-shown": 17,
+                "available-shown": 1,
+                "available-missed": 0,
+                "expired-before-discovery": 0,
+                "no-hitlag": 5,
+                "unmeasured": 0,
+                "unobserved": 3
+              }
+            },
+            "socketResidualMax": 12.65063291139245,
+            "missingArtFrames": 0,
+            "frameGapP95": 25.100000023841858
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "validation": {
+    "fullWorkspace": {
+      "passed": 3932,
+      "existingSkips": 17
+    },
+    "finalClientAfterShieldFix": {
+      "passed": 1648,
+      "buildPassed": true
+    },
+    "effectiveUnchangedWorkspacePlusFinalClient": 3933,
+    "fullBuildPassed": true,
+    "delayedLifecycle": {
+      "passed": true,
+      "checks": [
+        "canonical movement and acknowledgement",
+        "confirmed hit reaches shadow replay",
+        "pause/resume rebased",
+        "credentialed reconnect",
+        "settled result survives disposal",
+        "paused forfeit retains raw final fallback",
+        "mixed-capability timeout falls back to legacy"
+      ]
+    },
+    "forcedStall": {
+      "passed": true,
+      "resultCache": {
+        "phase": "result",
+        "winner": "player_1796216137146_n568i8",
+        "mode": "legacy",
+        "cachePhase": "result",
+        "canonicalResultAuthorities": 1,
+        "rawCacheEmpty": true,
+        "source": "canonical-result"
+      },
+      "recoveredAttack": true
+    },
+    "analyzers": [
+      "FIFO",
+      "network phase/axis/receipts",
+      "paired combat",
+      "10 hitlag checks"
+    ],
+    "docs": {
+      "links": 1563,
+      "files": 73,
+      "broken": 0
+    }
+  }
+}

@@ -5,7 +5,7 @@
  * substitutes in place of the global `PHYSICS` defaults.
  */
 
-/** String union of all playable character identifiers. */
+/** Legacy ID subset for the original three fighters. CharacterId covers the playable roster. */
 export type MatchCharacterId = 'all-rounder' | 'abe-lincoln' | 'swift';
 export type Pack03PilotId = 'mr-wrong' | 'loopy' | 'mrs-tasselbottom';
 export type Pack04FighterId = 'zane-corvo' | 'velvet-reply';

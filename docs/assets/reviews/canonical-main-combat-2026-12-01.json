@@ -1,0 +1,6258 @@
+{
+  "date": "2026-12-01",
+  "productionChanged": false,
+  "gameplayChanged": false,
+  "correctnessPassed": true,
+  "presentationReleasePassed": false,
+  "fourClientJitter": {
+    "date": "2026-12-01T18:36:59.576Z",
+    "productionChanged": false,
+    "seats": 4,
+    "keepCanonicalRaw": false,
+    "checkpointDiagnostics": false,
+    "authorityReuse": true,
+    "forcedProbeQuietWindowMs": 0,
+    "method": "Actual main.ts served by private Vite in-memory opt-in transform. Real menu, renderer, camera, HUD and audio wiring. Logical authority stall while socket/event loop remain responsive; not a total process freeze.",
+    "combat": {
+      "durationMs": 40429,
+      "checks": [
+        {
+          "role": 0,
+          "at": 39060.59999990463,
+          "connected": true
+        },
+        {
+          "role": 0,
+          "at": 40604.39999997616,
+          "connected": true
+        },
+        {
+          "role": 0,
+          "at": 42160.89999997616,
+          "connected": true
+        },
+        {
+          "role": 0,
+          "at": 44040.799999952316,
+          "connected": true
+        },
+        {
+          "role": 0,
+          "at": 45568.89999997616,
+          "connected": true
+        },
+        {
+          "role": 0,
+          "at": 47786.699999928474,
+          "connected": true
+        },
+        {
+          "role": 1,
+          "at": 45780.299999952316,
+          "connected": true
+        },
+        {
+          "role": 1,
+          "at": 47973.799999952316,
+          "connected": true
+        },
+        {
+          "role": 1,
+          "at": 50172.60000002384,
+          "connected": true
+        },
+        {
+          "role": 1,
+          "at": 51696.10000002384,
+          "connected": true
+        },
+        {
+          "role": 1,
+          "at": 53547.5,
+          "connected": true
+        },
+        {
+          "role": 1,
+          "at": 55419.299999952316,
+          "connected": true
+        }
+      ],
+      "views": [
+        {
+          "hitlag": {
+            "contacts": [
+              {
+                "tick": 1595,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1687,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1781,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1893,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1985,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2118,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2269,
+                "move": "JAB",
+                "ageTicks": 17,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2401,
+                "move": "JAB",
+                "ageTicks": 13,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2532,
+                "move": "JAB",
+                "ageTicks": 12,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2624,
+                "move": "JAB",
+                "ageTicks": 15,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2735,
+                "move": "JAB",
+                "ageTicks": 13,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2849,
+                "move": "JAB",
+                "ageTicks": 19,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              }
+            ],
+            "counts": {
+              "available-shown": 6,
+              "available-missed": 0,
+              "expired-before-discovery": 6,
+              "no-hitlag": 0,
+              "unmeasured": 0,
+              "unobserved": 0
+            }
+          },
+          "corrections": {
+            "frames": 43,
+            "actorSamples": 172,
+            "max": 37.51308084065704,
+            "contactStateMax": 5.124364766251915,
+            "heldPairSamples": 0,
+            "heldPairRelativeMax": 0,
+            "historyUnavailable": 0,
+            "decompositionErrors": 0
+          },
+          "confirmed": 12,
+          "played": 12,
+          "contactAges": [
+            25,
+            25,
+            27,
+            30,
+            22,
+            25,
+            19,
+            27,
+            25,
+            27,
+            25,
+            23
+          ],
+          "contactVisuals": 0,
+          "actions": [
+            11.5,
+            18.300000071525574,
+            10.699999928474426,
+            9.400000095367432,
+            23.299999952316284,
+            15.899999976158142
+          ],
+          "artMissing": 0
+        },
+        {
+          "hitlag": {
+            "contacts": [
+              {
+                "tick": 1595,
+                "move": "JAB",
+                "ageTicks": 13,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 1687,
+                "move": "JAB",
+                "ageTicks": 17,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 1781,
+                "move": "JAB",
+                "ageTicks": 17,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 1893,
+                "move": "JAB",
+                "ageTicks": 18,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 1985,
+                "move": "JAB",
+                "ageTicks": 15,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2118,
+                "move": "JAB",
+                "ageTicks": 14,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2269,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2401,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2532,
+                "move": "JAB",
+                "ageTicks": 1,
+                "initial": 7,
+                "remaining": 6,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2624,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2735,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2849,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "classification": "available-shown"
+              }
+            ],
+            "counts": {
+              "available-shown": 6,
+              "available-missed": 0,
+              "expired-before-discovery": 6,
+              "no-hitlag": 0,
+              "unmeasured": 0,
+              "unobserved": 0
+            }
+          },
+          "corrections": {
+            "frames": 45,
+            "actorSamples": 180,
+            "max": 136.5,
+            "contactStateMax": 0,
+            "heldPairSamples": 0,
+            "heldPairRelativeMax": 0,
+            "historyUnavailable": 0,
+            "decompositionErrors": 0
+          },
+          "confirmed": 12,
+          "played": 12,
+          "contactAges": [
+            24,
+            27,
+            27,
+            26,
+            26,
+            29,
+            21,
+            28,
+            28,
+            26,
+            25,
+            23
+          ],
+          "contactVisuals": 0,
+          "actions": [
+            12.700000047683716,
+            17.799999952316284,
+            13.100000023841858,
+            15.600000023841858,
+            15.200000047683716,
+            41.5
+          ],
+          "artMissing": 0
+        },
+        {
+          "hitlag": {
+            "contacts": [
+              {
+                "tick": 1595,
+                "move": "JAB",
+                "ageTicks": 13,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 1687,
+                "move": "JAB",
+                "ageTicks": 15,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 1781,
+                "move": "JAB",
+                "ageTicks": 16,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 1893,
+                "move": "JAB",
+                "ageTicks": 16,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 1985,
+                "move": "JAB",
+                "ageTicks": 15,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2118,
+                "move": "JAB",
+                "ageTicks": 18,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2269,
+                "move": "JAB",
+                "ageTicks": 15,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2401,
+                "move": "JAB",
+                "ageTicks": 15,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2532,
+                "move": "JAB",
+                "ageTicks": 12,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2624,
+                "move": "JAB",
+                "ageTicks": 15,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2735,
+                "move": "JAB",
+                "ageTicks": 12,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2849,
+                "move": "JAB",
+                "ageTicks": 18,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              }
+            ],
+            "counts": {
+              "available-shown": 0,
+              "available-missed": 0,
+              "expired-before-discovery": 12,
+              "no-hitlag": 0,
+              "unmeasured": 0,
+              "unobserved": 0
+            }
+          },
+          "corrections": {
+            "frames": 84,
+            "actorSamples": 336,
+            "max": 150,
+            "contactStateMax": 4.495056814873806,
+            "heldPairSamples": 0,
+            "heldPairRelativeMax": 0,
+            "historyUnavailable": 0,
+            "decompositionErrors": 0
+          },
+          "confirmed": 12,
+          "played": 12,
+          "contactAges": [
+            26,
+            28,
+            26,
+            32,
+            22,
+            24,
+            20,
+            23,
+            27,
+            26,
+            28,
+            23
+          ],
+          "contactVisuals": 0,
+          "actions": [],
+          "artMissing": 0
+        },
+        {
+          "hitlag": {
+            "contacts": [
+              {
+                "tick": 1595,
+                "move": "JAB",
+                "ageTicks": 16,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 1687,
+                "move": "JAB",
+                "ageTicks": 19,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 1781,
+                "move": "JAB",
+                "ageTicks": 16,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 1893,
+                "move": "JAB",
+                "ageTicks": 21,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 1985,
+                "move": "JAB",
+                "ageTicks": 14,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2118,
+                "move": "JAB",
+                "ageTicks": 17,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2269,
+                "move": "JAB",
+                "ageTicks": 15,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2401,
+                "move": "JAB",
+                "ageTicks": 11,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2532,
+                "move": "JAB",
+                "ageTicks": 12,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2624,
+                "move": "JAB",
+                "ageTicks": 19,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2735,
+                "move": "JAB",
+                "ageTicks": 16,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              },
+              {
+                "tick": 2849,
+                "move": "JAB",
+                "ageTicks": 18,
+                "initial": 7,
+                "remaining": 0,
+                "shown": false,
+                "classification": "expired-before-discovery"
+              }
+            ],
+            "counts": {
+              "available-shown": 0,
+              "available-missed": 0,
+              "expired-before-discovery": 12,
+              "no-hitlag": 0,
+              "unmeasured": 0,
+              "unobserved": 0
+            }
+          },
+          "corrections": {
+            "frames": 83,
+            "actorSamples": 332,
+            "max": 150,
+            "contactStateMax": 4.286530927275294,
+            "heldPairSamples": 0,
+            "heldPairRelativeMax": 0,
+            "historyUnavailable": 0,
+            "decompositionErrors": 0
+          },
+          "confirmed": 12,
+          "played": 12,
+          "contactAges": [
+            25,
+            25,
+            25,
+            28,
+            21,
+            26,
+            21,
+            22,
+            28,
+            27,
+            24,
+            24
+          ],
+          "contactVisuals": 0,
+          "actions": [],
+          "artMissing": 0
+        }
+      ],
+      "statuses": [
+        {
+          "id": "player_1796150228194_yp4eqm",
+          "tick": 3093,
+          "status": {
+            "commands": 7962,
+            "inputReplays": 25715,
+            "authorities": 373,
+            "authorityReuses": 103,
+            "predictedMatches": 0,
+            "predictedMismatches": 0,
+            "anchorBytes": 4850531,
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "pacingWaits": 571,
+            "unissuedSlots": 391,
+            "checkpointDiagnostics": false,
+            "commandRetry": {
+              "retried": 4,
+              "exhausted": 0,
+              "expired": 61,
+              "untracked": 0,
+              "pending": 0
+            },
+            "mismatches": [],
+            "tick": 3093,
+            "needsResync": false,
+            "percents": {
+              "player_1796150228194_yp4eqm": 14.5017,
+              "player_1796150228199_db6c2i": 14.5017,
+              "player_1796150228201_29hnns": 0,
+              "player_1796150228204_p0dvin": 0
+            },
+            "positions": {
+              "player_1796150228194_yp4eqm": {
+                "x": 623.4020086165925,
+                "y": 472
+              },
+              "player_1796150228199_db6c2i": {
+                "x": 662.8981233365666,
+                "y": 472
+              },
+              "player_1796150228201_29hnns": {
+                "x": 233.60586141429445,
+                "y": 472
+              },
+              "player_1796150228204_p0dvin": {
+                "x": 1048.4198511494671,
+                "y": 472
+              }
+            }
+          },
+          "players": [
+            {
+              "id": "player_1796150228194_yp4eqm",
+              "slotIndex": 0,
+              "x": 623.4020086165925,
+              "y": 472,
+              "vx": -7.4124663947680775e-37,
+              "vy": 0,
+              "facing": 1,
+              "state": "IDLE",
+              "stateFrame": 231,
+              "hitlagFramesRemaining": 0,
+              "sdiInputCooldown": 0,
+              "hitstunFramesRemaining": 0,
+              "isTumbling": false,
+              "techWindowFrames": 0,
+              "techLockoutFrames": 0,
+              "landingLagFrames": 0,
+              "percent": 14.5017,
+              "stocks": 3,
+              "isGrounded": true,
+              "isKnockedOut": false,
+              "hasDoubleJump": true,
+              "hasAirDodge": true,
+              "wallJumpStreak": 0,
+              "isFastFalling": false,
+              "isInvincible": false,
+              "invincibilityFrames": 0,
+              "isShielding": false,
+              "shieldHealth": 100,
+              "shieldStunFrames": 0,
+              "isGrabbing": false,
+              "grabbedPlayerId": null,
+              "ledgeId": null,
+              "activeHitbox": null,
+              "currentMoveId": null,
+              "jabQueued": false,
+              "hitPlayerIds": {},
+              "chargeFrames": 0,
+              "asdiDriftAccumulated": 0,
+              "staleMoveQueue": [
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB"
+              ],
+              "lastHitByFacing": -1,
+              "lastHitKnockbackAngle": 2.617993877991,
+              "pendingKnockbackVx": null,
+              "pendingKnockbackVy": null,
+              "respawnTimer": 0,
+              "airDodgeDirection": null,
+              "characterId": "zane-corvo",
+              "staleMoveShieldQueue": [
+                false,
+                false,
+                false,
+                false,
+                false,
+                false
+              ],
+              "shortHop": false,
+              "shieldGrabStartup": 0,
+              "sdiEligible": false,
+              "sdiPulseCount": 0,
+              "sdiLastDirection": 0,
+              "sdiBufferedDirection": 0,
+              "jabLockCount": 0,
+              "sdiMode": "body",
+              "sdiMultiplier": 1,
+              "asdiMultiplier": 0,
+              "sdiGrounded": true
+            },
+            {
+              "id": "player_1796150228199_db6c2i",
+              "slotIndex": 1,
+              "x": 662.8981233365666,
+              "y": 472,
+              "vx": 0,
+              "vy": 0,
+              "facing": -1,
+              "state": "IDLE",
+              "stateFrame": 225,
+              "hitlagFramesRemaining": 0,
+              "sdiInputCooldown": 0,
+              "hitstunFramesRemaining": 0,
+              "isTumbling": false,
+              "techWindowFrames": 0,
+              "techLockoutFrames": 0,
+              "landingLagFrames": 0,
+              "percent": 14.5017,
+              "stocks": 3,
+              "isGrounded": true,
+              "isKnockedOut": false,
+              "hasDoubleJump": true,
+              "hasAirDodge": true,
+              "wallJumpStreak": 0,
+              "isFastFalling": false,
+              "isInvincible": false,
+              "invincibilityFrames": 0,
+              "isShielding": false,
+              "shieldHealth": 100,
+              "shieldStunFrames": 0,
+              "isGrabbing": false,
+              "grabbedPlayerId": null,
+              "ledgeId": null,
+              "activeHitbox": null,
+              "currentMoveId": null,
+              "jabQueued": false,
+              "hitPlayerIds": {},
+              "chargeFrames": 0,
+              "asdiDriftAccumulated": 0,
+              "staleMoveQueue": [
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB"
+              ],
+              "lastHitByFacing": 1,
+              "lastHitKnockbackAngle": 0.523598775598,
+              "pendingKnockbackVx": null,
+              "pendingKnockbackVy": null,
+              "respawnTimer": 0,
+              "airDodgeDirection": null,
+              "characterId": "velvet-reply",
+              "staleMoveShieldQueue": [
+                false,
+                false,
+                false,
+                false,
+                false,
+                false
+              ],
+              "shortHop": false,
+              "jabLockCount": 0,
+              "sdiMode": "body",
+              "sdiPulseCount": 0,
+              "sdiEligible": false,
+              "sdiLastDirection": 0,
+              "sdiBufferedDirection": 0,
+              "sdiMultiplier": 1,
+              "asdiMultiplier": 0,
+              "sdiGrounded": true,
+              "shieldGrabStartup": 0
+            },
+            {
+              "id": "player_1796150228201_29hnns",
+              "slotIndex": 2,
+              "x": 233.60586141429445,
+              "y": 472,
+              "vx": -5e-324,
+              "vy": 0,
+              "facing": -1,
+              "state": "IDLE",
+              "stateFrame": 2281,
+              "hitlagFramesRemaining": 0,
+              "sdiInputCooldown": 0,
+              "hitstunFramesRemaining": 0,
+              "isTumbling": false,
+              "techWindowFrames": 0,
+              "techLockoutFrames": 0,
+              "landingLagFrames": 0,
+              "percent": 0,
+              "stocks": 3,
+              "isGrounded": true,
+              "isKnockedOut": false,
+              "hasDoubleJump": true,
+              "hasAirDodge": true,
+              "wallJumpStreak": 0,
+              "isFastFalling": false,
+              "isInvincible": false,
+              "invincibilityFrames": 0,
+              "isShielding": false,
+              "shieldHealth": 100,
+              "shieldStunFrames": 0,
+              "isGrabbing": false,
+              "grabbedPlayerId": null,
+              "ledgeId": null,
+              "activeHitbox": null,
+              "currentMoveId": null,
+              "jabQueued": false,
+              "hitPlayerIds": {},
+              "chargeFrames": 0,
+              "asdiDriftAccumulated": 0,
+              "staleMoveQueue": [],
+              "lastHitByFacing": null,
+              "lastHitKnockbackAngle": null,
+              "pendingKnockbackVx": null,
+              "pendingKnockbackVy": null,
+              "respawnTimer": 0,
+              "airDodgeDirection": null,
+              "characterId": "all-rounder",
+              "staleMoveShieldQueue": [],
+              "shortHop": false
+            },
+            {
+              "id": "player_1796150228204_p0dvin",
+              "slotIndex": 3,
+              "x": 1048.4198511494671,
+              "y": 472,
+              "vx": 1.8146837882423662e-304,
+              "vy": 0,
+              "facing": 1,
+              "state": "IDLE",
+              "stateFrame": 1961,
+              "hitlagFramesRemaining": 0,
+              "sdiInputCooldown": 0,
+              "hitstunFramesRemaining": 0,
+              "isTumbling": false,
+              "techWindowFrames": 0,
+              "techLockoutFrames": 0,
+              "landingLagFrames": 0,
+              "percent": 0,
+              "stocks": 3,
+              "isGrounded": true,
+              "isKnockedOut": false,
+              "hasDoubleJump": true,
+              "hasAirDodge": true,
+              "wallJumpStreak": 0,
+              "isFastFalling": false,
+              "isInvincible": false,
+              "invincibilityFrames": 0,
+              "isShielding": false,
+              "shieldHealth": 100,
+              "shieldStunFrames": 0,
+              "isGrabbing": false,
+              "grabbedPlayerId": null,
+              "ledgeId": null,
+              "activeHitbox": null,
+              "currentMoveId": null,
+              "jabQueued": false,
+              "hitPlayerIds": {},
+              "chargeFrames": 0,
+              "asdiDriftAccumulated": 0,
+              "staleMoveQueue": [],
+              "lastHitByFacing": null,
+              "lastHitKnockbackAngle": null,
+              "pendingKnockbackVx": null,
+              "pendingKnockbackVy": null,
+              "respawnTimer": 0,
+              "airDodgeDirection": null,
+              "characterId": "loopy",
+              "staleMoveShieldQueue": [],
+              "shortHop": false
+            }
+          ]
+        },
+        {
+          "id": "player_1796150228199_db6c2i",
+          "tick": 3091,
+          "status": {
+            "commands": 7942,
+            "inputReplays": 26102,
+            "authorities": 373,
+            "authorityReuses": 91,
+            "predictedMatches": 0,
+            "predictedMismatches": 0,
+            "anchorBytes": 4850873,
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "pacingWaits": 544,
+            "unissuedSlots": 372,
+            "checkpointDiagnostics": false,
+            "commandRetry": {
+              "retried": 5,
+              "exhausted": 0,
+              "expired": 58,
+              "untracked": 0,
+              "pending": 0
+            },
+            "mismatches": [],
+            "tick": 3091,
+            "needsResync": false,
+            "percents": {
+              "player_1796150228194_yp4eqm": 14.5017,
+              "player_1796150228199_db6c2i": 14.5017,
+              "player_1796150228201_29hnns": 0,
+              "player_1796150228204_p0dvin": 0
+            },
+            "positions": {
+              "player_1796150228194_yp4eqm": {
+                "x": 623.4020086165925,
+                "y": 472
+              },
+              "player_1796150228199_db6c2i": {
+                "x": 662.8981233365666,
+                "y": 472
+              },
+              "player_1796150228201_29hnns": {
+                "x": 233.60586141429445,
+                "y": 472
+              },
+              "player_1796150228204_p0dvin": {
+                "x": 1048.4198511494671,
+                "y": 472
+              }
+            }
+          },
+          "players": [
+            {
+              "id": "player_1796150228194_yp4eqm",
+              "slotIndex": 0,
+              "x": 623.4020086165925,
+              "y": 472,
+              "vx": -1.51274824383022e-36,
+              "vy": 0,
+              "facing": 1,
+              "state": "IDLE",
+              "stateFrame": 229,
+              "hitlagFramesRemaining": 0,
+              "sdiInputCooldown": 0,
+              "hitstunFramesRemaining": 0,
+              "isTumbling": false,
+              "techWindowFrames": 0,
+              "techLockoutFrames": 0,
+              "landingLagFrames": 0,
+              "percent": 14.5017,
+              "stocks": 3,
+              "isGrounded": true,
+              "isKnockedOut": false,
+              "hasDoubleJump": true,
+              "hasAirDodge": true,
+              "wallJumpStreak": 0,
+              "isFastFalling": false,
+              "isInvincible": false,
+              "invincibilityFrames": 0,
+              "isShielding": false,
+              "shieldHealth": 100,
+              "shieldStunFrames": 0,
+              "isGrabbing": false,
+              "grabbedPlayerId": null,
+              "ledgeId": null,
+              "activeHitbox": null,
+              "currentMoveId": null,
+              "jabQueued": false,
+              "hitPlayerIds": {},
+              "chargeFrames": 0,
+              "asdiDriftAccumulated": 0,
+              "staleMoveQueue": [
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB"
+              ],
+              "lastHitByFacing": -1,
+              "lastHitKnockbackAngle": 2.617993877991,
+              "pendingKnockbackVx": null,
+              "pendingKnockbackVy": null,
+              "respawnTimer": 0,
+              "airDodgeDirection": null,
+              "characterId": "zane-corvo",
+              "staleMoveShieldQueue": [
+                false,
+                false,
+                false,
+                false,
+                false,
+                false
+              ],
+              "shortHop": false,
+              "shieldGrabStartup": 0,
+              "sdiEligible": false,
+              "sdiPulseCount": 0,
+              "sdiLastDirection": 0,
+              "sdiBufferedDirection": 0,
+              "jabLockCount": 0,
+              "sdiMode": "body",
+              "sdiMultiplier": 1,
+              "asdiMultiplier": 0,
+              "sdiGrounded": true
+            },
+            {
+              "id": "player_1796150228199_db6c2i",
+              "slotIndex": 1,
+              "x": 662.8981233365666,
+              "y": 472,
+              "vx": 0,
+              "vy": 0,
+              "facing": -1,
+              "state": "IDLE",
+              "stateFrame": 223,
+              "hitlagFramesRemaining": 0,
+              "sdiInputCooldown": 0,
+              "hitstunFramesRemaining": 0,
+              "isTumbling": false,
+              "techWindowFrames": 0,
+              "techLockoutFrames": 0,
+              "landingLagFrames": 0,
+              "percent": 14.5017,
+              "stocks": 3,
+              "isGrounded": true,
+              "isKnockedOut": false,
+              "hasDoubleJump": true,
+              "hasAirDodge": true,
+              "wallJumpStreak": 0,
+              "isFastFalling": false,
+              "isInvincible": false,
+              "invincibilityFrames": 0,
+              "isShielding": false,
+              "shieldHealth": 100,
+              "shieldStunFrames": 0,
+              "isGrabbing": false,
+              "grabbedPlayerId": null,
+              "ledgeId": null,
+              "activeHitbox": null,
+              "currentMoveId": null,
+              "jabQueued": false,
+              "hitPlayerIds": {},
+              "chargeFrames": 0,
+              "asdiDriftAccumulated": 0,
+              "staleMoveQueue": [
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB"
+              ],
+              "lastHitByFacing": 1,
+              "lastHitKnockbackAngle": 0.523598775598,
+              "pendingKnockbackVx": null,
+              "pendingKnockbackVy": null,
+              "respawnTimer": 0,
+              "airDodgeDirection": null,
+              "characterId": "velvet-reply",
+              "staleMoveShieldQueue": [
+                false,
+                false,
+                false,
+                false,
+                false,
+                false
+              ],
+              "shortHop": false,
+              "jabLockCount": 0,
+              "sdiMode": "body",
+              "sdiPulseCount": 0,
+              "sdiEligible": false,
+              "sdiLastDirection": 0,
+              "sdiBufferedDirection": 0,
+              "sdiMultiplier": 1,
+              "asdiMultiplier": 0,
+              "sdiGrounded": true,
+              "shieldGrabStartup": 0
+            },
+            {
+              "id": "player_1796150228201_29hnns",
+              "slotIndex": 2,
+              "x": 233.60586141429445,
+              "y": 472,
+              "vx": -5e-324,
+              "vy": 0,
+              "facing": -1,
+              "state": "IDLE",
+              "stateFrame": 2279,
+              "hitlagFramesRemaining": 0,
+              "sdiInputCooldown": 0,
+              "hitstunFramesRemaining": 0,
+              "isTumbling": false,
+              "techWindowFrames": 0,
+              "techLockoutFrames": 0,
+              "landingLagFrames": 0,
+              "percent": 0,
+              "stocks": 3,
+              "isGrounded": true,
+              "isKnockedOut": false,
+              "hasDoubleJump": true,
+              "hasAirDodge": true,
+              "wallJumpStreak": 0,
+              "isFastFalling": false,
+              "isInvincible": false,
+              "invincibilityFrames": 0,
+              "isShielding": false,
+              "shieldHealth": 100,
+              "shieldStunFrames": 0,
+              "isGrabbing": false,
+              "grabbedPlayerId": null,
+              "ledgeId": null,
+              "activeHitbox": null,
+              "currentMoveId": null,
+              "jabQueued": false,
+              "hitPlayerIds": {},
+              "chargeFrames": 0,
+              "asdiDriftAccumulated": 0,
+              "staleMoveQueue": [],
+              "lastHitByFacing": null,
+              "lastHitKnockbackAngle": null,
+              "pendingKnockbackVx": null,
+              "pendingKnockbackVy": null,
+              "respawnTimer": 0,
+              "airDodgeDirection": null,
+              "characterId": "all-rounder",
+              "staleMoveShieldQueue": [],
+              "shortHop": false
+            },
+            {
+              "id": "player_1796150228204_p0dvin",
+              "slotIndex": 3,
+              "x": 1048.4198511494671,
+              "y": 472,
+              "vx": 3.7034363025354415e-304,
+              "vy": 0,
+              "facing": 1,
+              "state": "IDLE",
+              "stateFrame": 1959,
+              "hitlagFramesRemaining": 0,
+              "sdiInputCooldown": 0,
+              "hitstunFramesRemaining": 0,
+              "isTumbling": false,
+              "techWindowFrames": 0,
+              "techLockoutFrames": 0,
+              "landingLagFrames": 0,
+              "percent": 0,
+              "stocks": 3,
+              "isGrounded": true,
+              "isKnockedOut": false,
+              "hasDoubleJump": true,
+              "hasAirDodge": true,
+              "wallJumpStreak": 0,
+              "isFastFalling": false,
+              "isInvincible": false,
+              "invincibilityFrames": 0,
+              "isShielding": false,
+              "shieldHealth": 100,
+              "shieldStunFrames": 0,
+              "isGrabbing": false,
+              "grabbedPlayerId": null,
+              "ledgeId": null,
+              "activeHitbox": null,
+              "currentMoveId": null,
+              "jabQueued": false,
+              "hitPlayerIds": {},
+              "chargeFrames": 0,
+              "asdiDriftAccumulated": 0,
+              "staleMoveQueue": [],
+              "lastHitByFacing": null,
+              "lastHitKnockbackAngle": null,
+              "pendingKnockbackVx": null,
+              "pendingKnockbackVy": null,
+              "respawnTimer": 0,
+              "airDodgeDirection": null,
+              "characterId": "loopy",
+              "staleMoveShieldQueue": [],
+              "shortHop": false
+            }
+          ]
+        },
+        {
+          "id": "player_1796150228201_29hnns",
+          "tick": 3093,
+          "status": {
+            "commands": 7960,
+            "inputReplays": 25675,
+            "authorities": 370,
+            "authorityReuses": 97,
+            "predictedMatches": 0,
+            "predictedMismatches": 0,
+            "anchorBytes": 4809956,
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "pacingWaits": 563,
+            "unissuedSlots": 392,
+            "checkpointDiagnostics": false,
+            "commandRetry": {
+              "retried": 5,
+              "exhausted": 0,
+              "expired": 59,
+              "untracked": 0,
+              "pending": 0
+            },
+            "mismatches": [],
+            "tick": 3093,
+            "needsResync": false,
+            "percents": {
+              "player_1796150228194_yp4eqm": 14.5017,
+              "player_1796150228199_db6c2i": 14.5017,
+              "player_1796150228201_29hnns": 0,
+              "player_1796150228204_p0dvin": 0
+            },
+            "positions": {
+              "player_1796150228194_yp4eqm": {
+                "x": 623.4020086165925,
+                "y": 472
+              },
+              "player_1796150228199_db6c2i": {
+                "x": 662.8981233365666,
+                "y": 472
+              },
+              "player_1796150228201_29hnns": {
+                "x": 233.60586141429445,
+                "y": 472
+              },
+              "player_1796150228204_p0dvin": {
+                "x": 1048.4198511494671,
+                "y": 472
+              }
+            }
+          },
+          "players": [
+            {
+              "id": "player_1796150228194_yp4eqm",
+              "slotIndex": 0,
+              "x": 623.4020086165925,
+              "y": 472,
+              "vx": -7.4124663947680775e-37,
+              "vy": 0,
+              "facing": 1,
+              "state": "IDLE",
+              "stateFrame": 231,
+              "hitlagFramesRemaining": 0,
+              "sdiInputCooldown": 0,
+              "hitstunFramesRemaining": 0,
+              "isTumbling": false,
+              "techWindowFrames": 0,
+              "techLockoutFrames": 0,
+              "landingLagFrames": 0,
+              "percent": 14.5017,
+              "stocks": 3,
+              "isGrounded": true,
+              "isKnockedOut": false,
+              "hasDoubleJump": true,
+              "hasAirDodge": true,
+              "wallJumpStreak": 0,
+              "isFastFalling": false,
+              "isInvincible": false,
+              "invincibilityFrames": 0,
+              "isShielding": false,
+              "shieldHealth": 100,
+              "shieldStunFrames": 0,
+              "isGrabbing": false,
+              "grabbedPlayerId": null,
+              "ledgeId": null,
+              "activeHitbox": null,
+              "currentMoveId": null,
+              "jabQueued": false,
+              "hitPlayerIds": {},
+              "chargeFrames": 0,
+              "asdiDriftAccumulated": 0,
+              "staleMoveQueue": [
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB"
+              ],
+              "lastHitByFacing": -1,
+              "lastHitKnockbackAngle": 2.617993877991,
+              "pendingKnockbackVx": null,
+              "pendingKnockbackVy": null,
+              "respawnTimer": 0,
+              "airDodgeDirection": null,
+              "characterId": "zane-corvo",
+              "staleMoveShieldQueue": [
+                false,
+                false,
+                false,
+                false,
+                false,
+                false
+              ],
+              "shortHop": false,
+              "shieldGrabStartup": 0,
+              "sdiEligible": false,
+              "sdiPulseCount": 0,
+              "sdiLastDirection": 0,
+              "sdiBufferedDirection": 0,
+              "jabLockCount": 0,
+              "sdiMode": "body",
+              "sdiMultiplier": 1,
+              "asdiMultiplier": 0,
+              "sdiGrounded": true
+            },
+            {
+              "id": "player_1796150228199_db6c2i",
+              "slotIndex": 1,
+              "x": 662.8981233365666,
+              "y": 472,
+              "vx": 0,
+              "vy": 0,
+              "facing": -1,
+              "state": "IDLE",
+              "stateFrame": 225,
+              "hitlagFramesRemaining": 0,
+              "sdiInputCooldown": 0,
+              "hitstunFramesRemaining": 0,
+              "isTumbling": false,
+              "techWindowFrames": 0,
+              "techLockoutFrames": 0,
+              "landingLagFrames": 0,
+              "percent": 14.5017,
+              "stocks": 3,
+              "isGrounded": true,
+              "isKnockedOut": false,
+              "hasDoubleJump": true,
+              "hasAirDodge": true,
+              "wallJumpStreak": 0,
+              "isFastFalling": false,
+              "isInvincible": false,
+              "invincibilityFrames": 0,
+              "isShielding": false,
+              "shieldHealth": 100,
+              "shieldStunFrames": 0,
+              "isGrabbing": false,
+              "grabbedPlayerId": null,
+              "ledgeId": null,
+              "activeHitbox": null,
+              "currentMoveId": null,
+              "jabQueued": false,
+              "hitPlayerIds": {},
+              "chargeFrames": 0,
+              "asdiDriftAccumulated": 0,
+              "staleMoveQueue": [
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB"
+              ],
+              "lastHitByFacing": 1,
+              "lastHitKnockbackAngle": 0.523598775598,
+              "pendingKnockbackVx": null,
+              "pendingKnockbackVy": null,
+              "respawnTimer": 0,
+              "airDodgeDirection": null,
+              "characterId": "velvet-reply",
+              "staleMoveShieldQueue": [
+                false,
+                false,
+                false,
+                false,
+                false,
+                false
+              ],
+              "shortHop": false,
+              "jabLockCount": 0,
+              "sdiMode": "body",
+              "sdiPulseCount": 0,
+              "sdiEligible": false,
+              "sdiLastDirection": 0,
+              "sdiBufferedDirection": 0,
+              "sdiMultiplier": 1,
+              "asdiMultiplier": 0,
+              "sdiGrounded": true,
+              "shieldGrabStartup": 0
+            },
+            {
+              "id": "player_1796150228201_29hnns",
+              "slotIndex": 2,
+              "x": 233.60586141429445,
+              "y": 472,
+              "vx": -5e-324,
+              "vy": 0,
+              "facing": -1,
+              "state": "IDLE",
+              "stateFrame": 2281,
+              "hitlagFramesRemaining": 0,
+              "sdiInputCooldown": 0,
+              "hitstunFramesRemaining": 0,
+              "isTumbling": false,
+              "techWindowFrames": 0,
+              "techLockoutFrames": 0,
+              "landingLagFrames": 0,
+              "percent": 0,
+              "stocks": 3,
+              "isGrounded": true,
+              "isKnockedOut": false,
+              "hasDoubleJump": true,
+              "hasAirDodge": true,
+              "wallJumpStreak": 0,
+              "isFastFalling": false,
+              "isInvincible": false,
+              "invincibilityFrames": 0,
+              "isShielding": false,
+              "shieldHealth": 100,
+              "shieldStunFrames": 0,
+              "isGrabbing": false,
+              "grabbedPlayerId": null,
+              "ledgeId": null,
+              "activeHitbox": null,
+              "currentMoveId": null,
+              "jabQueued": false,
+              "hitPlayerIds": {},
+              "chargeFrames": 0,
+              "asdiDriftAccumulated": 0,
+              "staleMoveQueue": [],
+              "lastHitByFacing": null,
+              "lastHitKnockbackAngle": null,
+              "pendingKnockbackVx": null,
+              "pendingKnockbackVy": null,
+              "respawnTimer": 0,
+              "airDodgeDirection": null,
+              "characterId": "all-rounder",
+              "staleMoveShieldQueue": [],
+              "shortHop": false
+            },
+            {
+              "id": "player_1796150228204_p0dvin",
+              "slotIndex": 3,
+              "x": 1048.4198511494671,
+              "y": 472,
+              "vx": 1.8146837882423662e-304,
+              "vy": 0,
+              "facing": 1,
+              "state": "IDLE",
+              "stateFrame": 1961,
+              "hitlagFramesRemaining": 0,
+              "sdiInputCooldown": 0,
+              "hitstunFramesRemaining": 0,
+              "isTumbling": false,
+              "techWindowFrames": 0,
+              "techLockoutFrames": 0,
+              "landingLagFrames": 0,
+              "percent": 0,
+              "stocks": 3,
+              "isGrounded": true,
+              "isKnockedOut": false,
+              "hasDoubleJump": true,
+              "hasAirDodge": true,
+              "wallJumpStreak": 0,
+              "isFastFalling": false,
+              "isInvincible": false,
+              "invincibilityFrames": 0,
+              "isShielding": false,
+              "shieldHealth": 100,
+              "shieldStunFrames": 0,
+              "isGrabbing": false,
+              "grabbedPlayerId": null,
+              "ledgeId": null,
+              "activeHitbox": null,
+              "currentMoveId": null,
+              "jabQueued": false,
+              "hitPlayerIds": {},
+              "chargeFrames": 0,
+              "asdiDriftAccumulated": 0,
+              "staleMoveQueue": [],
+              "lastHitByFacing": null,
+              "lastHitKnockbackAngle": null,
+              "pendingKnockbackVx": null,
+              "pendingKnockbackVy": null,
+              "respawnTimer": 0,
+              "airDodgeDirection": null,
+              "characterId": "loopy",
+              "staleMoveShieldQueue": [],
+              "shortHop": false
+            }
+          ]
+        },
+        {
+          "id": "player_1796150228204_p0dvin",
+          "tick": 3094,
+          "status": {
+            "commands": 7960,
+            "inputReplays": 25970,
+            "authorities": 375,
+            "authorityReuses": 107,
+            "predictedMatches": 0,
+            "predictedMismatches": 0,
+            "anchorBytes": 4877584,
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "pacingWaits": 564,
+            "unissuedSlots": 394,
+            "checkpointDiagnostics": false,
+            "commandRetry": {
+              "retried": 3,
+              "exhausted": 0,
+              "expired": 57,
+              "untracked": 0,
+              "pending": 0
+            },
+            "mismatches": [],
+            "tick": 3094,
+            "needsResync": false,
+            "percents": {
+              "player_1796150228194_yp4eqm": 14.5017,
+              "player_1796150228199_db6c2i": 14.5017,
+              "player_1796150228201_29hnns": 0,
+              "player_1796150228204_p0dvin": 0
+            },
+            "positions": {
+              "player_1796150228194_yp4eqm": {
+                "x": 623.4020086165925,
+                "y": 472
+              },
+              "player_1796150228199_db6c2i": {
+                "x": 662.8981233365666,
+                "y": 472
+              },
+              "player_1796150228201_29hnns": {
+                "x": 233.60586141429445,
+                "y": 472
+              },
+              "player_1796150228204_p0dvin": {
+                "x": 1048.4198511494671,
+                "y": 472
+              }
+            }
+          },
+          "players": [
+            {
+              "id": "player_1796150228194_yp4eqm",
+              "slotIndex": 0,
+              "x": 623.4020086165925,
+              "y": 472,
+              "vx": -5.188726476337654e-37,
+              "vy": 0,
+              "facing": 1,
+              "state": "IDLE",
+              "stateFrame": 232,
+              "hitlagFramesRemaining": 0,
+              "sdiInputCooldown": 0,
+              "hitstunFramesRemaining": 0,
+              "isTumbling": false,
+              "techWindowFrames": 0,
+              "techLockoutFrames": 0,
+              "landingLagFrames": 0,
+              "percent": 14.5017,
+              "stocks": 3,
+              "isGrounded": true,
+              "isKnockedOut": false,
+              "hasDoubleJump": true,
+              "hasAirDodge": true,
+              "wallJumpStreak": 0,
+              "isFastFalling": false,
+              "isInvincible": false,
+              "invincibilityFrames": 0,
+              "isShielding": false,
+              "shieldHealth": 100,
+              "shieldStunFrames": 0,
+              "isGrabbing": false,
+              "grabbedPlayerId": null,
+              "ledgeId": null,
+              "activeHitbox": null,
+              "currentMoveId": null,
+              "jabQueued": false,
+              "hitPlayerIds": {},
+              "chargeFrames": 0,
+              "asdiDriftAccumulated": 0,
+              "staleMoveQueue": [
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB"
+              ],
+              "lastHitByFacing": -1,
+              "lastHitKnockbackAngle": 2.617993877991,
+              "pendingKnockbackVx": null,
+              "pendingKnockbackVy": null,
+              "respawnTimer": 0,
+              "airDodgeDirection": null,
+              "characterId": "zane-corvo",
+              "staleMoveShieldQueue": [
+                false,
+                false,
+                false,
+                false,
+                false,
+                false
+              ],
+              "shortHop": false,
+              "shieldGrabStartup": 0,
+              "sdiEligible": false,
+              "sdiPulseCount": 0,
+              "sdiLastDirection": 0,
+              "sdiBufferedDirection": 0,
+              "jabLockCount": 0,
+              "sdiMode": "body",
+              "sdiMultiplier": 1,
+              "asdiMultiplier": 0,
+              "sdiGrounded": true
+            },
+            {
+              "id": "player_1796150228199_db6c2i",
+              "slotIndex": 1,
+              "x": 662.8981233365666,
+              "y": 472,
+              "vx": 0,
+              "vy": 0,
+              "facing": -1,
+              "state": "IDLE",
+              "stateFrame": 226,
+              "hitlagFramesRemaining": 0,
+              "sdiInputCooldown": 0,
+              "hitstunFramesRemaining": 0,
+              "isTumbling": false,
+              "techWindowFrames": 0,
+              "techLockoutFrames": 0,
+              "landingLagFrames": 0,
+              "percent": 14.5017,
+              "stocks": 3,
+              "isGrounded": true,
+              "isKnockedOut": false,
+              "hasDoubleJump": true,
+              "hasAirDodge": true,
+              "wallJumpStreak": 0,
+              "isFastFalling": false,
+              "isInvincible": false,
+              "invincibilityFrames": 0,
+              "isShielding": false,
+              "shieldHealth": 100,
+              "shieldStunFrames": 0,
+              "isGrabbing": false,
+              "grabbedPlayerId": null,
+              "ledgeId": null,
+              "activeHitbox": null,
+              "currentMoveId": null,
+              "jabQueued": false,
+              "hitPlayerIds": {},
+              "chargeFrames": 0,
+              "asdiDriftAccumulated": 0,
+              "staleMoveQueue": [
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB"
+              ],
+              "lastHitByFacing": 1,
+              "lastHitKnockbackAngle": 0.523598775598,
+              "pendingKnockbackVx": null,
+              "pendingKnockbackVy": null,
+              "respawnTimer": 0,
+              "airDodgeDirection": null,
+              "characterId": "velvet-reply",
+              "staleMoveShieldQueue": [
+                false,
+                false,
+                false,
+                false,
+                false,
+                false
+              ],
+              "shortHop": false,
+              "jabLockCount": 0,
+              "sdiMode": "body",
+              "sdiPulseCount": 0,
+              "sdiEligible": false,
+              "sdiLastDirection": 0,
+              "sdiBufferedDirection": 0,
+              "sdiMultiplier": 1,
+              "asdiMultiplier": 0,
+              "sdiGrounded": true,
+              "shieldGrabStartup": 0
+            },
+            {
+              "id": "player_1796150228201_29hnns",
+              "slotIndex": 2,
+              "x": 233.60586141429445,
+              "y": 472,
+              "vx": -5e-324,
+              "vy": 0,
+              "facing": -1,
+              "state": "IDLE",
+              "stateFrame": 2282,
+              "hitlagFramesRemaining": 0,
+              "sdiInputCooldown": 0,
+              "hitstunFramesRemaining": 0,
+              "isTumbling": false,
+              "techWindowFrames": 0,
+              "techLockoutFrames": 0,
+              "landingLagFrames": 0,
+              "percent": 0,
+              "stocks": 3,
+              "isGrounded": true,
+              "isKnockedOut": false,
+              "hasDoubleJump": true,
+              "hasAirDodge": true,
+              "wallJumpStreak": 0,
+              "isFastFalling": false,
+              "isInvincible": false,
+              "invincibilityFrames": 0,
+              "isShielding": false,
+              "shieldHealth": 100,
+              "shieldStunFrames": 0,
+              "isGrabbing": false,
+              "grabbedPlayerId": null,
+              "ledgeId": null,
+              "activeHitbox": null,
+              "currentMoveId": null,
+              "jabQueued": false,
+              "hitPlayerIds": {},
+              "chargeFrames": 0,
+              "asdiDriftAccumulated": 0,
+              "staleMoveQueue": [],
+              "lastHitByFacing": null,
+              "lastHitKnockbackAngle": null,
+              "pendingKnockbackVx": null,
+              "pendingKnockbackVy": null,
+              "respawnTimer": 0,
+              "airDodgeDirection": null,
+              "characterId": "all-rounder",
+              "staleMoveShieldQueue": [],
+              "shortHop": false
+            },
+            {
+              "id": "player_1796150228204_p0dvin",
+              "slotIndex": 3,
+              "x": 1048.4198511494671,
+              "y": 472,
+              "vx": 1.2702786517696562e-304,
+              "vy": 0,
+              "facing": 1,
+              "state": "IDLE",
+              "stateFrame": 1962,
+              "hitlagFramesRemaining": 0,
+              "sdiInputCooldown": 0,
+              "hitstunFramesRemaining": 0,
+              "isTumbling": false,
+              "techWindowFrames": 0,
+              "techLockoutFrames": 0,
+              "landingLagFrames": 0,
+              "percent": 0,
+              "stocks": 3,
+              "isGrounded": true,
+              "isKnockedOut": false,
+              "hasDoubleJump": true,
+              "hasAirDodge": true,
+              "wallJumpStreak": 0,
+              "isFastFalling": false,
+              "isInvincible": false,
+              "invincibilityFrames": 0,
+              "isShielding": false,
+              "shieldHealth": 100,
+              "shieldStunFrames": 0,
+              "isGrabbing": false,
+              "grabbedPlayerId": null,
+              "ledgeId": null,
+              "activeHitbox": null,
+              "currentMoveId": null,
+              "jabQueued": false,
+              "hitPlayerIds": {},
+              "chargeFrames": 0,
+              "asdiDriftAccumulated": 0,
+              "staleMoveQueue": [],
+              "lastHitByFacing": null,
+              "lastHitKnockbackAngle": null,
+              "pendingKnockbackVx": null,
+              "pendingKnockbackVy": null,
+              "respawnTimer": 0,
+              "airDodgeDirection": null,
+              "characterId": "loopy",
+              "staleMoveShieldQueue": [],
+              "shortHop": false
+            }
+          ]
+        }
+      ]
+    },
+    "jitter": true,
+    "passed": true,
+    "browser": "158.0.8127.37",
+    "errors": [],
+    "room": "JRT5FU",
+    "before": {
+      "mode": "canonical",
+      "status": {
+        "commands": 892,
+        "inputReplays": 2791,
+        "authorities": 41,
+        "authorityReuses": 12,
+        "predictedMatches": 0,
+        "predictedMismatches": 0,
+        "anchorBytes": 515520,
+        "resyncs": 0,
+        "hardRecoveries": 0,
+        "pacingWaits": 21,
+        "unissuedSlots": 32,
+        "checkpointDiagnostics": false,
+        "commandRetry": {
+          "retried": 0,
+          "exhausted": 0,
+          "expired": 0,
+          "untracked": 0,
+          "pending": 4
+        },
+        "mismatches": [],
+        "tick": 362,
+        "needsResync": false,
+        "percents": {
+          "player_1796150228194_yp4eqm": 0,
+          "player_1796150228199_db6c2i": 0,
+          "player_1796150228201_29hnns": 0,
+          "player_1796150228204_p0dvin": 0
+        },
+        "positions": {
+          "player_1796150228194_yp4eqm": {
+            "x": 415,
+            "y": 322
+          },
+          "player_1796150228199_db6c2i": {
+            "x": 865,
+            "y": 472
+          },
+          "player_1796150228201_29hnns": {
+            "x": 640,
+            "y": 472
+          },
+          "player_1796150228204_p0dvin": {
+            "x": 640,
+            "y": 472
+          }
+        }
+      },
+      "tick": 362,
+      "art": {
+        "ko": [],
+        "packing": "atlas",
+        "players": [
+          {
+            "bodyX": 415,
+            "bodyY": 350,
+            "slot": 0,
+            "character": "zane-corvo",
+            "clip": "idle",
+            "frameRect": "300,2,94,164",
+            "bodyVisible": true,
+            "markerVisible": true,
+            "bodyFacing": 1,
+            "markerFacing": 1
+          },
+          {
+            "bodyX": 865,
+            "bodyY": 500,
+            "slot": 1,
+            "character": "velvet-reply",
+            "clip": "idle",
+            "frameRect": "2,2,91,164",
+            "bodyVisible": true,
+            "markerVisible": true,
+            "bodyFacing": -1,
+            "markerFacing": 1
+          },
+          {
+            "bodyX": 640,
+            "bodyY": 500,
+            "slot": 2,
+            "character": "all-rounder",
+            "clip": "idle",
+            "frameRect": "2,2,82,162",
+            "bodyVisible": true,
+            "markerVisible": true,
+            "bodyFacing": 1,
+            "markerFacing": 1
+          },
+          {
+            "bodyX": 640,
+            "bodyY": 500,
+            "slot": 3,
+            "character": "loopy",
+            "clip": "idle",
+            "frameRect": "2,1042,115,212",
+            "bodyVisible": true,
+            "markerVisible": true,
+            "bodyFacing": -1,
+            "markerFacing": 1
+          }
+        ]
+      },
+      "camera": {
+        "scale": 1.5998843967740792,
+        "x": -383.92601393541077,
+        "y": -224.75395000819628
+      }
+    },
+    "after": {
+      "mode": "canonical",
+      "status": {
+        "commands": 1162,
+        "inputReplays": 3651,
+        "authorities": 53,
+        "authorityReuses": 16,
+        "predictedMatches": 0,
+        "predictedMismatches": 0,
+        "anchorBytes": 667152,
+        "resyncs": 0,
+        "hardRecoveries": 0,
+        "pacingWaits": 45,
+        "unissuedSlots": 51,
+        "checkpointDiagnostics": false,
+        "commandRetry": {
+          "retried": 1,
+          "exhausted": 0,
+          "expired": 0,
+          "untracked": 0,
+          "pending": 6
+        },
+        "mismatches": [],
+        "tick": 464,
+        "needsResync": false,
+        "percents": {
+          "player_1796150228194_yp4eqm": 0,
+          "player_1796150228199_db6c2i": 0,
+          "player_1796150228201_29hnns": 0,
+          "player_1796150228204_p0dvin": 0
+        },
+        "positions": {
+          "player_1796150228194_yp4eqm": {
+            "x": 415,
+            "y": 322
+          },
+          "player_1796150228199_db6c2i": {
+            "x": 865,
+            "y": 472
+          },
+          "player_1796150228201_29hnns": {
+            "x": 640,
+            "y": 472
+          },
+          "player_1796150228204_p0dvin": {
+            "x": 640,
+            "y": 472
+          }
+        }
+      },
+      "tick": 464,
+      "art": {
+        "ko": [],
+        "packing": "atlas",
+        "players": [
+          {
+            "bodyX": 415,
+            "bodyY": 350,
+            "slot": 0,
+            "character": "zane-corvo",
+            "clip": "idle",
+            "frameRect": "200,2,96,164",
+            "bodyVisible": true,
+            "markerVisible": true,
+            "bodyFacing": 1,
+            "markerFacing": 1
+          },
+          {
+            "bodyX": 865,
+            "bodyY": 500,
+            "slot": 1,
+            "character": "velvet-reply",
+            "clip": "idle",
+            "frameRect": "97,2,87,164",
+            "bodyVisible": true,
+            "markerVisible": true,
+            "bodyFacing": -1,
+            "markerFacing": 1
+          },
+          {
+            "bodyX": 640,
+            "bodyY": 500,
+            "slot": 2,
+            "character": "all-rounder",
+            "clip": "idle",
+            "frameRect": "2,2,82,162",
+            "bodyVisible": true,
+            "markerVisible": true,
+            "bodyFacing": 1,
+            "markerFacing": 1
+          },
+          {
+            "bodyX": 640,
+            "bodyY": 500,
+            "slot": 3,
+            "character": "loopy",
+            "clip": "idle",
+            "frameRect": "121,1042,115,212",
+            "bodyVisible": true,
+            "markerVisible": true,
+            "bodyFacing": -1,
+            "markerFacing": 1
+          }
+        ]
+      },
+      "camera": {
+        "scale": 1.5999999990364184,
+        "x": -383.9999993833078,
+        "y": -224.79999961745762
+      }
+    },
+    "stall": {
+      "requestedMs": 150,
+      "skippedTicks": 10,
+      "receipts": [
+        {
+          "time": 22186.2477,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 358,
+          "seq": 359,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22186.3289,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 359,
+          "seq": 360,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22186.3729,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 357,
+          "seq": 358,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22186.9757,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 355,
+          "seq": 356,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22195.5664,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 358,
+          "seq": 359,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22195.7346,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 357,
+          "seq": 358,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22221.3831,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 359,
+          "seq": 360,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22241.8363,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 361,
+          "seq": 362,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22241.8898,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 360,
+          "seq": 361,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22247.7477,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 361,
+          "seq": 362,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22248.0806,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 359,
+          "seq": 360,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22248.1936,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 362,
+          "seq": 363,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22248.251,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 358,
+          "seq": 359,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22264.7694,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 360,
+          "seq": 361,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22265.0878,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 360,
+          "seq": 361,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22265.1361,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 361,
+          "seq": 362,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22265.1771,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 362,
+          "seq": 363,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22265.2162,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 359,
+          "seq": 360,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22280.2382,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 364,
+          "seq": 365,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22280.7321,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 363,
+          "seq": 364,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22286.3967,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 364,
+          "seq": 365,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22286.4561,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 365,
+          "seq": 366,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22286.832,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 362,
+          "seq": 363,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22286.9093,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 361,
+          "seq": 362,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22296.2963,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 366,
+          "seq": 367,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22296.6128,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 364,
+          "seq": 365,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22311.7966,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 363,
+          "seq": 364,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22312.6715,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 362,
+          "seq": 363,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22312.8368,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 365,
+          "seq": 366,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22312.9581,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 364,
+          "seq": 365,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22327.6509,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 367,
+          "seq": 368,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 22328.7896,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 366,
+          "seq": 367,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22329.0817,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 367,
+          "seq": 368,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 22329.4616,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 366,
+          "seq": 367,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22353.0628,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 366,
+          "seq": 367,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22353.1267,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 367,
+          "seq": 368,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22353.6151,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 365,
+          "seq": 366,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22353.6387,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 368,
+          "seq": 369,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 22385.6323,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 370,
+          "seq": 371,
+          "pressed": 0,
+          "serverTick": 360,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 22385.8887,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 369,
+          "seq": 370,
+          "pressed": 0,
+          "serverTick": 360,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22402.5917,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 369,
+          "seq": 370,
+          "pressed": 0,
+          "serverTick": 361,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22402.6826,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 370,
+          "seq": 371,
+          "pressed": 0,
+          "serverTick": 361,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22402.7277,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 368,
+          "seq": 369,
+          "pressed": 0,
+          "serverTick": 361,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22402.7413,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 371,
+          "seq": 372,
+          "pressed": 0,
+          "serverTick": 361,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 22409.3261,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 370,
+          "seq": 371,
+          "pressed": 0,
+          "serverTick": 362,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22409.3909,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 371,
+          "seq": 372,
+          "pressed": 0,
+          "serverTick": 362,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22409.7509,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 369,
+          "seq": 370,
+          "pressed": 0,
+          "serverTick": 362,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22409.7994,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 368,
+          "seq": 369,
+          "pressed": 0,
+          "serverTick": 362,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22410.2359,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 369,
+          "seq": 370,
+          "pressed": 16,
+          "serverTick": 362,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22410.2962,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 371,
+          "seq": 372,
+          "pressed": 0,
+          "serverTick": 362,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22410.3106,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 372,
+          "seq": 373,
+          "pressed": 0,
+          "serverTick": 362,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 22410.3515,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 367,
+          "seq": 368,
+          "pressed": 0,
+          "serverTick": 362,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22442.4411,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 373,
+          "seq": 374,
+          "pressed": 0,
+          "serverTick": 364,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22442.4931,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 372,
+          "seq": 373,
+          "pressed": 0,
+          "serverTick": 364,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22443.7383,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 373,
+          "seq": 374,
+          "pressed": 0,
+          "serverTick": 364,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22444.0143,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 372,
+          "seq": 373,
+          "pressed": 0,
+          "serverTick": 364,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22468.5752,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 373,
+          "seq": 374,
+          "pressed": 0,
+          "serverTick": 365,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22468.6892,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 372,
+          "seq": 373,
+          "pressed": 0,
+          "serverTick": 365,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22468.742,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 371,
+          "seq": 372,
+          "pressed": 0,
+          "serverTick": 365,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22475.6032,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 368,
+          "seq": 369,
+          "pressed": 0,
+          "serverTick": 366,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22503.1535,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 367,
+          "seq": 368,
+          "pressed": 0,
+          "serverTick": 367,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22503.2138,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 376,
+          "seq": 377,
+          "pressed": 0,
+          "serverTick": 367,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22503.2494,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 375,
+          "seq": 376,
+          "pressed": 0,
+          "serverTick": 367,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22503.5078,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 374,
+          "seq": 375,
+          "pressed": 0,
+          "serverTick": 367,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22513.2092,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 378,
+          "seq": 379,
+          "pressed": 0,
+          "serverTick": 368,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 22513.6919,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 377,
+          "seq": 378,
+          "pressed": 0,
+          "serverTick": 368,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22537.1384,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 371,
+          "seq": 372,
+          "pressed": 0,
+          "serverTick": 369,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22537.2037,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 367,
+          "seq": 368,
+          "pressed": 0,
+          "serverTick": 369,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22553.6568,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 370,
+          "seq": 371,
+          "pressed": 0,
+          "serverTick": 370,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22566.7782,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 375,
+          "seq": 376,
+          "pressed": 0,
+          "serverTick": 371,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22586.3433,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 375,
+          "seq": 376,
+          "pressed": 0,
+          "serverTick": 372,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22586.6267,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 372,
+          "seq": 373,
+          "pressed": 0,
+          "serverTick": 372,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22586.8995,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 375,
+          "seq": 376,
+          "pressed": 0,
+          "serverTick": 372,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22620.5633,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 376,
+          "seq": 377,
+          "pressed": 0,
+          "serverTick": 374,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22691.6611,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 378,
+          "seq": 379,
+          "pressed": 0,
+          "serverTick": 379,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22691.7366,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 377,
+          "seq": 378,
+          "pressed": 0,
+          "serverTick": 379,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22691.7831,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 376,
+          "seq": 377,
+          "pressed": 0,
+          "serverTick": 379,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22691.8261,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 379,
+          "seq": 380,
+          "pressed": 0,
+          "serverTick": 379,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22692.7096,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 379,
+          "seq": 380,
+          "pressed": 0,
+          "serverTick": 379,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22693.0399,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 378,
+          "seq": 379,
+          "pressed": 0,
+          "serverTick": 379,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22703.5964,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 379,
+          "seq": 380,
+          "pressed": 0,
+          "serverTick": 379,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22704.2859,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 380,
+          "seq": 381,
+          "pressed": 0,
+          "serverTick": 379,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22704.3806,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 377,
+          "seq": 378,
+          "pressed": 0,
+          "serverTick": 379,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22704.4916,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 376,
+          "seq": 377,
+          "pressed": 0,
+          "serverTick": 379,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22725.6429,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 380,
+          "seq": 381,
+          "pressed": 0,
+          "serverTick": 381,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22725.7477,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 379,
+          "seq": 380,
+          "pressed": 0,
+          "serverTick": 381,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22725.8026,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 378,
+          "seq": 379,
+          "pressed": 0,
+          "serverTick": 381,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22726.2736,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 381,
+          "seq": 382,
+          "pressed": 0,
+          "serverTick": 381,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22732.8386,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 381,
+          "seq": 382,
+          "pressed": 0,
+          "serverTick": 381,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22733.1046,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 380,
+          "seq": 381,
+          "pressed": 0,
+          "serverTick": 381,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22747.8623,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 382,
+          "seq": 383,
+          "pressed": 0,
+          "serverTick": 382,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22747.9329,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 381,
+          "seq": 382,
+          "pressed": 0,
+          "serverTick": 382,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22769.1779,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 381,
+          "seq": 382,
+          "pressed": 0,
+          "serverTick": 383,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22769.2723,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 383,
+          "seq": 384,
+          "pressed": 0,
+          "serverTick": 383,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22769.3226,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 380,
+          "seq": 381,
+          "pressed": 0,
+          "serverTick": 383,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22769.7904,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 382,
+          "seq": 383,
+          "pressed": 0,
+          "serverTick": 383,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22792.9207,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 384,
+          "seq": 385,
+          "pressed": 0,
+          "serverTick": 385,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22793.0118,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 383,
+          "seq": 384,
+          "pressed": 0,
+          "serverTick": 385,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22803.6302,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 383,
+          "seq": 384,
+          "pressed": 0,
+          "serverTick": 385,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22804.0228,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 384,
+          "seq": 385,
+          "pressed": 0,
+          "serverTick": 385,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22804.1498,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 382,
+          "seq": 383,
+          "pressed": 0,
+          "serverTick": 385,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22804.7073,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 385,
+          "seq": 386,
+          "pressed": 0,
+          "serverTick": 385,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22804.7931,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 384,
+          "seq": 385,
+          "pressed": 0,
+          "serverTick": 385,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22837.0173,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 384,
+          "seq": 385,
+          "pressed": 0,
+          "serverTick": 387,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22837.1227,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 385,
+          "seq": 386,
+          "pressed": 0,
+          "serverTick": 387,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22837.2301,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 383,
+          "seq": 384,
+          "pressed": 0,
+          "serverTick": 387,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22837.2845,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 387,
+          "seq": 388,
+          "pressed": 0,
+          "serverTick": 387,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22870.98,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 387,
+          "seq": 388,
+          "pressed": 0,
+          "serverTick": 389,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22871.2355,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 389,
+          "seq": 390,
+          "pressed": 0,
+          "serverTick": 389,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22871.5365,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 385,
+          "seq": 386,
+          "pressed": 0,
+          "serverTick": 389,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22877.604,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 390,
+          "seq": 391,
+          "pressed": 0,
+          "serverTick": 390,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22878.0932,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 390,
+          "seq": 391,
+          "pressed": 0,
+          "serverTick": 390,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22878.2136,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 388,
+          "seq": 389,
+          "pressed": 0,
+          "serverTick": 390,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22878.7455,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 390,
+          "seq": 391,
+          "pressed": 0,
+          "serverTick": 390,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22878.7909,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 387,
+          "seq": 388,
+          "pressed": 0,
+          "serverTick": 390,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22878.8289,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 389,
+          "seq": 390,
+          "pressed": 0,
+          "serverTick": 390,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22878.8654,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 386,
+          "seq": 387,
+          "pressed": 0,
+          "serverTick": 390,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22881.4456,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 387,
+          "seq": 388,
+          "pressed": 0,
+          "serverTick": 390,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22881.6651,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 386,
+          "seq": 387,
+          "pressed": 0,
+          "serverTick": 390,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22881.7149,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 385,
+          "seq": 386,
+          "pressed": 0,
+          "serverTick": 390,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22920.0625,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 390,
+          "seq": 391,
+          "pressed": 0,
+          "serverTick": 392,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22920.1657,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 392,
+          "seq": 393,
+          "pressed": 0,
+          "serverTick": 392,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22920.5762,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 391,
+          "seq": 392,
+          "pressed": 0,
+          "serverTick": 392,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22920.6313,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 389,
+          "seq": 390,
+          "pressed": 0,
+          "serverTick": 392,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22921.0259,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 391,
+          "seq": 392,
+          "pressed": 0,
+          "serverTick": 392,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22921.075,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 392,
+          "seq": 393,
+          "pressed": 0,
+          "serverTick": 392,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22945.6437,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 394,
+          "seq": 395,
+          "pressed": 0,
+          "serverTick": 394,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22945.8572,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 393,
+          "seq": 394,
+          "pressed": 0,
+          "serverTick": 394,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22960.8982,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 393,
+          "seq": 394,
+          "pressed": 0,
+          "serverTick": 395,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22960.9938,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 392,
+          "seq": 393,
+          "pressed": 0,
+          "serverTick": 395,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22961.0342,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 391,
+          "seq": 392,
+          "pressed": 0,
+          "serverTick": 395,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22961.0706,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 394,
+          "seq": 395,
+          "pressed": 0,
+          "serverTick": 395,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22987.2408,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 395,
+          "seq": 396,
+          "pressed": 0,
+          "serverTick": 396,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22994.4735,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 394,
+          "seq": 395,
+          "pressed": 0,
+          "serverTick": 397,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22994.7337,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 397,
+          "seq": 398,
+          "pressed": 0,
+          "serverTick": 397,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22994.7898,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 396,
+          "seq": 397,
+          "pressed": 0,
+          "serverTick": 397,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 22994.8326,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 393,
+          "seq": 394,
+          "pressed": 0,
+          "serverTick": 397,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23011.2276,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 396,
+          "seq": 397,
+          "pressed": 0,
+          "serverTick": 398,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23011.3881,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 392,
+          "seq": 393,
+          "pressed": 0,
+          "serverTick": 398,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23011.4584,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 393,
+          "seq": 394,
+          "pressed": 0,
+          "serverTick": 398,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23011.504,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 395,
+          "seq": 396,
+          "pressed": 0,
+          "serverTick": 398,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23011.5465,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 398,
+          "seq": 399,
+          "pressed": 0,
+          "serverTick": 398,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23011.5876,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 391,
+          "seq": 392,
+          "pressed": 0,
+          "serverTick": 398,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23028.76,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 397,
+          "seq": 398,
+          "pressed": 0,
+          "serverTick": 399,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23028.8337,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 396,
+          "seq": 397,
+          "pressed": 0,
+          "serverTick": 399,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23028.88,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 395,
+          "seq": 396,
+          "pressed": 0,
+          "serverTick": 399,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23028.9221,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 398,
+          "seq": 399,
+          "pressed": 0,
+          "serverTick": 399,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23029.7697,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 396,
+          "seq": 397,
+          "pressed": 0,
+          "serverTick": 399,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23029.949,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 399,
+          "seq": 400,
+          "pressed": 0,
+          "serverTick": 399,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23029.9897,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 398,
+          "seq": 399,
+          "pressed": 0,
+          "serverTick": 399,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23053.4309,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 400,
+          "seq": 401,
+          "pressed": 0,
+          "serverTick": 400,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23053.7455,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 399,
+          "seq": 400,
+          "pressed": 0,
+          "serverTick": 400,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23060.9272,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 398,
+          "seq": 399,
+          "pressed": 0,
+          "serverTick": 401,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23060.9959,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 400,
+          "seq": 401,
+          "pressed": 0,
+          "serverTick": 401,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23061.0398,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 397,
+          "seq": 398,
+          "pressed": 0,
+          "serverTick": 401,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23061.0804,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 401,
+          "seq": 402,
+          "pressed": 0,
+          "serverTick": 401,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23063.1411,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 400,
+          "seq": 401,
+          "pressed": 0,
+          "serverTick": 401,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23063.3495,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 399,
+          "seq": 400,
+          "pressed": 0,
+          "serverTick": 401,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23103.6476,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 402,
+          "seq": 403,
+          "pressed": 0,
+          "serverTick": 403,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23103.9094,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 403,
+          "seq": 404,
+          "pressed": 0,
+          "serverTick": 403,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23103.9975,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 400,
+          "seq": 401,
+          "pressed": 0,
+          "serverTick": 403,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23104.046,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 401,
+          "seq": 402,
+          "pressed": 0,
+          "serverTick": 403,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23116.4951,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 404,
+          "seq": 405,
+          "pressed": 0,
+          "serverTick": 404,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23116.677,
+          "owner": "player_1796150228201_29hnns",
+          "tick": 403,
+          "seq": 404,
+          "pressed": 0,
+          "serverTick": 404,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23136.9175,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 405,
+          "seq": 406,
+          "pressed": 0,
+          "serverTick": 405,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23137.2289,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 403,
+          "seq": 404,
+          "pressed": 0,
+          "serverTick": 405,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23137.2756,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 402,
+          "seq": 403,
+          "pressed": 0,
+          "serverTick": 405,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23137.3161,
+          "owner": "player_1796150228194_yp4eqm",
+          "tick": 407,
+          "seq": 408,
+          "pressed": 0,
+          "serverTick": 405,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23138.5415,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 402,
+          "seq": 403,
+          "pressed": 0,
+          "serverTick": 405,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23138.7778,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 404,
+          "seq": 405,
+          "pressed": 0,
+          "serverTick": 405,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23138.8321,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 406,
+          "seq": 407,
+          "pressed": 0,
+          "serverTick": 405,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23138.8769,
+          "owner": "player_1796150228199_db6c2i",
+          "tick": 401,
+          "seq": 402,
+          "pressed": 0,
+          "serverTick": 405,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23146.7025,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 405,
+          "seq": 406,
+          "pressed": 0,
+          "serverTick": 406,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 23146.9389,
+          "owner": "player_1796150228204_p0dvin",
+          "tick": 404,
+          "seq": 405,
+          "pressed": 0,
+          "serverTick": 406,
+          "ok": true,
+          "result": "accepted"
+        }
+      ]
+    },
+    "publication": {
+      "calls": 381,
+      "p95Ms": 1.5249000000039814,
+      "maxMs": 2.900000000001455
+    },
+    "views": [
+      {
+        "phaseP95": {
+          "wireDecodeMs": 0.20000004768371582,
+          "graphDecodeMs": 0.2999999523162842,
+          "diagnosticCaptureMs": 0,
+          "reconcileMs": 13.200000047683716,
+          "committedCloneMs": 0.10000002384185791,
+          "diagnosticCompareMs": 0
+        },
+        "frameGapP95": 16.80000000000291,
+        "authorityP95Ms": 13.5,
+        "authorityMaxMs": 30,
+        "packetBytes": 7255758,
+        "packetsByType": {
+          "canonical:command": {
+            "count": 10587,
+            "bytes": 2345748
+          },
+          "canonical:authority": {
+            "count": 377,
+            "bytes": 4907214
+          },
+          "canonical:events": {
+            "count": 12,
+            "bytes": 2796
+          },
+          "game:state": {
+            "count": 0,
+            "bytes": 0
+          }
+        },
+        "effects": 12,
+        "ackPackets": 2928,
+        "ackBytes": 135909
+      },
+      {
+        "phaseP95": {
+          "wireDecodeMs": 0.20000004768371582,
+          "graphDecodeMs": 0.20000004768371582,
+          "diagnosticCaptureMs": 0,
+          "reconcileMs": 12.600000023841858,
+          "committedCloneMs": 0.19999992847442627,
+          "diagnosticCompareMs": 0
+        },
+        "frameGapP95": 16.80000000000109,
+        "authorityP95Ms": 13.100000023841858,
+        "authorityMaxMs": 19.800000071525574,
+        "packetBytes": 7255330,
+        "packetsByType": {
+          "canonical:command": {
+            "count": 10585,
+            "bytes": 2345320
+          },
+          "canonical:authority": {
+            "count": 377,
+            "bytes": 4907214
+          },
+          "canonical:events": {
+            "count": 12,
+            "bytes": 2796
+          },
+          "game:state": {
+            "count": 0,
+            "bytes": 0
+          }
+        },
+        "effects": 12,
+        "ackPackets": 2946,
+        "ackBytes": 136690
+      },
+      {
+        "phaseP95": {
+          "wireDecodeMs": 0.20000004768371582,
+          "graphDecodeMs": 0.20000004768371582,
+          "diagnosticCaptureMs": 0,
+          "reconcileMs": 12.400000095367432,
+          "committedCloneMs": 0.10000002384185791,
+          "diagnosticCompareMs": 0
+        },
+        "frameGapP95": 16.80000000000109,
+        "authorityP95Ms": 12.700000047683716,
+        "authorityMaxMs": 22.100000023841858,
+        "packetBytes": 7255330,
+        "packetsByType": {
+          "canonical:command": {
+            "count": 10585,
+            "bytes": 2345320
+          },
+          "canonical:authority": {
+            "count": 377,
+            "bytes": 4907214
+          },
+          "canonical:events": {
+            "count": 12,
+            "bytes": 2796
+          },
+          "game:state": {
+            "count": 0,
+            "bytes": 0
+          }
+        },
+        "effects": 12,
+        "ackPackets": 2927,
+        "ackBytes": 135869
+      },
+      {
+        "phaseP95": {
+          "wireDecodeMs": 0.20000004768371582,
+          "graphDecodeMs": 0.20000004768371582,
+          "diagnosticCaptureMs": 0,
+          "reconcileMs": 13.199999928474426,
+          "committedCloneMs": 0.19999992847442627,
+          "diagnosticCompareMs": 0
+        },
+        "frameGapP95": 16.80000000000109,
+        "authorityP95Ms": 13.5,
+        "authorityMaxMs": 27.799999952316284,
+        "packetBytes": 7255330,
+        "packetsByType": {
+          "canonical:command": {
+            "count": 10585,
+            "bytes": 2345320
+          },
+          "canonical:authority": {
+            "count": 377,
+            "bytes": 4907214
+          },
+          "canonical:events": {
+            "count": 12,
+            "bytes": 2796
+          },
+          "game:state": {
+            "count": 0,
+            "bytes": 0
+          }
+        },
+        "effects": 12,
+        "ackPackets": 2924,
+        "ackBytes": 135627
+      }
+    ],
+    "durationMs": 60437.1186
+  },
+  "twoClientLoopback": {
+    "date": "2026-12-01T18:38:52.215Z",
+    "productionChanged": false,
+    "seats": 2,
+    "keepCanonicalRaw": false,
+    "checkpointDiagnostics": false,
+    "authorityReuse": true,
+    "forcedProbeQuietWindowMs": 0,
+    "method": "Actual main.ts served by private Vite in-memory opt-in transform. Real menu, renderer, camera, HUD and audio wiring. Logical authority stall while socket/event loop remain responsive; not a total process freeze.",
+    "combat": {
+      "durationMs": 35882,
+      "checks": [
+        {
+          "role": 0,
+          "at": 24992.100000023842,
+          "connected": true
+        },
+        {
+          "role": 0,
+          "at": 26826.200000047684,
+          "connected": true
+        },
+        {
+          "role": 0,
+          "at": 28967.800000071526,
+          "connected": true
+        },
+        {
+          "role": 0,
+          "at": 30785,
+          "connected": true
+        },
+        {
+          "role": 0,
+          "at": 32916.5,
+          "connected": true
+        },
+        {
+          "role": 0,
+          "at": 35051.300000071526,
+          "connected": true
+        },
+        {
+          "role": 1,
+          "at": 32550.300000071526,
+          "connected": true
+        },
+        {
+          "role": 1,
+          "at": 34684.90000009537,
+          "connected": true
+        },
+        {
+          "role": 1,
+          "at": 36520.40000009537,
+          "connected": true
+        },
+        {
+          "role": 1,
+          "at": 38683.700000047684,
+          "connected": true
+        },
+        {
+          "role": 1,
+          "at": 40825,
+          "connected": true
+        },
+        {
+          "role": 1,
+          "at": 42967,
+          "connected": true
+        }
+      ],
+      "views": [
+        {
+          "hitlag": {
+            "contacts": [
+              {
+                "tick": 947,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 8,
+                "remaining": 8,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1056,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1184,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1293,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1421,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1549,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1677,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 8,
+                "remaining": 8,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1805,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1916,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2046,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2174,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2303,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "classification": "available-shown"
+              }
+            ],
+            "counts": {
+              "available-shown": 12,
+              "available-missed": 0,
+              "expired-before-discovery": 0,
+              "no-hitlag": 0,
+              "unmeasured": 0,
+              "unobserved": 0
+            }
+          },
+          "corrections": {
+            "frames": 48,
+            "actorSamples": 96,
+            "max": 2.382740197006683,
+            "contactStateMax": 0,
+            "heldPairSamples": 0,
+            "heldPairRelativeMax": 0,
+            "historyUnavailable": 0,
+            "decompositionErrors": 0
+          },
+          "confirmed": 12,
+          "played": 12,
+          "contactAges": [
+            13,
+            6,
+            6,
+            6,
+            6,
+            13,
+            6,
+            18,
+            13,
+            7,
+            17,
+            11
+          ],
+          "contactVisuals": 7,
+          "actions": [
+            31.100000023841858,
+            13.100000023841858,
+            5.900000095367432,
+            5.400000095367432,
+            8.800000071525574,
+            8.799999952316284
+          ],
+          "artMissing": 0
+        },
+        {
+          "hitlag": {
+            "contacts": [
+              {
+                "tick": 947,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 8,
+                "remaining": 8,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1056,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1184,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1293,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1421,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1549,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1677,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 8,
+                "remaining": 8,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1805,
+                "move": "JAB",
+                "ageTicks": 1,
+                "initial": 7,
+                "remaining": 6,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 1916,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2046,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2174,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "classification": "available-shown"
+              },
+              {
+                "tick": 2303,
+                "move": "JAB",
+                "ageTicks": 0,
+                "initial": 7,
+                "remaining": 7,
+                "shown": true,
+                "classification": "available-shown"
+              }
+            ],
+            "counts": {
+              "available-shown": 12,
+              "available-missed": 0,
+              "expired-before-discovery": 0,
+              "no-hitlag": 0,
+              "unmeasured": 0,
+              "unobserved": 0
+            }
+          },
+          "corrections": {
+            "frames": 46,
+            "actorSamples": 92,
+            "max": 2.382740189752326,
+            "contactStateMax": 0,
+            "heldPairSamples": 0,
+            "heldPairRelativeMax": 0,
+            "historyUnavailable": 0,
+            "decompositionErrors": 0
+          },
+          "confirmed": 12,
+          "played": 12,
+          "contactAges": [
+            13,
+            6,
+            6,
+            6,
+            6,
+            13,
+            6,
+            18,
+            13,
+            7,
+            17,
+            12
+          ],
+          "contactVisuals": 7,
+          "actions": [
+            10.600000023841858,
+            10.399999976158142,
+            25.40000009536743,
+            12.899999976158142,
+            6.799999952316284,
+            15
+          ],
+          "artMissing": 0
+        }
+      ],
+      "statuses": [
+        {
+          "id": "player_1796150339637_zpamue",
+          "tick": 2484,
+          "status": {
+            "commands": 2223,
+            "inputReplays": 1958,
+            "authorities": 305,
+            "authorityReuses": 101,
+            "predictedMatches": 0,
+            "predictedMismatches": 0,
+            "anchorBytes": 2185246,
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "pacingWaits": 178,
+            "unissuedSlots": 146,
+            "checkpointDiagnostics": false,
+            "commandRetry": {
+              "retried": 8,
+              "exhausted": 0,
+              "expired": 32,
+              "untracked": 0,
+              "pending": 4
+            },
+            "mismatches": [],
+            "tick": 2484,
+            "needsResync": false,
+            "percents": {
+              "player_1796150339637_zpamue": 17.40204,
+              "player_1796150339642_ugbk66": 17.40204
+            },
+            "positions": {
+              "player_1796150339637_zpamue": {
+                "x": 625.1617946126782,
+                "y": 472
+              },
+              "player_1796150339642_ugbk66": {
+                "x": 663.6991996188073,
+                "y": 472
+              }
+            }
+          },
+          "players": [
+            {
+              "id": "player_1796150339637_zpamue",
+              "slotIndex": 0,
+              "x": 625.1617946126782,
+              "y": 472,
+              "vx": -4.3731830813447105e-27,
+              "vy": 0,
+              "facing": 1,
+              "state": "IDLE",
+              "stateFrame": 168,
+              "hitlagFramesRemaining": 0,
+              "sdiInputCooldown": 0,
+              "hitstunFramesRemaining": 0,
+              "isTumbling": false,
+              "techWindowFrames": 0,
+              "techLockoutFrames": 0,
+              "landingLagFrames": 0,
+              "percent": 17.40204,
+              "stocks": 3,
+              "isGrounded": true,
+              "isKnockedOut": false,
+              "hasDoubleJump": true,
+              "hasAirDodge": true,
+              "wallJumpStreak": 0,
+              "isFastFalling": false,
+              "isInvincible": false,
+              "invincibilityFrames": 0,
+              "isShielding": false,
+              "shieldHealth": 100,
+              "shieldStunFrames": 0,
+              "isGrabbing": false,
+              "grabbedPlayerId": null,
+              "ledgeId": null,
+              "activeHitbox": null,
+              "currentMoveId": null,
+              "jabQueued": false,
+              "hitPlayerIds": {},
+              "chargeFrames": 0,
+              "asdiDriftAccumulated": 0,
+              "staleMoveQueue": [
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB"
+              ],
+              "lastHitByFacing": -1,
+              "lastHitKnockbackAngle": 2.617993877991,
+              "pendingKnockbackVx": null,
+              "pendingKnockbackVy": null,
+              "respawnTimer": 0,
+              "airDodgeDirection": null,
+              "characterId": "zane-corvo",
+              "staleMoveShieldQueue": [
+                false,
+                false,
+                false,
+                false,
+                false,
+                false
+              ],
+              "shortHop": false,
+              "shieldGrabStartup": 0,
+              "sdiEligible": false,
+              "sdiPulseCount": 0,
+              "sdiLastDirection": 0,
+              "sdiBufferedDirection": 0,
+              "jabLockCount": 0,
+              "sdiMode": "body",
+              "sdiMultiplier": 1,
+              "asdiMultiplier": 0,
+              "sdiGrounded": true
+            },
+            {
+              "id": "player_1796150339642_ugbk66",
+              "slotIndex": 1,
+              "x": 663.6991996188073,
+              "y": 472,
+              "vx": 0,
+              "vy": 0,
+              "facing": -1,
+              "state": "IDLE",
+              "stateFrame": 162,
+              "hitlagFramesRemaining": 0,
+              "sdiInputCooldown": 0,
+              "hitstunFramesRemaining": 0,
+              "isTumbling": false,
+              "techWindowFrames": 0,
+              "techLockoutFrames": 0,
+              "landingLagFrames": 0,
+              "percent": 17.40204,
+              "stocks": 3,
+              "isGrounded": true,
+              "isKnockedOut": false,
+              "hasDoubleJump": true,
+              "hasAirDodge": true,
+              "wallJumpStreak": 0,
+              "isFastFalling": false,
+              "isInvincible": false,
+              "invincibilityFrames": 0,
+              "isShielding": false,
+              "shieldHealth": 100,
+              "shieldStunFrames": 0,
+              "isGrabbing": false,
+              "grabbedPlayerId": null,
+              "ledgeId": null,
+              "activeHitbox": null,
+              "currentMoveId": null,
+              "jabQueued": false,
+              "hitPlayerIds": {},
+              "chargeFrames": 0,
+              "asdiDriftAccumulated": 0,
+              "staleMoveQueue": [
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB"
+              ],
+              "lastHitByFacing": 1,
+              "lastHitKnockbackAngle": 0.523598775598,
+              "pendingKnockbackVx": null,
+              "pendingKnockbackVy": null,
+              "respawnTimer": 0,
+              "airDodgeDirection": null,
+              "characterId": "velvet-reply",
+              "staleMoveShieldQueue": [
+                false,
+                false,
+                false,
+                false,
+                false,
+                false
+              ],
+              "shortHop": false,
+              "jabLockCount": 0,
+              "sdiMode": "body",
+              "sdiPulseCount": 0,
+              "sdiEligible": false,
+              "sdiLastDirection": 0,
+              "sdiBufferedDirection": 0,
+              "sdiMultiplier": 1,
+              "asdiMultiplier": 0,
+              "sdiGrounded": true,
+              "shieldGrabStartup": 0
+            }
+          ]
+        },
+        {
+          "id": "player_1796150339642_ugbk66",
+          "tick": 2484,
+          "status": {
+            "commands": 2307,
+            "inputReplays": 2053,
+            "authorities": 305,
+            "authorityReuses": 100,
+            "predictedMatches": 0,
+            "predictedMismatches": 0,
+            "anchorBytes": 2185246,
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "pacingWaits": 254,
+            "unissuedSlots": 235,
+            "checkpointDiagnostics": false,
+            "commandRetry": {
+              "retried": 18,
+              "exhausted": 0,
+              "expired": 27,
+              "untracked": 0,
+              "pending": 4
+            },
+            "mismatches": [],
+            "tick": 2484,
+            "needsResync": false,
+            "percents": {
+              "player_1796150339637_zpamue": 17.40204,
+              "player_1796150339642_ugbk66": 17.40204
+            },
+            "positions": {
+              "player_1796150339637_zpamue": {
+                "x": 625.1617946126782,
+                "y": 472
+              },
+              "player_1796150339642_ugbk66": {
+                "x": 663.6991996188073,
+                "y": 472
+              }
+            }
+          },
+          "players": [
+            {
+              "id": "player_1796150339637_zpamue",
+              "slotIndex": 0,
+              "x": 625.1617946126782,
+              "y": 472,
+              "vx": -4.3731830813447105e-27,
+              "vy": 0,
+              "facing": 1,
+              "state": "IDLE",
+              "stateFrame": 168,
+              "hitlagFramesRemaining": 0,
+              "sdiInputCooldown": 0,
+              "hitstunFramesRemaining": 0,
+              "isTumbling": false,
+              "techWindowFrames": 0,
+              "techLockoutFrames": 0,
+              "landingLagFrames": 0,
+              "percent": 17.40204,
+              "stocks": 3,
+              "isGrounded": true,
+              "isKnockedOut": false,
+              "hasDoubleJump": true,
+              "hasAirDodge": true,
+              "wallJumpStreak": 0,
+              "isFastFalling": false,
+              "isInvincible": false,
+              "invincibilityFrames": 0,
+              "isShielding": false,
+              "shieldHealth": 100,
+              "shieldStunFrames": 0,
+              "isGrabbing": false,
+              "grabbedPlayerId": null,
+              "ledgeId": null,
+              "activeHitbox": null,
+              "currentMoveId": null,
+              "jabQueued": false,
+              "hitPlayerIds": {},
+              "chargeFrames": 0,
+              "asdiDriftAccumulated": 0,
+              "staleMoveQueue": [
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB"
+              ],
+              "lastHitByFacing": -1,
+              "lastHitKnockbackAngle": 2.617993877991,
+              "pendingKnockbackVx": null,
+              "pendingKnockbackVy": null,
+              "respawnTimer": 0,
+              "airDodgeDirection": null,
+              "characterId": "zane-corvo",
+              "staleMoveShieldQueue": [
+                false,
+                false,
+                false,
+                false,
+                false,
+                false
+              ],
+              "shortHop": false,
+              "shieldGrabStartup": 0,
+              "sdiEligible": false,
+              "sdiPulseCount": 0,
+              "sdiLastDirection": 0,
+              "sdiBufferedDirection": 0,
+              "jabLockCount": 0,
+              "sdiMode": "body",
+              "sdiMultiplier": 1,
+              "asdiMultiplier": 0,
+              "sdiGrounded": true
+            },
+            {
+              "id": "player_1796150339642_ugbk66",
+              "slotIndex": 1,
+              "x": 663.6991996188073,
+              "y": 472,
+              "vx": 0,
+              "vy": 0,
+              "facing": -1,
+              "state": "IDLE",
+              "stateFrame": 162,
+              "hitlagFramesRemaining": 0,
+              "sdiInputCooldown": 0,
+              "hitstunFramesRemaining": 0,
+              "isTumbling": false,
+              "techWindowFrames": 0,
+              "techLockoutFrames": 0,
+              "landingLagFrames": 0,
+              "percent": 17.40204,
+              "stocks": 3,
+              "isGrounded": true,
+              "isKnockedOut": false,
+              "hasDoubleJump": true,
+              "hasAirDodge": true,
+              "wallJumpStreak": 0,
+              "isFastFalling": false,
+              "isInvincible": false,
+              "invincibilityFrames": 0,
+              "isShielding": false,
+              "shieldHealth": 100,
+              "shieldStunFrames": 0,
+              "isGrabbing": false,
+              "grabbedPlayerId": null,
+              "ledgeId": null,
+              "activeHitbox": null,
+              "currentMoveId": null,
+              "jabQueued": false,
+              "hitPlayerIds": {},
+              "chargeFrames": 0,
+              "asdiDriftAccumulated": 0,
+              "staleMoveQueue": [
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB",
+                "JAB"
+              ],
+              "lastHitByFacing": 1,
+              "lastHitKnockbackAngle": 0.523598775598,
+              "pendingKnockbackVx": null,
+              "pendingKnockbackVy": null,
+              "respawnTimer": 0,
+              "airDodgeDirection": null,
+              "characterId": "velvet-reply",
+              "staleMoveShieldQueue": [
+                false,
+                false,
+                false,
+                false,
+                false,
+                false
+              ],
+              "shortHop": false,
+              "jabLockCount": 0,
+              "sdiMode": "body",
+              "sdiPulseCount": 0,
+              "sdiEligible": false,
+              "sdiLastDirection": 0,
+              "sdiBufferedDirection": 0,
+              "sdiMultiplier": 1,
+              "asdiMultiplier": 0,
+              "sdiGrounded": true,
+              "shieldGrabStartup": 0
+            }
+          ]
+        }
+      ]
+    },
+    "jitter": false,
+    "passed": true,
+    "browser": "158.0.8127.37",
+    "errors": [],
+    "room": "S8XCUD",
+    "before": {
+      "mode": "canonical",
+      "status": {
+        "commands": 304,
+        "inputReplays": 282,
+        "authorities": 38,
+        "authorityReuses": 25,
+        "predictedMatches": 0,
+        "predictedMismatches": 0,
+        "anchorBytes": 253575,
+        "resyncs": 0,
+        "hardRecoveries": 0,
+        "pacingWaits": 14,
+        "unissuedSlots": 19,
+        "checkpointDiagnostics": false,
+        "commandRetry": {
+          "retried": 0,
+          "exhausted": 0,
+          "expired": 0,
+          "untracked": 0,
+          "pending": 0
+        },
+        "mismatches": [],
+        "tick": 348,
+        "needsResync": false,
+        "percents": {
+          "player_1796150339637_zpamue": 0,
+          "player_1796150339642_ugbk66": 0
+        },
+        "positions": {
+          "player_1796150339637_zpamue": {
+            "x": 415,
+            "y": 322
+          },
+          "player_1796150339642_ugbk66": {
+            "x": 865,
+            "y": 472
+          }
+        }
+      },
+      "tick": 348,
+      "art": {
+        "ko": [],
+        "packing": "atlas",
+        "players": [
+          {
+            "bodyX": 415,
+            "bodyY": 350,
+            "slot": 0,
+            "character": "zane-corvo",
+            "clip": "idle",
+            "frameRect": "200,2,96,164",
+            "bodyVisible": true,
+            "markerVisible": true,
+            "bodyFacing": 1,
+            "markerFacing": 1
+          },
+          {
+            "bodyX": 865,
+            "bodyY": 500,
+            "slot": 1,
+            "character": "velvet-reply",
+            "clip": "idle",
+            "frameRect": "282,2,90,164",
+            "bodyVisible": true,
+            "markerVisible": true,
+            "bodyFacing": -1,
+            "markerFacing": 1
+          }
+        ]
+      },
+      "camera": {
+        "scale": 1.599840735205262,
+        "x": -383.8980705313677,
+        "y": -224.7365076336198
+      }
+    },
+    "after": {
+      "mode": "canonical",
+      "status": {
+        "commands": 395,
+        "inputReplays": 366,
+        "authorities": 47,
+        "authorityReuses": 27,
+        "predictedMatches": 0,
+        "predictedMismatches": 0,
+        "anchorBytes": 314033,
+        "resyncs": 0,
+        "hardRecoveries": 0,
+        "pacingWaits": 30,
+        "unissuedSlots": 28,
+        "checkpointDiagnostics": false,
+        "commandRetry": {
+          "retried": 8,
+          "exhausted": 0,
+          "expired": 0,
+          "untracked": 0,
+          "pending": 0
+        },
+        "mismatches": [],
+        "tick": 450,
+        "needsResync": false,
+        "percents": {
+          "player_1796150339637_zpamue": 0,
+          "player_1796150339642_ugbk66": 0
+        },
+        "positions": {
+          "player_1796150339637_zpamue": {
+            "x": 415,
+            "y": 322
+          },
+          "player_1796150339642_ugbk66": {
+            "x": 865,
+            "y": 472
+          }
+        }
+      },
+      "tick": 450,
+      "art": {
+        "ko": [],
+        "packing": "atlas",
+        "players": [
+          {
+            "bodyX": 415,
+            "bodyY": 350,
+            "slot": 0,
+            "character": "zane-corvo",
+            "clip": "idle",
+            "frameRect": "200,2,96,164",
+            "bodyVisible": true,
+            "markerVisible": true,
+            "bodyFacing": 1,
+            "markerFacing": 1
+          },
+          {
+            "bodyX": 865,
+            "bodyY": 500,
+            "slot": 1,
+            "character": "velvet-reply",
+            "clip": "idle",
+            "frameRect": "2,2,91,164",
+            "bodyVisible": true,
+            "markerVisible": true,
+            "bodyFacing": -1,
+            "markerFacing": 1
+          }
+        ]
+      },
+      "camera": {
+        "scale": 1.5999999986724884,
+        "x": -383.99999915039257,
+        "y": -224.79999947297688
+      }
+    },
+    "stall": {
+      "requestedMs": 150,
+      "skippedTicks": 9,
+      "receipts": [
+        {
+          "time": 18113.9108,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 349,
+          "seq": 350,
+          "pressed": 0,
+          "serverTick": 342,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18114.3174,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 349,
+          "seq": 350,
+          "pressed": 0,
+          "serverTick": 342,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18130.5179,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 350,
+          "seq": 351,
+          "pressed": 0,
+          "serverTick": 342,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18130.6487,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 350,
+          "seq": 351,
+          "pressed": 0,
+          "serverTick": 342,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18147.1176,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 351,
+          "seq": 352,
+          "pressed": 0,
+          "serverTick": 342,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18147.2499,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 351,
+          "seq": 352,
+          "pressed": 0,
+          "serverTick": 342,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18163.6541,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 352,
+          "seq": 353,
+          "pressed": 0,
+          "serverTick": 342,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18163.7593,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 352,
+          "seq": 353,
+          "pressed": 0,
+          "serverTick": 342,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18179.9619,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 353,
+          "seq": 354,
+          "pressed": 0,
+          "serverTick": 342,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18180.2508,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 353,
+          "seq": 354,
+          "pressed": 0,
+          "serverTick": 342,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18196.769,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 354,
+          "seq": 355,
+          "pressed": 0,
+          "serverTick": 342,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18197.0195,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 354,
+          "seq": 355,
+          "pressed": 0,
+          "serverTick": 342,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18213.3599,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 355,
+          "seq": 356,
+          "pressed": 16,
+          "serverTick": 342,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18214.1731,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 355,
+          "seq": 356,
+          "pressed": 0,
+          "serverTick": 342,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18215.9442,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 352,
+          "seq": 353,
+          "pressed": 0,
+          "serverTick": 342,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18228.1091,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 352,
+          "seq": 353,
+          "pressed": 0,
+          "serverTick": 342,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18229.6499,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 356,
+          "seq": 357,
+          "pressed": 0,
+          "serverTick": 342,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18243.3444,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 353,
+          "seq": 354,
+          "pressed": 0,
+          "serverTick": 342,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18243.7147,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 353,
+          "seq": 354,
+          "pressed": 0,
+          "serverTick": 342,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18246.542,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 357,
+          "seq": 358,
+          "pressed": 0,
+          "serverTick": 342,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18260.1569,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 354,
+          "seq": 355,
+          "pressed": 0,
+          "serverTick": 343,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18263.2411,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 358,
+          "seq": 359,
+          "pressed": 0,
+          "serverTick": 343,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18263.5539,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 354,
+          "seq": 355,
+          "pressed": 0,
+          "serverTick": 343,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18275.2572,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 355,
+          "seq": 356,
+          "pressed": 16,
+          "serverTick": 343,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18275.6236,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 355,
+          "seq": 356,
+          "pressed": 0,
+          "serverTick": 343,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18275.9816,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 352,
+          "seq": 353,
+          "pressed": 0,
+          "serverTick": 343,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18279.8259,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 359,
+          "seq": 360,
+          "pressed": 0,
+          "serverTick": 344,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18280.5987,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 356,
+          "seq": 357,
+          "pressed": 0,
+          "serverTick": 344,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18281.0396,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 352,
+          "seq": 353,
+          "pressed": 0,
+          "serverTick": 344,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18296.8824,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 353,
+          "seq": 354,
+          "pressed": 0,
+          "serverTick": 345,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18297.9564,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 360,
+          "seq": 361,
+          "pressed": 0,
+          "serverTick": 345,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18298.5593,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 353,
+          "seq": 354,
+          "pressed": 0,
+          "serverTick": 345,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18298.642,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 357,
+          "seq": 358,
+          "pressed": 0,
+          "serverTick": 345,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18314.4833,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 354,
+          "seq": 355,
+          "pressed": 0,
+          "serverTick": 346,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18315.4197,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 354,
+          "seq": 355,
+          "pressed": 0,
+          "serverTick": 346,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18315.7144,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 358,
+          "seq": 359,
+          "pressed": 0,
+          "serverTick": 346,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18330.9916,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 355,
+          "seq": 356,
+          "pressed": 16,
+          "serverTick": 347,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18331.5753,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 355,
+          "seq": 356,
+          "pressed": 0,
+          "serverTick": 347,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18331.861,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 359,
+          "seq": 360,
+          "pressed": 0,
+          "serverTick": 347,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18331.9953,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 356,
+          "seq": 357,
+          "pressed": 0,
+          "serverTick": 347,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18346.9638,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 356,
+          "seq": 357,
+          "pressed": 0,
+          "serverTick": 348,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18353.4525,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 360,
+          "seq": 361,
+          "pressed": 0,
+          "serverTick": 348,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18353.6158,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 357,
+          "seq": 358,
+          "pressed": 0,
+          "serverTick": 348,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18369.4676,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 358,
+          "seq": 359,
+          "pressed": 0,
+          "serverTick": 349,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18380.3063,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 358,
+          "seq": 359,
+          "pressed": 0,
+          "serverTick": 350,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18384.9607,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 359,
+          "seq": 360,
+          "pressed": 0,
+          "serverTick": 350,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18396.7033,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 359,
+          "seq": 360,
+          "pressed": 0,
+          "serverTick": 351,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18413.5445,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 360,
+          "seq": 361,
+          "pressed": 0,
+          "serverTick": 352,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18416.5411,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 360,
+          "seq": 361,
+          "pressed": 0,
+          "serverTick": 352,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18430.624,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 361,
+          "seq": 362,
+          "pressed": 0,
+          "serverTick": 353,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18446.9221,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 362,
+          "seq": 363,
+          "pressed": 0,
+          "serverTick": 354,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18463.6035,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 361,
+          "seq": 362,
+          "pressed": 0,
+          "serverTick": 355,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18464.448,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 363,
+          "seq": 364,
+          "pressed": 0,
+          "serverTick": 355,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18480.2702,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 362,
+          "seq": 363,
+          "pressed": 0,
+          "serverTick": 356,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18497.1166,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 363,
+          "seq": 364,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18513.5401,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 364,
+          "seq": 365,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18530.3121,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 365,
+          "seq": 366,
+          "pressed": 0,
+          "serverTick": 359,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18547.4484,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 366,
+          "seq": 367,
+          "pressed": 0,
+          "serverTick": 360,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18563.5241,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 367,
+          "seq": 368,
+          "pressed": 0,
+          "serverTick": 361,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18580.2092,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 368,
+          "seq": 369,
+          "pressed": 0,
+          "serverTick": 362,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18580.3669,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 368,
+          "seq": 369,
+          "pressed": 0,
+          "serverTick": 362,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18597.8232,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 369,
+          "seq": 370,
+          "pressed": 0,
+          "serverTick": 363,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18598.1266,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 369,
+          "seq": 370,
+          "pressed": 0,
+          "serverTick": 363,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18613.9085,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 370,
+          "seq": 371,
+          "pressed": 0,
+          "serverTick": 364,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18630.0604,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 371,
+          "seq": 372,
+          "pressed": 0,
+          "serverTick": 365,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18630.203,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 371,
+          "seq": 372,
+          "pressed": 0,
+          "serverTick": 365,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18647.2531,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 372,
+          "seq": 373,
+          "pressed": 0,
+          "serverTick": 366,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18647.3789,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 372,
+          "seq": 373,
+          "pressed": 0,
+          "serverTick": 366,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18664.3306,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 373,
+          "seq": 374,
+          "pressed": 0,
+          "serverTick": 367,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18664.6329,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 373,
+          "seq": 374,
+          "pressed": 0,
+          "serverTick": 367,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18681.3171,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 374,
+          "seq": 375,
+          "pressed": 0,
+          "serverTick": 368,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18682.1788,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 374,
+          "seq": 375,
+          "pressed": 0,
+          "serverTick": 368,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18697.9127,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 376,
+          "seq": 377,
+          "pressed": 0,
+          "serverTick": 369,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18704.5059,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 376,
+          "seq": 377,
+          "pressed": 0,
+          "serverTick": 369,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18730.2042,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 377,
+          "seq": 378,
+          "pressed": 0,
+          "serverTick": 371,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18730.3296,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 377,
+          "seq": 378,
+          "pressed": 0,
+          "serverTick": 371,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18747.5279,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 378,
+          "seq": 379,
+          "pressed": 0,
+          "serverTick": 372,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18748.0264,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 378,
+          "seq": 379,
+          "pressed": 0,
+          "serverTick": 372,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18763.9963,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 379,
+          "seq": 380,
+          "pressed": 0,
+          "serverTick": 373,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18764.1299,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 379,
+          "seq": 380,
+          "pressed": 0,
+          "serverTick": 373,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18780.7221,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 380,
+          "seq": 381,
+          "pressed": 0,
+          "serverTick": 374,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18780.8483,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 380,
+          "seq": 381,
+          "pressed": 0,
+          "serverTick": 374,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18797.2731,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 381,
+          "seq": 382,
+          "pressed": 0,
+          "serverTick": 375,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18797.3964,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 381,
+          "seq": 382,
+          "pressed": 0,
+          "serverTick": 375,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18814.3396,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 382,
+          "seq": 383,
+          "pressed": 0,
+          "serverTick": 376,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18815.1406,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 382,
+          "seq": 383,
+          "pressed": 0,
+          "serverTick": 376,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18830.6799,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 383,
+          "seq": 384,
+          "pressed": 0,
+          "serverTick": 377,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18830.817,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 383,
+          "seq": 384,
+          "pressed": 0,
+          "serverTick": 377,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18847.6904,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 384,
+          "seq": 385,
+          "pressed": 0,
+          "serverTick": 378,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18848.0294,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 384,
+          "seq": 385,
+          "pressed": 0,
+          "serverTick": 378,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18864.7742,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 385,
+          "seq": 386,
+          "pressed": 0,
+          "serverTick": 379,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18865.3393,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 385,
+          "seq": 386,
+          "pressed": 0,
+          "serverTick": 379,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18880.9974,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 386,
+          "seq": 387,
+          "pressed": 0,
+          "serverTick": 380,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18881.1264,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 386,
+          "seq": 387,
+          "pressed": 0,
+          "serverTick": 380,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18899.011,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 388,
+          "seq": 389,
+          "pressed": 0,
+          "serverTick": 381,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18899.1481,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 388,
+          "seq": 389,
+          "pressed": 0,
+          "serverTick": 381,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18930.4607,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 389,
+          "seq": 390,
+          "pressed": 0,
+          "serverTick": 383,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18930.9699,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 389,
+          "seq": 390,
+          "pressed": 0,
+          "serverTick": 383,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18947.5101,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 390,
+          "seq": 391,
+          "pressed": 0,
+          "serverTick": 384,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18947.7174,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 390,
+          "seq": 391,
+          "pressed": 0,
+          "serverTick": 384,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18964.3684,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 391,
+          "seq": 392,
+          "pressed": 0,
+          "serverTick": 385,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18966.7924,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 391,
+          "seq": 392,
+          "pressed": 0,
+          "serverTick": 385,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18981.0001,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 392,
+          "seq": 393,
+          "pressed": 0,
+          "serverTick": 386,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18997.2387,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 393,
+          "seq": 394,
+          "pressed": 0,
+          "serverTick": 387,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18997.6029,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 393,
+          "seq": 394,
+          "pressed": 0,
+          "serverTick": 387,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 19014.1534,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 394,
+          "seq": 395,
+          "pressed": 0,
+          "serverTick": 388,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 19014.2836,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 394,
+          "seq": 395,
+          "pressed": 0,
+          "serverTick": 388,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 19030.9163,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 395,
+          "seq": 396,
+          "pressed": 0,
+          "serverTick": 389,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 19031.0531,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 395,
+          "seq": 396,
+          "pressed": 0,
+          "serverTick": 389,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 19047.5705,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 396,
+          "seq": 397,
+          "pressed": 0,
+          "serverTick": 390,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 19047.9506,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 396,
+          "seq": 397,
+          "pressed": 0,
+          "serverTick": 390,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 19064.5324,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 397,
+          "seq": 398,
+          "pressed": 0,
+          "serverTick": 391,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 19066.2493,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 397,
+          "seq": 398,
+          "pressed": 0,
+          "serverTick": 391,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 19082.3955,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 398,
+          "seq": 399,
+          "pressed": 0,
+          "serverTick": 392,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 19097.1962,
+          "owner": "player_1796150339637_zpamue",
+          "tick": 399,
+          "seq": 400,
+          "pressed": 0,
+          "serverTick": 393,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 19097.5573,
+          "owner": "player_1796150339642_ugbk66",
+          "tick": 399,
+          "seq": 400,
+          "pressed": 0,
+          "serverTick": 393,
+          "ok": true,
+          "result": "accepted"
+        }
+      ]
+    },
+    "publication": {
+      "calls": 307,
+      "p95Ms": 0.9786999999996624,
+      "maxMs": 2.246999999999389
+    },
+    "views": [
+      {
+        "phaseP95": {
+          "wireDecodeMs": 0.20000004768371582,
+          "graphDecodeMs": 0.20000004768371582,
+          "diagnosticCaptureMs": 0,
+          "reconcileMs": 4.200000047683716,
+          "committedCloneMs": 0.10000002384185791,
+          "diagnosticCompareMs": 0
+        },
+        "frameGapP95": 16.80000000000291,
+        "authorityP95Ms": 4.5,
+        "authorityMaxMs": 8.599999904632568,
+        "packetBytes": 3190823,
+        "packetsByType": {
+          "canonical:command": {
+            "count": 4520,
+            "bytes": 1001028
+          },
+          "canonical:authority": {
+            "count": 305,
+            "bytes": 2186999
+          },
+          "canonical:events": {
+            "count": 12,
+            "bytes": 2796
+          },
+          "game:state": {
+            "count": 0,
+            "bytes": 0
+          }
+        },
+        "effects": 12,
+        "ackPackets": 2514,
+        "ackBytes": 113534
+      },
+      {
+        "phaseP95": {
+          "wireDecodeMs": 0.20000004768371582,
+          "graphDecodeMs": 0.20000004768371582,
+          "diagnosticCaptureMs": 0,
+          "reconcileMs": 3.899999976158142,
+          "committedCloneMs": 0.10000002384185791,
+          "diagnosticCompareMs": 0
+        },
+        "frameGapP95": 16.80000000000109,
+        "authorityP95Ms": 4.199999928474426,
+        "authorityMaxMs": 8.5,
+        "packetBytes": 3190823,
+        "packetsByType": {
+          "canonical:command": {
+            "count": 4520,
+            "bytes": 1001028
+          },
+          "canonical:authority": {
+            "count": 305,
+            "bytes": 2186999
+          },
+          "canonical:events": {
+            "count": 12,
+            "bytes": 2796
+          },
+          "game:state": {
+            "count": 0,
+            "bytes": 0
+          }
+        },
+        "effects": 12,
+        "ackPackets": 2435,
+        "ackBytes": 110535
+      }
+    ],
+    "durationMs": 43695.2096,
+    "resultCache": {
+      "phase": "result",
+      "winner": "player_1796150339642_ugbk66",
+      "mode": "legacy",
+      "cachePhase": "result",
+      "canonicalResultAuthorities": 1,
+      "rawCacheEmpty": true
+    }
+  },
+  "fixtureFailures": [
+    {
+      "date": "2026-12-01T18:33:30.739Z",
+      "productionChanged": false,
+      "seats": 4,
+      "keepCanonicalRaw": false,
+      "checkpointDiagnostics": false,
+      "authorityReuse": true,
+      "forcedProbeQuietWindowMs": 0,
+      "method": "Actual main.ts served by private Vite in-memory opt-in transform. Real menu, renderer, camera, HUD and audio wiring. Logical authority stall while socket/event loop remain responsive; not a total process freeze.",
+      "passed": false,
+      "error": "page.evaluate: TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:5174/@fs/<repo>scripts/bench/canonical-main-combat.browser.ts\n    at <repo>\\scripts\\bench\\canonical-main-scene.cjs:32:71",
+      "errors": []
+    },
+    {
+      "date": "2026-12-01T18:34:33.707Z",
+      "productionChanged": false,
+      "seats": 4,
+      "keepCanonicalRaw": false,
+      "checkpointDiagnostics": false,
+      "authorityReuse": true,
+      "forcedProbeQuietWindowMs": 0,
+      "method": "Actual main.ts served by private Vite in-memory opt-in transform. Real menu, renderer, camera, HUD and audio wiring. Logical authority stall while socket/event loop remain responsive; not a total process freeze.",
+      "passed": false,
+      "error": "AssertionError [ERR_ASSERTION]: Attack response missing\n    at exports.run (<repo>\\scripts\\bench\\canonical-main-combat.cjs:21:235)\n    at async <repo>\\scripts\\bench\\canonical-main-scene.cjs:42:29",
+      "errors": []
+    }
+  ],
+  "limits": [
+    "Native keyboard sustained jab exchanges only; earlier paired fixture remains separate.",
+    "Two-client loopback is a network control, not an offline local-play baseline.",
+    "Input response ends at the renderer callback, not measured display scanout.",
+    "Audio callbacks exercised but no human audible quality signoff.",
+    "No production deployment or gameplay change."
+  ]
+}

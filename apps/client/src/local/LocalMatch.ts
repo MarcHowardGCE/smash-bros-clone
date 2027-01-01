@@ -11,7 +11,7 @@ import{INPUT_BITS as B}from'@smash/shared';
  * Supports pause/resume and exposes `getLatestSnapshot` for immediate reads
  * (e.g. on first render before the first tick fires).
  */
-import { GameEngine, type GameEngineOptions } from "@smash/server/engine";
+import { GameEngine, type GameEngineOptions } from "@smash/engine/simulation";
 import type { CharacterId, HitEventData, KOEventData, PlayerId, StateSnapshot, GameState, InputEvent } from "@smash/shared";
 import type { LocalPlayerController } from "./LocalPlayerController.js";
 import type { ITickController } from "./types.js";
@@ -152,12 +152,22 @@ export class LocalMatch {
 
   private loop = (now: number): void => {
     this.animationFrameId = requestAnimationFrame(this.loop);
-    this.accumulator += (now - this.lastTime)*this.playbackSpeed;
+    const elapsed = now - this.lastTime;
+    this.accumulator += elapsed * this.playbackSpeed;
     this.lastTime = now;
 
-    while (!this._paused&&this.accumulator >= this.TICK_MS) {
+    // A 60 Hz browser can report 16.6, 16.7, 16.7 ms. At a tick boundary
+    // rounding alone can produce adjacent zero- and two-tick draws. Allow a
+    // small margin for one step only. Carry the exact remainder, including
+    // any fractional credit, so real drift and missed frames still catch up.
+    const margin = 0.25;
+    const oneFrame = this.playbackSpeed === 1 && Math.abs(elapsed - this.TICK_MS) <= margin
+      && this.accumulator >= this.TICK_MS - margin && this.accumulator < 2 * this.TICK_MS + margin;
+    while (!this._paused && (oneFrame || this.accumulator >= this.TICK_MS)) {
       this.tick();
       this.accumulator -= this.TICK_MS;
+      // A slow display frame may owe several ticks when the last stock ends.
+      if (oneFrame || this.latestSnapshot?.matchPhase === 'result') break;
     }
   };
 

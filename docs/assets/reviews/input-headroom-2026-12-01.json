@@ -1,0 +1,1185 @@
+{
+  "date": "2026-12-01",
+  "productionChanged": false,
+  "method": "Sequential installed-Chrome GPU synthetic ordered-jitter runs. Four- vs six-tick maintained reserve, two active fighters and two parked observers in four-client cases. Lead/send-age are client clock estimates; queue delay is measured in the private fixture, not exact internet one-way delay.",
+  "four": {
+    "contactCoverage": true,
+    "presentationSignoff": true,
+    "cases": [
+      {
+        "seats": 2,
+        "statuses": [
+          {
+            "mode": "canonical",
+            "id": "player_1796129215269_vhud66",
+            "room": "P79SD2",
+            "paused": false,
+            "tick": 4025,
+            "authorities": 490,
+            "commands": 3683,
+            "heldPackets": 0,
+            "needsResync": false,
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "pacingWaits": 290,
+            "unissuedSlots": 321,
+            "nextTick": 4026,
+            "confirmedTick": 3999,
+            "phase": "match",
+            "art": "atlas",
+            "reasons": []
+          },
+          {
+            "mode": "canonical",
+            "id": "player_1796129215272_debi9w",
+            "room": "P79SD2",
+            "paused": false,
+            "tick": 4025,
+            "authorities": 489,
+            "commands": 3689,
+            "heldPackets": 0,
+            "needsResync": false,
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "pacingWaits": 292,
+            "unissuedSlots": 325,
+            "nextTick": 4026,
+            "confirmedTick": 4009,
+            "phase": "match",
+            "art": "atlas",
+            "reasons": []
+          }
+        ],
+        "views": [
+          {
+            "seat": 0,
+            "commands": 3694,
+            "rejected": [
+              {
+                "time": 23466.800000071526,
+                "sampledAt": 23207.700000047684,
+                "sentAt": 23465.800000071526,
+                "sampleLead": 4,
+                "sendAgeTicks": 12,
+                "queueMs": 258.10000002384186,
+                "tick": 1067,
+                "seq": 1067,
+                "pressed": 0,
+                "held": 0,
+                "ok": false,
+                "result": "too-old"
+              }
+            ],
+            "sampleLead": {
+              "min": 3,
+              "max": 4,
+              "p95": 4
+            },
+            "queueMs": {
+              "min": 32.5,
+              "max": 258.10000002384186,
+              "p95": 157.90000009536743
+            },
+            "sendAgeTicks": {
+              "min": -2,
+              "max": 12,
+              "p95": 6
+            },
+            "contacts": 26,
+            "uniqueContacts": 26,
+            "unmatched": 0,
+            "resyncs": 0,
+            "expiredRestarts": 0,
+            "modelCorrectionMax": 57.88232349999987,
+            "gripResidualMax": 15.03202606252588,
+            "observerHitlagFrames": 71
+          },
+          {
+            "seat": 1,
+            "commands": 3691,
+            "rejected": [
+              {
+                "time": 21621.900000095367,
+                "sampledAt": 21365.200000047684,
+                "sentAt": 21619.600000023842,
+                "sampleLead": 4,
+                "sendAgeTicks": 12,
+                "queueMs": 254.39999997615814,
+                "tick": 1032,
+                "seq": 1032,
+                "pressed": 0,
+                "held": 64,
+                "ok": false,
+                "result": "too-old"
+              },
+              {
+                "time": 26404.100000023842,
+                "sampledAt": 26150.800000071526,
+                "sentAt": 26401.900000095367,
+                "sampleLead": 4,
+                "sendAgeTicks": 12,
+                "queueMs": 251.10000002384186,
+                "tick": 1319,
+                "seq": 1319,
+                "pressed": 0,
+                "held": 0,
+                "ok": false,
+                "result": "too-old"
+              }
+            ],
+            "sampleLead": {
+              "min": 3,
+              "max": 4,
+              "p95": 4
+            },
+            "queueMs": {
+              "min": 65.30000007152557,
+              "max": 254.39999997615814,
+              "p95": 158.19999992847443
+            },
+            "sendAgeTicks": {
+              "min": 0,
+              "max": 12,
+              "p95": 6
+            },
+            "contacts": 26,
+            "uniqueContacts": 26,
+            "unmatched": 0,
+            "resyncs": 0,
+            "expiredRestarts": 0,
+            "modelCorrectionMax": 45.48671122699295,
+            "gripResidualMax": 12.96055668608633,
+            "observerHitlagFrames": 67
+          }
+        ]
+      },
+      {
+        "seats": 4,
+        "statuses": [
+          {
+            "mode": "canonical",
+            "id": "player_1796129294200_yjl16p",
+            "room": "SHVA7D",
+            "paused": false,
+            "tick": 4729,
+            "authorities": 611,
+            "commands": 12501,
+            "heldPackets": 0,
+            "needsResync": false,
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "pacingWaits": 466,
+            "unissuedSlots": 541,
+            "nextTick": 4730,
+            "confirmedTick": 4704,
+            "phase": "match",
+            "art": "atlas",
+            "reasons": []
+          },
+          {
+            "mode": "canonical",
+            "id": "player_1796129294203_11hdry",
+            "room": "SHVA7D",
+            "paused": false,
+            "tick": 4729,
+            "authorities": 612,
+            "commands": 12473,
+            "heldPackets": 0,
+            "needsResync": false,
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "pacingWaits": 450,
+            "unissuedSlots": 520,
+            "nextTick": 4730,
+            "confirmedTick": 4704,
+            "phase": "match",
+            "art": "atlas",
+            "reasons": []
+          },
+          {
+            "mode": "canonical",
+            "id": "player_1796129294205_dcmgvj",
+            "room": "SHVA7D",
+            "paused": false,
+            "tick": 4728,
+            "authorities": 610,
+            "commands": 12522,
+            "heldPackets": 0,
+            "needsResync": false,
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "pacingWaits": 500,
+            "unissuedSlots": 572,
+            "nextTick": 4729,
+            "confirmedTick": 4698,
+            "phase": "match",
+            "art": "atlas",
+            "reasons": []
+          },
+          {
+            "mode": "canonical",
+            "id": "player_1796129294207_mxn8v5",
+            "room": "SHVA7D",
+            "paused": false,
+            "tick": 4729,
+            "authorities": 610,
+            "commands": 12506,
+            "heldPackets": 0,
+            "needsResync": false,
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "pacingWaits": 476,
+            "unissuedSlots": 556,
+            "nextTick": 4730,
+            "confirmedTick": 4704,
+            "phase": "match",
+            "art": "atlas",
+            "reasons": []
+          }
+        ],
+        "views": [
+          {
+            "seat": 0,
+            "commands": 4178,
+            "rejected": [
+              {
+                "time": 32524.899999976158,
+                "sampledAt": 32272.299999952316,
+                "sentAt": 32523.600000023842,
+                "sampleLead": 3,
+                "sendAgeTicks": 12,
+                "queueMs": 251.30000007152557,
+                "tick": 1414,
+                "seq": 1414,
+                "pressed": 0,
+                "held": 0,
+                "ok": false,
+                "result": "too-old"
+              },
+              {
+                "time": 37178.10000002384,
+                "sampledAt": 36923.89999997616,
+                "sentAt": 37177.199999928474,
+                "sampleLead": 3,
+                "sendAgeTicks": 13,
+                "queueMs": 253.29999995231628,
+                "tick": 1693,
+                "seq": 1693,
+                "pressed": 0,
+                "held": 0,
+                "ok": false,
+                "result": "too-old"
+              },
+              {
+                "time": 56808.199999928474,
+                "sampledAt": 56566.799999952316,
+                "sentAt": 56807.39999997616,
+                "sampleLead": 3,
+                "sendAgeTicks": 12,
+                "queueMs": 240.60000002384186,
+                "tick": 2871,
+                "seq": 2871,
+                "pressed": 0,
+                "held": 0,
+                "ok": false,
+                "result": "too-old"
+              },
+              {
+                "time": 61657.5,
+                "sampledAt": 61402.89999997616,
+                "sentAt": 61652.39999997616,
+                "sampleLead": 3,
+                "sendAgeTicks": 12,
+                "queueMs": 249.5,
+                "tick": 3162,
+                "seq": 3162,
+                "pressed": 0,
+                "held": 0,
+                "ok": false,
+                "result": "too-old"
+              },
+              {
+                "time": 66522.79999995232,
+                "sampledAt": 66271.19999992847,
+                "sentAt": 66521.60000002384,
+                "sampleLead": 3,
+                "sendAgeTicks": 12,
+                "queueMs": 250.40000009536743,
+                "tick": 3454,
+                "seq": 3454,
+                "pressed": 0,
+                "held": 64,
+                "ok": false,
+                "result": "too-old"
+              }
+            ],
+            "sampleLead": {
+              "min": 3,
+              "max": 4,
+              "p95": 4
+            },
+            "queueMs": {
+              "min": 30.5,
+              "max": 255.39999997615814,
+              "p95": 160.29999995231628
+            },
+            "sendAgeTicks": {
+              "min": -2,
+              "max": 13,
+              "p95": 6
+            },
+            "contacts": 26,
+            "uniqueContacts": 26,
+            "unmatched": 0,
+            "resyncs": 0,
+            "expiredRestarts": 0,
+            "modelCorrectionMax": 59.05463696049992,
+            "gripResidualMax": 15.03202606252588,
+            "observerHitlagFrames": 74
+          },
+          {
+            "seat": 1,
+            "commands": 4197,
+            "rejected": [
+              {
+                "time": 63754.299999952316,
+                "sampledAt": 63501.89999997616,
+                "sentAt": 63751.799999952316,
+                "sampleLead": 3,
+                "sendAgeTicks": 12,
+                "queueMs": 249.89999997615814,
+                "tick": 3374,
+                "seq": 3374,
+                "pressed": 0,
+                "held": 0,
+                "ok": false,
+                "result": "too-old"
+              }
+            ],
+            "sampleLead": {
+              "min": 3,
+              "max": 4,
+              "p95": 4
+            },
+            "queueMs": {
+              "min": 53.89999997615814,
+              "max": 256.7999999523163,
+              "p95": 160.30000007152557
+            },
+            "sendAgeTicks": {
+              "min": -1,
+              "max": 12,
+              "p95": 6
+            },
+            "contacts": 26,
+            "uniqueContacts": 26,
+            "unmatched": 0,
+            "resyncs": 0,
+            "expiredRestarts": 0,
+            "modelCorrectionMax": 59.05463696049719,
+            "gripResidualMax": 12.96055668608633,
+            "observerHitlagFrames": 70
+          },
+          {
+            "seat": 2,
+            "commands": 4148,
+            "rejected": [
+              {
+                "time": 67187.19999992847,
+                "sampledAt": 66934.89999997616,
+                "sentAt": 67180.19999992847,
+                "sampleLead": 3,
+                "sendAgeTicks": 12,
+                "queueMs": 245.29999995231628,
+                "tick": 3667,
+                "seq": 3667,
+                "pressed": 0,
+                "held": 0,
+                "ok": false,
+                "result": "too-old"
+              }
+            ],
+            "sampleLead": {
+              "min": 3,
+              "max": 4,
+              "p95": 4
+            },
+            "queueMs": {
+              "min": 62.10000002384186,
+              "max": 257.89999997615814,
+              "p95": 160.09999990463257
+            },
+            "sendAgeTicks": {
+              "min": -1,
+              "max": 12,
+              "p95": 6
+            },
+            "contacts": 26,
+            "uniqueContacts": 26,
+            "unmatched": 0,
+            "resyncs": 0,
+            "expiredRestarts": 0,
+            "modelCorrectionMax": 58.79233851499714,
+            "gripResidualMax": 12.96055668608633,
+            "observerHitlagFrames": 1
+          },
+          {
+            "seat": 3,
+            "commands": 4163,
+            "rejected": [],
+            "sampleLead": {
+              "min": 3,
+              "max": 4,
+              "p95": 4
+            },
+            "queueMs": {
+              "min": 31.5,
+              "max": 250.69999992847443,
+              "p95": 159.89999997615814
+            },
+            "sendAgeTicks": {
+              "min": -3,
+              "max": 12,
+              "p95": 6
+            },
+            "contacts": 26,
+            "uniqueContacts": 26,
+            "unmatched": 0,
+            "resyncs": 0,
+            "expiredRestarts": 0,
+            "modelCorrectionMax": 59.33907213519092,
+            "gripResidualMax": 12.96055668608633,
+            "observerHitlagFrames": 1
+          }
+        ]
+      }
+    ]
+  },
+  "six": {
+    "contactCoverage": true,
+    "presentationSignoff": false,
+    "cases": [
+      {
+        "seats": 2,
+        "statuses": [
+          {
+            "mode": "canonical",
+            "id": "player_1796129458140_cebxk1",
+            "room": "MNEV7A",
+            "paused": false,
+            "tick": 4097,
+            "authorities": 483,
+            "commands": 3704,
+            "heldPackets": 0,
+            "needsResync": false,
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "pacingWaits": 308,
+            "unissuedSlots": 339,
+            "nextTick": 4098,
+            "confirmedTick": 4069,
+            "phase": "match",
+            "art": "atlas",
+            "reasons": []
+          },
+          {
+            "mode": "canonical",
+            "id": "player_1796129458143_jlx388",
+            "room": "MNEV7A",
+            "paused": false,
+            "tick": 4097,
+            "authorities": 480,
+            "commands": 3744,
+            "heldPackets": 0,
+            "needsResync": false,
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "pacingWaits": 342,
+            "unissuedSlots": 377,
+            "nextTick": 4098,
+            "confirmedTick": 4069,
+            "phase": "match",
+            "art": "atlas",
+            "reasons": []
+          }
+        ],
+        "views": [
+          {
+            "seat": 0,
+            "commands": 3748,
+            "rejected": [],
+            "sampleLead": {
+              "min": 5,
+              "max": 6,
+              "p95": 6
+            },
+            "queueMs": {
+              "min": 31.200000047683716,
+              "max": 250.80000007152557,
+              "p95": 159.20000004768372
+            },
+            "sendAgeTicks": {
+              "min": -4,
+              "max": 10,
+              "p95": 4
+            },
+            "contacts": 26,
+            "uniqueContacts": 26,
+            "unmatched": 0,
+            "resyncs": 0,
+            "expiredRestarts": 0,
+            "modelCorrectionMax": 65.01537024631784,
+            "gripResidualMax": 15.03202606252588,
+            "observerHitlagFrames": 71
+          },
+          {
+            "seat": 1,
+            "commands": 3711,
+            "rejected": [],
+            "sampleLead": {
+              "min": 5,
+              "max": 6,
+              "p95": 6
+            },
+            "queueMs": {
+              "min": 62.10000002384186,
+              "max": 250.70000004768372,
+              "p95": 157.5
+            },
+            "sendAgeTicks": {
+              "min": -2,
+              "max": 10,
+              "p95": 4
+            },
+            "contacts": 26,
+            "uniqueContacts": 26,
+            "unmatched": 0,
+            "resyncs": 0,
+            "expiredRestarts": 0,
+            "modelCorrectionMax": 46.13215328323474,
+            "gripResidualMax": 12.960556686086305,
+            "observerHitlagFrames": 72
+          }
+        ]
+      },
+      {
+        "seats": 4,
+        "statuses": [
+          {
+            "mode": "canonical",
+            "id": "player_1796129538315_4bk9zo",
+            "room": "IUZ4H4",
+            "paused": false,
+            "tick": 4580,
+            "authorities": 560,
+            "commands": 12260,
+            "heldPackets": 0,
+            "needsResync": false,
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "pacingWaits": 450,
+            "unissuedSlots": 527,
+            "nextTick": 4581,
+            "confirmedTick": 4552,
+            "phase": "match",
+            "art": "atlas",
+            "reasons": []
+          },
+          {
+            "mode": "canonical",
+            "id": "player_1796129538322_lt4e3l",
+            "room": "IUZ4H4",
+            "paused": false,
+            "tick": 4580,
+            "authorities": 560,
+            "commands": 12227,
+            "heldPackets": 0,
+            "needsResync": false,
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "pacingWaits": 418,
+            "unissuedSlots": 494,
+            "nextTick": 4581,
+            "confirmedTick": 4552,
+            "phase": "match",
+            "art": "atlas",
+            "reasons": []
+          },
+          {
+            "mode": "canonical",
+            "id": "player_1796129538324_jj1290",
+            "room": "IUZ4H4",
+            "paused": false,
+            "tick": 4580,
+            "authorities": 560,
+            "commands": 12186,
+            "heldPackets": 0,
+            "needsResync": false,
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "pacingWaits": 380,
+            "unissuedSlots": 452,
+            "nextTick": 4581,
+            "confirmedTick": 4552,
+            "phase": "match",
+            "art": "atlas",
+            "reasons": []
+          },
+          {
+            "mode": "canonical",
+            "id": "player_1796129538326_7zwcv1",
+            "room": "IUZ4H4",
+            "paused": false,
+            "tick": 4580,
+            "authorities": 560,
+            "commands": 12223,
+            "heldPackets": 0,
+            "needsResync": false,
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "pacingWaits": 416,
+            "unissuedSlots": 493,
+            "nextTick": 4581,
+            "confirmedTick": 4552,
+            "phase": "match",
+            "art": "atlas",
+            "reasons": []
+          }
+        ],
+        "views": [
+          {
+            "seat": 0,
+            "commands": 4046,
+            "rejected": [],
+            "sampleLead": {
+              "min": 5,
+              "max": 6,
+              "p95": 6
+            },
+            "queueMs": {
+              "min": 60.39999997615814,
+              "max": 250.5,
+              "p95": 160.10000002384186
+            },
+            "sendAgeTicks": {
+              "min": -3,
+              "max": 10,
+              "p95": 4
+            },
+            "contacts": 26,
+            "uniqueContacts": 26,
+            "unmatched": 0,
+            "resyncs": 0,
+            "expiredRestarts": 0,
+            "modelCorrectionMax": 65.01847322397896,
+            "gripResidualMax": 15.03202606252588,
+            "observerHitlagFrames": 73
+          },
+          {
+            "seat": 1,
+            "commands": 4075,
+            "rejected": [],
+            "sampleLead": {
+              "min": 5,
+              "max": 6,
+              "p95": 6
+            },
+            "queueMs": {
+              "min": 60.10000002384186,
+              "max": 253.29999995231628,
+              "p95": 160.20000004768372
+            },
+            "sendAgeTicks": {
+              "min": -2,
+              "max": 10,
+              "p95": 4
+            },
+            "contacts": 26,
+            "uniqueContacts": 26,
+            "unmatched": 0,
+            "resyncs": 0,
+            "expiredRestarts": 0,
+            "modelCorrectionMax": 45.60680197710002,
+            "gripResidualMax": 12.96055668608633,
+            "observerHitlagFrames": 72
+          },
+          {
+            "seat": 2,
+            "commands": 4118,
+            "rejected": [],
+            "sampleLead": {
+              "min": 5,
+              "max": 6,
+              "p95": 6
+            },
+            "queueMs": {
+              "min": 46.89999997615814,
+              "max": 254.09999990463257,
+              "p95": 160.59999990463257
+            },
+            "sendAgeTicks": {
+              "min": -3,
+              "max": 10,
+              "p95": 4
+            },
+            "contacts": 26,
+            "uniqueContacts": 26,
+            "unmatched": 0,
+            "resyncs": 0,
+            "expiredRestarts": 0,
+            "modelCorrectionMax": 58.79233851499987,
+            "gripResidualMax": 12.960556686086305,
+            "observerHitlagFrames": 0
+          },
+          {
+            "seat": 3,
+            "commands": 4079,
+            "rejected": [],
+            "sampleLead": {
+              "min": 5,
+              "max": 6,
+              "p95": 6
+            },
+            "queueMs": {
+              "min": 60.10000002384186,
+              "max": 257,
+              "p95": 160.39999997615814
+            },
+            "sendAgeTicks": {
+              "min": -2,
+              "max": 10,
+              "p95": 4
+            },
+            "contacts": 26,
+            "uniqueContacts": 26,
+            "unmatched": 0,
+            "resyncs": 0,
+            "expiredRestarts": 0,
+            "modelCorrectionMax": 59.36677211064489,
+            "gripResidualMax": 12.960556686086305,
+            "observerHitlagFrames": 0
+          }
+        ]
+      }
+    ]
+  },
+  "response": {
+    "passed": true,
+    "cases": [
+      {
+        "name": "local baseline",
+        "summary": {
+          "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "frames": 442,
+          "frameGapP50": 16.699999928474426,
+          "frameGapP95": 16.899999976158142,
+          "frameGapMax": 33.40000009536743,
+          "renderCostP95": 0.3999999761581421,
+          "actions": [
+            {
+              "key": "Space",
+              "shownMs": 21.899999976158142,
+              "confirmedMs": null,
+              "submittedMs": null,
+              "acceptedMs": null,
+              "settledMs": null
+            },
+            {
+              "key": "KeyZ",
+              "shownMs": 13.200000047683716,
+              "confirmedMs": null,
+              "submittedMs": null,
+              "acceptedMs": null,
+              "settledMs": null
+            },
+            {
+              "key": "Space",
+              "shownMs": 4,
+              "confirmedMs": null,
+              "submittedMs": null,
+              "acceptedMs": null,
+              "settledMs": null
+            },
+            {
+              "key": "KeyZ",
+              "shownMs": 7.700000047683716,
+              "confirmedMs": null,
+              "submittedMs": null,
+              "acceptedMs": null,
+              "settledMs": null
+            },
+            {
+              "key": "Space",
+              "shownMs": 14,
+              "confirmedMs": null,
+              "submittedMs": null,
+              "acceptedMs": null,
+              "settledMs": null
+            },
+            {
+              "key": "KeyZ",
+              "shownMs": 3.399999976158142,
+              "confirmedMs": null,
+              "submittedMs": null,
+              "acceptedMs": null,
+              "settledMs": null
+            }
+          ],
+          "actionP95": 21.899999976158142,
+          "corrections": 0,
+          "correctionP95": null,
+          "correctionMax": 0,
+          "longTasks": [],
+          "missingArtFrames": 0,
+          "effectCallbacks": 0
+        }
+      },
+      {
+        "name": "2 players",
+        "jitter": false,
+        "summary": {
+          "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "frames": 431,
+          "frameGapP50": 16.699999928474426,
+          "frameGapP95": 17.299999952316284,
+          "frameGapMax": 18.200000047683716,
+          "renderCostP95": 0.30000007152557373,
+          "actions": [
+            {
+              "key": "Space",
+              "shownMs": 19.299999952316284,
+              "confirmedMs": 129.20000004768372,
+              "tick": 62,
+              "seq": 63,
+              "submittedMs": 12.899999976158142,
+              "acceptedMs": 22.200000047683716,
+              "settledMs": 115.10000002384186
+            },
+            {
+              "key": "KeyZ",
+              "shownMs": 8.799999952316284,
+              "confirmedMs": 108.79999995231628,
+              "tick": 141,
+              "seq": 142,
+              "submittedMs": 8.600000023841858,
+              "acceptedMs": 9.799999952316284,
+              "settledMs": 94.5
+            },
+            {
+              "key": "Space",
+              "shownMs": 7.200000047683716,
+              "confirmedMs": 107.10000002384186,
+              "tick": 189,
+              "seq": 190,
+              "submittedMs": 6.899999976158142,
+              "acceptedMs": 8.100000023841858,
+              "settledMs": 92.20000004768372
+            },
+            {
+              "key": "KeyZ",
+              "shownMs": 7.100000023841858,
+              "confirmedMs": 157.60000002384186,
+              "tick": 264,
+              "seq": 265,
+              "submittedMs": 6.699999928474426,
+              "acceptedMs": 8.199999928474426,
+              "settledMs": 141.89999997615814
+            },
+            {
+              "key": "Space",
+              "shownMs": 8.899999976158142,
+              "confirmedMs": 158,
+              "tick": 310,
+              "seq": 311,
+              "submittedMs": 8.5,
+              "acceptedMs": 9.200000047683716,
+              "settledMs": 141.79999995231628
+            },
+            {
+              "key": "KeyZ",
+              "shownMs": 8.5,
+              "confirmedMs": 160.10000002384186,
+              "tick": 385,
+              "seq": 386,
+              "submittedMs": 8.199999928474426,
+              "acceptedMs": 8.899999976158142,
+              "settledMs": 143.39999997615814
+            }
+          ],
+          "actionP95": 19.299999952316284,
+          "corrections": 0,
+          "correctionP95": null,
+          "correctionMax": 0,
+          "longTasks": [],
+          "missingArtFrames": 0,
+          "effectCallbacks": 0
+        },
+        "statuses": [
+          {
+            "mode": "canonical",
+            "id": "player_1796129685137_ix3pp6",
+            "room": "16BW89",
+            "paused": false,
+            "tick": 637,
+            "authorities": 90,
+            "commands": 605,
+            "heldPackets": 0,
+            "needsResync": false,
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "pacingWaits": 35,
+            "unissuedSlots": 45,
+            "nextTick": 638,
+            "confirmedTick": 626,
+            "phase": "match",
+            "art": "atlas",
+            "reasons": []
+          },
+          {
+            "mode": "canonical",
+            "id": "player_1796129685142_81rymm",
+            "room": "16BW89",
+            "paused": false,
+            "tick": 638,
+            "authorities": 90,
+            "commands": 590,
+            "heldPackets": 0,
+            "needsResync": false,
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "pacingWaits": 22,
+            "unissuedSlots": 31,
+            "nextTick": 639,
+            "confirmedTick": 626,
+            "phase": "match",
+            "art": "atlas",
+            "reasons": []
+          }
+        ],
+        "peers": [
+          {
+            "edges": 6,
+            "accepted": 6,
+            "settled": 6,
+            "frames": 631,
+            "states": [
+              "AIRBORNE",
+              "IDLE",
+              "JUMPSQUAT",
+              "ATTACK",
+              "WALK",
+              "DASH"
+            ],
+            "art": 0
+          },
+          {
+            "edges": 2,
+            "accepted": 2,
+            "settled": 2,
+            "frames": 632,
+            "states": [
+              "AIRBORNE",
+              "IDLE",
+              "JUMPSQUAT",
+              "ATTACK",
+              "DASH"
+            ],
+            "art": 0
+          }
+        ]
+      },
+      {
+        "name": "3 players",
+        "jitter": true,
+        "summary": {
+          "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "frames": 432,
+          "frameGapP50": 16.699999928474426,
+          "frameGapP95": 21.600000023841858,
+          "frameGapMax": 25,
+          "renderCostP95": 0.30000007152557373,
+          "actions": [
+            {
+              "key": "Space",
+              "shownMs": 23.100000023841858,
+              "confirmedMs": 279.89999997615814,
+              "tick": 62,
+              "seq": 62,
+              "submittedMs": 17,
+              "acceptedMs": 268.5,
+              "settledMs": 270.6999999284744
+            },
+            {
+              "key": "KeyZ",
+              "shownMs": 9.799999952316284,
+              "confirmedMs": 292.6999999284744,
+              "tick": 142,
+              "seq": 142,
+              "submittedMs": 9.399999976158142,
+              "acceptedMs": 293.1999999284744,
+              "settledMs": 281.1999999284744
+            },
+            {
+              "key": "Space",
+              "shownMs": 10.600000023841858,
+              "confirmedMs": 249,
+              "tick": 190,
+              "seq": 190,
+              "submittedMs": 10.100000023841858,
+              "acceptedMs": 266.2999999523163,
+              "settledMs": 233
+            },
+            {
+              "key": "KeyZ",
+              "shownMs": 15.5,
+              "confirmedMs": 294.6999999284744,
+              "tick": 265,
+              "seq": 265,
+              "submittedMs": 15.100000023841858,
+              "acceptedMs": 340.1999999284744,
+              "settledMs": 283.39999997615814
+            },
+            {
+              "key": "Space",
+              "shownMs": 10.300000071525574,
+              "confirmedMs": 247.70000004768372,
+              "tick": 310,
+              "seq": 310,
+              "submittedMs": 9.900000095367432,
+              "acceptedMs": 261,
+              "settledMs": 231.70000004768372
+            },
+            {
+              "key": "KeyZ",
+              "shownMs": 5.899999976158142,
+              "confirmedMs": 189.19999992847443,
+              "tick": 385,
+              "seq": 385,
+              "submittedMs": 5.5,
+              "acceptedMs": 297.7999999523163,
+              "settledMs": 184.10000002384186
+            }
+          ],
+          "actionP95": 23.100000023841858,
+          "corrections": 0,
+          "correctionP95": null,
+          "correctionMax": 0,
+          "longTasks": [],
+          "missingArtFrames": 0,
+          "effectCallbacks": 0
+        },
+        "statuses": [
+          {
+            "mode": "canonical",
+            "id": "player_1796129702934_r9j827",
+            "room": "USLV2W",
+            "paused": false,
+            "tick": 745,
+            "authorities": 89,
+            "commands": 1283,
+            "heldPackets": 0,
+            "needsResync": false,
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "pacingWaits": 39,
+            "unissuedSlots": 54,
+            "nextTick": 746,
+            "confirmedTick": 720,
+            "phase": "match",
+            "art": "atlas",
+            "reasons": []
+          },
+          {
+            "mode": "canonical",
+            "id": "player_1796129702937_qmx01m",
+            "room": "USLV2W",
+            "paused": false,
+            "tick": 745,
+            "authorities": 87,
+            "commands": 1326,
+            "heldPackets": 0,
+            "needsResync": false,
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "pacingWaits": 85,
+            "unissuedSlots": 96,
+            "nextTick": 746,
+            "confirmedTick": 714,
+            "phase": "match",
+            "art": "atlas",
+            "reasons": []
+          },
+          {
+            "mode": "canonical",
+            "id": "player_1796129702939_tqkl0t",
+            "room": "USLV2W",
+            "paused": false,
+            "tick": 745,
+            "authorities": 88,
+            "commands": 1312,
+            "heldPackets": 0,
+            "needsResync": false,
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "pacingWaits": 68,
+            "unissuedSlots": 79,
+            "nextTick": 746,
+            "confirmedTick": 714,
+            "phase": "match",
+            "art": "atlas",
+            "reasons": []
+          }
+        ],
+        "peers": [
+          {
+            "edges": 6,
+            "accepted": 6,
+            "settled": 6,
+            "frames": 735,
+            "states": [
+              "AIRBORNE",
+              "IDLE",
+              "JUMPSQUAT",
+              "ATTACK",
+              "WALK",
+              "DASH"
+            ],
+            "art": 0
+          },
+          {
+            "edges": 2,
+            "accepted": 2,
+            "settled": 2,
+            "frames": 739,
+            "states": [
+              "AIRBORNE",
+              "IDLE",
+              "JUMPSQUAT",
+              "ATTACK"
+            ],
+            "art": 0
+          },
+          {
+            "edges": 2,
+            "accepted": 2,
+            "settled": 2,
+            "frames": 739,
+            "states": [
+              "AIRBORNE",
+              "IDLE",
+              "JUMPSQUAT",
+              "ATTACK"
+            ],
+            "art": 0
+          }
+        ]
+      }
+    ]
+  },
+  "limitations": [
+    "Single run per condition, not a statistical guarantee or WAN test.",
+    "No expansion of server late deadline and no rewriting of settled commands.",
+    "Six-tick reserve is provisional pilot pacing; increased speculation can increase correction risk.",
+    "Does not fix observer missed contact states, pummel alignment or main-scene integration."
+  ]
+}

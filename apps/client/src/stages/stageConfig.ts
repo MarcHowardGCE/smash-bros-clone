@@ -18,7 +18,7 @@ export interface StageConfig {
   /** Resolved once during menu selection; synchronized by the online room. */
   backgroundVariant?: number;
   menuImage?: string;
-  /** Music track name without extension; played by {@link AudioManager}. */
+  /** Music filename including its .mp3 extension. */
   musicTrack: string;
 }
 
@@ -83,6 +83,11 @@ export function getRandomStage(): StageConfig {
  */
 export function getStageById(id: string): StageConfig | undefined {
   return STAGES.find((stage) => stage.id === id);
+}
+
+/** One full-resolution URL for the readiness check, countdown and arena. */
+export function arenaArtwork(stage: StageConfig): string {
+  return (import.meta.env.BASE_URL || '/') + 'backgrounds/' + stage.backgroundImage.replace(/\.png$/, '.webp');
 }
 
 /** Resolve an authoritative cosmetic index without randomizing on render or reconnect. */

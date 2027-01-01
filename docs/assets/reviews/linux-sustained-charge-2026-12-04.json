@@ -1,0 +1,6008 @@
+{
+  "date": "2026-12-04",
+  "productionChanged": false,
+  "runtimeChanged": true,
+  "environment": "Offline Docker Desktop WSL2 Linux, 8 CPU/8 GiB, Chrome158 SwiftShader, network none/no published ports, cached image with hashed current source overlays; not WAN or physical hardware.",
+  "source": {
+    "productionChanged": false,
+    "runtimeChanged": true,
+    "sourceVerifiedBefore": true,
+    "jobs": [
+      {
+        "name": "build",
+        "status": 0,
+        "elapsedMs": 36185
+      },
+      {
+        "name": "engine-tests",
+        "status": 0,
+        "elapsedMs": 3555
+      },
+      {
+        "name": "client-tests",
+        "status": 0,
+        "elapsedMs": 17542
+      },
+      {
+        "name": "server-canonical-tests",
+        "status": 0,
+        "elapsedMs": 3992
+      },
+      {
+        "name": "probe-tests",
+        "status": 0,
+        "elapsedMs": 71
+      },
+      {
+        "name": "charge-4p83",
+        "status": 0,
+        "elapsedMs": 63499
+      },
+      {
+        "name": "charge-2p17",
+        "status": 0,
+        "elapsedMs": 54952
+      },
+      {
+        "name": "charge-3p86",
+        "status": 0,
+        "elapsedMs": 58410
+      },
+      {
+        "name": "auto-4p83",
+        "status": 0,
+        "elapsedMs": 47765
+      },
+      {
+        "name": "cross-pair-reliability",
+        "status": 0,
+        "elapsedMs": 266098
+      },
+      {
+        "name": "response-4p",
+        "status": 0,
+        "elapsedMs": 39155
+      }
+    ],
+    "sourceVerifiedAfter": true,
+    "passed": true
+  },
+  "regressions": {
+    "engine": [
+      " Test Files  46 passed (46)",
+      "      Tests  1306 passed | 1 skipped (1307)"
+    ],
+    "client": [
+      " Test Files  110 passed (110)",
+      "      Tests  1774 passed (1774)"
+    ],
+    "serverCanonical": [
+      " Test Files  3 passed (3)",
+      "      Tests  34 passed (34)"
+    ]
+  },
+  "runs": [
+    {
+      "name": "charge-4p83",
+      "path": "test-results-charge-runtime-fix-2026-12-04/charge-4p83",
+      "rawPassed": true,
+      "network": {
+        "seed": 83,
+        "uplinks": [
+          80,
+          20,
+          20,
+          20
+        ],
+        "packetDelay": true,
+        "uplinkAtServer": true,
+        "jitterScale": 1,
+        "replayDirections": false,
+        "adaptiveLead": true
+      },
+      "checks": [
+        {
+          "name": "charge-s0-1-stick-face",
+          "seat": 0,
+          "facing": 1,
+          "owner": "stick",
+          "first": "face",
+          "before": 39,
+          "middle": 45,
+          "firstAt": 22387.5
+        },
+        {
+          "name": "charge-s0-1-stick-stick",
+          "seat": 0,
+          "facing": 1,
+          "owner": "stick",
+          "first": "stick",
+          "before": 37,
+          "middle": 40,
+          "firstAt": 24729.80000000028
+        },
+        {
+          "name": "charge-s0-1-face-face",
+          "seat": 0,
+          "facing": 1,
+          "owner": "face",
+          "first": "face",
+          "before": 41,
+          "middle": 42,
+          "firstAt": 27195
+        },
+        {
+          "name": "charge-s0-1-face-stick",
+          "seat": 0,
+          "facing": 1,
+          "owner": "face",
+          "first": "stick",
+          "before": 39,
+          "middle": 47,
+          "firstAt": 29494.700000000186
+        },
+        {
+          "name": "charge-s0--1-stick-face",
+          "seat": 0,
+          "facing": -1,
+          "owner": "stick",
+          "first": "face",
+          "before": 40,
+          "middle": 46,
+          "firstAt": 31976.399999999907
+        },
+        {
+          "name": "charge-s0--1-stick-stick",
+          "seat": 0,
+          "facing": -1,
+          "owner": "stick",
+          "first": "stick",
+          "before": 42,
+          "middle": 43,
+          "firstAt": 34362.5
+        },
+        {
+          "name": "charge-s0--1-face-face",
+          "seat": 0,
+          "facing": -1,
+          "owner": "face",
+          "first": "face",
+          "before": 42,
+          "middle": 45,
+          "firstAt": 36672.700000000186
+        },
+        {
+          "name": "charge-s0--1-face-stick",
+          "seat": 0,
+          "facing": -1,
+          "owner": "face",
+          "first": "stick",
+          "before": 38,
+          "middle": 45,
+          "firstAt": 38988.200000000186
+        },
+        {
+          "name": "charge-s3-1-stick-face",
+          "seat": 3,
+          "facing": 1,
+          "owner": "stick",
+          "first": "face",
+          "before": 37,
+          "middle": 45,
+          "firstAt": 36269
+        },
+        {
+          "name": "charge-s3-1-stick-stick",
+          "seat": 3,
+          "facing": 1,
+          "owner": "stick",
+          "first": "stick",
+          "before": 41,
+          "middle": 43,
+          "firstAt": 38741.10000000009
+        },
+        {
+          "name": "charge-s3-1-face-face",
+          "seat": 3,
+          "facing": 1,
+          "owner": "face",
+          "first": "face",
+          "before": 39,
+          "middle": 43,
+          "firstAt": 41046.69999999972
+        },
+        {
+          "name": "charge-s3-1-face-stick",
+          "seat": 3,
+          "facing": 1,
+          "owner": "face",
+          "first": "stick",
+          "before": 39,
+          "middle": 47,
+          "firstAt": 43538.299999999814
+        },
+        {
+          "name": "charge-s3--1-stick-face",
+          "seat": 3,
+          "facing": -1,
+          "owner": "stick",
+          "first": "face",
+          "before": 40,
+          "middle": 49,
+          "firstAt": 45861.60000000009
+        },
+        {
+          "name": "charge-s3--1-stick-stick",
+          "seat": 3,
+          "facing": -1,
+          "owner": "stick",
+          "first": "stick",
+          "before": 38,
+          "middle": 39,
+          "firstAt": 48187.89999999991
+        },
+        {
+          "name": "charge-s3--1-face-face",
+          "seat": 3,
+          "facing": -1,
+          "owner": "face",
+          "first": "face",
+          "before": 37,
+          "middle": 40,
+          "firstAt": 50416
+        },
+        {
+          "name": "charge-s3--1-face-stick",
+          "seat": 3,
+          "facing": -1,
+          "owner": "face",
+          "first": "stick",
+          "before": 41,
+          "middle": 48,
+          "firstAt": 52852.10000000009
+        }
+      ],
+      "semantics": {
+        "passed": true,
+        "trials": [
+          {
+            "name": "charge-s0-1-stick-face",
+            "owner": "stick",
+            "first": "face",
+            "maxCharge": 50,
+            "releases": [
+              {
+                "source": "face",
+                "expected": "continue",
+                "tick": 600,
+                "seq": 600,
+                "entry": {
+                  "charge": 43,
+                  "source": "stick",
+                  "frame": 44,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 44,
+                  "source": "stick",
+                  "frame": 45,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": true,
+                "valid": true
+              },
+              {
+                "source": "stick",
+                "expected": "stop",
+                "tick": 607,
+                "seq": 607,
+                "entry": {
+                  "charge": 50,
+                  "source": "stick",
+                  "frame": 51,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 50,
+                  "source": "released",
+                  "frame": 52,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s0-1-stick-stick",
+            "owner": "stick",
+            "first": "stick",
+            "maxCharge": 40,
+            "releases": [
+              {
+                "source": "stick",
+                "expected": "stop",
+                "tick": 739,
+                "seq": 739,
+                "entry": {
+                  "charge": 40,
+                  "source": "stick",
+                  "frame": 41,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 40,
+                  "source": "released",
+                  "frame": 42,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              },
+              {
+                "source": "face",
+                "expected": "continue",
+                "tick": 747,
+                "seq": 747,
+                "entry": {
+                  "charge": 40,
+                  "source": "released",
+                  "frame": 49,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 40,
+                  "source": "released",
+                  "frame": 50,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s0-1-face-face",
+            "owner": "face",
+            "first": "face",
+            "maxCharge": 42,
+            "releases": [
+              {
+                "source": "face",
+                "expected": "stop",
+                "tick": 886,
+                "seq": 886,
+                "entry": {
+                  "charge": 42,
+                  "source": "face",
+                  "frame": 43,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 42,
+                  "source": "released",
+                  "frame": 44,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              },
+              {
+                "source": "stick",
+                "expected": "continue",
+                "tick": 895,
+                "seq": 895,
+                "entry": {
+                  "charge": 42,
+                  "source": "released",
+                  "frame": 52,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 42,
+                  "source": "released",
+                  "frame": 53,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s0-1-face-stick",
+            "owner": "face",
+            "first": "stick",
+            "maxCharge": 49,
+            "releases": [
+              {
+                "source": "stick",
+                "expected": "continue",
+                "tick": 1024,
+                "seq": 1024,
+                "entry": {
+                  "charge": 40,
+                  "source": "face",
+                  "frame": 41,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 41,
+                  "source": "face",
+                  "frame": 42,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": true,
+                "valid": true
+              },
+              {
+                "source": "face",
+                "expected": "stop",
+                "tick": 1033,
+                "seq": 1033,
+                "entry": {
+                  "charge": 49,
+                  "source": "face",
+                  "frame": 50,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 49,
+                  "source": "released",
+                  "frame": 51,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s0--1-stick-face",
+            "owner": "stick",
+            "first": "face",
+            "maxCharge": 50,
+            "releases": [
+              {
+                "source": "face",
+                "expected": "continue",
+                "tick": 1175,
+                "seq": 1175,
+                "entry": {
+                  "charge": 43,
+                  "source": "stick",
+                  "frame": 44,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 44,
+                  "source": "stick",
+                  "frame": 45,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": true,
+                "valid": true
+              },
+              {
+                "source": "stick",
+                "expected": "stop",
+                "tick": 1182,
+                "seq": 1182,
+                "entry": {
+                  "charge": 50,
+                  "source": "stick",
+                  "frame": 51,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 50,
+                  "source": "released",
+                  "frame": 52,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s0--1-stick-stick",
+            "owner": "stick",
+            "first": "stick",
+            "maxCharge": 43,
+            "releases": [
+              {
+                "source": "stick",
+                "expected": "stop",
+                "tick": 1316,
+                "seq": 1316,
+                "entry": {
+                  "charge": 43,
+                  "source": "stick",
+                  "frame": 44,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 43,
+                  "source": "released",
+                  "frame": 45,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              },
+              {
+                "source": "face",
+                "expected": "continue",
+                "tick": 1322,
+                "seq": 1322,
+                "entry": {
+                  "charge": 43,
+                  "source": "released",
+                  "frame": 50,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 43,
+                  "source": "released",
+                  "frame": 51,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s0--1-face-face",
+            "owner": "face",
+            "first": "face",
+            "maxCharge": 45,
+            "releases": [
+              {
+                "source": "face",
+                "expected": "stop",
+                "tick": 1457,
+                "seq": 1457,
+                "entry": {
+                  "charge": 45,
+                  "source": "face",
+                  "frame": 46,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 45,
+                  "source": "released",
+                  "frame": 47,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              },
+              {
+                "source": "stick",
+                "expected": "continue",
+                "tick": 1463,
+                "seq": 1463,
+                "entry": {
+                  "charge": 45,
+                  "source": "released",
+                  "frame": 52,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 45,
+                  "source": "released",
+                  "frame": 53,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s0--1-face-stick",
+            "owner": "face",
+            "first": "stick",
+            "maxCharge": 49,
+            "releases": [
+              {
+                "source": "stick",
+                "expected": "continue",
+                "tick": 1594,
+                "seq": 1594,
+                "entry": {
+                  "charge": 40,
+                  "source": "face",
+                  "frame": 41,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 41,
+                  "source": "face",
+                  "frame": 42,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": true,
+                "valid": true
+              },
+              {
+                "source": "face",
+                "expected": "stop",
+                "tick": 1603,
+                "seq": 1603,
+                "entry": {
+                  "charge": 49,
+                  "source": "face",
+                  "frame": 50,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 49,
+                  "source": "released",
+                  "frame": 51,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s3-1-stick-face",
+            "owner": "stick",
+            "first": "face",
+            "maxCharge": 48,
+            "releases": [
+              {
+                "source": "face",
+                "expected": "continue",
+                "tick": 1733,
+                "seq": 1734,
+                "entry": {
+                  "charge": 41,
+                  "source": "stick",
+                  "frame": 42,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 42,
+                  "source": "stick",
+                  "frame": 43,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": true,
+                "valid": true
+              },
+              {
+                "source": "stick",
+                "expected": "stop",
+                "tick": 1740,
+                "seq": 1741,
+                "entry": {
+                  "charge": 48,
+                  "source": "stick",
+                  "frame": 49,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 48,
+                  "source": "released",
+                  "frame": 50,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s3-1-stick-stick",
+            "owner": "stick",
+            "first": "stick",
+            "maxCharge": 43,
+            "releases": [
+              {
+                "source": "stick",
+                "expected": "stop",
+                "tick": 1880,
+                "seq": 1881,
+                "entry": {
+                  "charge": 43,
+                  "source": "stick",
+                  "frame": 44,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 43,
+                  "source": "released",
+                  "frame": 45,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              },
+              {
+                "source": "face",
+                "expected": "continue",
+                "tick": 1886,
+                "seq": 1887,
+                "entry": {
+                  "charge": 43,
+                  "source": "released",
+                  "frame": 50,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 43,
+                  "source": "released",
+                  "frame": 51,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s3-1-face-face",
+            "owner": "face",
+            "first": "face",
+            "maxCharge": 43,
+            "releases": [
+              {
+                "source": "face",
+                "expected": "stop",
+                "tick": 2020,
+                "seq": 2021,
+                "entry": {
+                  "charge": 43,
+                  "source": "face",
+                  "frame": 44,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 43,
+                  "source": "released",
+                  "frame": 45,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              },
+              {
+                "source": "stick",
+                "expected": "continue",
+                "tick": 2027,
+                "seq": 2028,
+                "entry": {
+                  "charge": 43,
+                  "source": "released",
+                  "frame": 51,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 43,
+                  "source": "released",
+                  "frame": 52,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s3-1-face-stick",
+            "owner": "face",
+            "first": "stick",
+            "maxCharge": 50,
+            "releases": [
+              {
+                "source": "stick",
+                "expected": "continue",
+                "tick": 2167,
+                "seq": 2168,
+                "entry": {
+                  "charge": 41,
+                  "source": "face",
+                  "frame": 42,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 42,
+                  "source": "face",
+                  "frame": 43,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": true,
+                "valid": true
+              },
+              {
+                "source": "face",
+                "expected": "stop",
+                "tick": 2176,
+                "seq": 2177,
+                "entry": {
+                  "charge": 50,
+                  "source": "face",
+                  "frame": 51,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 50,
+                  "source": "released",
+                  "frame": 52,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s3--1-stick-face",
+            "owner": "stick",
+            "first": "face",
+            "maxCharge": 52,
+            "releases": [
+              {
+                "source": "face",
+                "expected": "continue",
+                "tick": 2307,
+                "seq": 2308,
+                "entry": {
+                  "charge": 43,
+                  "source": "stick",
+                  "frame": 44,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 44,
+                  "source": "stick",
+                  "frame": 45,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": true,
+                "valid": true
+              },
+              {
+                "source": "stick",
+                "expected": "stop",
+                "tick": 2316,
+                "seq": 2317,
+                "entry": {
+                  "charge": 52,
+                  "source": "stick",
+                  "frame": 53,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 52,
+                  "source": "released",
+                  "frame": 54,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s3--1-stick-stick",
+            "owner": "stick",
+            "first": "stick",
+            "maxCharge": 39,
+            "releases": [
+              {
+                "source": "stick",
+                "expected": "stop",
+                "tick": 2446,
+                "seq": 2447,
+                "entry": {
+                  "charge": 39,
+                  "source": "stick",
+                  "frame": 40,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 39,
+                  "source": "released",
+                  "frame": 41,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              },
+              {
+                "source": "face",
+                "expected": "continue",
+                "tick": 2452,
+                "seq": 2453,
+                "entry": {
+                  "charge": 39,
+                  "source": "released",
+                  "frame": 46,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 39,
+                  "source": "released",
+                  "frame": 47,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s3--1-face-face",
+            "owner": "face",
+            "first": "face",
+            "maxCharge": 40,
+            "releases": [
+              {
+                "source": "face",
+                "expected": "stop",
+                "tick": 2582,
+                "seq": 2583,
+                "entry": {
+                  "charge": 40,
+                  "source": "face",
+                  "frame": 41,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 40,
+                  "source": "released",
+                  "frame": 42,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              },
+              {
+                "source": "stick",
+                "expected": "continue",
+                "tick": 2589,
+                "seq": 2590,
+                "entry": {
+                  "charge": 40,
+                  "source": "released",
+                  "frame": 48,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 40,
+                  "source": "released",
+                  "frame": 49,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s3--1-face-stick",
+            "owner": "face",
+            "first": "stick",
+            "maxCharge": 48,
+            "releases": [
+              {
+                "source": "stick",
+                "expected": "continue",
+                "tick": 2726,
+                "seq": 2727,
+                "entry": {
+                  "charge": 42,
+                  "source": "face",
+                  "frame": 43,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 43,
+                  "source": "face",
+                  "frame": 44,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": true,
+                "valid": true
+              },
+              {
+                "source": "face",
+                "expected": "stop",
+                "tick": 2732,
+                "seq": 2733,
+                "entry": {
+                  "charge": 48,
+                  "source": "face",
+                  "frame": 49,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 48,
+                  "source": "released",
+                  "frame": 50,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          }
+        ],
+        "errors": []
+      },
+      "observers": {
+        "passed": true,
+        "views": [
+          {
+            "name": "charge-s0-1-stick-face",
+            "observer": 1,
+            "ownerSeat": 0,
+            "shownChargingFrames": 6,
+            "ownerEndTick": 607,
+            "firstObservedEndTick": 628,
+            "delayTicks": 21,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0-1-stick-face",
+            "observer": 2,
+            "ownerSeat": 0,
+            "shownChargingFrames": 9,
+            "ownerEndTick": 607,
+            "firstObservedEndTick": 620,
+            "delayTicks": 13,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0-1-stick-face",
+            "observer": 3,
+            "ownerSeat": 0,
+            "shownChargingFrames": 8,
+            "ownerEndTick": 607,
+            "firstObservedEndTick": 619,
+            "delayTicks": 12,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0-1-stick-stick",
+            "observer": 1,
+            "ownerSeat": 0,
+            "shownChargingFrames": 7,
+            "ownerEndTick": 739,
+            "firstObservedEndTick": 759,
+            "delayTicks": 20,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0-1-stick-stick",
+            "observer": 2,
+            "ownerSeat": 0,
+            "shownChargingFrames": 9,
+            "ownerEndTick": 739,
+            "firstObservedEndTick": 757,
+            "delayTicks": 18,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0-1-stick-stick",
+            "observer": 3,
+            "ownerSeat": 0,
+            "shownChargingFrames": 7,
+            "ownerEndTick": 739,
+            "firstObservedEndTick": 756,
+            "delayTicks": 17,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0-1-face-face",
+            "observer": 1,
+            "ownerSeat": 0,
+            "shownChargingFrames": 7,
+            "ownerEndTick": 886,
+            "firstObservedEndTick": 904,
+            "delayTicks": 18,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0-1-face-face",
+            "observer": 2,
+            "ownerSeat": 0,
+            "shownChargingFrames": 6,
+            "ownerEndTick": 886,
+            "firstObservedEndTick": 903,
+            "delayTicks": 17,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0-1-face-face",
+            "observer": 3,
+            "ownerSeat": 0,
+            "shownChargingFrames": 8,
+            "ownerEndTick": 886,
+            "firstObservedEndTick": 908,
+            "delayTicks": 22,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0-1-face-stick",
+            "observer": 1,
+            "ownerSeat": 0,
+            "shownChargingFrames": 7,
+            "ownerEndTick": 1033,
+            "firstObservedEndTick": 1052,
+            "delayTicks": 19,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0-1-face-stick",
+            "observer": 2,
+            "ownerSeat": 0,
+            "shownChargingFrames": 8,
+            "ownerEndTick": 1033,
+            "firstObservedEndTick": 1052,
+            "delayTicks": 19,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0-1-face-stick",
+            "observer": 3,
+            "ownerSeat": 0,
+            "shownChargingFrames": 8,
+            "ownerEndTick": 1033,
+            "firstObservedEndTick": 1051,
+            "delayTicks": 18,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0--1-stick-face",
+            "observer": 1,
+            "ownerSeat": 0,
+            "shownChargingFrames": 8,
+            "ownerEndTick": 1182,
+            "firstObservedEndTick": 1197,
+            "delayTicks": 15,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0--1-stick-face",
+            "observer": 2,
+            "ownerSeat": 0,
+            "shownChargingFrames": 8,
+            "ownerEndTick": 1182,
+            "firstObservedEndTick": 1197,
+            "delayTicks": 15,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0--1-stick-face",
+            "observer": 3,
+            "ownerSeat": 0,
+            "shownChargingFrames": 8,
+            "ownerEndTick": 1182,
+            "firstObservedEndTick": 1199,
+            "delayTicks": 17,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0--1-stick-stick",
+            "observer": 1,
+            "ownerSeat": 0,
+            "shownChargingFrames": 6,
+            "ownerEndTick": 1316,
+            "firstObservedEndTick": 1340,
+            "delayTicks": 24,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0--1-stick-stick",
+            "observer": 2,
+            "ownerSeat": 0,
+            "shownChargingFrames": 8,
+            "ownerEndTick": 1316,
+            "firstObservedEndTick": 1338,
+            "delayTicks": 22,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0--1-stick-stick",
+            "observer": 3,
+            "ownerSeat": 0,
+            "shownChargingFrames": 7,
+            "ownerEndTick": 1316,
+            "firstObservedEndTick": 1338,
+            "delayTicks": 22,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0--1-face-face",
+            "observer": 1,
+            "ownerSeat": 0,
+            "shownChargingFrames": 9,
+            "ownerEndTick": 1457,
+            "firstObservedEndTick": 1478,
+            "delayTicks": 21,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0--1-face-face",
+            "observer": 2,
+            "ownerSeat": 0,
+            "shownChargingFrames": 7,
+            "ownerEndTick": 1457,
+            "firstObservedEndTick": 1477,
+            "delayTicks": 20,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0--1-face-face",
+            "observer": 3,
+            "ownerSeat": 0,
+            "shownChargingFrames": 8,
+            "ownerEndTick": 1457,
+            "firstObservedEndTick": 1476,
+            "delayTicks": 19,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0--1-face-stick",
+            "observer": 1,
+            "ownerSeat": 0,
+            "shownChargingFrames": 7,
+            "ownerEndTick": 1603,
+            "firstObservedEndTick": 1621,
+            "delayTicks": 18,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0--1-face-stick",
+            "observer": 2,
+            "ownerSeat": 0,
+            "shownChargingFrames": 9,
+            "ownerEndTick": 1603,
+            "firstObservedEndTick": 1619,
+            "delayTicks": 16,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0--1-face-stick",
+            "observer": 3,
+            "ownerSeat": 0,
+            "shownChargingFrames": 7,
+            "ownerEndTick": 1603,
+            "firstObservedEndTick": 1619,
+            "delayTicks": 16,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3-1-stick-face",
+            "observer": 0,
+            "ownerSeat": 3,
+            "shownChargingFrames": 8,
+            "ownerEndTick": 1740,
+            "firstObservedEndTick": 1753,
+            "delayTicks": 13,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3-1-stick-face",
+            "observer": 1,
+            "ownerSeat": 3,
+            "shownChargingFrames": 6,
+            "ownerEndTick": 1740,
+            "firstObservedEndTick": 1752,
+            "delayTicks": 12,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3-1-stick-face",
+            "observer": 2,
+            "ownerSeat": 3,
+            "shownChargingFrames": 9,
+            "ownerEndTick": 1740,
+            "firstObservedEndTick": 1754,
+            "delayTicks": 14,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3-1-stick-stick",
+            "observer": 0,
+            "ownerSeat": 3,
+            "shownChargingFrames": 6,
+            "ownerEndTick": 1880,
+            "firstObservedEndTick": 1891,
+            "delayTicks": 11,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3-1-stick-stick",
+            "observer": 1,
+            "ownerSeat": 3,
+            "shownChargingFrames": 6,
+            "ownerEndTick": 1880,
+            "firstObservedEndTick": 1892,
+            "delayTicks": 12,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3-1-stick-stick",
+            "observer": 2,
+            "ownerSeat": 3,
+            "shownChargingFrames": 6,
+            "ownerEndTick": 1880,
+            "firstObservedEndTick": 1892,
+            "delayTicks": 12,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3-1-face-face",
+            "observer": 0,
+            "ownerSeat": 3,
+            "shownChargingFrames": 8,
+            "ownerEndTick": 2020,
+            "firstObservedEndTick": 2039,
+            "delayTicks": 19,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3-1-face-face",
+            "observer": 1,
+            "ownerSeat": 3,
+            "shownChargingFrames": 7,
+            "ownerEndTick": 2020,
+            "firstObservedEndTick": 2034,
+            "delayTicks": 14,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3-1-face-face",
+            "observer": 2,
+            "ownerSeat": 3,
+            "shownChargingFrames": 7,
+            "ownerEndTick": 2020,
+            "firstObservedEndTick": 2033,
+            "delayTicks": 13,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3-1-face-stick",
+            "observer": 0,
+            "ownerSeat": 3,
+            "shownChargingFrames": 7,
+            "ownerEndTick": 2176,
+            "firstObservedEndTick": 2193,
+            "delayTicks": 17,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3-1-face-stick",
+            "observer": 1,
+            "ownerSeat": 3,
+            "shownChargingFrames": 10,
+            "ownerEndTick": 2176,
+            "firstObservedEndTick": 2193,
+            "delayTicks": 17,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3-1-face-stick",
+            "observer": 2,
+            "ownerSeat": 3,
+            "shownChargingFrames": 10,
+            "ownerEndTick": 2176,
+            "firstObservedEndTick": 2192,
+            "delayTicks": 16,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3--1-stick-face",
+            "observer": 0,
+            "ownerSeat": 3,
+            "shownChargingFrames": 7,
+            "ownerEndTick": 2316,
+            "firstObservedEndTick": 2333,
+            "delayTicks": 17,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3--1-stick-face",
+            "observer": 1,
+            "ownerSeat": 3,
+            "shownChargingFrames": 7,
+            "ownerEndTick": 2316,
+            "firstObservedEndTick": 2333,
+            "delayTicks": 17,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3--1-stick-face",
+            "observer": 2,
+            "ownerSeat": 3,
+            "shownChargingFrames": 8,
+            "ownerEndTick": 2316,
+            "firstObservedEndTick": 2329,
+            "delayTicks": 13,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3--1-stick-stick",
+            "observer": 0,
+            "ownerSeat": 3,
+            "shownChargingFrames": 5,
+            "ownerEndTick": 2446,
+            "firstObservedEndTick": 2462,
+            "delayTicks": 16,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3--1-stick-stick",
+            "observer": 1,
+            "ownerSeat": 3,
+            "shownChargingFrames": 6,
+            "ownerEndTick": 2446,
+            "firstObservedEndTick": 2463,
+            "delayTicks": 17,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3--1-stick-stick",
+            "observer": 2,
+            "ownerSeat": 3,
+            "shownChargingFrames": 6,
+            "ownerEndTick": 2446,
+            "firstObservedEndTick": 2463,
+            "delayTicks": 17,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3--1-face-face",
+            "observer": 0,
+            "ownerSeat": 3,
+            "shownChargingFrames": 7,
+            "ownerEndTick": 2582,
+            "firstObservedEndTick": 2607,
+            "delayTicks": 25,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3--1-face-face",
+            "observer": 1,
+            "ownerSeat": 3,
+            "shownChargingFrames": 6,
+            "ownerEndTick": 2582,
+            "firstObservedEndTick": 2596,
+            "delayTicks": 14,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3--1-face-face",
+            "observer": 2,
+            "ownerSeat": 3,
+            "shownChargingFrames": 7,
+            "ownerEndTick": 2582,
+            "firstObservedEndTick": 2597,
+            "delayTicks": 15,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3--1-face-stick",
+            "observer": 0,
+            "ownerSeat": 3,
+            "shownChargingFrames": 9,
+            "ownerEndTick": 2732,
+            "firstObservedEndTick": 2752,
+            "delayTicks": 20,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3--1-face-stick",
+            "observer": 1,
+            "ownerSeat": 3,
+            "shownChargingFrames": 8,
+            "ownerEndTick": 2732,
+            "firstObservedEndTick": 2753,
+            "delayTicks": 21,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3--1-face-stick",
+            "observer": 2,
+            "ownerSeat": 3,
+            "shownChargingFrames": 7,
+            "ownerEndTick": 2732,
+            "firstObservedEndTick": 2753,
+            "delayTicks": 21,
+            "premature": [],
+            "passed": true
+          }
+        ],
+        "errors": []
+      },
+      "controls": {
+        "checked": 98,
+        "unaccepted": []
+      },
+      "convergence": {
+        "passed": true,
+        "tick": 2895,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "receiptAttempts": {
+        "accepted": 9485,
+        "duplicate": 96,
+        "too-future": 174,
+        "too-old": 16
+      },
+      "rejectedEdges": [],
+      "recoveries": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "participants": [
+        {
+          "id": "player_1796400115701_f3i8si",
+          "characterId": "zane-corvo"
+        },
+        {
+          "id": "player_1796400115706_jrpsev",
+          "characterId": "velvet-reply"
+        },
+        {
+          "id": "player_1796400115708_yw5rzn",
+          "characterId": "all-rounder"
+        },
+        {
+          "id": "player_1796400115713_qyxplr",
+          "characterId": "loopy"
+        }
+      ]
+    },
+    {
+      "name": "charge-2p17",
+      "path": "test-results-charge-runtime-fix-2026-12-04/charge-2p17",
+      "rawPassed": true,
+      "network": {
+        "seed": 17,
+        "uplinks": [
+          80,
+          20
+        ],
+        "packetDelay": true,
+        "uplinkAtServer": true,
+        "jitterScale": 1,
+        "replayDirections": false,
+        "adaptiveLead": true
+      },
+      "checks": [
+        {
+          "name": "charge-s0-1-stick-face",
+          "seat": 0,
+          "facing": 1,
+          "owner": "stick",
+          "first": "face",
+          "before": 37,
+          "middle": 43,
+          "firstAt": 16543.399999999907
+        },
+        {
+          "name": "charge-s0-1-stick-stick",
+          "seat": 0,
+          "facing": 1,
+          "owner": "stick",
+          "first": "stick",
+          "before": 37,
+          "middle": 39,
+          "firstAt": 18872.700000000186
+        },
+        {
+          "name": "charge-s0-1-face-face",
+          "seat": 0,
+          "facing": 1,
+          "owner": "face",
+          "first": "face",
+          "before": 36,
+          "middle": 37,
+          "firstAt": 21077.299999999814
+        },
+        {
+          "name": "charge-s0-1-face-stick",
+          "seat": 0,
+          "facing": 1,
+          "owner": "face",
+          "first": "stick",
+          "before": 37,
+          "middle": 43,
+          "firstAt": 23439.5
+        },
+        {
+          "name": "charge-s0--1-stick-face",
+          "seat": 0,
+          "facing": -1,
+          "owner": "stick",
+          "first": "face",
+          "before": 36,
+          "middle": 42,
+          "firstAt": 25655.5
+        },
+        {
+          "name": "charge-s0--1-stick-stick",
+          "seat": 0,
+          "facing": -1,
+          "owner": "stick",
+          "first": "stick",
+          "before": 38,
+          "middle": 39,
+          "firstAt": 27986.399999999907
+        },
+        {
+          "name": "charge-s0--1-face-face",
+          "seat": 0,
+          "facing": -1,
+          "owner": "face",
+          "first": "face",
+          "before": 37,
+          "middle": 41,
+          "firstAt": 30306.799999999814
+        },
+        {
+          "name": "charge-s0--1-face-stick",
+          "seat": 0,
+          "facing": -1,
+          "owner": "face",
+          "first": "stick",
+          "before": 36,
+          "middle": 40,
+          "firstAt": 32587.600000000093
+        },
+        {
+          "name": "charge-s1-1-stick-face",
+          "seat": 1,
+          "facing": 1,
+          "owner": "stick",
+          "first": "face",
+          "before": 39,
+          "middle": 47,
+          "firstAt": 33057.200000000186
+        },
+        {
+          "name": "charge-s1-1-stick-stick",
+          "seat": 1,
+          "facing": 1,
+          "owner": "stick",
+          "first": "stick",
+          "before": 36,
+          "middle": 38,
+          "firstAt": 35376.39999999991
+        },
+        {
+          "name": "charge-s1-1-face-face",
+          "seat": 1,
+          "facing": 1,
+          "owner": "face",
+          "first": "face",
+          "before": 37,
+          "middle": 39,
+          "firstAt": 37678.200000000186
+        },
+        {
+          "name": "charge-s1-1-face-stick",
+          "seat": 1,
+          "facing": 1,
+          "owner": "face",
+          "first": "stick",
+          "before": 37,
+          "middle": 45,
+          "firstAt": 40062.799999999814
+        },
+        {
+          "name": "charge-s1--1-stick-face",
+          "seat": 1,
+          "facing": -1,
+          "owner": "stick",
+          "first": "face",
+          "before": 39,
+          "middle": 46,
+          "firstAt": 42339.39999999991
+        },
+        {
+          "name": "charge-s1--1-stick-stick",
+          "seat": 1,
+          "facing": -1,
+          "owner": "stick",
+          "first": "stick",
+          "before": 38,
+          "middle": 40,
+          "firstAt": 44688
+        },
+        {
+          "name": "charge-s1--1-face-face",
+          "seat": 1,
+          "facing": -1,
+          "owner": "face",
+          "first": "face",
+          "before": 38,
+          "middle": 41,
+          "firstAt": 47000.5
+        },
+        {
+          "name": "charge-s1--1-face-stick",
+          "seat": 1,
+          "facing": -1,
+          "owner": "face",
+          "first": "stick",
+          "before": 37,
+          "middle": 43,
+          "firstAt": 49358.5
+        }
+      ],
+      "semantics": {
+        "passed": true,
+        "trials": [
+          {
+            "name": "charge-s0-1-stick-face",
+            "owner": "stick",
+            "first": "face",
+            "maxCharge": 45,
+            "releases": [
+              {
+                "source": "face",
+                "expected": "continue",
+                "tick": 566,
+                "seq": 566,
+                "entry": {
+                  "charge": 39,
+                  "source": "stick",
+                  "frame": 40,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 40,
+                  "source": "stick",
+                  "frame": 41,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": true,
+                "valid": true
+              },
+              {
+                "source": "stick",
+                "expected": "stop",
+                "tick": 572,
+                "seq": 572,
+                "entry": {
+                  "charge": 45,
+                  "source": "stick",
+                  "frame": 46,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 45,
+                  "source": "released",
+                  "frame": 47,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s0-1-stick-stick",
+            "owner": "stick",
+            "first": "stick",
+            "maxCharge": 39,
+            "releases": [
+              {
+                "source": "stick",
+                "expected": "stop",
+                "tick": 704,
+                "seq": 704,
+                "entry": {
+                  "charge": 39,
+                  "source": "stick",
+                  "frame": 40,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 39,
+                  "source": "released",
+                  "frame": 41,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              },
+              {
+                "source": "face",
+                "expected": "continue",
+                "tick": 710,
+                "seq": 710,
+                "entry": {
+                  "charge": 39,
+                  "source": "released",
+                  "frame": 46,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 39,
+                  "source": "released",
+                  "frame": 47,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s0-1-face-face",
+            "owner": "face",
+            "first": "face",
+            "maxCharge": 37,
+            "releases": [
+              {
+                "source": "face",
+                "expected": "stop",
+                "tick": 836,
+                "seq": 836,
+                "entry": {
+                  "charge": 37,
+                  "source": "face",
+                  "frame": 38,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 37,
+                  "source": "released",
+                  "frame": 39,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              },
+              {
+                "source": "stick",
+                "expected": "continue",
+                "tick": 844,
+                "seq": 844,
+                "entry": {
+                  "charge": 37,
+                  "source": "released",
+                  "frame": 46,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 37,
+                  "source": "released",
+                  "frame": 47,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s0-1-face-stick",
+            "owner": "face",
+            "first": "stick",
+            "maxCharge": 45,
+            "releases": [
+              {
+                "source": "stick",
+                "expected": "continue",
+                "tick": 978,
+                "seq": 978,
+                "entry": {
+                  "charge": 39,
+                  "source": "face",
+                  "frame": 40,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 40,
+                  "source": "face",
+                  "frame": 41,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": true,
+                "valid": true
+              },
+              {
+                "source": "face",
+                "expected": "stop",
+                "tick": 984,
+                "seq": 984,
+                "entry": {
+                  "charge": 45,
+                  "source": "face",
+                  "frame": 46,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 45,
+                  "source": "released",
+                  "frame": 47,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s0--1-stick-face",
+            "owner": "stick",
+            "first": "face",
+            "maxCharge": 45,
+            "releases": [
+              {
+                "source": "face",
+                "expected": "continue",
+                "tick": 1113,
+                "seq": 1113,
+                "entry": {
+                  "charge": 39,
+                  "source": "stick",
+                  "frame": 40,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 40,
+                  "source": "stick",
+                  "frame": 41,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": true,
+                "valid": true
+              },
+              {
+                "source": "stick",
+                "expected": "stop",
+                "tick": 1119,
+                "seq": 1119,
+                "entry": {
+                  "charge": 45,
+                  "source": "stick",
+                  "frame": 46,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 45,
+                  "source": "released",
+                  "frame": 47,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s0--1-stick-stick",
+            "owner": "stick",
+            "first": "stick",
+            "maxCharge": 39,
+            "releases": [
+              {
+                "source": "stick",
+                "expected": "stop",
+                "tick": 1251,
+                "seq": 1251,
+                "entry": {
+                  "charge": 39,
+                  "source": "stick",
+                  "frame": 40,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 39,
+                  "source": "released",
+                  "frame": 41,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              },
+              {
+                "source": "face",
+                "expected": "continue",
+                "tick": 1259,
+                "seq": 1259,
+                "entry": {
+                  "charge": 39,
+                  "source": "released",
+                  "frame": 48,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 39,
+                  "source": "released",
+                  "frame": 49,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s0--1-face-face",
+            "owner": "face",
+            "first": "face",
+            "maxCharge": 41,
+            "releases": [
+              {
+                "source": "face",
+                "expected": "stop",
+                "tick": 1392,
+                "seq": 1392,
+                "entry": {
+                  "charge": 41,
+                  "source": "face",
+                  "frame": 42,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 41,
+                  "source": "released",
+                  "frame": 43,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              },
+              {
+                "source": "stick",
+                "expected": "continue",
+                "tick": 1397,
+                "seq": 1397,
+                "entry": {
+                  "charge": 41,
+                  "source": "released",
+                  "frame": 47,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 41,
+                  "source": "released",
+                  "frame": 48,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s0--1-face-stick",
+            "owner": "face",
+            "first": "stick",
+            "maxCharge": 44,
+            "releases": [
+              {
+                "source": "stick",
+                "expected": "continue",
+                "tick": 1527,
+                "seq": 1527,
+                "entry": {
+                  "charge": 37,
+                  "source": "face",
+                  "frame": 38,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 38,
+                  "source": "face",
+                  "frame": 39,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": true,
+                "valid": true
+              },
+              {
+                "source": "face",
+                "expected": "stop",
+                "tick": 1534,
+                "seq": 1534,
+                "entry": {
+                  "charge": 44,
+                  "source": "face",
+                  "frame": 45,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 44,
+                  "source": "released",
+                  "frame": 46,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s1-1-stick-face",
+            "owner": "stick",
+            "first": "face",
+            "maxCharge": 49,
+            "releases": [
+              {
+                "source": "face",
+                "expected": "continue",
+                "tick": 1661,
+                "seq": 1661,
+                "entry": {
+                  "charge": 40,
+                  "source": "stick",
+                  "frame": 41,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 41,
+                  "source": "stick",
+                  "frame": 42,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": true,
+                "valid": true
+              },
+              {
+                "source": "stick",
+                "expected": "stop",
+                "tick": 1670,
+                "seq": 1670,
+                "entry": {
+                  "charge": 49,
+                  "source": "stick",
+                  "frame": 50,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 49,
+                  "source": "released",
+                  "frame": 51,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s1-1-stick-stick",
+            "owner": "stick",
+            "first": "stick",
+            "maxCharge": 38,
+            "releases": [
+              {
+                "source": "stick",
+                "expected": "stop",
+                "tick": 1801,
+                "seq": 1801,
+                "entry": {
+                  "charge": 38,
+                  "source": "stick",
+                  "frame": 39,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 38,
+                  "source": "released",
+                  "frame": 40,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              },
+              {
+                "source": "face",
+                "expected": "continue",
+                "tick": 1809,
+                "seq": 1809,
+                "entry": {
+                  "charge": 38,
+                  "source": "released",
+                  "frame": 47,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 38,
+                  "source": "released",
+                  "frame": 48,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s1-1-face-face",
+            "owner": "face",
+            "first": "face",
+            "maxCharge": 39,
+            "releases": [
+              {
+                "source": "face",
+                "expected": "stop",
+                "tick": 1940,
+                "seq": 1940,
+                "entry": {
+                  "charge": 39,
+                  "source": "face",
+                  "frame": 40,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 39,
+                  "source": "released",
+                  "frame": 41,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              },
+              {
+                "source": "stick",
+                "expected": "continue",
+                "tick": 1947,
+                "seq": 1947,
+                "entry": {
+                  "charge": 39,
+                  "source": "released",
+                  "frame": 47,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 39,
+                  "source": "released",
+                  "frame": 48,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s1-1-face-stick",
+            "owner": "face",
+            "first": "stick",
+            "maxCharge": 46,
+            "releases": [
+              {
+                "source": "stick",
+                "expected": "continue",
+                "tick": 2082,
+                "seq": 2082,
+                "entry": {
+                  "charge": 39,
+                  "source": "face",
+                  "frame": 40,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 40,
+                  "source": "face",
+                  "frame": 41,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": true,
+                "valid": true
+              },
+              {
+                "source": "face",
+                "expected": "stop",
+                "tick": 2089,
+                "seq": 2089,
+                "entry": {
+                  "charge": 46,
+                  "source": "face",
+                  "frame": 47,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 46,
+                  "source": "released",
+                  "frame": 48,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s1--1-stick-face",
+            "owner": "stick",
+            "first": "face",
+            "maxCharge": 50,
+            "releases": [
+              {
+                "source": "face",
+                "expected": "continue",
+                "tick": 2219,
+                "seq": 2219,
+                "entry": {
+                  "charge": 41,
+                  "source": "stick",
+                  "frame": 42,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 42,
+                  "source": "stick",
+                  "frame": 43,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": true,
+                "valid": true
+              },
+              {
+                "source": "stick",
+                "expected": "stop",
+                "tick": 2228,
+                "seq": 2228,
+                "entry": {
+                  "charge": 50,
+                  "source": "stick",
+                  "frame": 51,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 50,
+                  "source": "released",
+                  "frame": 52,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s1--1-stick-stick",
+            "owner": "stick",
+            "first": "stick",
+            "maxCharge": 40,
+            "releases": [
+              {
+                "source": "stick",
+                "expected": "stop",
+                "tick": 2360,
+                "seq": 2360,
+                "entry": {
+                  "charge": 40,
+                  "source": "stick",
+                  "frame": 41,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 40,
+                  "source": "released",
+                  "frame": 42,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              },
+              {
+                "source": "face",
+                "expected": "continue",
+                "tick": 2367,
+                "seq": 2367,
+                "entry": {
+                  "charge": 40,
+                  "source": "released",
+                  "frame": 48,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 40,
+                  "source": "released",
+                  "frame": 49,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s1--1-face-face",
+            "owner": "face",
+            "first": "face",
+            "maxCharge": 41,
+            "releases": [
+              {
+                "source": "face",
+                "expected": "stop",
+                "tick": 2500,
+                "seq": 2500,
+                "entry": {
+                  "charge": 41,
+                  "source": "face",
+                  "frame": 42,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 41,
+                  "source": "released",
+                  "frame": 43,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              },
+              {
+                "source": "stick",
+                "expected": "continue",
+                "tick": 2505,
+                "seq": 2505,
+                "entry": {
+                  "charge": 41,
+                  "source": "released",
+                  "frame": 47,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 41,
+                  "source": "released",
+                  "frame": 48,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s1--1-face-stick",
+            "owner": "face",
+            "first": "stick",
+            "maxCharge": 45,
+            "releases": [
+              {
+                "source": "stick",
+                "expected": "continue",
+                "tick": 2640,
+                "seq": 2640,
+                "entry": {
+                  "charge": 38,
+                  "source": "face",
+                  "frame": 39,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 39,
+                  "source": "face",
+                  "frame": 40,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": true,
+                "valid": true
+              },
+              {
+                "source": "face",
+                "expected": "stop",
+                "tick": 2647,
+                "seq": 2647,
+                "entry": {
+                  "charge": 45,
+                  "source": "face",
+                  "frame": 46,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 45,
+                  "source": "released",
+                  "frame": 47,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          }
+        ],
+        "errors": []
+      },
+      "observers": {
+        "passed": true,
+        "views": [
+          {
+            "name": "charge-s0-1-stick-face",
+            "observer": 1,
+            "ownerSeat": 0,
+            "shownChargingFrames": 17,
+            "ownerEndTick": 572,
+            "firstObservedEndTick": 585,
+            "delayTicks": 13,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0-1-stick-stick",
+            "observer": 1,
+            "ownerSeat": 0,
+            "shownChargingFrames": 15,
+            "ownerEndTick": 704,
+            "firstObservedEndTick": 724,
+            "delayTicks": 20,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0-1-face-face",
+            "observer": 1,
+            "ownerSeat": 0,
+            "shownChargingFrames": 13,
+            "ownerEndTick": 836,
+            "firstObservedEndTick": 837,
+            "delayTicks": 1,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0-1-face-stick",
+            "observer": 1,
+            "ownerSeat": 0,
+            "shownChargingFrames": 15,
+            "ownerEndTick": 984,
+            "firstObservedEndTick": 984,
+            "delayTicks": 0,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0--1-stick-face",
+            "observer": 1,
+            "ownerSeat": 0,
+            "shownChargingFrames": 17,
+            "ownerEndTick": 1119,
+            "firstObservedEndTick": 1128,
+            "delayTicks": 9,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0--1-stick-stick",
+            "observer": 1,
+            "ownerSeat": 0,
+            "shownChargingFrames": 13,
+            "ownerEndTick": 1251,
+            "firstObservedEndTick": 1254,
+            "delayTicks": 3,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0--1-face-face",
+            "observer": 1,
+            "ownerSeat": 0,
+            "shownChargingFrames": 15,
+            "ownerEndTick": 1392,
+            "firstObservedEndTick": 1395,
+            "delayTicks": 3,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0--1-face-stick",
+            "observer": 1,
+            "ownerSeat": 0,
+            "shownChargingFrames": 14,
+            "ownerEndTick": 1534,
+            "firstObservedEndTick": 1537,
+            "delayTicks": 3,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s1-1-stick-face",
+            "observer": 0,
+            "ownerSeat": 1,
+            "shownChargingFrames": 15,
+            "ownerEndTick": 1670,
+            "firstObservedEndTick": 1685,
+            "delayTicks": 15,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s1-1-stick-stick",
+            "observer": 0,
+            "ownerSeat": 1,
+            "shownChargingFrames": 15,
+            "ownerEndTick": 1801,
+            "firstObservedEndTick": 1820,
+            "delayTicks": 19,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s1-1-face-face",
+            "observer": 0,
+            "ownerSeat": 1,
+            "shownChargingFrames": 16,
+            "ownerEndTick": 1940,
+            "firstObservedEndTick": 1960,
+            "delayTicks": 20,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s1-1-face-stick",
+            "observer": 0,
+            "ownerSeat": 1,
+            "shownChargingFrames": 13,
+            "ownerEndTick": 2089,
+            "firstObservedEndTick": 2101,
+            "delayTicks": 12,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s1--1-stick-face",
+            "observer": 0,
+            "ownerSeat": 1,
+            "shownChargingFrames": 17,
+            "ownerEndTick": 2228,
+            "firstObservedEndTick": 2249,
+            "delayTicks": 21,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s1--1-stick-stick",
+            "observer": 0,
+            "ownerSeat": 1,
+            "shownChargingFrames": 14,
+            "ownerEndTick": 2360,
+            "firstObservedEndTick": 2378,
+            "delayTicks": 18,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s1--1-face-face",
+            "observer": 0,
+            "ownerSeat": 1,
+            "shownChargingFrames": 16,
+            "ownerEndTick": 2500,
+            "firstObservedEndTick": 2518,
+            "delayTicks": 18,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s1--1-face-stick",
+            "observer": 0,
+            "ownerSeat": 1,
+            "shownChargingFrames": 15,
+            "ownerEndTick": 2647,
+            "firstObservedEndTick": 2663,
+            "delayTicks": 16,
+            "premature": [],
+            "passed": true
+          }
+        ],
+        "errors": []
+      },
+      "controls": {
+        "checked": 99,
+        "unaccepted": []
+      },
+      "convergence": {
+        "passed": true,
+        "tick": 2764,
+        "clients": 2,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "receiptAttempts": {
+        "accepted": 4404,
+        "duplicate": 97,
+        "too-future": 44,
+        "too-old": 6
+      },
+      "rejectedEdges": [],
+      "recoveries": [
+        [],
+        []
+      ],
+      "participants": [
+        {
+          "id": "player_1796400175712_vpeds3",
+          "characterId": "zane-corvo"
+        },
+        {
+          "id": "player_1796400175723_tas0ea",
+          "characterId": "velvet-reply"
+        }
+      ]
+    },
+    {
+      "name": "charge-3p86",
+      "path": "test-results-charge-runtime-fix-2026-12-04/charge-3p86",
+      "rawPassed": true,
+      "network": {
+        "seed": 86,
+        "uplinks": [
+          80,
+          20,
+          20
+        ],
+        "packetDelay": true,
+        "uplinkAtServer": true,
+        "jitterScale": 1,
+        "replayDirections": false,
+        "adaptiveLead": true
+      },
+      "checks": [
+        {
+          "name": "charge-s0-1-stick-face",
+          "seat": 0,
+          "facing": 1,
+          "owner": "stick",
+          "first": "face",
+          "before": 36,
+          "middle": 44,
+          "firstAt": 19233.399999999907
+        },
+        {
+          "name": "charge-s0-1-stick-stick",
+          "seat": 0,
+          "facing": 1,
+          "owner": "stick",
+          "first": "stick",
+          "before": 36,
+          "middle": 37,
+          "firstAt": 21530.19999999972
+        },
+        {
+          "name": "charge-s0-1-face-face",
+          "seat": 0,
+          "facing": 1,
+          "owner": "face",
+          "first": "face",
+          "before": 38,
+          "middle": 39,
+          "firstAt": 23880.899999999907
+        },
+        {
+          "name": "charge-s0-1-face-stick",
+          "seat": 0,
+          "facing": 1,
+          "owner": "face",
+          "first": "stick",
+          "before": 36,
+          "middle": 42,
+          "firstAt": 26163.399999999907
+        },
+        {
+          "name": "charge-s0--1-stick-face",
+          "seat": 0,
+          "facing": -1,
+          "owner": "stick",
+          "first": "face",
+          "before": 38,
+          "middle": 45,
+          "firstAt": 28445.69999999972
+        },
+        {
+          "name": "charge-s0--1-stick-stick",
+          "seat": 0,
+          "facing": -1,
+          "owner": "stick",
+          "first": "stick",
+          "before": 40,
+          "middle": 41,
+          "firstAt": 30841.399999999907
+        },
+        {
+          "name": "charge-s0--1-face-face",
+          "seat": 0,
+          "facing": -1,
+          "owner": "face",
+          "first": "face",
+          "before": 40,
+          "middle": 44,
+          "firstAt": 33136.10000000009
+        },
+        {
+          "name": "charge-s0--1-face-stick",
+          "seat": 0,
+          "facing": -1,
+          "owner": "face",
+          "first": "stick",
+          "before": 40,
+          "middle": 48,
+          "firstAt": 35556.299999999814
+        },
+        {
+          "name": "charge-s2-1-stick-face",
+          "seat": 2,
+          "facing": 1,
+          "owner": "stick",
+          "first": "face",
+          "before": 36,
+          "middle": 45,
+          "firstAt": 34471
+        },
+        {
+          "name": "charge-s2-1-stick-stick",
+          "seat": 2,
+          "facing": 1,
+          "owner": "stick",
+          "first": "stick",
+          "before": 37,
+          "middle": 40,
+          "firstAt": 36820.60000000009
+        },
+        {
+          "name": "charge-s2-1-face-face",
+          "seat": 2,
+          "facing": 1,
+          "owner": "face",
+          "first": "face",
+          "before": 38,
+          "middle": 41,
+          "firstAt": 39138.10000000009
+        },
+        {
+          "name": "charge-s2-1-face-stick",
+          "seat": 2,
+          "facing": 1,
+          "owner": "face",
+          "first": "stick",
+          "before": 38,
+          "middle": 45,
+          "firstAt": 41484.10000000009
+        },
+        {
+          "name": "charge-s2--1-stick-face",
+          "seat": 2,
+          "facing": -1,
+          "owner": "stick",
+          "first": "face",
+          "before": 38,
+          "middle": 45,
+          "firstAt": 43736.200000000186
+        },
+        {
+          "name": "charge-s2--1-stick-stick",
+          "seat": 2,
+          "facing": -1,
+          "owner": "stick",
+          "first": "stick",
+          "before": 37,
+          "middle": 38,
+          "firstAt": 46075.89999999991
+        },
+        {
+          "name": "charge-s2--1-face-face",
+          "seat": 2,
+          "facing": -1,
+          "owner": "face",
+          "first": "face",
+          "before": 39,
+          "middle": 43,
+          "firstAt": 48382.89999999991
+        },
+        {
+          "name": "charge-s2--1-face-stick",
+          "seat": 2,
+          "facing": -1,
+          "owner": "face",
+          "first": "stick",
+          "before": 36,
+          "middle": 42,
+          "firstAt": 50650.799999999814
+        }
+      ],
+      "semantics": {
+        "passed": true,
+        "trials": [
+          {
+            "name": "charge-s0-1-stick-face",
+            "owner": "stick",
+            "first": "face",
+            "maxCharge": 45,
+            "releases": [
+              {
+                "source": "face",
+                "expected": "continue",
+                "tick": 583,
+                "seq": 583,
+                "entry": {
+                  "charge": 40,
+                  "source": "stick",
+                  "frame": 41,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 41,
+                  "source": "stick",
+                  "frame": 42,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": true,
+                "valid": true
+              },
+              {
+                "source": "stick",
+                "expected": "stop",
+                "tick": 588,
+                "seq": 588,
+                "entry": {
+                  "charge": 45,
+                  "source": "stick",
+                  "frame": 46,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 45,
+                  "source": "released",
+                  "frame": 47,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s0-1-stick-stick",
+            "owner": "stick",
+            "first": "stick",
+            "maxCharge": 37,
+            "releases": [
+              {
+                "source": "stick",
+                "expected": "stop",
+                "tick": 718,
+                "seq": 718,
+                "entry": {
+                  "charge": 37,
+                  "source": "stick",
+                  "frame": 38,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 37,
+                  "source": "released",
+                  "frame": 39,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              },
+              {
+                "source": "face",
+                "expected": "continue",
+                "tick": 726,
+                "seq": 726,
+                "entry": {
+                  "charge": 37,
+                  "source": "released",
+                  "frame": 46,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 37,
+                  "source": "released",
+                  "frame": 47,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s0-1-face-face",
+            "owner": "face",
+            "first": "face",
+            "maxCharge": 39,
+            "releases": [
+              {
+                "source": "face",
+                "expected": "stop",
+                "tick": 859,
+                "seq": 859,
+                "entry": {
+                  "charge": 39,
+                  "source": "face",
+                  "frame": 40,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 39,
+                  "source": "released",
+                  "frame": 41,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              },
+              {
+                "source": "stick",
+                "expected": "continue",
+                "tick": 868,
+                "seq": 868,
+                "entry": {
+                  "charge": 39,
+                  "source": "released",
+                  "frame": 49,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 39,
+                  "source": "released",
+                  "frame": 50,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s0-1-face-stick",
+            "owner": "face",
+            "first": "stick",
+            "maxCharge": 43,
+            "releases": [
+              {
+                "source": "stick",
+                "expected": "continue",
+                "tick": 996,
+                "seq": 996,
+                "entry": {
+                  "charge": 37,
+                  "source": "face",
+                  "frame": 38,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 38,
+                  "source": "face",
+                  "frame": 39,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": true,
+                "valid": true
+              },
+              {
+                "source": "face",
+                "expected": "stop",
+                "tick": 1002,
+                "seq": 1002,
+                "entry": {
+                  "charge": 43,
+                  "source": "face",
+                  "frame": 44,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 43,
+                  "source": "released",
+                  "frame": 45,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s0--1-stick-face",
+            "owner": "stick",
+            "first": "face",
+            "maxCharge": 47,
+            "releases": [
+              {
+                "source": "face",
+                "expected": "continue",
+                "tick": 1133,
+                "seq": 1133,
+                "entry": {
+                  "charge": 39,
+                  "source": "stick",
+                  "frame": 40,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 40,
+                  "source": "stick",
+                  "frame": 41,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": true,
+                "valid": true
+              },
+              {
+                "source": "stick",
+                "expected": "stop",
+                "tick": 1141,
+                "seq": 1141,
+                "entry": {
+                  "charge": 47,
+                  "source": "stick",
+                  "frame": 48,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 47,
+                  "source": "released",
+                  "frame": 49,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s0--1-stick-stick",
+            "owner": "stick",
+            "first": "stick",
+            "maxCharge": 41,
+            "releases": [
+              {
+                "source": "stick",
+                "expected": "stop",
+                "tick": 1277,
+                "seq": 1277,
+                "entry": {
+                  "charge": 41,
+                  "source": "stick",
+                  "frame": 42,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 41,
+                  "source": "released",
+                  "frame": 43,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              },
+              {
+                "source": "face",
+                "expected": "continue",
+                "tick": 1283,
+                "seq": 1283,
+                "entry": {
+                  "charge": 41,
+                  "source": "released",
+                  "frame": 48,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 41,
+                  "source": "released",
+                  "frame": 49,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s0--1-face-face",
+            "owner": "face",
+            "first": "face",
+            "maxCharge": 44,
+            "releases": [
+              {
+                "source": "face",
+                "expected": "stop",
+                "tick": 1417,
+                "seq": 1417,
+                "entry": {
+                  "charge": 44,
+                  "source": "face",
+                  "frame": 45,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 44,
+                  "source": "released",
+                  "frame": 46,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              },
+              {
+                "source": "stick",
+                "expected": "continue",
+                "tick": 1424,
+                "seq": 1424,
+                "entry": {
+                  "charge": 44,
+                  "source": "released",
+                  "frame": 52,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 44,
+                  "source": "released",
+                  "frame": 53,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s0--1-face-stick",
+            "owner": "face",
+            "first": "stick",
+            "maxCharge": 51,
+            "releases": [
+              {
+                "source": "stick",
+                "expected": "continue",
+                "tick": 1560,
+                "seq": 1560,
+                "entry": {
+                  "charge": 42,
+                  "source": "face",
+                  "frame": 43,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 43,
+                  "source": "face",
+                  "frame": 44,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": true,
+                "valid": true
+              },
+              {
+                "source": "face",
+                "expected": "stop",
+                "tick": 1569,
+                "seq": 1569,
+                "entry": {
+                  "charge": 51,
+                  "source": "face",
+                  "frame": 52,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 51,
+                  "source": "released",
+                  "frame": 53,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s2-1-stick-face",
+            "owner": "stick",
+            "first": "face",
+            "maxCharge": 46,
+            "releases": [
+              {
+                "source": "face",
+                "expected": "continue",
+                "tick": 1699,
+                "seq": 1699,
+                "entry": {
+                  "charge": 42,
+                  "source": "stick",
+                  "frame": 43,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 43,
+                  "source": "stick",
+                  "frame": 44,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": true,
+                "valid": true
+              },
+              {
+                "source": "stick",
+                "expected": "stop",
+                "tick": 1703,
+                "seq": 1703,
+                "entry": {
+                  "charge": 46,
+                  "source": "stick",
+                  "frame": 47,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 46,
+                  "source": "released",
+                  "frame": 48,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s2-1-stick-stick",
+            "owner": "stick",
+            "first": "stick",
+            "maxCharge": 40,
+            "releases": [
+              {
+                "source": "stick",
+                "expected": "stop",
+                "tick": 1837,
+                "seq": 1837,
+                "entry": {
+                  "charge": 40,
+                  "source": "stick",
+                  "frame": 41,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 40,
+                  "source": "released",
+                  "frame": 42,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              },
+              {
+                "source": "face",
+                "expected": "continue",
+                "tick": 1847,
+                "seq": 1847,
+                "entry": {
+                  "charge": 40,
+                  "source": "released",
+                  "frame": 51,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 40,
+                  "source": "released",
+                  "frame": 52,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s2-1-face-face",
+            "owner": "face",
+            "first": "face",
+            "maxCharge": 41,
+            "releases": [
+              {
+                "source": "face",
+                "expected": "stop",
+                "tick": 1978,
+                "seq": 1978,
+                "entry": {
+                  "charge": 41,
+                  "source": "face",
+                  "frame": 42,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 41,
+                  "source": "released",
+                  "frame": 43,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              },
+              {
+                "source": "stick",
+                "expected": "continue",
+                "tick": 1983,
+                "seq": 1983,
+                "entry": {
+                  "charge": 41,
+                  "source": "released",
+                  "frame": 47,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 41,
+                  "source": "released",
+                  "frame": 48,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s2-1-face-stick",
+            "owner": "face",
+            "first": "stick",
+            "maxCharge": 45,
+            "releases": [
+              {
+                "source": "stick",
+                "expected": "continue",
+                "tick": 2117,
+                "seq": 2117,
+                "entry": {
+                  "charge": 40,
+                  "source": "face",
+                  "frame": 41,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 41,
+                  "source": "face",
+                  "frame": 42,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": true,
+                "valid": true
+              },
+              {
+                "source": "face",
+                "expected": "stop",
+                "tick": 2122,
+                "seq": 2122,
+                "entry": {
+                  "charge": 45,
+                  "source": "face",
+                  "frame": 46,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 45,
+                  "source": "released",
+                  "frame": 47,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s2--1-stick-face",
+            "owner": "stick",
+            "first": "face",
+            "maxCharge": 47,
+            "releases": [
+              {
+                "source": "face",
+                "expected": "continue",
+                "tick": 2254,
+                "seq": 2254,
+                "entry": {
+                  "charge": 41,
+                  "source": "stick",
+                  "frame": 42,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 42,
+                  "source": "stick",
+                  "frame": 43,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": true,
+                "valid": true
+              },
+              {
+                "source": "stick",
+                "expected": "stop",
+                "tick": 2260,
+                "seq": 2260,
+                "entry": {
+                  "charge": 47,
+                  "source": "stick",
+                  "frame": 48,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 47,
+                  "source": "released",
+                  "frame": 49,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s2--1-stick-stick",
+            "owner": "stick",
+            "first": "stick",
+            "maxCharge": 38,
+            "releases": [
+              {
+                "source": "stick",
+                "expected": "stop",
+                "tick": 2392,
+                "seq": 2392,
+                "entry": {
+                  "charge": 38,
+                  "source": "stick",
+                  "frame": 39,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 38,
+                  "source": "released",
+                  "frame": 40,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              },
+              {
+                "source": "face",
+                "expected": "continue",
+                "tick": 2398,
+                "seq": 2398,
+                "entry": {
+                  "charge": 38,
+                  "source": "released",
+                  "frame": 45,
+                  "move": "FORWARD_SMASH"
+                },
+                "applied": {
+                  "charge": 38,
+                  "source": "released",
+                  "frame": 46,
+                  "move": "FORWARD_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s2--1-face-face",
+            "owner": "face",
+            "first": "face",
+            "maxCharge": 43,
+            "releases": [
+              {
+                "source": "face",
+                "expected": "stop",
+                "tick": 2532,
+                "seq": 2532,
+                "entry": {
+                  "charge": 43,
+                  "source": "face",
+                  "frame": 44,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 43,
+                  "source": "released",
+                  "frame": 45,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              },
+              {
+                "source": "stick",
+                "expected": "continue",
+                "tick": 2540,
+                "seq": 2540,
+                "entry": {
+                  "charge": 43,
+                  "source": "released",
+                  "frame": 52,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 43,
+                  "source": "released",
+                  "frame": 53,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          },
+          {
+            "name": "charge-s2--1-face-stick",
+            "owner": "face",
+            "first": "stick",
+            "maxCharge": 43,
+            "releases": [
+              {
+                "source": "stick",
+                "expected": "continue",
+                "tick": 2667,
+                "seq": 2667,
+                "entry": {
+                  "charge": 37,
+                  "source": "face",
+                  "frame": 38,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 38,
+                  "source": "face",
+                  "frame": 39,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": true,
+                "valid": true
+              },
+              {
+                "source": "face",
+                "expected": "stop",
+                "tick": 2673,
+                "seq": 2673,
+                "entry": {
+                  "charge": 43,
+                  "source": "face",
+                  "frame": 44,
+                  "move": "UP_SMASH"
+                },
+                "applied": {
+                  "charge": 43,
+                  "source": "released",
+                  "frame": 45,
+                  "move": "UP_SMASH",
+                  "state": "ATTACK",
+                  "active": false,
+                  "hit": false
+                },
+                "ownerHeld": false,
+                "valid": true
+              }
+            ]
+          }
+        ],
+        "errors": []
+      },
+      "observers": {
+        "passed": true,
+        "views": [
+          {
+            "name": "charge-s0-1-stick-face",
+            "observer": 1,
+            "ownerSeat": 0,
+            "shownChargingFrames": 11,
+            "ownerEndTick": 588,
+            "firstObservedEndTick": 602,
+            "delayTicks": 14,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0-1-stick-face",
+            "observer": 2,
+            "ownerSeat": 0,
+            "shownChargingFrames": 9,
+            "ownerEndTick": 588,
+            "firstObservedEndTick": 598,
+            "delayTicks": 10,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0-1-stick-stick",
+            "observer": 1,
+            "ownerSeat": 0,
+            "shownChargingFrames": 10,
+            "ownerEndTick": 718,
+            "firstObservedEndTick": 735,
+            "delayTicks": 17,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0-1-stick-stick",
+            "observer": 2,
+            "ownerSeat": 0,
+            "shownChargingFrames": 11,
+            "ownerEndTick": 718,
+            "firstObservedEndTick": 741,
+            "delayTicks": 23,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0-1-face-face",
+            "observer": 1,
+            "ownerSeat": 0,
+            "shownChargingFrames": 10,
+            "ownerEndTick": 859,
+            "firstObservedEndTick": 876,
+            "delayTicks": 17,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0-1-face-face",
+            "observer": 2,
+            "ownerSeat": 0,
+            "shownChargingFrames": 11,
+            "ownerEndTick": 859,
+            "firstObservedEndTick": 876,
+            "delayTicks": 17,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0-1-face-stick",
+            "observer": 1,
+            "ownerSeat": 0,
+            "shownChargingFrames": 8,
+            "ownerEndTick": 1002,
+            "firstObservedEndTick": 1017,
+            "delayTicks": 15,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0-1-face-stick",
+            "observer": 2,
+            "ownerSeat": 0,
+            "shownChargingFrames": 11,
+            "ownerEndTick": 1002,
+            "firstObservedEndTick": 1016,
+            "delayTicks": 14,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0--1-stick-face",
+            "observer": 1,
+            "ownerSeat": 0,
+            "shownChargingFrames": 12,
+            "ownerEndTick": 1141,
+            "firstObservedEndTick": 1158,
+            "delayTicks": 17,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0--1-stick-face",
+            "observer": 2,
+            "ownerSeat": 0,
+            "shownChargingFrames": 11,
+            "ownerEndTick": 1141,
+            "firstObservedEndTick": 1155,
+            "delayTicks": 14,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0--1-stick-stick",
+            "observer": 1,
+            "ownerSeat": 0,
+            "shownChargingFrames": 10,
+            "ownerEndTick": 1277,
+            "firstObservedEndTick": 1289,
+            "delayTicks": 12,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0--1-stick-stick",
+            "observer": 2,
+            "ownerSeat": 0,
+            "shownChargingFrames": 8,
+            "ownerEndTick": 1277,
+            "firstObservedEndTick": 1291,
+            "delayTicks": 14,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0--1-face-face",
+            "observer": 1,
+            "ownerSeat": 0,
+            "shownChargingFrames": 10,
+            "ownerEndTick": 1417,
+            "firstObservedEndTick": 1436,
+            "delayTicks": 19,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0--1-face-face",
+            "observer": 2,
+            "ownerSeat": 0,
+            "shownChargingFrames": 10,
+            "ownerEndTick": 1417,
+            "firstObservedEndTick": 1439,
+            "delayTicks": 22,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0--1-face-stick",
+            "observer": 1,
+            "ownerSeat": 0,
+            "shownChargingFrames": 10,
+            "ownerEndTick": 1569,
+            "firstObservedEndTick": 1580,
+            "delayTicks": 11,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0--1-face-stick",
+            "observer": 2,
+            "ownerSeat": 0,
+            "shownChargingFrames": 11,
+            "ownerEndTick": 1569,
+            "firstObservedEndTick": 1586,
+            "delayTicks": 17,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s2-1-stick-face",
+            "observer": 0,
+            "ownerSeat": 2,
+            "shownChargingFrames": 12,
+            "ownerEndTick": 1703,
+            "firstObservedEndTick": 1723,
+            "delayTicks": 20,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s2-1-stick-face",
+            "observer": 1,
+            "ownerSeat": 2,
+            "shownChargingFrames": 10,
+            "ownerEndTick": 1703,
+            "firstObservedEndTick": 1716,
+            "delayTicks": 13,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s2-1-stick-stick",
+            "observer": 0,
+            "ownerSeat": 2,
+            "shownChargingFrames": 10,
+            "ownerEndTick": 1837,
+            "firstObservedEndTick": 1857,
+            "delayTicks": 20,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s2-1-stick-stick",
+            "observer": 1,
+            "ownerSeat": 2,
+            "shownChargingFrames": 9,
+            "ownerEndTick": 1837,
+            "firstObservedEndTick": 1854,
+            "delayTicks": 17,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s2-1-face-face",
+            "observer": 0,
+            "ownerSeat": 2,
+            "shownChargingFrames": 11,
+            "ownerEndTick": 1978,
+            "firstObservedEndTick": 2001,
+            "delayTicks": 23,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s2-1-face-face",
+            "observer": 1,
+            "ownerSeat": 2,
+            "shownChargingFrames": 11,
+            "ownerEndTick": 1978,
+            "firstObservedEndTick": 1994,
+            "delayTicks": 16,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s2-1-face-stick",
+            "observer": 0,
+            "ownerSeat": 2,
+            "shownChargingFrames": 10,
+            "ownerEndTick": 2122,
+            "firstObservedEndTick": 2146,
+            "delayTicks": 24,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s2-1-face-stick",
+            "observer": 1,
+            "ownerSeat": 2,
+            "shownChargingFrames": 11,
+            "ownerEndTick": 2122,
+            "firstObservedEndTick": 2139,
+            "delayTicks": 17,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s2--1-stick-face",
+            "observer": 0,
+            "ownerSeat": 2,
+            "shownChargingFrames": 12,
+            "ownerEndTick": 2260,
+            "firstObservedEndTick": 2281,
+            "delayTicks": 21,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s2--1-stick-face",
+            "observer": 1,
+            "ownerSeat": 2,
+            "shownChargingFrames": 10,
+            "ownerEndTick": 2260,
+            "firstObservedEndTick": 2274,
+            "delayTicks": 14,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s2--1-stick-stick",
+            "observer": 0,
+            "ownerSeat": 2,
+            "shownChargingFrames": 10,
+            "ownerEndTick": 2392,
+            "firstObservedEndTick": 2421,
+            "delayTicks": 29,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s2--1-stick-stick",
+            "observer": 1,
+            "ownerSeat": 2,
+            "shownChargingFrames": 11,
+            "ownerEndTick": 2392,
+            "firstObservedEndTick": 2415,
+            "delayTicks": 23,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s2--1-face-face",
+            "observer": 0,
+            "ownerSeat": 2,
+            "shownChargingFrames": 10,
+            "ownerEndTick": 2532,
+            "firstObservedEndTick": 2552,
+            "delayTicks": 20,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s2--1-face-face",
+            "observer": 1,
+            "ownerSeat": 2,
+            "shownChargingFrames": 10,
+            "ownerEndTick": 2532,
+            "firstObservedEndTick": 2546,
+            "delayTicks": 14,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s2--1-face-stick",
+            "observer": 0,
+            "ownerSeat": 2,
+            "shownChargingFrames": 11,
+            "ownerEndTick": 2673,
+            "firstObservedEndTick": 2694,
+            "delayTicks": 21,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s2--1-face-stick",
+            "observer": 1,
+            "ownerSeat": 2,
+            "shownChargingFrames": 11,
+            "ownerEndTick": 2673,
+            "firstObservedEndTick": 2687,
+            "delayTicks": 14,
+            "premature": [],
+            "passed": true
+          }
+        ],
+        "errors": []
+      },
+      "controls": {
+        "checked": 97,
+        "unaccepted": []
+      },
+      "convergence": {
+        "passed": true,
+        "tick": 2813,
+        "clients": 3,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "receiptAttempts": {
+        "accepted": 6808,
+        "duplicate": 93,
+        "too-future": 73,
+        "too-old": 19
+      },
+      "rejectedEdges": [
+        {
+          "hadAck": true,
+          "time": 16976.223275,
+          "wallTimeMs": 1796400243497.2095,
+          "owner": "player_1796400232308_byjg4a",
+          "tick": 411,
+          "seq": 411,
+          "pressed": 16,
+          "released": 0,
+          "receivedDuring": "initial-stall",
+          "serverTick": 398,
+          "ok": false,
+          "result": "too-future",
+          "receiptAgeTicks": -13,
+          "sampledPhase": "outside-workload",
+          "recovered": true
+        }
+      ],
+      "recoveries": [
+        [],
+        [],
+        []
+      ],
+      "participants": [
+        {
+          "id": "player_1796400232308_byjg4a",
+          "characterId": "zane-corvo"
+        },
+        {
+          "id": "player_1796400232313_86kxyi",
+          "characterId": "velvet-reply"
+        },
+        {
+          "id": "player_1796400232316_sebphp",
+          "characterId": "all-rounder"
+        }
+      ]
+    },
+    {
+      "name": "auto-4p83",
+      "path": "test-results-charge-runtime-fix-2026-12-04/auto-4p83",
+      "rawPassed": true,
+      "network": {
+        "seed": 83,
+        "uplinks": [
+          80,
+          20,
+          20,
+          20
+        ],
+        "packetDelay": true,
+        "uplinkAtServer": true,
+        "jitterScale": 1,
+        "replayDirections": false,
+        "adaptiveLead": true
+      },
+      "checks": [
+        {
+          "name": "charge-s0-1-stick-auto",
+          "kind": "auto",
+          "seat": 0,
+          "facing": 1,
+          "owner": "stick",
+          "first": "auto"
+        },
+        {
+          "name": "charge-s0-1-face-auto",
+          "kind": "auto",
+          "seat": 0,
+          "facing": 1,
+          "owner": "face",
+          "first": "auto"
+        },
+        {
+          "name": "charge-s0--1-stick-auto",
+          "kind": "auto",
+          "seat": 0,
+          "facing": -1,
+          "owner": "stick",
+          "first": "auto"
+        },
+        {
+          "name": "charge-s0--1-face-auto",
+          "kind": "auto",
+          "seat": 0,
+          "facing": -1,
+          "owner": "face",
+          "first": "auto"
+        },
+        {
+          "name": "charge-s3-1-stick-auto",
+          "kind": "auto",
+          "seat": 3,
+          "facing": 1,
+          "owner": "stick",
+          "first": "auto"
+        },
+        {
+          "name": "charge-s3-1-face-auto",
+          "kind": "auto",
+          "seat": 3,
+          "facing": 1,
+          "owner": "face",
+          "first": "auto"
+        },
+        {
+          "name": "charge-s3--1-stick-auto",
+          "kind": "auto",
+          "seat": 3,
+          "facing": -1,
+          "owner": "stick",
+          "first": "auto"
+        },
+        {
+          "name": "charge-s3--1-face-auto",
+          "kind": "auto",
+          "seat": 3,
+          "facing": -1,
+          "owner": "face",
+          "first": "auto"
+        }
+      ],
+      "semantics": {
+        "passed": true,
+        "trials": [
+          {
+            "name": "charge-s0-1-stick-auto",
+            "owner": "stick",
+            "kind": "auto",
+            "maxCharge": 60,
+            "active": true,
+            "idleHeld": true
+          },
+          {
+            "name": "charge-s0-1-face-auto",
+            "owner": "face",
+            "kind": "auto",
+            "maxCharge": 60,
+            "active": true,
+            "idleHeld": true
+          },
+          {
+            "name": "charge-s0--1-stick-auto",
+            "owner": "stick",
+            "kind": "auto",
+            "maxCharge": 60,
+            "active": true,
+            "idleHeld": true
+          },
+          {
+            "name": "charge-s0--1-face-auto",
+            "owner": "face",
+            "kind": "auto",
+            "maxCharge": 60,
+            "active": true,
+            "idleHeld": true
+          },
+          {
+            "name": "charge-s3-1-stick-auto",
+            "owner": "stick",
+            "kind": "auto",
+            "maxCharge": 60,
+            "active": true,
+            "idleHeld": true
+          },
+          {
+            "name": "charge-s3-1-face-auto",
+            "owner": "face",
+            "kind": "auto",
+            "maxCharge": 60,
+            "active": true,
+            "idleHeld": true
+          },
+          {
+            "name": "charge-s3--1-stick-auto",
+            "owner": "stick",
+            "kind": "auto",
+            "maxCharge": 60,
+            "active": true,
+            "idleHeld": true
+          },
+          {
+            "name": "charge-s3--1-face-auto",
+            "owner": "face",
+            "kind": "auto",
+            "maxCharge": 60,
+            "active": true,
+            "idleHeld": true
+          }
+        ],
+        "errors": []
+      },
+      "observers": {
+        "passed": true,
+        "views": [
+          {
+            "name": "charge-s0-1-stick-auto",
+            "observer": 1,
+            "ownerSeat": 0,
+            "shownChargingFrames": 9,
+            "ownerEndTick": 666,
+            "firstObservedEndTick": 669,
+            "delayTicks": 3,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0-1-stick-auto",
+            "observer": 2,
+            "ownerSeat": 0,
+            "shownChargingFrames": 9,
+            "ownerEndTick": 666,
+            "firstObservedEndTick": 673,
+            "delayTicks": 7,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0-1-stick-auto",
+            "observer": 3,
+            "ownerSeat": 0,
+            "shownChargingFrames": 6,
+            "ownerEndTick": 666,
+            "firstObservedEndTick": 669,
+            "delayTicks": 3,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0-1-face-auto",
+            "observer": 1,
+            "ownerSeat": 0,
+            "shownChargingFrames": 8,
+            "ownerEndTick": 822,
+            "firstObservedEndTick": 822,
+            "delayTicks": 0,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0-1-face-auto",
+            "observer": 2,
+            "ownerSeat": 0,
+            "shownChargingFrames": 9,
+            "ownerEndTick": 822,
+            "firstObservedEndTick": 825,
+            "delayTicks": 3,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0-1-face-auto",
+            "observer": 3,
+            "ownerSeat": 0,
+            "shownChargingFrames": 6,
+            "ownerEndTick": 822,
+            "firstObservedEndTick": 822,
+            "delayTicks": 0,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0--1-stick-auto",
+            "observer": 1,
+            "ownerSeat": 0,
+            "shownChargingFrames": 8,
+            "ownerEndTick": 981,
+            "firstObservedEndTick": 982,
+            "delayTicks": 1,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0--1-stick-auto",
+            "observer": 2,
+            "ownerSeat": 0,
+            "shownChargingFrames": 8,
+            "ownerEndTick": 981,
+            "firstObservedEndTick": 985,
+            "delayTicks": 4,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0--1-stick-auto",
+            "observer": 3,
+            "ownerSeat": 0,
+            "shownChargingFrames": 7,
+            "ownerEndTick": 981,
+            "firstObservedEndTick": 982,
+            "delayTicks": 1,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0--1-face-auto",
+            "observer": 1,
+            "ownerSeat": 0,
+            "shownChargingFrames": 7,
+            "ownerEndTick": 1134,
+            "firstObservedEndTick": 1137,
+            "delayTicks": 3,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0--1-face-auto",
+            "observer": 2,
+            "ownerSeat": 0,
+            "shownChargingFrames": 9,
+            "ownerEndTick": 1134,
+            "firstObservedEndTick": 1140,
+            "delayTicks": 6,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s0--1-face-auto",
+            "observer": 3,
+            "ownerSeat": 0,
+            "shownChargingFrames": 7,
+            "ownerEndTick": 1134,
+            "firstObservedEndTick": 1135,
+            "delayTicks": 1,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3-1-stick-auto",
+            "observer": 0,
+            "ownerSeat": 3,
+            "shownChargingFrames": 4,
+            "ownerEndTick": 1321,
+            "firstObservedEndTick": 1322,
+            "delayTicks": 1,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3-1-stick-auto",
+            "observer": 1,
+            "ownerSeat": 3,
+            "shownChargingFrames": 4,
+            "ownerEndTick": 1321,
+            "firstObservedEndTick": 1325,
+            "delayTicks": 4,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3-1-stick-auto",
+            "observer": 2,
+            "ownerSeat": 3,
+            "shownChargingFrames": 5,
+            "ownerEndTick": 1321,
+            "firstObservedEndTick": 1333,
+            "delayTicks": 12,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3-1-face-auto",
+            "observer": 0,
+            "ownerSeat": 3,
+            "shownChargingFrames": 2,
+            "ownerEndTick": 1513,
+            "firstObservedEndTick": 1518,
+            "delayTicks": 5,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3-1-face-auto",
+            "observer": 1,
+            "ownerSeat": 3,
+            "shownChargingFrames": 3,
+            "ownerEndTick": 1513,
+            "firstObservedEndTick": 1524,
+            "delayTicks": 11,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3-1-face-auto",
+            "observer": 2,
+            "ownerSeat": 3,
+            "shownChargingFrames": 2,
+            "ownerEndTick": 1513,
+            "firstObservedEndTick": 1518,
+            "delayTicks": 5,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3--1-stick-auto",
+            "observer": 0,
+            "ownerSeat": 3,
+            "shownChargingFrames": 5,
+            "ownerEndTick": 1703,
+            "firstObservedEndTick": 1704,
+            "delayTicks": 1,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3--1-stick-auto",
+            "observer": 1,
+            "ownerSeat": 3,
+            "shownChargingFrames": 6,
+            "ownerEndTick": 1703,
+            "firstObservedEndTick": 1704,
+            "delayTicks": 1,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3--1-stick-auto",
+            "observer": 2,
+            "ownerSeat": 3,
+            "shownChargingFrames": 5,
+            "ownerEndTick": 1703,
+            "firstObservedEndTick": 1714,
+            "delayTicks": 11,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3--1-face-auto",
+            "observer": 0,
+            "ownerSeat": 3,
+            "shownChargingFrames": 8,
+            "ownerEndTick": 1856,
+            "firstObservedEndTick": 1859,
+            "delayTicks": 3,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3--1-face-auto",
+            "observer": 1,
+            "ownerSeat": 3,
+            "shownChargingFrames": 9,
+            "ownerEndTick": 1856,
+            "firstObservedEndTick": 1861,
+            "delayTicks": 5,
+            "premature": [],
+            "passed": true
+          },
+          {
+            "name": "charge-s3--1-face-auto",
+            "observer": 2,
+            "ownerSeat": 3,
+            "shownChargingFrames": 8,
+            "ownerEndTick": 1856,
+            "firstObservedEndTick": 1859,
+            "delayTicks": 3,
+            "premature": [],
+            "passed": true
+          }
+        ],
+        "errors": []
+      },
+      "controls": {
+        "checked": 49,
+        "unaccepted": []
+      },
+      "convergence": {
+        "passed": true,
+        "tick": 1976,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "receiptAttempts": {
+        "accepted": 5983,
+        "duplicate": 55,
+        "too-future": 62,
+        "too-old": 6
+      },
+      "rejectedEdges": [],
+      "recoveries": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "participants": [
+        {
+          "id": "player_1796400292985_nmc0hd",
+          "characterId": "zane-corvo"
+        },
+        {
+          "id": "player_1796400292990_thy1bj",
+          "characterId": "velvet-reply"
+        },
+        {
+          "id": "player_1796400292992_x5404l",
+          "characterId": "all-rounder"
+        },
+        {
+          "id": "player_1796400292997_x4fs6n",
+          "characterId": "loopy"
+        }
+      ]
+    }
+  ],
+  "reliability": {
+    "path": "test-results-charge-runtime-fix-2026-12-04/cross-pair-reliability",
+    "rawPassed": true,
+    "checks": 36,
+    "expectedContacts": 58,
+    "controls": {
+      "checked": 670,
+      "unaccepted": []
+    },
+    "hitlag": {
+      "passed": true,
+      "completed": 8,
+      "failed": 0,
+      "unavailable": 0,
+      "expectedArms": 8,
+      "views": [
+        {
+          "arms": [
+            {
+              "id": "r0-s0-heavy0-actor0",
+              "phase": "r0-s0-heavy0",
+              "stage": 3,
+              "completed": true,
+              "unavailable": false,
+              "reason": "completed",
+              "frozenSamples": 4,
+              "observations": [
+                {
+                  "tick": 1806,
+                  "seq": 1807,
+                  "head": 1806,
+                  "hitlag": 17,
+                  "pressed": 0,
+                  "released": 0
+                },
+                {
+                  "tick": 1807,
+                  "seq": 1808,
+                  "head": 1807,
+                  "hitlag": 16,
+                  "pressed": 64,
+                  "released": 0
+                },
+                {
+                  "tick": 1808,
+                  "seq": 1809,
+                  "head": 1808,
+                  "hitlag": 15,
+                  "pressed": 0,
+                  "released": 64
+                },
+                {
+                  "tick": 1810,
+                  "seq": 1811,
+                  "head": 1810,
+                  "hitlag": 13,
+                  "pressed": 64,
+                  "released": 0
+                }
+              ],
+              "matched": [
+                {
+                  "head": 1807,
+                  "tick": 1807,
+                  "seq": 1808,
+                  "hitlag": 17,
+                  "postTickHitlag": 16,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                },
+                {
+                  "head": 1808,
+                  "tick": 1808,
+                  "seq": 1809,
+                  "hitlag": 16,
+                  "postTickHitlag": 15,
+                  "boundary": "command-entry",
+                  "type": "keyup",
+                  "accepted": true
+                },
+                {
+                  "head": 1810,
+                  "tick": 1810,
+                  "seq": 1811,
+                  "hitlag": 14,
+                  "postTickHitlag": 13,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                }
+              ]
+            },
+            {
+              "id": "r0-s2-heavy0-actor1",
+              "phase": "r0-s2-heavy0",
+              "stage": 3,
+              "completed": true,
+              "unavailable": false,
+              "reason": "completed",
+              "frozenSamples": 4,
+              "observations": [
+                {
+                  "tick": 3886,
+                  "seq": 3887,
+                  "head": 3886,
+                  "hitlag": 7,
+                  "pressed": 0,
+                  "released": 0
+                },
+                {
+                  "tick": 3887,
+                  "seq": 3888,
+                  "head": 3887,
+                  "hitlag": 6,
+                  "pressed": 64,
+                  "released": 0
+                },
+                {
+                  "tick": 3888,
+                  "seq": 3889,
+                  "head": 3888,
+                  "hitlag": 5,
+                  "pressed": 0,
+                  "released": 64
+                },
+                {
+                  "tick": 3889,
+                  "seq": 3890,
+                  "head": 3889,
+                  "hitlag": 4,
+                  "pressed": 64,
+                  "released": 0
+                }
+              ],
+              "matched": [
+                {
+                  "head": 3887,
+                  "tick": 3887,
+                  "seq": 3888,
+                  "hitlag": 7,
+                  "postTickHitlag": 6,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                },
+                {
+                  "head": 3888,
+                  "tick": 3888,
+                  "seq": 3889,
+                  "hitlag": 6,
+                  "postTickHitlag": 5,
+                  "boundary": "command-entry",
+                  "type": "keyup",
+                  "accepted": true
+                },
+                {
+                  "head": 3889,
+                  "tick": 3889,
+                  "seq": 3890,
+                  "hitlag": 5,
+                  "postTickHitlag": 4,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                }
+              ]
+            }
+          ],
+          "completed": 2,
+          "unavailable": 0,
+          "failed": 0
+        },
+        {
+          "arms": [
+            {
+              "id": "r1-s3-heavy0-actor1",
+              "phase": "r1-s3-heavy0",
+              "stage": 3,
+              "completed": true,
+              "unavailable": false,
+              "reason": "completed",
+              "frozenSamples": 4,
+              "observations": [
+                {
+                  "tick": 7405,
+                  "seq": 7405,
+                  "head": 7405,
+                  "hitlag": 9,
+                  "pressed": 0,
+                  "released": 0
+                },
+                {
+                  "tick": 7406,
+                  "seq": 7406,
+                  "head": 7406,
+                  "hitlag": 8,
+                  "pressed": 64,
+                  "released": 0
+                },
+                {
+                  "tick": 7407,
+                  "seq": 7407,
+                  "head": 7407,
+                  "hitlag": 7,
+                  "pressed": 0,
+                  "released": 64
+                },
+                {
+                  "tick": 7408,
+                  "seq": 7408,
+                  "head": 7408,
+                  "hitlag": 6,
+                  "pressed": 64,
+                  "released": 0
+                }
+              ],
+              "matched": [
+                {
+                  "head": 7406,
+                  "tick": 7406,
+                  "seq": 7406,
+                  "hitlag": 9,
+                  "postTickHitlag": 8,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                },
+                {
+                  "head": 7407,
+                  "tick": 7407,
+                  "seq": 7407,
+                  "hitlag": 8,
+                  "postTickHitlag": 7,
+                  "boundary": "command-entry",
+                  "type": "keyup",
+                  "accepted": true
+                },
+                {
+                  "head": 7408,
+                  "tick": 7408,
+                  "seq": 7408,
+                  "hitlag": 7,
+                  "postTickHitlag": 6,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                }
+              ]
+            },
+            {
+              "id": "r1-s1-heavy0-actor0",
+              "phase": "r1-s1-heavy0",
+              "stage": 3,
+              "completed": true,
+              "unavailable": false,
+              "reason": "completed",
+              "frozenSamples": 4,
+              "observations": [
+                {
+                  "tick": 9575,
+                  "seq": 9575,
+                  "head": 9575,
+                  "hitlag": 16,
+                  "pressed": 0,
+                  "released": 0
+                },
+                {
+                  "tick": 9576,
+                  "seq": 9576,
+                  "head": 9576,
+                  "hitlag": 15,
+                  "pressed": 64,
+                  "released": 0
+                },
+                {
+                  "tick": 9577,
+                  "seq": 9577,
+                  "head": 9577,
+                  "hitlag": 14,
+                  "pressed": 0,
+                  "released": 64
+                },
+                {
+                  "tick": 9578,
+                  "seq": 9578,
+                  "head": 9578,
+                  "hitlag": 13,
+                  "pressed": 64,
+                  "released": 0
+                }
+              ],
+              "matched": [
+                {
+                  "head": 9576,
+                  "tick": 9576,
+                  "seq": 9576,
+                  "hitlag": 16,
+                  "postTickHitlag": 15,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                },
+                {
+                  "head": 9577,
+                  "tick": 9577,
+                  "seq": 9577,
+                  "hitlag": 15,
+                  "postTickHitlag": 14,
+                  "boundary": "command-entry",
+                  "type": "keyup",
+                  "accepted": true
+                },
+                {
+                  "head": 9578,
+                  "tick": 9578,
+                  "seq": 9578,
+                  "hitlag": 14,
+                  "postTickHitlag": 13,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                }
+              ]
+            }
+          ],
+          "completed": 2,
+          "unavailable": 0,
+          "failed": 0
+        },
+        {
+          "arms": [
+            {
+              "id": "r0-s0-heavy0-actor1",
+              "phase": "r0-s0-heavy0",
+              "stage": 3,
+              "completed": true,
+              "unavailable": false,
+              "reason": "completed",
+              "frozenSamples": 4,
+              "observations": [
+                {
+                  "tick": 1815,
+                  "seq": 1815,
+                  "head": 1815,
+                  "hitlag": 8,
+                  "pressed": 0,
+                  "released": 0
+                },
+                {
+                  "tick": 1816,
+                  "seq": 1816,
+                  "head": 1816,
+                  "hitlag": 7,
+                  "pressed": 64,
+                  "released": 0
+                },
+                {
+                  "tick": 1817,
+                  "seq": 1817,
+                  "head": 1817,
+                  "hitlag": 6,
+                  "pressed": 0,
+                  "released": 64
+                },
+                {
+                  "tick": 1818,
+                  "seq": 1818,
+                  "head": 1818,
+                  "hitlag": 5,
+                  "pressed": 64,
+                  "released": 0
+                }
+              ],
+              "matched": [
+                {
+                  "head": 1816,
+                  "tick": 1816,
+                  "seq": 1816,
+                  "hitlag": 8,
+                  "postTickHitlag": 7,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                },
+                {
+                  "head": 1817,
+                  "tick": 1817,
+                  "seq": 1817,
+                  "hitlag": 7,
+                  "postTickHitlag": 6,
+                  "boundary": "command-entry",
+                  "type": "keyup",
+                  "accepted": true
+                },
+                {
+                  "head": 1818,
+                  "tick": 1818,
+                  "seq": 1818,
+                  "hitlag": 6,
+                  "postTickHitlag": 5,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                }
+              ]
+            },
+            {
+              "id": "r0-s2-heavy0-actor0",
+              "phase": "r0-s2-heavy0",
+              "stage": 3,
+              "completed": true,
+              "unavailable": false,
+              "reason": "completed",
+              "frozenSamples": 4,
+              "observations": [
+                {
+                  "tick": 3877,
+                  "seq": 3877,
+                  "head": 3877,
+                  "hitlag": 16,
+                  "pressed": 0,
+                  "released": 0
+                },
+                {
+                  "tick": 3878,
+                  "seq": 3878,
+                  "head": 3878,
+                  "hitlag": 15,
+                  "pressed": 64,
+                  "released": 0
+                },
+                {
+                  "tick": 3880,
+                  "seq": 3880,
+                  "head": 3880,
+                  "hitlag": 13,
+                  "pressed": 0,
+                  "released": 64
+                },
+                {
+                  "tick": 3881,
+                  "seq": 3881,
+                  "head": 3881,
+                  "hitlag": 12,
+                  "pressed": 64,
+                  "released": 0
+                }
+              ],
+              "matched": [
+                {
+                  "head": 3878,
+                  "tick": 3878,
+                  "seq": 3878,
+                  "hitlag": 16,
+                  "postTickHitlag": 15,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                },
+                {
+                  "head": 3880,
+                  "tick": 3880,
+                  "seq": 3880,
+                  "hitlag": 14,
+                  "postTickHitlag": 13,
+                  "boundary": "command-entry",
+                  "type": "keyup",
+                  "accepted": true
+                },
+                {
+                  "head": 3881,
+                  "tick": 3881,
+                  "seq": 3881,
+                  "hitlag": 13,
+                  "postTickHitlag": 12,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                }
+              ]
+            }
+          ],
+          "completed": 2,
+          "unavailable": 0,
+          "failed": 0
+        },
+        {
+          "arms": [
+            {
+              "id": "r1-s3-heavy0-actor0",
+              "phase": "r1-s3-heavy0",
+              "stage": 3,
+              "completed": true,
+              "unavailable": false,
+              "reason": "completed",
+              "frozenSamples": 4,
+              "observations": [
+                {
+                  "tick": 7396,
+                  "seq": 7396,
+                  "head": 7396,
+                  "hitlag": 18,
+                  "pressed": 0,
+                  "released": 0
+                },
+                {
+                  "tick": 7397,
+                  "seq": 7397,
+                  "head": 7397,
+                  "hitlag": 17,
+                  "pressed": 64,
+                  "released": 0
+                },
+                {
+                  "tick": 7398,
+                  "seq": 7398,
+                  "head": 7398,
+                  "hitlag": 16,
+                  "pressed": 0,
+                  "released": 64
+                },
+                {
+                  "tick": 7399,
+                  "seq": 7399,
+                  "head": 7399,
+                  "hitlag": 15,
+                  "pressed": 64,
+                  "released": 0
+                }
+              ],
+              "matched": [
+                {
+                  "head": 7397,
+                  "tick": 7397,
+                  "seq": 7397,
+                  "hitlag": 18,
+                  "postTickHitlag": 17,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                },
+                {
+                  "head": 7398,
+                  "tick": 7398,
+                  "seq": 7398,
+                  "hitlag": 17,
+                  "postTickHitlag": 16,
+                  "boundary": "command-entry",
+                  "type": "keyup",
+                  "accepted": true
+                },
+                {
+                  "head": 7399,
+                  "tick": 7399,
+                  "seq": 7399,
+                  "hitlag": 16,
+                  "postTickHitlag": 15,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                }
+              ]
+            },
+            {
+              "id": "r1-s1-heavy0-actor1",
+              "phase": "r1-s1-heavy0",
+              "stage": 3,
+              "completed": true,
+              "unavailable": false,
+              "reason": "completed",
+              "frozenSamples": 4,
+              "observations": [
+                {
+                  "tick": 9576,
+                  "seq": 9576,
+                  "head": 9576,
+                  "hitlag": 15,
+                  "pressed": 0,
+                  "released": 0
+                },
+                {
+                  "tick": 9577,
+                  "seq": 9577,
+                  "head": 9577,
+                  "hitlag": 14,
+                  "pressed": 64,
+                  "released": 0
+                },
+                {
+                  "tick": 9578,
+                  "seq": 9578,
+                  "head": 9578,
+                  "hitlag": 13,
+                  "pressed": 0,
+                  "released": 64
+                },
+                {
+                  "tick": 9579,
+                  "seq": 9579,
+                  "head": 9579,
+                  "hitlag": 12,
+                  "pressed": 64,
+                  "released": 0
+                }
+              ],
+              "matched": [
+                {
+                  "head": 9577,
+                  "tick": 9577,
+                  "seq": 9577,
+                  "hitlag": 15,
+                  "postTickHitlag": 14,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                },
+                {
+                  "head": 9578,
+                  "tick": 9578,
+                  "seq": 9578,
+                  "hitlag": 14,
+                  "postTickHitlag": 13,
+                  "boundary": "command-entry",
+                  "type": "keyup",
+                  "accepted": true
+                },
+                {
+                  "head": 9579,
+                  "tick": 9579,
+                  "seq": 9579,
+                  "hitlag": 13,
+                  "postTickHitlag": 12,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                }
+              ]
+            }
+          ],
+          "completed": 2,
+          "unavailable": 0,
+          "failed": 0
+        }
+      ]
+    },
+    "visual": {
+      "passed": true,
+      "missed": [],
+      "unknown": [],
+      "deferred": [
+        {
+          "seat": 2,
+          "tick": 4514,
+          "move": "JAB",
+          "ageTicks": 2,
+          "initial": 7,
+          "remaining": 5,
+          "shown": false,
+          "recoveryShown": true,
+          "geometryChanged": false,
+          "geometryDelta": {
+            "x": 0,
+            "y": 0
+          },
+          "candidateVersions": 3,
+          "classification": "available-missed"
+        }
+      ]
+    },
+    "views": [
+      {
+        "paired": {
+          "uniqueContacts": 58,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 149,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 0,
+          "overlapFrames": 0,
+          "passed": true
+        },
+        "contacts": 58,
+        "artMissing": 0,
+        "recoveries": []
+      },
+      {
+        "paired": {
+          "uniqueContacts": 58,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 149,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 0,
+          "overlapFrames": 0,
+          "passed": true
+        },
+        "contacts": 58,
+        "artMissing": 0,
+        "recoveries": []
+      },
+      {
+        "paired": {
+          "uniqueContacts": 58,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 145,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 0,
+          "overlapFrames": 0,
+          "passed": true
+        },
+        "contacts": 58,
+        "artMissing": 0,
+        "recoveries": []
+      },
+      {
+        "paired": {
+          "uniqueContacts": 58,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 147,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 0,
+          "overlapFrames": 0,
+          "passed": true
+        },
+        "contacts": 58,
+        "artMissing": 0,
+        "recoveries": []
+      }
+    ],
+    "convergence": {
+      "passed": true,
+      "tick": 14655,
+      "clients": 4,
+      "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+    },
+    "receiptAttempts": {
+      "accepted": 44899,
+      "duplicate": 680,
+      "too-future": 1301,
+      "too-old": 132
+    },
+    "rejectedEdges": [
+      {
+        "hadAck": true,
+        "time": 117205.544435,
+        "wallTimeMs": 1796400449901.492,
+        "owner": "player_1796400340202_c22v2p",
+        "tick": 6254,
+        "seq": 6254,
+        "pressed": 1,
+        "released": 0,
+        "receivedDuring": "round-1-position",
+        "serverTick": 6242,
+        "ok": false,
+        "result": "too-future",
+        "sample": {
+          "sampledConfirmed": 6209,
+          "sampleBoundary": "command-entry",
+          "queue": {
+            "before": [
+              {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "tick": 6209,
+                "seq": 6253,
+                "playerId": "player_1796400340202_c22v2p",
+                "held": 1,
+                "pressed": 1,
+                "released": 0
+              }
+            ],
+            "live": {
+              "faceAttackHeld": false,
+              "rightStickHeld": false,
+              "tick": 6209,
+              "seq": 6254,
+              "playerId": "player_1796400340202_c22v2p",
+              "held": 1,
+              "pressed": 0,
+              "released": 0
+            },
+            "taken": {
+              "faceAttackHeld": false,
+              "rightStickHeld": false,
+              "tick": 6209,
+              "seq": 6253,
+              "playerId": "player_1796400340202_c22v2p",
+              "held": 1,
+              "pressed": 1,
+              "released": 0
+            },
+            "after": []
+          },
+          "sampledEntryHitlag": 0,
+          "sampledState": "WALK",
+          "sampledHitlag": 0,
+          "sampledHead": 6254,
+          "sampledAt": 113061.8999999999,
+          "sampleWallMs": 1796400449754.9,
+          "serverEstimate": 6246,
+          "issuedLead": 8,
+          "playerId": "player_1796400340202_c22v2p",
+          "tick": 6254,
+          "seq": 6254,
+          "phase": "round-1-position",
+          "pressed": 1,
+          "released": 0,
+          "held": 1,
+          "faceAttackHeld": false,
+          "rightStickHeld": false
+        },
+        "receiptAgeTicks": -12,
+        "sampledPhase": "round-1-position",
+        "recovered": true
+      }
+    ]
+  },
+  "response": {
+    "path": "test-results-charge-runtime-fix-2026-12-04/response-4p",
+    "passed": true,
+    "checks": 15,
+    "results": [
+      {
+        "seat": 0,
+        "phase": "startup",
+        "action": "Move",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 14210.80000000028,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 311.6999999997206,
+        "responseAfterCanonicalMs": 64.79999999981374,
+        "passed": true
+      },
+      {
+        "seat": 0,
+        "phase": "resume",
+        "action": "Attack",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 17312.100000000093,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 342,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "startup",
+        "action": "Jump",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 12191.099999999627,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 259,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "resume",
+        "action": "Shield",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 15386.399999999907,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 388,
+        "responseAfterCanonicalMs": 40.5,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-Move",
+        "action": "Move",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 18004.899999999907,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 352.20000000018626,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-Jump",
+        "action": "Jump",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 20654.799999999814,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 355.39999999990687,
+        "responseAfterCanonicalMs": 25.600000000093132,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-Attack",
+        "action": "Attack",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 23250.799999999814,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 353.10000000009313,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-Shield",
+        "action": "Shield",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 26251.299999999814,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 762.7000000001863,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "paused-reconnect-resume",
+        "action": "Shield",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 28753.69999999972,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 360.59999999962747,
+        "responseAfterCanonicalMs": 20.899999999906868,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-held-Move",
+        "action": "Move",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 32504.19999999972,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 353.5,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 2,
+        "phase": "startup",
+        "action": "Attack",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 10496.299999999814,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 309.3000000002794,
+        "responseAfterCanonicalMs": 62.8000000002794,
+        "passed": true
+      },
+      {
+        "seat": 2,
+        "phase": "resume",
+        "action": "Move",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 13602.899999999907,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 361.09999999962747,
+        "responseAfterCanonicalMs": 19.799999999813735,
+        "passed": true
+      },
+      {
+        "seat": 3,
+        "phase": "startup",
+        "action": "Shield",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 9245.799999999814,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 645.2000000001863,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 3,
+        "phase": "resume",
+        "action": "Jump",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 12312.19999999972,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 722.6999999997206,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-held-live-Attack",
+        "action": "Attack",
+        "modeAtKey": "canonical",
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 2.8999999999068677,
+        "responseAfterCanonicalMs": 2.8999999999068677,
+        "passed": true
+      }
+    ],
+    "pausedTapLeaked": false,
+    "convergence": {
+      "passed": true,
+      "tick": 1014
+    }
+  },
+  "gateHashes": {
+    "scripts/bench/available-hitlag-gate.cjs": "1495a9171b2e715f1f8b3e38a00ed90b0a46ae842c8a5bd9be7714ba12eb5590",
+    "scripts/bench/canonical-combat-analysis.cjs": "9658db5defaca9433164ce0f951debe8a0d35fff779143b5e86e0529ed802327",
+    "scripts/bench/canonical-sustained-analysis.cjs": "dffce02a3a5e14e987f51807ab027c2bcbbf9c108cf38902a6756ab47142c130",
+    "scripts/bench/canonical-hitlag-input-analysis.cjs": "334b865bf9b8edcdbb141db9424d73e2c287da95560dd8566fe7930b84cf060f",
+    "scripts/bench/canonical-control-analysis.cjs": "2225372c1cbe1611e63d4923b72a371b783f0b110bb6957a7b8229f3a1c4c6f9"
+  },
+  "limits": [
+    "Representative online forward/up smashes using simulated axes and native keyboard; local engine charge tests cover all ten fighters and side/up/down axes.",
+    "Observer end delay is measured in canonical presented ticks, not a hardware-to-display wall-clock measurement.",
+    "One deferred hitlag recovery is retained in the reliability visual report.",
+    "Buffered startup responses above 50ms remain separate from fresh live response.",
+    "Native GPU/controllers, independent-machine WAN, fresh-page recovery and controlled staging remain open."
+  ],
+  "unchangedGates": {
+    "scripts/bench/available-hitlag-gate.cjs": true,
+    "scripts/bench/canonical-combat-analysis.cjs": true,
+    "scripts/bench/canonical-sustained-analysis.cjs": true,
+    "scripts/bench/canonical-hitlag-input-analysis.cjs": true,
+    "scripts/bench/canonical-control-analysis.cjs": true
+  },
+  "preFixObserver": {
+    "path": "test-results-charge-qualified-2026-12-04/charge-2p17",
+    "phase": "charge-s0--1-stick-face",
+    "observer": 1,
+    "renderedHeadTick": 1119,
+    "source": "released",
+    "charge": 41,
+    "actualOwnerReleaseTick": 1121,
+    "ownerSamples": [
+      {
+        "tick": 1118,
+        "rightStickHeld": true,
+        "entryCharge": 42,
+        "appliedCharge": 43,
+        "source": "stick"
+      },
+      {
+        "tick": 1121,
+        "rightStickHeld": false,
+        "entryCharge": 45,
+        "appliedCharge": 45,
+        "source": "released"
+      }
+    ]
+  },
+  "retainedRuns": [
+    "test-results-charge-baseline-4p83-2026-12-04",
+    "test-results-charge-qualified-2026-12-04",
+    "test-results-charge-final-2026-12-04"
+  ],
+  "summary": {
+    "releaseTrials": 48,
+    "exactSourceReleases": 96,
+    "fullChargeTrials": 8,
+    "observerTrials": 120,
+    "prematureObserverReleases": 0,
+    "maxObserverLogicalEndDelay": 29,
+    "checked": 1013,
+    "passed": true
+  }
+}

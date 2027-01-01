@@ -1,12 +1,15 @@
+import { LedgeMotion } from './LedgeMotion.js';
+import type {PairedPoseCue} from '../../network/PairedPoseTimeline.js';
 import {dodgeAnimationFrame,dodgeTiming} from '@smash/engine';
 import{selectResultFrame}from'./presentationTimeline.js';
 import {footstoolFrameIndex,footstoolPoint} from './footstoolPose.js';
 import {PREPARED_LIVE_CLIPS,selectPreparedFrame,type PreparedContext} from './preparedHooks.js';
 import {getMoveDataForCharacter} from '@smash/engine';
-import {grabHoldFrameIndex,solveGrabContact} from "./contactPose.js";
-import { Assets, ImageSource, Rectangle, Sprite, Texture } from 'pixi.js';
+import {grabHoldFrameIndex,contactSockets,solveGrabContact} from "./contactPose.js";
+import { loadArtworkTexture } from '../artworkTexture.js';
+import { Rectangle, Sprite, Texture } from 'pixi.js';
 import { getCharacterStats, isPack03PilotId, isPack04FighterId, type CharacterId, type MoveId, type Pack03PilotId, type PlayerId } from '@smash/shared';
-import { selectPilotFrame, type PilotClip } from './pilotTimeline.js';
+import { REQUIRED_LIVE_CLIPS, selectPilotFrame, type PilotClip } from './pilotTimeline.js';
 export interface GrabContactContext {artId?:DojoArtId;characterId:CharacterId;state:string;frame:number;move:MoveId|null;dx:number;dy:number;facing:1|-1}
 interface Frame { scale?: number; mirrorSource?:boolean;image?:string; sockets?:Record<string,number[]>; rect: number[]; root: number[]; offsetY?: number; airRoot?: number[] }
 interface Clip { durations?:number[]; activeWindow?:[number,number]; rotationPeriod?:number; previewOnly?:boolean; mirrorSource?: boolean; image: string; scale: number; frames: Frame[] }
@@ -22,48 +25,17 @@ export interface FullBodyPilotAssets {
 }
 
 const manifestLoads = new Map<string, Promise<Manifest>>();
-const atlasPages = new Map<string, Promise<Texture>>();
-
-async function fetchAtlasPage(url: string, timeoutMs: number): Promise<Texture> {
-  const response = await fetch(url, { signal: AbortSignal.timeout(timeoutMs) });
-  if (!response.ok) throw new Error(`Atlas page unavailable (${response.status}): ${url}`);
-  const blob = await response.blob();
-  if (typeof createImageBitmap === 'function') {
-    const bitmap = await createImageBitmap(blob);
-    return new Texture({ source: new ImageSource({ resource: bitmap, scaleMode: 'linear' }) });
-  }
-
-  const objectUrl = URL.createObjectURL(blob);
-  try {
-    const image = new Image();
-    image.src = objectUrl;
-    await image.decode();
-    return new Texture({ source: new ImageSource({ resource: image, scaleMode: 'linear' }) });
-  } finally {
-    URL.revokeObjectURL(objectUrl);
-  }
-}
-
-function loadAtlasPage(url: string, timeoutMs: number): Promise<Texture> {
-  let pending = atlasPages.get(url);
-  if (!pending) {
-    // Own the fetch lifetime so a failed image cannot leave a pending Pixi worker load behind.
-    pending = fetchAtlasPage(url, timeoutMs).catch(error => {
-      atlasPages.delete(url);
-      throw error;
-    });
-    atlasPages.set(url, pending);
-  }
-  return pending;
-}
 function loadManifest(url: string): Promise<Manifest> {
   let pending = manifestLoads.get(url);
   if (!pending) {
     pending = fetch(url, { signal: AbortSignal.timeout(20_000) }).then(response => {
       if (!response.ok) throw new Error('Pilot manifest unavailable');
       return response.json() as Promise<Manifest>;
+    }).then(manifest => {
+      if (!manifest || typeof manifest !== 'object' || Array.isArray(manifest)) throw new Error('Invalid artwork manifest');
+      return manifest;
     }).catch(error => {
-      manifestLoads.delete(url);
+      if (manifestLoads.get(url) === pending) manifestLoads.delete(url);
       throw error;
     });
     manifestLoads.set(url, pending);
@@ -72,7 +44,7 @@ function loadManifest(url: string): Promise<Manifest> {
 }
 
 /** Omit the selection for the full review pack, or pass an empty selection for shared effects. */
-export async function preloadFullBodyPilot(dojo=false, selected?: readonly CharacterId[], includeEffects = true, requireIdle = false): Promise<FullBodyPilotAssets | undefined> {
+export async function preloadFullBodyPilot(dojo=false, selected?: readonly CharacterId[], includeEffects = true, requireComplete = false): Promise<FullBodyPilotAssets | undefined> {
  if(new URLSearchParams(window.location.search).get('renderer')==='legacy')return undefined;
  try {
   const pack04 = dojo && selected?.some(isPack04FighterId);
@@ -85,46 +57,83 @@ export async function preloadFullBodyPilot(dojo=false, selected?: readonly Chara
       const revisionUrl = import.meta.env.PROD ? base + 'source-revision.json' : sourceUrl;
       const [candidate, source] = await Promise.all([
         loadManifest(base + 'production/manifest.json'),
-        loadManifest(revisionUrl).catch(() => loadManifest(sourceUrl)),
+        requireComplete ? loadManifest(revisionUrl) : loadManifest(revisionUrl).catch(() => loadManifest(sourceUrl)),
       ]);
       if (candidate.version === 1 && Number.isInteger(source.revision) &&
           candidate.production?.sourceRevision === source.revision) manifest = candidate;
+      else if (requireComplete) {
+        manifestLoads.delete(base + 'production/manifest.json');
+        manifestLoads.delete(revisionUrl);
+        throw new Error('Fighter artwork revision mismatch');
+      }
     } catch (error) {
+      if (requireComplete) throw error;
       console.warn('[fighter-art-pilot] Atlas unavailable; using source sheets', error);
     }
   }
   manifest ??= await loadManifest(sourceUrl);
   const packaged = Boolean(manifest.production);
   const textureTimeoutMs=packaged?60_000:15_000;
-  const pageCache=new Map<string,Promise<Texture>>();
-  function loadPage(file: string): Promise<Texture> {
-    let promise = pageCache.get(file);
-    if (!promise) {
-      promise = packaged || dojo
-        ? loadAtlasPage(base + file, textureTimeoutMs)
-        : Assets.load<Texture>(base + file).then(texture => {
-          texture.source.scaleMode = 'linear';
-          return texture;
-        });
-      pageCache.set(file, promise);
+  const manifestUrl = packaged ? base + 'production/manifest.json' : sourceUrl;
+  const selectedManifest = manifestLoads.get(manifestUrl);
+  const invalid = (detail: string): never => {
+    // A structurally bad manifest must be replaceable on retry. Keep successful pages.
+    if (manifestLoads.get(manifestUrl) === selectedManifest) manifestLoads.delete(manifestUrl);
+    throw new Error('Invalid fighter artwork: ' + detail);
+  };
+  if (manifest.version !== 1) invalid('unsupported version');
+  const characters = manifest.characters ?? { 'all-rounder': { clips: manifest.clips } };
+  if (requireComplete) {
+    for (const id of selected ?? []) {
+      const clips = characters[id]?.clips;
+      const missing = REQUIRED_LIVE_CLIPS.find(name => {
+        const clip = clips?.[name];
+        return !clip?.frames?.length || (clip.previewOnly && !PREPARED_LIVE_CLIPS.includes(name));
+      });
+      if (missing) invalid(id + '/' + missing);
     }
-    return promise;
+  }
+  function loadPage(file: string): Promise<Texture> {
+    if (!file) invalid('missing image path');
+    return loadArtworkTexture(base + file, textureTimeoutMs);
   }
 
-  if(manifest.version!==1)throw new Error('Unsupported pilot version');
-  const characters=manifest.characters??{'all-rounder':{clips:manifest.clips}};
   const entries=await Promise.all((Object.entries(characters) as [FighterArtId,CharacterManifest][]).filter(([id])=>!selected||selected.includes(id)).map(async([characterId,character])=>{
    const clips=await Promise.all((Object.entries(character.clips) as [PilotClip,Clip][]).filter(([name,clip])=>!clip.previewOnly||PREPARED_LIVE_CLIPS.includes(name)).map(async([name,clip])=>{
-    let timer:ReturnType<typeof setTimeout>|undefined;
     try {
-     const bases=await Promise.race([Promise.all(clip.frames.map(f=>loadPage(f.image??clip.image))),new Promise<never>((_,reject)=>{timer=setTimeout(()=>reject(new Error('Pilot texture timeout')),textureTimeoutMs);})]);
-     return [name,{durations:clip.durations,activeWindow:clip.activeWindow,rotationPeriod:clip.rotationPeriod,mirrorSource:clip.mirrorSource,scale:clip.scale,frames:clip.frames.map((frame,i)=>({texture:new Texture({source:bases[i]!.source,frame:new Rectangle(frame.rect[0],frame.rect[1],frame.rect[2],frame.rect[3])}),root:frame.root,scale:frame.scale,mirrorSource:frame.mirrorSource,sockets:frame.sockets,offsetY:dojo?getCharacterStats(characterId).hurtboxRadius:frame.offsetY??28,airRoot:frame.airRoot}))}] as const;
+     if (requireComplete && (!Array.isArray(clip.frames) || !clip.frames.length ||
+         !Number.isFinite(clip.scale) || clip.scale <= 0)) invalid(characterId + '/' + name);
+     const bases = await Promise.all(clip.frames.map(frame => {
+       if (!frame) invalid(characterId + '/' + name + ' missing frame');
+       return loadPage(frame.image ?? clip.image);
+     }));
+     if (requireComplete) clip.frames.forEach((frame, index) => {
+       if (!Array.isArray(frame.rect) || frame.rect.length !== 4) invalid(characterId + '/' + name + ' crop');
+       const [x, y, w, h] = frame.rect as [number, number, number, number];
+       const source = bases[index]!.source;
+       if (![x,y,w,h].every(Number.isInteger) || x < 0 || y < 0 || w <= 0 || h <= 0 ||
+           x + w > source.width || y + h > source.height ||
+           !Number.isFinite(frame.root?.[0]) || !Number.isFinite(frame.root?.[1]) ||
+           (frame.scale !== undefined && (!Number.isFinite(frame.scale) || frame.scale <= 0))) {
+         invalid(characterId + '/' + name + ' frame ' + index);
+       }
+     });
+     return [name, {
+      durations: clip.durations, activeWindow: clip.activeWindow, rotationPeriod: clip.rotationPeriod,
+      mirrorSource: clip.mirrorSource, scale: clip.scale,
+      frames: clip.frames.map((frame, i) => ({
+       texture: new Texture({ source: bases[i]!.source, frame: new Rectangle(frame.rect[0], frame.rect[1], frame.rect[2], frame.rect[3]) }),
+       root: frame.root, scale: frame.scale, mirrorSource: frame.mirrorSource,
+       sockets: contactSockets(frame, frame.scale ?? clip.scale, characterId, name, i),
+       offsetY: dojo ? getCharacterStats(characterId).hurtboxRadius : frame.offsetY ?? 28,
+       airRoot: frame.airRoot,
+      })),
+     }] as const;
     } catch (error) {
+     if (requireComplete) throw error;
      console.warn('[fighter-art-pilot] Missing clip; using existing artwork', characterId, name, error);
-     if (requireIdle && name === 'idle') throw error;
      return null;
     }
-    finally{if(timer!==undefined)clearTimeout(timer);}
    }));
    return [characterId,Object.fromEntries(clips.filter((entry):entry is NonNullable<typeof entry>=>entry!==null))] as const;
   }));
@@ -133,7 +142,11 @@ export async function preloadFullBodyPilot(dojo=false, selected?: readonly Chara
   for(const[name,e]of Object.entries(includeEffects?manifest.effects??{}:{})){let timer:ReturnType<typeof setTimeout>|undefined;try{const bases=await Promise.race([Promise.all(e.frames.map(f=>loadPage(f.image??e.image))),new Promise<never>((_,reject)=>{timer=setTimeout(()=>reject(new Error('Effect timeout')),textureTimeoutMs);})]);effects[name]={scale:e.scale,rotation:e.rotation??0,durations:e.durations,frames:e.frames.map((f,i)=>({texture:new Texture({source:bases[i]!.source,frame:new Rectangle(...f.rect as [number,number,number,number])}),root:f.root}))};}catch(error){console.warn('[fighter-art-pilot] Effect unavailable',name,error);}finally{if(timer!==undefined)clearTimeout(timer);}}
   if (selected?.length===0 && !Object.keys(effects).length) return undefined;
   return {characters:Object.fromEntries(entries),effects,packing:manifest.production?"atlas":"source"};
- }catch(error){console.warn('[fighter-art-pilot] Using existing fighter artwork',error);return undefined;}
+ } catch (error) {
+   if (requireComplete) throw error;
+   console.warn('[fighter-art-pilot] Using existing fighter artwork', error);
+   return undefined;
+ }
 }
 function authoredAttackFrame(clip: LoadedClip, age: number, startup: number, activeFrames: number): number {
  const window = clip.activeWindow;
@@ -160,6 +173,17 @@ export class FullBodyPilot {
  readonly sprite=new Sprite();
  readonly effectSprite=new Sprite();
  private reaction: { move: MoveId; facing: 1 | -1; start: number | null; ownerId?: PlayerId; age: number; waitAge: number; lastState?: string; lastFrame?: number } | null = null;
+ private timelineId:string|undefined;
+ private timelineAge=0;
+ private timelineFacing:1|-1|undefined;
+ clearPairedTimeline():void{this.timelineId=undefined;this.timelineAge=0;this.timelineFacing=undefined;this.contactRebase=false;this.reaction=null;this.throwRelease=null;this.lastHolder=null;this.lastContact=[0,0];this.releaseStart=null;this.wasVictim=false;}
+ setPairedTimeline(state:string,frame:number,cue?:PairedPoseCue,release?:PairedPoseCue):void{
+  const changed=this.timelineId!==cue?.id||!!cue&&(cue.age<this.timelineAge||cue.facing!==this.timelineFacing);
+  if(changed){this.contactRebase=!!cue;this.releaseStart=null;this.wasVictim=false;}
+  this.timelineId=cue?.id;this.timelineAge=cue?.age??0;this.timelineFacing=cue?.facing;
+  this.reaction=cue?{move:cue.move,facing:cue.facing,ownerId:cue.move==='PUMMEL'?undefined:cue.ownerId,start:frame-cue.age,age:cue.age,waitAge:0,lastState:state,lastFrame:frame}:null;
+  this.throwRelease=release?{move:release.move,start:frame-release.age}:null;
+ }
  private wasVictim=false;private lastVictimFlip=1;private releaseStart:number|null=null;
  get throwOwnerId(): PlayerId | undefined { return this.reaction?.ownerId; }
  startGrabReaction(move: MoveId, facing: 1 | -1, ownerId?: PlayerId): void {
@@ -167,6 +191,7 @@ export class FullBodyPilot {
   this.contactRebase = true;
  }
  private lastContact:[number,number]=[0,0];private lastContactFacing:1|-1=1;private contactRebase=false;private lastHolder:{clip:LoadedClip;index:number;owner:GrabContactContext}|null=null;
+ private readonly ledgeMotion = new LedgeMotion();
  private ledgeFacing:1|-1=1;private previousState="";private ledgeRelease:{clip:PilotClip;start:number}|null=null;
  private contactExit?:{kind:"ledge"|"footstool";x:number;y:number;state?:string;start?:number;baseY?:number};
  private previousDoubleJump:boolean|undefined;
@@ -292,13 +317,22 @@ export class FullBodyPilot {
       (selected?.clip === 'turn_run' || selected?.clip === 'turn_stand') && (prepared.artCueFrame ?? 0) >= 6) {
    selected = selectPilotFrame(state, frame, move, vy, hasDoubleJump, isTumbling, this.characterId, chargeFrames, grabVictim);
   }
-  if (pack03 && (selected?.clip === 'platform_drop' || selected?.clip === 'tumble_recover')) {
+  // One published pose covers the initial platform clearance in Pack 02.
+  // Use the authored duration before handing off to the live fall animation.
+  const shortDrop = selected?.clip === 'platform_drop' && art?.platform_drop?.frames.length === 1;
+  if (selected && (shortDrop || (pack03 && (selected.clip === 'platform_drop' || selected.clip === 'tumble_recover')))) {
    const duration = art?.[selected.clip]?.durations?.reduce((sum, ticks) => sum + ticks, 0);
    if (selected.clip === 'tumble_recover' && prepared.isGrounded) {
     selected = { clip: 'idle', index: 0 };
    } else if (duration !== undefined && (prepared.artCueFrame ?? 0) >= duration) {
     selected = selectPreparedFrame(state, frame, vy, { ...prepared, artCue: undefined, facing }) ?? selected;
    }
+  }
+  // Pack 03's four trump slots hold one reaction. The pop ends before
+  // the lockout does. Show descent once the twelve-tick reaction finishes.
+  if (pack03 && state === 'LEDGE_TRUMP' && selected?.clip === 'ledge_trump' &&
+      frame >= 12 && (vy ?? 0) > 0 && art?.air_fall_loop) {
+    selected = { clip:'air_fall_loop', index:0 };
   }
   if (pack03 && selected?.clip === 'air_fastfall_loop') {
    if (this.fastFallStart === undefined || frame < this.fastFallStart) this.fastFallStart = frame;
@@ -488,7 +522,7 @@ export class FullBodyPilot {
    drawing=clip?.frames[0];
   }
   this.sprite.visible=Boolean(drawing);
-  if(!selected||!clip||!drawing){this.contactExit=undefined;return false;}
+  if(!selected||!clip||!drawing){this.ledgeMotion.reset();this.contactExit=undefined;return false;}
   this.sprite.label=selected.clip;
   this.sprite.texture=drawing.texture;
   this.sprite.rotation=clip.rotationPeriod?(rotationAge%clip.rotationPeriod)/clip.rotationPeriod*Math.PI*2:0;
@@ -504,7 +538,7 @@ export class FullBodyPilot {
   this.sprite.scale.set(wallFlip*launchFlip*drawingScale*(clip.mirrorSource?-1:1)*(drawing.mirrorSource?-1:1)*(this.reaction?reactionFlip:selected.clip==='grab_release'?this.lastVictimFlip:['grabbed','pummel_victim'].includes(selected.clip)?victimFlip:((selected.clip==='roll'&&!pack03)||selected.clip==='tech_roll')?rollDirection:1),drawingScale);
   const newcomerHeld=this.artId&&['grabbed','pummel_victim','grab_release'].includes(selected.clip);
   if(newcomerHeld)this.sprite.scale.x*=-1;
-  const airRoot = state === 'AIR_ATTACK' || (isPack04FighterId(this.artId) && (state === 'AIR_DODGE' || state === 'HELPLESS' || state === 'HITSTUN' || selected.clip === 'tumble' || (selected.clip === 'tumble_recover' && !prepared.isGrounded) || selected.clip === 'wall_tech' || selected.clip === 'wall_tech_jump' || selected.clip === 'ceiling_tech' || selected.clip === 'ledge_jump' || selected.clip === 'ledge_drop' || selected.clip === 'ledge_trump')) || (pack03 && (airborne || state === 'HELPLESS' || state === 'AIR_DODGE' || selected.clip === 'shield_break_launch' ||
+  const airRoot = state === 'AIR_ATTACK' || (isPack04FighterId(this.artId) && (state === 'AIR_DODGE' || state === 'HELPLESS' || state === 'HITSTUN' || selected.clip === 'tumble' || (selected.clip === 'tumble_recover' && !prepared.isGrounded) || selected.clip === 'wall_tech' || selected.clip === 'wall_tech_jump' || selected.clip === 'ceiling_tech' || selected.clip === 'ledge_jump' || selected.clip === 'ledge_drop' || selected.clip === 'ledge_trump')) || (pack03 && (airborne || selected.clip === 'air_fall_loop' || state === 'HELPLESS' || state === 'AIR_DODGE' || selected.clip === 'shield_break_launch' ||
       (state === 'HITSTUN' && ['hit_air','hit_launch','tumble','footstool_air_victim'].includes(selected.clip)))) ? drawing.airRoot : undefined;
   const fallRoot = isPack04FighterId(this.artId) && (['air_rise_loop','air_apex_loop','air_fall_loop','air_fastfall_loop','double_jump_transition'].includes(selected.clip))
     ? [drawing.root[0], Math.round(drawing.texture.frame.height * 0.54)] : undefined;
@@ -529,11 +563,22 @@ export class FullBodyPilot {
     this.lastHolder={clip:holder,index:hi,owner:grabOwner};
     this.lastContactFacing=grabOwner.facing;
     this.contactRebase=false;
-    this.lastContact=solveGrabContact(holder,hi,receiver,selected.index,grabOwner.dx,grabOwner.dy,!authoredThrow && owner.clip.endsWith('_throw'));
+    const lift = !authoredThrow && owner.clip.endsWith('_throw');
+    this.lastContact=solveGrabContact(holder,hi,receiver,selected.index,grabOwner.dx,grabOwner.dy,lift);
+    if (lift && prepared.isGrounded && this.lastContact[1] > 0) {
+     // Before release a low hand slides down the torso instead of
+     // pulling the midpoint of the chest below the platform.
+     this.lastContact=solveGrabContact(holder,hi,receiver,selected.index,grabOwner.dx,grabOwner.dy);
+    }
+    // A short holder can reach below a tall victim's authored chest rail.
+    // Keep the horizontal attachment, but never pull grounded feet through the
+    // floor. Save the constrained offset for escapes and interrupted holds too.
+    if (prepared.isGrounded) {
+     this.lastContact[1] = isPack04FighterId(this.artId) && authoredPummel
+      ? 0 : Math.min(0, this.lastContact[1]);
+    }
     this.sprite.position.x=this.lastContact[0]*grabOwner.facing*facing;
-    // Grounded pummel recoil stays planted while the grip drives horizontal registration.
-    const plantedPummel = isPack04FighterId(this.artId) && prepared.isGrounded && authoredPummel;
-    if (!plantedPummel) this.sprite.position.y+=this.lastContact[1];
+    this.sprite.position.y+=this.lastContact[1];
    }
   }else if(this.reaction||showingRelease){
    if (this.contactRebase && this.reaction) {
@@ -553,9 +598,14 @@ export class FullBodyPilot {
       }
      }
      if (throwClip && index !== undefined && throwClip.frames[index]?.sockets?.grabGrip) {
-      // Express the victim's drawn mirror in the thrower's coordinate system.
-      const receiver = reactionFacing === owner.facing ? clip : { ...clip, mirrorSource: !clip.mirrorSource };
-      this.lastContact = solveGrabContact(throwClip, index, receiver, selected.index, owner.dx, owner.dy, true);
+      // Solve in the thrower's facing using the displayed pivot. Airborne
+      // receivers can use a different root and offset from their held pose.
+      const receiver = {
+       ...clip,
+       mirrorSource: reactionFacing === owner.facing ? clip.mirrorSource : !clip.mirrorSource,
+       frames: [{ ...drawing, root: [this.sprite.pivot.x, this.sprite.pivot.y], offsetY: this.sprite.position.y }],
+      };
+      this.lastContact = solveGrabContact(throwClip, index, receiver, 0, owner.dx, owner.dy, true);
       this.lastContactFacing = owner.facing;
      }
     } else if (held && !this.artId) {
@@ -586,24 +636,27 @@ export class FullBodyPilot {
   if(selected.clip==='footstool_attacker'&&prepared.footstoolContact){
    const contact=prepared.footstoolContact,victim=this.assets.characters[contact.artId??contact.characterId]?.[contact.role==='ground'?'footstool_ground_victim':'footstool_air_victim'];
    const vi=footstoolFrameIndex(contact.frame,victim?.frames.length??0,Boolean(contact.artId)),sole=footstoolPoint(clip,selected.index,'footstoolSole',facing),head=victim?footstoolPoint(victim,vi,'footstoolHead',contact.facing):null;
-   if(sole&&head&&this.artId){
-    const weight=isPack04FighterId(this.artId)
-      ? Math.max(0,1-Math.max(0,(prepared.footstoolFrame??0)-2)/6) : 1;
-    contactCorrection={kind:"footstool",x:(contact.dx+head[0]-sole[0])*weight,y:(contact.dy+head[1]-sole[1])*weight};
+   // The engine advances the pair to age one on the bounce tick. All packs
+   // share the first drawing through age two, then the sole leaves the head.
+   // Use the same exit blend even when only the contact drawing has sockets.
+   if(sole && head && (prepared.footstoolFrame ?? 0) < 3){
+    contactCorrection={kind:"footstool",x:contact.dx+head[0]-sole[0],y:contact.dy+head[1]-sole[1]};
    }
-   else if(sole&&head){const weight=this.artId?1:Math.max(0,1-(prepared.footstoolFrame??0)/6);this.sprite.position.x+=(contact.dx+head[0]-sole[0])*facing*weight;this.sprite.position.y+=(contact.dy+head[1]-sole[1])*weight;}
   }
   const floorRoll=selected.clip.startsWith('getup_roll')||selected.clip==='trip_roll';
   if(floorRoll&&(!this.artId||selected.index===(selected.clip==='trip_roll'||isPack04FighterId(this.artId)?2:3)))this.sprite.scale.x=Math.abs(this.sprite.scale.x)*(prepared.floorRollDirection??facing)*facing*(drawing.mirrorSource?-1:1);
-  if(ledgeId)this.ledgeFacing=ledgeId==='left'?1:-1;
+  // The vulnerable approach faces inward before the engine assigns ledgeId.
+  if(state==='LEDGE_APPROACH')this.ledgeFacing=facing;
+  else if(ledgeId)this.ledgeFacing=ledgeId==='left'?1:-1;
   if(selected.clip.startsWith('ledge_')){
    const inward=this.ledgeFacing;
    this.sprite.scale.x=Math.abs(this.sprite.scale.x)*inward*facing;
-   const contact=prepared.ledgeContact;
+   const contact=prepared.ledgeContact ?? (state==='LEDGE_APPROACH' ? {dx:0,dy:0} : undefined);
    const grip=this.artId&&contact?footstoolPoint(clip,Math.max(0,Math.min(clip.frames.length-1,selected.index)),'ledgeGrip',inward):null;
    if(contact&&grip){
     contactCorrection={kind:"ledge",x:contact.dx-grip[0],y:contact.dy-grip[1]};
-   }else if((pack03 || isPack04FighterId(this.artId)) && contact && selected.index>=2 &&
+   }else if((pack03 || isPack04FighterId(this.artId) || (this.artId && selected.clip==='ledge_climb')) &&
+       contact && selected.index>=2 &&
        (selected.clip==='ledge_climb' || selected.clip==='ledge_roll' || selected.clip==='ledge_attack')){
     // The simulation holds its ledge position until the getup completes.
     contactCorrection={kind:'ledge',x:0,y:contact.dy-floorOffset};
@@ -625,6 +678,7 @@ export class FullBodyPilot {
    if(weight>0){this.sprite.position.x+=exit.x*facing*weight;this.sprite.position.y+=(exit.y+(pack04LedgeRelease?(exit.baseY??0)-this.sprite.position.y:0))*weight;}
    else this.contactExit=undefined;
   }
+  this.ledgeMotion.apply(this.sprite,facing,selected.clip,frame);
   return true;
  }
 }

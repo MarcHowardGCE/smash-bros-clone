@@ -340,6 +340,24 @@ describe('GameEngine grab integration', () => {
 		expect(victim?.hitstunFramesRemaining ?? 0).toBeGreaterThan(0);
 	});
 
+	it.each([1,-1] as const)('releases behind the holder through recovery at zero percent facing %s', facing => {
+		const engine = createEngine(['p1', 'p2']);
+		primeGrabHoldingPair(engine, facing);
+		const direction = facing === 1 ? INPUT_BITS.LEFT : INPUT_BITS.RIGHT;
+		const move = getMoveData(MoveId.BACK_THROW);
+		let state = tick(engine, {p1:makeInput('p1',direction), p2:null});
+		for (let t=0;t<move.startupFrames;t++) {
+			expect((state.players.p2!.x-state.players.p1!.x)*facing).toBeGreaterThan(0);
+			state=tick(engine,{p1:null,p2:null});
+		}
+		const x=state.players.p1!.x+move.hitboxPerActiveFrame[0]!.offsetX*facing;
+		expect(state.players.p2!.x).toBeCloseTo(x);
+		expect(state.players.p2!.y).toBe(472);
+		expect(engine.getSnapshot(0,{}).hitEvents?.[0]?.worldX).toBeCloseTo(x);
+		state = tickUntil(engine, s=>s.players.p2?.state===PlayerStateEnum.IDLE);
+		expect((state.players.p2!.x-state.players.p1!.x)*facing).toBeLessThan(-50);
+	});
+
 	it('up throw from GRAB_HOLDING launches victim upward into HITSTUN and clears grab flags', () => {
 		const engine = createEngine(['p1', 'p2']);
 		primeGrabHoldingPair(engine, 1);

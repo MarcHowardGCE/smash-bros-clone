@@ -1,0 +1,4112 @@
+{
+  "date": "2026-12-01",
+  "productionChanged": false,
+  "productCodeChanged": false,
+  "two": {
+    "date": "2026-12-01T14:12:36.007Z",
+    "productionChanged": false,
+    "forcedProbeQuietWindowMs": 450,
+    "method": "Actual main.ts served by private Vite in-memory opt-in transform. Real menu, renderer, camera, HUD and audio wiring. Logical authority stall while socket/event loop remain responsive; not a total process freeze.",
+    "passed": true,
+    "browser": "158.0.8127.37",
+    "errors": [],
+    "room": "K1R6VC",
+    "before": {
+      "mode": "canonical",
+      "status": {
+        "commands": 345,
+        "inputReplays": 277,
+        "authorities": 45,
+        "predictedMatches": 45,
+        "predictedMismatches": 0,
+        "anchorBytes": 300253,
+        "resyncs": 0,
+        "hardRecoveries": 0,
+        "pacingWaits": 21,
+        "unissuedSlots": 24,
+        "commandRetry": {
+          "retried": 0,
+          "exhausted": 0,
+          "expired": 0,
+          "untracked": 0,
+          "pending": 0
+        },
+        "mismatches": [],
+        "tick": 349,
+        "needsResync": false,
+        "percents": {
+          "player_1796134363203_kc7m40": 0,
+          "player_1796134363209_zubu0c": 0
+        },
+        "positions": {
+          "player_1796134363203_kc7m40": {
+            "x": 415,
+            "y": 322
+          },
+          "player_1796134363209_zubu0c": {
+            "x": 865,
+            "y": 472
+          }
+        }
+      },
+      "tick": 349,
+      "art": {
+        "ko": [],
+        "packing": "atlas",
+        "players": [
+          {
+            "bodyX": 415,
+            "bodyY": 350,
+            "slot": 0,
+            "character": "zane-corvo",
+            "clip": "idle",
+            "frameRect": "200,2,96,164",
+            "bodyVisible": true,
+            "markerVisible": true,
+            "bodyFacing": 1,
+            "markerFacing": 1
+          },
+          {
+            "bodyX": 865,
+            "bodyY": 500,
+            "slot": 1,
+            "character": "velvet-reply",
+            "clip": "idle",
+            "frameRect": "282,2,90,164",
+            "bodyVisible": true,
+            "markerVisible": true,
+            "bodyFacing": -1,
+            "markerFacing": 1
+          }
+        ]
+      },
+      "camera": {
+        "scale": 1.5998372536150176,
+        "x": -383.8958423136113,
+        "y": -224.73511522905653
+      }
+    },
+    "after": {
+      "mode": "canonical",
+      "status": {
+        "commands": 436,
+        "inputReplays": 422,
+        "authorities": 55,
+        "predictedMatches": 55,
+        "predictedMismatches": 0,
+        "anchorBytes": 367419,
+        "resyncs": 0,
+        "hardRecoveries": 0,
+        "pacingWaits": 33,
+        "unissuedSlots": 29,
+        "commandRetry": {
+          "retried": 30,
+          "exhausted": 0,
+          "expired": 0,
+          "untracked": 0,
+          "pending": 0
+        },
+        "mismatches": [],
+        "tick": 451,
+        "needsResync": false,
+        "percents": {
+          "player_1796134363203_kc7m40": 0,
+          "player_1796134363209_zubu0c": 0
+        },
+        "positions": {
+          "player_1796134363203_kc7m40": {
+            "x": 415,
+            "y": 322
+          },
+          "player_1796134363209_zubu0c": {
+            "x": 865,
+            "y": 472
+          }
+        }
+      },
+      "tick": 451,
+      "art": {
+        "ko": [],
+        "packing": "atlas",
+        "players": [
+          {
+            "bodyX": 415,
+            "bodyY": 350,
+            "slot": 0,
+            "character": "zane-corvo",
+            "clip": "idle",
+            "frameRect": "200,2,96,164",
+            "bodyVisible": true,
+            "markerVisible": true,
+            "bodyFacing": 1,
+            "markerFacing": 1
+          },
+          {
+            "bodyX": 865,
+            "bodyY": 500,
+            "slot": 1,
+            "character": "velvet-reply",
+            "clip": "idle",
+            "frameRect": "2,2,91,164",
+            "bodyVisible": true,
+            "markerVisible": true,
+            "bodyFacing": -1,
+            "markerFacing": 1
+          }
+        ]
+      },
+      "camera": {
+        "scale": 1.5999999986434685,
+        "x": -383.9999991318199,
+        "y": -224.79999946145597
+      }
+    },
+    "stall": {
+      "requestedMs": 150,
+      "skippedTicks": 9,
+      "receipts": [
+        {
+          "time": 18072.2633,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 350,
+          "seq": 350,
+          "pressed": 0,
+          "serverTick": 344,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18072.5695,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 350,
+          "seq": 350,
+          "pressed": 0,
+          "serverTick": 344,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18088.8813,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 351,
+          "seq": 351,
+          "pressed": 0,
+          "serverTick": 344,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18089.0576,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 351,
+          "seq": 351,
+          "pressed": 0,
+          "serverTick": 344,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18105.671,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 352,
+          "seq": 352,
+          "pressed": 0,
+          "serverTick": 344,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18121.515,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 353,
+          "seq": 353,
+          "pressed": 0,
+          "serverTick": 344,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18138.0745,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 354,
+          "seq": 354,
+          "pressed": 0,
+          "serverTick": 344,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18138.3489,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 353,
+          "seq": 353,
+          "pressed": 0,
+          "serverTick": 344,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18154.8234,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 354,
+          "seq": 354,
+          "pressed": 0,
+          "serverTick": 344,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18155.4871,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 355,
+          "seq": 355,
+          "pressed": 0,
+          "serverTick": 344,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18171.9459,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 356,
+          "seq": 356,
+          "pressed": 16,
+          "serverTick": 344,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18172.6103,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 355,
+          "seq": 355,
+          "pressed": 0,
+          "serverTick": 344,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18188.1673,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 357,
+          "seq": 357,
+          "pressed": 0,
+          "serverTick": 344,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18188.8889,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 354,
+          "seq": 354,
+          "pressed": 0,
+          "serverTick": 344,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18204.9509,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 358,
+          "seq": 358,
+          "pressed": 0,
+          "serverTick": 344,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18205.1786,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 357,
+          "seq": 357,
+          "pressed": 0,
+          "serverTick": 344,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18205.6528,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 354,
+          "seq": 354,
+          "pressed": 0,
+          "serverTick": 344,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18221.5786,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 359,
+          "seq": 359,
+          "pressed": 0,
+          "serverTick": 344,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18222.2746,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 355,
+          "seq": 355,
+          "pressed": 0,
+          "serverTick": 344,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18228.394,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 356,
+          "seq": 356,
+          "pressed": 16,
+          "serverTick": 345,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18228.4954,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 355,
+          "seq": 355,
+          "pressed": 0,
+          "serverTick": 345,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18238.1586,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 360,
+          "seq": 360,
+          "pressed": 0,
+          "serverTick": 345,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18238.3018,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 359,
+          "seq": 359,
+          "pressed": 0,
+          "serverTick": 345,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18239.0898,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 357,
+          "seq": 357,
+          "pressed": 0,
+          "serverTick": 345,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18239.5111,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 354,
+          "seq": 354,
+          "pressed": 0,
+          "serverTick": 345,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18254.9251,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 361,
+          "seq": 361,
+          "pressed": 0,
+          "serverTick": 346,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18255.9373,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 360,
+          "seq": 360,
+          "pressed": 0,
+          "serverTick": 346,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18256.4587,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 357,
+          "seq": 357,
+          "pressed": 0,
+          "serverTick": 346,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18256.5887,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 354,
+          "seq": 354,
+          "pressed": 0,
+          "serverTick": 346,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18256.7566,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 358,
+          "seq": 358,
+          "pressed": 0,
+          "serverTick": 346,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18271.6633,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 361,
+          "seq": 361,
+          "pressed": 0,
+          "serverTick": 347,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18273.2502,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 362,
+          "seq": 362,
+          "pressed": 0,
+          "serverTick": 347,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18273.9205,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 359,
+          "seq": 359,
+          "pressed": 0,
+          "serverTick": 347,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18274.0881,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 355,
+          "seq": 355,
+          "pressed": 0,
+          "serverTick": 347,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18280.5527,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 356,
+          "seq": 356,
+          "pressed": 16,
+          "serverTick": 348,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18280.7842,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 355,
+          "seq": 355,
+          "pressed": 0,
+          "serverTick": 348,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18289.605,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 363,
+          "seq": 363,
+          "pressed": 0,
+          "serverTick": 348,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18289.7284,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 362,
+          "seq": 362,
+          "pressed": 0,
+          "serverTick": 348,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18290.3362,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 359,
+          "seq": 359,
+          "pressed": 0,
+          "serverTick": 348,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18290.4764,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 360,
+          "seq": 360,
+          "pressed": 0,
+          "serverTick": 348,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18290.5776,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 357,
+          "seq": 357,
+          "pressed": 0,
+          "serverTick": 348,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18304.7502,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 364,
+          "seq": 364,
+          "pressed": 0,
+          "serverTick": 349,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18306.0591,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 363,
+          "seq": 363,
+          "pressed": 0,
+          "serverTick": 349,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18306.5904,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 360,
+          "seq": 360,
+          "pressed": 0,
+          "serverTick": 349,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18306.8706,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 357,
+          "seq": 357,
+          "pressed": 0,
+          "serverTick": 349,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18307.0226,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 361,
+          "seq": 361,
+          "pressed": 0,
+          "serverTick": 349,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18307.3291,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 358,
+          "seq": 358,
+          "pressed": 0,
+          "serverTick": 349,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18322.9606,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 364,
+          "seq": 364,
+          "pressed": 0,
+          "serverTick": 350,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18323.2273,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 365,
+          "seq": 365,
+          "pressed": 0,
+          "serverTick": 350,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18323.5155,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 361,
+          "seq": 361,
+          "pressed": 0,
+          "serverTick": 350,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18326.009,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 362,
+          "seq": 362,
+          "pressed": 0,
+          "serverTick": 350,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18326.1335,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 359,
+          "seq": 359,
+          "pressed": 0,
+          "serverTick": 350,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18338.1999,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 366,
+          "seq": 366,
+          "pressed": 0,
+          "serverTick": 351,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18340.1561,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 365,
+          "seq": 365,
+          "pressed": 0,
+          "serverTick": 351,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18340.6595,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 362,
+          "seq": 362,
+          "pressed": 0,
+          "serverTick": 351,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18341.023,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 359,
+          "seq": 359,
+          "pressed": 0,
+          "serverTick": 351,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18341.245,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 363,
+          "seq": 363,
+          "pressed": 0,
+          "serverTick": 351,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18341.3347,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 360,
+          "seq": 360,
+          "pressed": 0,
+          "serverTick": 351,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18356.7993,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 367,
+          "seq": 367,
+          "pressed": 0,
+          "serverTick": 352,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18357.0218,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 363,
+          "seq": 363,
+          "pressed": 0,
+          "serverTick": 352,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18357.2125,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 364,
+          "seq": 364,
+          "pressed": 0,
+          "serverTick": 352,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18357.4075,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 360,
+          "seq": 360,
+          "pressed": 0,
+          "serverTick": 352,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18357.5477,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 361,
+          "seq": 361,
+          "pressed": 0,
+          "serverTick": 352,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18373.9204,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 364,
+          "seq": 364,
+          "pressed": 0,
+          "serverTick": 353,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18374.1543,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 361,
+          "seq": 361,
+          "pressed": 0,
+          "serverTick": 353,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18374.4899,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 365,
+          "seq": 365,
+          "pressed": 0,
+          "serverTick": 353,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18378.4947,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 362,
+          "seq": 362,
+          "pressed": 0,
+          "serverTick": 354,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18390.0672,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 369,
+          "seq": 369,
+          "pressed": 0,
+          "serverTick": 354,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18390.8336,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 366,
+          "seq": 366,
+          "pressed": 0,
+          "serverTick": 354,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18404.5623,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 365,
+          "seq": 365,
+          "pressed": 0,
+          "serverTick": 355,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18404.8253,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 363,
+          "seq": 363,
+          "pressed": 0,
+          "serverTick": 355,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18404.973,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 362,
+          "seq": 362,
+          "pressed": 0,
+          "serverTick": 355,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18420.9681,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 363,
+          "seq": 363,
+          "pressed": 0,
+          "serverTick": 356,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18421.1669,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 367,
+          "seq": 367,
+          "pressed": 0,
+          "serverTick": 356,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18421.3657,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 364,
+          "seq": 364,
+          "pressed": 0,
+          "serverTick": 356,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18428.938,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 365,
+          "seq": 365,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18429.0891,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 364,
+          "seq": 364,
+          "pressed": 0,
+          "serverTick": 357,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18451.5563,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 369,
+          "seq": 369,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 18451.8323,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 366,
+          "seq": 366,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18467.1685,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 365,
+          "seq": 365,
+          "pressed": 0,
+          "serverTick": 359,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18478.6964,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 367,
+          "seq": 367,
+          "pressed": 0,
+          "serverTick": 360,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18488.4318,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 366,
+          "seq": 366,
+          "pressed": 0,
+          "serverTick": 360,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18505.1132,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 367,
+          "seq": 367,
+          "pressed": 0,
+          "serverTick": 361,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18506.1459,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 369,
+          "seq": 369,
+          "pressed": 0,
+          "serverTick": 361,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18521.7771,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 368,
+          "seq": 368,
+          "pressed": 0,
+          "serverTick": 362,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18538.393,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 369,
+          "seq": 369,
+          "pressed": 0,
+          "serverTick": 363,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18555.1947,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 370,
+          "seq": 370,
+          "pressed": 0,
+          "serverTick": 364,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18555.5678,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 370,
+          "seq": 370,
+          "pressed": 0,
+          "serverTick": 364,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18572.6538,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 371,
+          "seq": 371,
+          "pressed": 0,
+          "serverTick": 365,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18573.1172,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 371,
+          "seq": 371,
+          "pressed": 0,
+          "serverTick": 365,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18589.13,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 372,
+          "seq": 372,
+          "pressed": 0,
+          "serverTick": 366,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18605.504,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 373,
+          "seq": 373,
+          "pressed": 0,
+          "serverTick": 367,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18605.6457,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 373,
+          "seq": 373,
+          "pressed": 0,
+          "serverTick": 367,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18622.5798,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 374,
+          "seq": 374,
+          "pressed": 0,
+          "serverTick": 368,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18622.9055,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 374,
+          "seq": 374,
+          "pressed": 0,
+          "serverTick": 368,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18656.2066,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 376,
+          "seq": 376,
+          "pressed": 0,
+          "serverTick": 370,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18656.6655,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 376,
+          "seq": 376,
+          "pressed": 0,
+          "serverTick": 370,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18688.9768,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 378,
+          "seq": 378,
+          "pressed": 0,
+          "serverTick": 372,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18689.2903,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 378,
+          "seq": 378,
+          "pressed": 0,
+          "serverTick": 372,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18705.8744,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 379,
+          "seq": 379,
+          "pressed": 0,
+          "serverTick": 373,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18706.4556,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 379,
+          "seq": 379,
+          "pressed": 0,
+          "serverTick": 373,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18722.9518,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 380,
+          "seq": 380,
+          "pressed": 0,
+          "serverTick": 374,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18738.7822,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 381,
+          "seq": 381,
+          "pressed": 0,
+          "serverTick": 375,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18739.0263,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 381,
+          "seq": 381,
+          "pressed": 0,
+          "serverTick": 375,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18755.8014,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 382,
+          "seq": 382,
+          "pressed": 0,
+          "serverTick": 376,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18756.3153,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 382,
+          "seq": 382,
+          "pressed": 0,
+          "serverTick": 376,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18772.6328,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 383,
+          "seq": 383,
+          "pressed": 0,
+          "serverTick": 377,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18773.0445,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 383,
+          "seq": 383,
+          "pressed": 0,
+          "serverTick": 377,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18789.528,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 384,
+          "seq": 384,
+          "pressed": 0,
+          "serverTick": 378,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18789.7816,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 384,
+          "seq": 384,
+          "pressed": 0,
+          "serverTick": 378,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18806.1691,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 385,
+          "seq": 385,
+          "pressed": 0,
+          "serverTick": 379,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18806.3055,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 385,
+          "seq": 385,
+          "pressed": 0,
+          "serverTick": 379,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18822.8907,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 386,
+          "seq": 386,
+          "pressed": 0,
+          "serverTick": 380,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18823.3238,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 386,
+          "seq": 386,
+          "pressed": 0,
+          "serverTick": 380,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18839.5439,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 387,
+          "seq": 387,
+          "pressed": 0,
+          "serverTick": 381,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18839.7022,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 387,
+          "seq": 387,
+          "pressed": 0,
+          "serverTick": 381,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18856.3031,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 388,
+          "seq": 388,
+          "pressed": 0,
+          "serverTick": 382,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18856.797,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 388,
+          "seq": 388,
+          "pressed": 0,
+          "serverTick": 382,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18873.3179,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 389,
+          "seq": 389,
+          "pressed": 0,
+          "serverTick": 383,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18873.7354,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 389,
+          "seq": 389,
+          "pressed": 0,
+          "serverTick": 383,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18889.3178,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 390,
+          "seq": 390,
+          "pressed": 0,
+          "serverTick": 384,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18889.9093,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 390,
+          "seq": 390,
+          "pressed": 0,
+          "serverTick": 384,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18907.0421,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 391,
+          "seq": 391,
+          "pressed": 0,
+          "serverTick": 385,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18907.2945,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 391,
+          "seq": 391,
+          "pressed": 0,
+          "serverTick": 385,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18922.8853,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 392,
+          "seq": 392,
+          "pressed": 0,
+          "serverTick": 386,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18938.883,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 393,
+          "seq": 393,
+          "pressed": 0,
+          "serverTick": 387,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18939.2001,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 393,
+          "seq": 393,
+          "pressed": 0,
+          "serverTick": 387,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18956.2696,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 394,
+          "seq": 394,
+          "pressed": 0,
+          "serverTick": 388,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18956.4111,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 394,
+          "seq": 394,
+          "pressed": 0,
+          "serverTick": 388,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18972.8075,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 395,
+          "seq": 395,
+          "pressed": 0,
+          "serverTick": 389,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18972.9386,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 395,
+          "seq": 395,
+          "pressed": 0,
+          "serverTick": 389,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18989.5783,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 396,
+          "seq": 396,
+          "pressed": 0,
+          "serverTick": 390,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 18989.8996,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 396,
+          "seq": 396,
+          "pressed": 0,
+          "serverTick": 390,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 19006.2516,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 397,
+          "seq": 397,
+          "pressed": 0,
+          "serverTick": 391,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 19006.7331,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 397,
+          "seq": 397,
+          "pressed": 0,
+          "serverTick": 391,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 19022.7882,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 398,
+          "seq": 398,
+          "pressed": 0,
+          "serverTick": 392,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 19023.0917,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 398,
+          "seq": 398,
+          "pressed": 0,
+          "serverTick": 392,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 19038.8977,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 399,
+          "seq": 399,
+          "pressed": 0,
+          "serverTick": 393,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 19039.0478,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 399,
+          "seq": 399,
+          "pressed": 0,
+          "serverTick": 393,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 19056.232,
+          "owner": "player_1796134363209_zubu0c",
+          "tick": 400,
+          "seq": 400,
+          "pressed": 0,
+          "serverTick": 394,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 19056.996,
+          "owner": "player_1796134363203_kc7m40",
+          "tick": 400,
+          "seq": 400,
+          "pressed": 0,
+          "serverTick": 394,
+          "ok": true,
+          "result": "accepted"
+        }
+      ]
+    },
+    "publication": {
+      "calls": 54,
+      "p95Ms": 0.7127000000000407,
+      "maxMs": 0.8680999999996857
+    },
+    "views": [
+      {
+        "frameGapP95": 16.799999999999272,
+        "authorityP95Ms": 3.9000000953674316,
+        "authorityMaxMs": 4.199999928474426,
+        "packetBytes": 884870,
+        "packetsByType": {
+          "canonical:command": {
+            "count": 843,
+            "bytes": 184378
+          },
+          "canonical:authority": {
+            "count": 54,
+            "bytes": 361593
+          },
+          "canonical:events": {
+            "count": 0,
+            "bytes": 0
+          },
+          "game:state": {
+            "count": 150,
+            "bytes": 338899
+          }
+        },
+        "effects": 0,
+        "ackPackets": 473,
+        "ackBytes": 20600
+      },
+      {
+        "frameGapP95": 16.799999999999272,
+        "authorityP95Ms": 4.299999952316284,
+        "authorityMaxMs": 4.5,
+        "packetBytes": 884870,
+        "packetsByType": {
+          "canonical:command": {
+            "count": 843,
+            "bytes": 184378
+          },
+          "canonical:authority": {
+            "count": 54,
+            "bytes": 361593
+          },
+          "canonical:events": {
+            "count": 0,
+            "bytes": 0
+          },
+          "game:state": {
+            "count": 150,
+            "bytes": 338899
+          }
+        },
+        "effects": 0,
+        "ackPackets": 478,
+        "ackBytes": 20976
+      }
+    ],
+    "durationMs": 7573.390099999999
+  },
+  "four": {
+    "date": "2026-12-01T14:14:41.001Z",
+    "productionChanged": false,
+    "seats": 4,
+    "forcedProbeQuietWindowMs": 0,
+    "method": "Actual main.ts served by private Vite in-memory opt-in transform. Real menu, renderer, camera, HUD and audio wiring. Logical authority stall while socket/event loop remain responsive; not a total process freeze.",
+    "passed": true,
+    "browser": "158.0.8127.37",
+    "errors": [],
+    "room": "JVSS4Z",
+    "before": {
+      "mode": "canonical",
+      "status": {
+        "commands": 1024,
+        "inputReplays": 338,
+        "authorities": 39,
+        "predictedMatches": 39,
+        "predictedMismatches": 0,
+        "anchorBytes": 490541,
+        "resyncs": 0,
+        "hardRecoveries": 0,
+        "pacingWaits": 30,
+        "unissuedSlots": 42,
+        "commandRetry": {
+          "retried": 0,
+          "exhausted": 0,
+          "expired": 0,
+          "untracked": 0,
+          "pending": 0
+        },
+        "mismatches": [],
+        "tick": 363,
+        "needsResync": false,
+        "percents": {
+          "player_1796134488378_lsa8lu": 0,
+          "player_1796134488384_xcvii6": 0,
+          "player_1796134488389_7stnjd": 0,
+          "player_1796134488392_6r1h1j": 0
+        },
+        "positions": {
+          "player_1796134488378_lsa8lu": {
+            "x": 415,
+            "y": 322
+          },
+          "player_1796134488384_xcvii6": {
+            "x": 865,
+            "y": 472
+          },
+          "player_1796134488389_7stnjd": {
+            "x": 640,
+            "y": 472
+          },
+          "player_1796134488392_6r1h1j": {
+            "x": 640,
+            "y": 472
+          }
+        }
+      },
+      "tick": 363,
+      "art": {
+        "ko": [],
+        "packing": "atlas",
+        "players": [
+          {
+            "bodyX": 415,
+            "bodyY": 350,
+            "slot": 0,
+            "character": "zane-corvo",
+            "clip": "idle",
+            "frameRect": "300,2,94,164",
+            "bodyVisible": true,
+            "markerVisible": true,
+            "bodyFacing": 1,
+            "markerFacing": 1
+          },
+          {
+            "bodyX": 865,
+            "bodyY": 500,
+            "slot": 1,
+            "character": "velvet-reply",
+            "clip": "idle",
+            "frameRect": "97,2,87,164",
+            "bodyVisible": true,
+            "markerVisible": true,
+            "bodyFacing": -1,
+            "markerFacing": 1
+          },
+          {
+            "bodyX": 640,
+            "bodyY": 500,
+            "slot": 2,
+            "character": "all-rounder",
+            "clip": "idle",
+            "frameRect": "2,2,82,162",
+            "bodyVisible": true,
+            "markerVisible": true,
+            "bodyFacing": 1,
+            "markerFacing": 1
+          },
+          {
+            "bodyX": 640,
+            "bodyY": 500,
+            "slot": 3,
+            "character": "loopy",
+            "clip": "idle",
+            "frameRect": "2,1042,115,212",
+            "bodyVisible": true,
+            "markerVisible": true,
+            "bodyFacing": -1,
+            "markerFacing": 1
+          }
+        ]
+      },
+      "camera": {
+        "scale": 1.5998572901042019,
+        "x": -383.90866566668865,
+        "y": -224.74312378993716
+      }
+    },
+    "after": {
+      "mode": "canonical",
+      "status": {
+        "commands": 1272,
+        "inputReplays": 446,
+        "authorities": 53,
+        "predictedMatches": 53,
+        "predictedMismatches": 0,
+        "anchorBytes": 667552,
+        "resyncs": 0,
+        "hardRecoveries": 0,
+        "pacingWaits": 46,
+        "unissuedSlots": 53,
+        "commandRetry": {
+          "retried": 4,
+          "exhausted": 0,
+          "expired": 0,
+          "untracked": 0,
+          "pending": 0
+        },
+        "mismatches": [],
+        "tick": 466,
+        "needsResync": false,
+        "percents": {
+          "player_1796134488378_lsa8lu": 0,
+          "player_1796134488384_xcvii6": 0,
+          "player_1796134488389_7stnjd": 0,
+          "player_1796134488392_6r1h1j": 0
+        },
+        "positions": {
+          "player_1796134488378_lsa8lu": {
+            "x": 415,
+            "y": 322
+          },
+          "player_1796134488384_xcvii6": {
+            "x": 865,
+            "y": 472
+          },
+          "player_1796134488389_7stnjd": {
+            "x": 640,
+            "y": 472
+          },
+          "player_1796134488392_6r1h1j": {
+            "x": 640,
+            "y": 472
+          }
+        }
+      },
+      "tick": 466,
+      "art": {
+        "ko": [],
+        "packing": "atlas",
+        "players": [
+          {
+            "bodyX": 415,
+            "bodyY": 350,
+            "slot": 0,
+            "character": "zane-corvo",
+            "clip": "idle",
+            "frameRect": "200,2,96,164",
+            "bodyVisible": true,
+            "markerVisible": true,
+            "bodyFacing": 1,
+            "markerFacing": 1
+          },
+          {
+            "bodyX": 865,
+            "bodyY": 500,
+            "slot": 1,
+            "character": "velvet-reply",
+            "clip": "idle",
+            "frameRect": "97,2,87,164",
+            "bodyVisible": true,
+            "markerVisible": true,
+            "bodyFacing": -1,
+            "markerFacing": 1
+          },
+          {
+            "bodyX": 640,
+            "bodyY": 500,
+            "slot": 2,
+            "character": "all-rounder",
+            "clip": "idle",
+            "frameRect": "2,2,82,162",
+            "bodyVisible": true,
+            "markerVisible": true,
+            "bodyFacing": 1,
+            "markerFacing": 1
+          },
+          {
+            "bodyX": 640,
+            "bodyY": 500,
+            "slot": 3,
+            "character": "loopy",
+            "clip": "idle",
+            "frameRect": "121,1042,115,212",
+            "bodyVisible": true,
+            "markerVisible": true,
+            "bodyFacing": -1,
+            "markerFacing": 1
+          }
+        ]
+      },
+      "camera": {
+        "scale": 1.5999999988104776,
+        "x": -383.9999992387051,
+        "y": -224.7999995277586
+      }
+    },
+    "stall": {
+      "requestedMs": 150,
+      "skippedTicks": 9,
+      "receipts": [
+        {
+          "time": 20091.9897,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 364,
+          "seq": 365,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20092.1656,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 364,
+          "seq": 365,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20092.3678,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 364,
+          "seq": 365,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20093.2213,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 365,
+          "seq": 366,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20108.7917,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 365,
+          "seq": 366,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20109.2166,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 365,
+          "seq": 366,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20109.6105,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 365,
+          "seq": 366,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20110.5473,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 366,
+          "seq": 367,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20125.7414,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 366,
+          "seq": 367,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20126.0763,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 366,
+          "seq": 367,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20126.3137,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 366,
+          "seq": 367,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20126.5187,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 367,
+          "seq": 368,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20142.1038,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 367,
+          "seq": 368,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20142.5623,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 367,
+          "seq": 368,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20142.8082,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 367,
+          "seq": 368,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20143.1492,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 368,
+          "seq": 369,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20158.5253,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 368,
+          "seq": 369,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20158.732,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 368,
+          "seq": 369,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20159.3842,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 368,
+          "seq": 369,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20160.2142,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 369,
+          "seq": 370,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20174.6586,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 369,
+          "seq": 370,
+          "pressed": 16,
+          "serverTick": 358,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20174.9047,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 369,
+          "seq": 370,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20175.0263,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 369,
+          "seq": 370,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20191.3113,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 370,
+          "seq": 371,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20191.5812,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 370,
+          "seq": 371,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20205.2049,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 368,
+          "seq": 369,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20207.939,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 371,
+          "seq": 372,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20208.0505,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 371,
+          "seq": 372,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20220.5207,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 368,
+          "seq": 369,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20220.631,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 368,
+          "seq": 369,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20220.7112,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 368,
+          "seq": 369,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20220.7563,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 369,
+          "seq": 370,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20224.4636,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 372,
+          "seq": 373,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20224.746,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 372,
+          "seq": 373,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20236.2191,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 369,
+          "seq": 370,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20236.4193,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 369,
+          "seq": 370,
+          "pressed": 0,
+          "serverTick": 358,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20242.412,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 373,
+          "seq": 374,
+          "pressed": 0,
+          "serverTick": 359,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20242.5889,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 369,
+          "seq": 370,
+          "pressed": 16,
+          "serverTick": 359,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20242.8939,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 370,
+          "seq": 371,
+          "pressed": 0,
+          "serverTick": 359,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20251.4544,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 370,
+          "seq": 371,
+          "pressed": 0,
+          "serverTick": 359,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20259.4033,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 374,
+          "seq": 375,
+          "pressed": 0,
+          "serverTick": 360,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20259.4383,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 371,
+          "seq": 372,
+          "pressed": 0,
+          "serverTick": 360,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20259.6494,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 368,
+          "seq": 369,
+          "pressed": 0,
+          "serverTick": 360,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20259.9842,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 371,
+          "seq": 372,
+          "pressed": 0,
+          "serverTick": 360,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20275.8128,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 371,
+          "seq": 372,
+          "pressed": 0,
+          "serverTick": 361,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20276.6021,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 369,
+          "seq": 370,
+          "pressed": 0,
+          "serverTick": 361,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20276.8359,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 370,
+          "seq": 371,
+          "pressed": 0,
+          "serverTick": 361,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20277.5483,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 368,
+          "seq": 369,
+          "pressed": 0,
+          "serverTick": 361,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20277.6984,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 372,
+          "seq": 373,
+          "pressed": 0,
+          "serverTick": 361,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20278.1954,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 368,
+          "seq": 369,
+          "pressed": 0,
+          "serverTick": 361,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20278.5581,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 375,
+          "seq": 376,
+          "pressed": 0,
+          "serverTick": 361,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20278.724,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 368,
+          "seq": 369,
+          "pressed": 0,
+          "serverTick": 361,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20278.7427,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 372,
+          "seq": 373,
+          "pressed": 0,
+          "serverTick": 361,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20292.9215,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 371,
+          "seq": 372,
+          "pressed": 0,
+          "serverTick": 362,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20293.9709,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 369,
+          "seq": 370,
+          "pressed": 16,
+          "serverTick": 362,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20294.4973,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 369,
+          "seq": 370,
+          "pressed": 0,
+          "serverTick": 362,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20295.2166,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 369,
+          "seq": 370,
+          "pressed": 0,
+          "serverTick": 362,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20295.2568,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 373,
+          "seq": 374,
+          "pressed": 0,
+          "serverTick": 362,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20295.3378,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 370,
+          "seq": 371,
+          "pressed": 0,
+          "serverTick": 362,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20309.831,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 373,
+          "seq": 374,
+          "pressed": 0,
+          "serverTick": 363,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20310.2602,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 374,
+          "seq": 375,
+          "pressed": 0,
+          "serverTick": 363,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20310.4279,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 371,
+          "seq": 372,
+          "pressed": 0,
+          "serverTick": 363,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20310.7157,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 370,
+          "seq": 371,
+          "pressed": 0,
+          "serverTick": 363,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20310.7563,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 371,
+          "seq": 372,
+          "pressed": 0,
+          "serverTick": 363,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20326.298,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 374,
+          "seq": 375,
+          "pressed": 0,
+          "serverTick": 364,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20326.5186,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 373,
+          "seq": 374,
+          "pressed": 0,
+          "serverTick": 364,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20327.162,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 371,
+          "seq": 372,
+          "pressed": 0,
+          "serverTick": 364,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20330.514,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 372,
+          "seq": 373,
+          "pressed": 0,
+          "serverTick": 364,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20330.6691,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 375,
+          "seq": 376,
+          "pressed": 0,
+          "serverTick": 364,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20330.7664,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 372,
+          "seq": 373,
+          "pressed": 0,
+          "serverTick": 364,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20343.1795,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 374,
+          "seq": 375,
+          "pressed": 0,
+          "serverTick": 365,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20343.2656,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 375,
+          "seq": 376,
+          "pressed": 0,
+          "serverTick": 365,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20346.3714,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 373,
+          "seq": 374,
+          "pressed": 0,
+          "serverTick": 365,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20360.9021,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 376,
+          "seq": 377,
+          "pressed": 0,
+          "serverTick": 366,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20361.2839,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 374,
+          "seq": 375,
+          "pressed": 0,
+          "serverTick": 366,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20361.7877,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 373,
+          "seq": 374,
+          "pressed": 0,
+          "serverTick": 366,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20376.0798,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 376,
+          "seq": 377,
+          "pressed": 0,
+          "serverTick": 367,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20376.7224,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 377,
+          "seq": 378,
+          "pressed": 0,
+          "serverTick": 367,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20377.7496,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 374,
+          "seq": 375,
+          "pressed": 0,
+          "serverTick": 367,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20392.6373,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 374,
+          "seq": 375,
+          "pressed": 0,
+          "serverTick": 368,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20393.1244,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 375,
+          "seq": 376,
+          "pressed": 0,
+          "serverTick": 368,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20393.3631,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 378,
+          "seq": 379,
+          "pressed": 0,
+          "serverTick": 368,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20394.0834,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 375,
+          "seq": 376,
+          "pressed": 0,
+          "serverTick": 368,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20410.0332,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 375,
+          "seq": 376,
+          "pressed": 0,
+          "serverTick": 369,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20410.4834,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 378,
+          "seq": 379,
+          "pressed": 0,
+          "serverTick": 369,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20411.0674,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 379,
+          "seq": 380,
+          "pressed": 0,
+          "serverTick": 369,
+          "ok": false,
+          "result": "too-future"
+        },
+        {
+          "time": 20427.259,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 376,
+          "seq": 377,
+          "pressed": 0,
+          "serverTick": 370,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20427.9359,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 377,
+          "seq": 378,
+          "pressed": 0,
+          "serverTick": 370,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20442.8722,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 376,
+          "seq": 377,
+          "pressed": 0,
+          "serverTick": 371,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20443.4124,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 377,
+          "seq": 378,
+          "pressed": 0,
+          "serverTick": 371,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20443.7907,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 380,
+          "seq": 381,
+          "pressed": 0,
+          "serverTick": 371,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20444.1014,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 378,
+          "seq": 379,
+          "pressed": 0,
+          "serverTick": 371,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20471.3299,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 379,
+          "seq": 380,
+          "pressed": 0,
+          "serverTick": 372,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20476.2144,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 378,
+          "seq": 379,
+          "pressed": 0,
+          "serverTick": 373,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20476.7973,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 379,
+          "seq": 380,
+          "pressed": 0,
+          "serverTick": 373,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20493.1076,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 379,
+          "seq": 380,
+          "pressed": 0,
+          "serverTick": 374,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20493.45,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 380,
+          "seq": 381,
+          "pressed": 0,
+          "serverTick": 374,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20510.2178,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 381,
+          "seq": 382,
+          "pressed": 0,
+          "serverTick": 375,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20510.541,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 381,
+          "seq": 382,
+          "pressed": 0,
+          "serverTick": 375,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20526.0456,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 381,
+          "seq": 382,
+          "pressed": 0,
+          "serverTick": 376,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20526.3982,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 381,
+          "seq": 382,
+          "pressed": 0,
+          "serverTick": 376,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20526.7389,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 382,
+          "seq": 383,
+          "pressed": 0,
+          "serverTick": 376,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20542.7049,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 382,
+          "seq": 383,
+          "pressed": 0,
+          "serverTick": 377,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20543.1681,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 382,
+          "seq": 383,
+          "pressed": 0,
+          "serverTick": 377,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20543.4635,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 383,
+          "seq": 384,
+          "pressed": 0,
+          "serverTick": 377,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20543.9229,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 383,
+          "seq": 384,
+          "pressed": 0,
+          "serverTick": 377,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20559.2893,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 383,
+          "seq": 384,
+          "pressed": 0,
+          "serverTick": 378,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20559.5872,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 384,
+          "seq": 385,
+          "pressed": 0,
+          "serverTick": 378,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20560.198,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 384,
+          "seq": 385,
+          "pressed": 0,
+          "serverTick": 378,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20575.9595,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 384,
+          "seq": 385,
+          "pressed": 0,
+          "serverTick": 379,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20576.7708,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 384,
+          "seq": 385,
+          "pressed": 0,
+          "serverTick": 379,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20592.6764,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 385,
+          "seq": 386,
+          "pressed": 0,
+          "serverTick": 380,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20593.1421,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 385,
+          "seq": 386,
+          "pressed": 0,
+          "serverTick": 380,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20593.7029,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 386,
+          "seq": 387,
+          "pressed": 0,
+          "serverTick": 380,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20594.0135,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 386,
+          "seq": 387,
+          "pressed": 0,
+          "serverTick": 380,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20610.1944,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 386,
+          "seq": 387,
+          "pressed": 0,
+          "serverTick": 381,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20610.6208,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 387,
+          "seq": 388,
+          "pressed": 0,
+          "serverTick": 381,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20610.9806,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 387,
+          "seq": 388,
+          "pressed": 0,
+          "serverTick": 381,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20626.2642,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 387,
+          "seq": 388,
+          "pressed": 0,
+          "serverTick": 382,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20626.5396,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 387,
+          "seq": 388,
+          "pressed": 0,
+          "serverTick": 382,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20627.1147,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 388,
+          "seq": 389,
+          "pressed": 0,
+          "serverTick": 382,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20642.6462,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 389,
+          "seq": 390,
+          "pressed": 0,
+          "serverTick": 383,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20643.1201,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 388,
+          "seq": 389,
+          "pressed": 0,
+          "serverTick": 383,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20643.4821,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 389,
+          "seq": 390,
+          "pressed": 0,
+          "serverTick": 383,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20660.7631,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 389,
+          "seq": 390,
+          "pressed": 0,
+          "serverTick": 384,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20660.9117,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 389,
+          "seq": 390,
+          "pressed": 0,
+          "serverTick": 384,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20661.1984,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 390,
+          "seq": 391,
+          "pressed": 0,
+          "serverTick": 384,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20661.6424,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 390,
+          "seq": 391,
+          "pressed": 0,
+          "serverTick": 384,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20676.2426,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 390,
+          "seq": 391,
+          "pressed": 0,
+          "serverTick": 385,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20676.5483,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 390,
+          "seq": 391,
+          "pressed": 0,
+          "serverTick": 385,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20676.994,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 391,
+          "seq": 392,
+          "pressed": 0,
+          "serverTick": 385,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20677.373,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 391,
+          "seq": 392,
+          "pressed": 0,
+          "serverTick": 385,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20692.1756,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 391,
+          "seq": 392,
+          "pressed": 0,
+          "serverTick": 386,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20692.3243,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 391,
+          "seq": 392,
+          "pressed": 0,
+          "serverTick": 386,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20693.3558,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 392,
+          "seq": 393,
+          "pressed": 0,
+          "serverTick": 386,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20693.6418,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 392,
+          "seq": 393,
+          "pressed": 0,
+          "serverTick": 386,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20710.056,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 393,
+          "seq": 394,
+          "pressed": 0,
+          "serverTick": 387,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20725.8468,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 393,
+          "seq": 394,
+          "pressed": 0,
+          "serverTick": 388,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20726.0778,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 393,
+          "seq": 394,
+          "pressed": 0,
+          "serverTick": 388,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20726.5207,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 394,
+          "seq": 395,
+          "pressed": 0,
+          "serverTick": 388,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20726.7368,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 394,
+          "seq": 395,
+          "pressed": 0,
+          "serverTick": 388,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20742.7671,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 394,
+          "seq": 395,
+          "pressed": 0,
+          "serverTick": 389,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20743.1192,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 394,
+          "seq": 395,
+          "pressed": 0,
+          "serverTick": 389,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20743.402,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 395,
+          "seq": 396,
+          "pressed": 0,
+          "serverTick": 389,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20744.1684,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 395,
+          "seq": 396,
+          "pressed": 0,
+          "serverTick": 389,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20760.9919,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 396,
+          "seq": 397,
+          "pressed": 0,
+          "serverTick": 390,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20776.2238,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 396,
+          "seq": 397,
+          "pressed": 0,
+          "serverTick": 391,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20776.5562,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 396,
+          "seq": 397,
+          "pressed": 0,
+          "serverTick": 391,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20776.9204,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 397,
+          "seq": 398,
+          "pressed": 0,
+          "serverTick": 391,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20777.1838,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 397,
+          "seq": 398,
+          "pressed": 0,
+          "serverTick": 391,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20792.7575,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 397,
+          "seq": 398,
+          "pressed": 0,
+          "serverTick": 392,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20793.2336,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 398,
+          "seq": 399,
+          "pressed": 0,
+          "serverTick": 392,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20809.8207,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 398,
+          "seq": 399,
+          "pressed": 0,
+          "serverTick": 393,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20810.1977,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 399,
+          "seq": 400,
+          "pressed": 0,
+          "serverTick": 393,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20810.6879,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 399,
+          "seq": 400,
+          "pressed": 0,
+          "serverTick": 393,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20826.0321,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 399,
+          "seq": 400,
+          "pressed": 0,
+          "serverTick": 394,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20826.4937,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 399,
+          "seq": 400,
+          "pressed": 0,
+          "serverTick": 394,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20826.8652,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 400,
+          "seq": 401,
+          "pressed": 0,
+          "serverTick": 394,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20842.3928,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 400,
+          "seq": 401,
+          "pressed": 0,
+          "serverTick": 395,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20842.7486,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 401,
+          "seq": 402,
+          "pressed": 0,
+          "serverTick": 395,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20843.3182,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 400,
+          "seq": 401,
+          "pressed": 0,
+          "serverTick": 395,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20844.1058,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 401,
+          "seq": 402,
+          "pressed": 0,
+          "serverTick": 395,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20860.8975,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 401,
+          "seq": 402,
+          "pressed": 0,
+          "serverTick": 396,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20861.0455,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 402,
+          "seq": 403,
+          "pressed": 0,
+          "serverTick": 396,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20861.1767,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 401,
+          "seq": 402,
+          "pressed": 0,
+          "serverTick": 396,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20861.4134,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 402,
+          "seq": 403,
+          "pressed": 0,
+          "serverTick": 396,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20876.099,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 402,
+          "seq": 403,
+          "pressed": 0,
+          "serverTick": 397,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20876.4377,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 402,
+          "seq": 403,
+          "pressed": 0,
+          "serverTick": 397,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20876.7414,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 403,
+          "seq": 404,
+          "pressed": 0,
+          "serverTick": 397,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20892.3876,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 403,
+          "seq": 404,
+          "pressed": 0,
+          "serverTick": 398,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20892.9555,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 403,
+          "seq": 404,
+          "pressed": 0,
+          "serverTick": 398,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20893.4863,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 404,
+          "seq": 405,
+          "pressed": 0,
+          "serverTick": 398,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20893.7599,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 404,
+          "seq": 405,
+          "pressed": 0,
+          "serverTick": 398,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20909.4444,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 405,
+          "seq": 406,
+          "pressed": 0,
+          "serverTick": 399,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20909.8994,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 405,
+          "seq": 406,
+          "pressed": 0,
+          "serverTick": 399,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20925.9243,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 405,
+          "seq": 406,
+          "pressed": 0,
+          "serverTick": 400,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20926.2527,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 405,
+          "seq": 406,
+          "pressed": 0,
+          "serverTick": 400,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20926.6508,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 406,
+          "seq": 407,
+          "pressed": 0,
+          "serverTick": 400,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20927.1615,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 406,
+          "seq": 407,
+          "pressed": 0,
+          "serverTick": 400,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20942.4768,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 406,
+          "seq": 407,
+          "pressed": 0,
+          "serverTick": 401,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20942.9675,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 407,
+          "seq": 408,
+          "pressed": 0,
+          "serverTick": 401,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20943.5093,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 406,
+          "seq": 407,
+          "pressed": 0,
+          "serverTick": 401,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20960.4768,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 407,
+          "seq": 408,
+          "pressed": 0,
+          "serverTick": 402,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20960.6307,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 408,
+          "seq": 409,
+          "pressed": 0,
+          "serverTick": 402,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20960.8774,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 408,
+          "seq": 409,
+          "pressed": 0,
+          "serverTick": 402,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20975.8662,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 408,
+          "seq": 409,
+          "pressed": 0,
+          "serverTick": 403,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20976.045,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 408,
+          "seq": 409,
+          "pressed": 0,
+          "serverTick": 403,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20976.4749,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 409,
+          "seq": 410,
+          "pressed": 0,
+          "serverTick": 403,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20976.8293,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 409,
+          "seq": 410,
+          "pressed": 0,
+          "serverTick": 403,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20992.5176,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 409,
+          "seq": 410,
+          "pressed": 0,
+          "serverTick": 404,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20992.9405,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 409,
+          "seq": 410,
+          "pressed": 0,
+          "serverTick": 404,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 20993.2358,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 410,
+          "seq": 411,
+          "pressed": 0,
+          "serverTick": 404,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 21009.7224,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 410,
+          "seq": 411,
+          "pressed": 0,
+          "serverTick": 405,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 21009.9283,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 410,
+          "seq": 411,
+          "pressed": 0,
+          "serverTick": 405,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 21010.3047,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 411,
+          "seq": 412,
+          "pressed": 0,
+          "serverTick": 405,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 21011.1145,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 411,
+          "seq": 412,
+          "pressed": 0,
+          "serverTick": 405,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 21025.8106,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 411,
+          "seq": 412,
+          "pressed": 0,
+          "serverTick": 406,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 21026.1743,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 411,
+          "seq": 412,
+          "pressed": 0,
+          "serverTick": 406,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 21026.6145,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 412,
+          "seq": 413,
+          "pressed": 0,
+          "serverTick": 406,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 21027.0206,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 412,
+          "seq": 413,
+          "pressed": 0,
+          "serverTick": 406,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 21042.2135,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 412,
+          "seq": 413,
+          "pressed": 0,
+          "serverTick": 407,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 21042.7134,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 413,
+          "seq": 414,
+          "pressed": 0,
+          "serverTick": 407,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 21042.9594,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 412,
+          "seq": 413,
+          "pressed": 0,
+          "serverTick": 407,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 21059.6059,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 413,
+          "seq": 414,
+          "pressed": 0,
+          "serverTick": 408,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 21059.9807,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 413,
+          "seq": 414,
+          "pressed": 0,
+          "serverTick": 408,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 21060.4421,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 414,
+          "seq": 415,
+          "pressed": 0,
+          "serverTick": 408,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 21060.8777,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 414,
+          "seq": 415,
+          "pressed": 0,
+          "serverTick": 408,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 21076.1095,
+          "owner": "player_1796134488378_lsa8lu",
+          "tick": 414,
+          "seq": 415,
+          "pressed": 0,
+          "serverTick": 409,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 21076.4279,
+          "owner": "player_1796134488392_6r1h1j",
+          "tick": 415,
+          "seq": 416,
+          "pressed": 0,
+          "serverTick": 409,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 21076.8934,
+          "owner": "player_1796134488384_xcvii6",
+          "tick": 414,
+          "seq": 415,
+          "pressed": 0,
+          "serverTick": 409,
+          "ok": true,
+          "result": "accepted"
+        },
+        {
+          "time": 21077.1709,
+          "owner": "player_1796134488389_7stnjd",
+          "tick": 415,
+          "seq": 416,
+          "pressed": 0,
+          "serverTick": 409,
+          "ok": true,
+          "result": "accepted"
+        }
+      ]
+    },
+    "publication": {
+      "calls": 53,
+      "p95Ms": 1.2677000000003318,
+      "maxMs": 2.071700000000419
+    },
+    "views": [
+      {
+        "frameGapP95": 16.799999999999272,
+        "authorityP95Ms": 8.699999928474426,
+        "authorityMaxMs": 8.900000095367432,
+        "packetBytes": 1670862,
+        "packetsByType": {
+          "canonical:command": {
+            "count": 1649,
+            "bytes": 361002
+          },
+          "canonical:authority": {
+            "count": 52,
+            "bytes": 656605
+          },
+          "canonical:events": {
+            "count": 0,
+            "bytes": 0
+          },
+          "game:state": {
+            "count": 151,
+            "bytes": 653255
+          }
+        },
+        "effects": 0,
+        "ackPackets": 440,
+        "ackBytes": 19519
+      },
+      {
+        "frameGapP95": 16.799999999999272,
+        "authorityP95Ms": 8.600000023841858,
+        "authorityMaxMs": 9.699999928474426,
+        "packetBytes": 1670862,
+        "packetsByType": {
+          "canonical:command": {
+            "count": 1649,
+            "bytes": 361002
+          },
+          "canonical:authority": {
+            "count": 52,
+            "bytes": 656605
+          },
+          "canonical:events": {
+            "count": 0,
+            "bytes": 0
+          },
+          "game:state": {
+            "count": 151,
+            "bytes": 653255
+          }
+        },
+        "effects": 0,
+        "ackPackets": 454,
+        "ackBytes": 20073
+      },
+      {
+        "frameGapP95": 16.800000000000182,
+        "authorityP95Ms": 8.799999952316284,
+        "authorityMaxMs": 9.899999976158142,
+        "packetBytes": 1670220,
+        "packetsByType": {
+          "canonical:command": {
+            "count": 1646,
+            "bytes": 360360
+          },
+          "canonical:authority": {
+            "count": 52,
+            "bytes": 656605
+          },
+          "canonical:events": {
+            "count": 0,
+            "bytes": 0
+          },
+          "game:state": {
+            "count": 151,
+            "bytes": 653255
+          }
+        },
+        "effects": 0,
+        "ackPackets": 453,
+        "ackBytes": 20030
+      },
+      {
+        "frameGapP95": 16.799999999999272,
+        "authorityP95Ms": 8.5,
+        "authorityMaxMs": 10,
+        "packetBytes": 1670220,
+        "packetsByType": {
+          "canonical:command": {
+            "count": 1646,
+            "bytes": 360360
+          },
+          "canonical:authority": {
+            "count": 52,
+            "bytes": 656605
+          },
+          "canonical:events": {
+            "count": 0,
+            "bytes": 0
+          },
+          "game:state": {
+            "count": 151,
+            "bytes": 653255
+          }
+        },
+        "effects": 0,
+        "ackPackets": 462,
+        "ackBytes": 20371
+      }
+    ],
+    "durationMs": 7721.674500000001
+  },
+  "limits": [
+    "Private Vite in-memory transform enables the pilot and exposes the client only in this harness; production sources/defaults are unchanged.",
+    "Installed Chrome headless on one machine, loopback, short jump/whiff-attack workload. No confirmed combat effects, audible-output signoff, WAN/bandwidth throttling or sustained soak.",
+    "Forced two-client scenario delays the next control probe to create an approximately 450 ms probe-quiet window during a 150 ms logical simulation stall; sockets/event loop stay responsive.",
+    "Publication timing combines checkpoint encode and broadcast invocation. Client authority timing combines decode/validation/replay/diagnostics; phases are not separated.",
+    "Packet counts are decoded application payload bytes; ack byte counts include Socket.IO ack messages but not full TLS/TCP/WebSocket framing.",
+    "Approximate aggregate rates multiply per-view payload; not a measurement of provider network egress."
+  ]
+}

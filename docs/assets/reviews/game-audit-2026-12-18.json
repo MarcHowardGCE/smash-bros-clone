@@ -1,0 +1,1411 @@
+{
+  "date": "2026-12-18",
+  "base": "307e28fe6ce854ee2fc949f57c8d0a53faa0031e",
+  "dirtyAtIntake": {
+    "modified": 30,
+    "untracked": 346
+  },
+  "productionChanged": false,
+  "hostedTested": false,
+  "releaseReady": false,
+  "gates": {
+    "typecheck": "passed",
+    "quality96Build": "passed",
+    "workspace": {
+      "gamepad": 76,
+      "shared": 33,
+      "engine": 1314,
+      "server": 916,
+      "client": 1835,
+      "passed": 4174,
+      "skipped": {
+        "engine": 1,
+        "server": 16
+      },
+      "curriculumCasesWithinClient": 410
+    }
+  },
+  "ui": {
+    "method": "Current development app, headless installed Chrome, DPR 1, local and two-client loopback. Last stock forced via the local development fixture for results only. Scroll measurements include visually hidden content, so only visually verified problems are listed.",
+    "screens": [
+      {
+        "name": "1280-2p-home",
+        "width": 1280,
+        "height": 720,
+        "brokenVisibleImages": 0
+      },
+      {
+        "name": "1280-2p-setup",
+        "width": 1280,
+        "height": 720,
+        "brokenVisibleImages": 0
+      },
+      {
+        "name": "1280-2p-fighters",
+        "width": 1280,
+        "height": 720,
+        "brokenVisibleImages": 0,
+        "pickerOverflowPx": 54
+      },
+      {
+        "name": "1280-2p-world",
+        "width": 1280,
+        "height": 720,
+        "brokenVisibleImages": 0
+      },
+      {
+        "name": "1280-2p-versus",
+        "width": 1280,
+        "height": 720,
+        "brokenVisibleImages": 0
+      },
+      {
+        "name": "1280-2p-battle",
+        "width": 1280,
+        "height": 720,
+        "brokenVisibleImages": 0
+      },
+      {
+        "name": "1280-2p-pause",
+        "width": 1280,
+        "height": 720,
+        "brokenVisibleImages": 0
+      },
+      {
+        "name": "1280-2p-results",
+        "width": 1280,
+        "height": 720,
+        "brokenVisibleImages": 0
+      },
+      {
+        "name": "1280-4p-fighters",
+        "width": 1280,
+        "height": 720,
+        "brokenVisibleImages": 0,
+        "pickerOverflowPx": 75
+      },
+      {
+        "name": "1280-4p-world",
+        "width": 1280,
+        "height": 720,
+        "brokenVisibleImages": 0
+      },
+      {
+        "name": "1280-4p-versus",
+        "width": 1280,
+        "height": 720,
+        "brokenVisibleImages": 0
+      },
+      {
+        "name": "1280-4p-battle",
+        "width": 1280,
+        "height": 720,
+        "brokenVisibleImages": 0
+      },
+      {
+        "name": "1280-4p-pause",
+        "width": 1280,
+        "height": 720,
+        "brokenVisibleImages": 0
+      },
+      {
+        "name": "1280-4p-results",
+        "width": 1280,
+        "height": 720,
+        "brokenVisibleImages": 0
+      },
+      {
+        "name": "1024-3p-fighters",
+        "width": 1024,
+        "height": 576,
+        "brokenVisibleImages": 0,
+        "pickerOverflowPx": 67
+      },
+      {
+        "name": "1024-3p-world",
+        "width": 1024,
+        "height": 576,
+        "brokenVisibleImages": 0
+      },
+      {
+        "name": "1920-4p-fighters",
+        "width": 1920,
+        "height": 1080,
+        "brokenVisibleImages": 0
+      },
+      {
+        "name": "1920-4p-world",
+        "width": 1920,
+        "height": 1080,
+        "brokenVisibleImages": 0
+      },
+      {
+        "name": "dojo",
+        "width": 1280,
+        "height": 720,
+        "brokenVisibleImages": 0
+      },
+      {
+        "name": "practice",
+        "width": 1280,
+        "height": 720,
+        "brokenVisibleImages": 0
+      },
+      {
+        "name": "dojo-pause",
+        "width": 1280,
+        "height": 720,
+        "brokenVisibleImages": 0
+      },
+      {
+        "name": "online",
+        "width": 1280,
+        "height": 720,
+        "brokenVisibleImages": 0
+      },
+      {
+        "name": "lobby",
+        "width": 1280,
+        "height": 720,
+        "brokenVisibleImages": 0
+      },
+      {
+        "name": "online-fighters",
+        "width": 1280,
+        "height": 720,
+        "brokenVisibleImages": 0
+      },
+      {
+        "name": "guest-world",
+        "width": 1280,
+        "height": 720,
+        "brokenVisibleImages": 0
+      },
+      {
+        "name": "online-battle",
+        "width": 1280,
+        "height": 720,
+        "brokenVisibleImages": 0
+      }
+    ],
+    "pageErrors": [],
+    "retainedScreens": [
+      {
+        "file": "atlas-failure.png",
+        "sha256": "2f7040d2169ca3b4431b631c5732431ecb0384635e7cecf93336d093f180b0a4"
+      },
+      {
+        "file": "1280-4p-fighters.png",
+        "sha256": "1a729a823ef90610892cc502bf5c6ec6e1e01dc35c97bb4237e27f58b340a4fd"
+      },
+      {
+        "file": "1280-2p-fighters.png",
+        "sha256": "e30212971434984b3c3476dc9c9963fdfd7a3296118fa3d95daf0de047dd694e"
+      },
+      {
+        "file": "1280-2p-home.png",
+        "sha256": "9e6c46be9a02cb3fd7b8a58b3c49bcba96244d1d23072e6f5dfbb882cddaae16"
+      },
+      {
+        "file": "1280-2p-world.png",
+        "sha256": "a5d8850a5568f8df9b4566acedd0207e79bbdf6fbfa0f47ce01041234a960aac"
+      },
+      {
+        "file": "1280-2p-versus.png",
+        "sha256": "8f19feabcd828ff988b67b84b87679112bf641c2902d2e6494110cef17e84bfc"
+      },
+      {
+        "file": "1280-4p-battle.png",
+        "sha256": "2234aaf2907cf974115c20bd44b282cefc299d45183fbae64a0050bea4dcd809"
+      },
+      {
+        "file": "1280-4p-results.png",
+        "sha256": "2438c25b8014d80d7689cf87d04361b84afc5720181b0ba85e2bbc17e987a714"
+      },
+      {
+        "file": "practice.png",
+        "sha256": "532b37256693ed77878a6b35d01e90f1ebdd3b461660d937337a4d6e7eb2e298"
+      }
+    ]
+  },
+  "loading": {
+    "method": "Local production, headless Chrome 1280x720, World 01, CDP 1000000 B/s down 500000 B/s up 40 ms latency. One cold then one new page in the same context for each lineup. End at match-phase snapshot. Resource timing transferSize totals at that point. No inference of throughput or VRAM from these totals.",
+    "runs": [
+      {
+        "cold": true,
+        "n": 2,
+        "select": {
+          "scrollHeight": 732,
+          "clientHeight": 678,
+          "scrollTop": 0,
+          "initialReadyBottom": 705.84375,
+          "clipBottom": 700,
+          "overflowY": "auto"
+        },
+        "navigationMs": 28177,
+        "stageMs": 19127,
+        "fighters": [
+          "zane-corvo",
+          "velvet-reply"
+        ],
+        "completedResourceBytes": 25600387,
+        "atlasBytes": 5530278,
+        "manifests": [
+          [
+            "/assets/manifest.json",
+            1658
+          ],
+          [
+            "/fighter-art-pack-04-v1/production/manifest.json",
+            198830
+          ],
+          [
+            "/fighter-art-pilot-v1/production/manifest.json",
+            96143
+          ]
+        ],
+        "errors": []
+      },
+      {
+        "cold": false,
+        "n": 2,
+        "select": {
+          "scrollHeight": 732,
+          "clientHeight": 678,
+          "scrollTop": 0,
+          "initialReadyBottom": 705.84375,
+          "clipBottom": 700,
+          "overflowY": "auto"
+        },
+        "navigationMs": 6085,
+        "stageMs": 4310,
+        "fighters": [
+          "zane-corvo",
+          "velvet-reply"
+        ],
+        "completedResourceBytes": 8893071,
+        "atlasBytes": 1500,
+        "manifests": [
+          [
+            "/assets/manifest.json",
+            300
+          ],
+          [
+            "/fighter-art-pack-04-v1/production/manifest.json",
+            300
+          ],
+          [
+            "/fighter-art-pilot-v1/production/manifest.json",
+            300
+          ]
+        ],
+        "errors": []
+      },
+      {
+        "cold": true,
+        "n": 4,
+        "select": {
+          "scrollHeight": 753,
+          "clientHeight": 678,
+          "scrollTop": 0,
+          "initialReadyBottom": 726.921875,
+          "clipBottom": 700,
+          "overflowY": "auto"
+        },
+        "navigationMs": 43228,
+        "stageMs": 35301,
+        "fighters": [
+          "zane-corvo",
+          "velvet-reply",
+          "loopy",
+          "hulk-hoagie"
+        ],
+        "completedResourceBytes": 41202484,
+        "atlasBytes": 20791732,
+        "manifests": [
+          [
+            "/assets/manifest.json",
+            1658
+          ],
+          [
+            "/fighter-art-newcomers-v1/dojo/manifest.json",
+            24145
+          ],
+          [
+            "/fighter-art-pack-03-v1/production/manifest.json",
+            24385
+          ],
+          [
+            "/fighter-art-pack-04-v1/production/manifest.json",
+            198830
+          ],
+          [
+            "/fighter-art-pilot-v1/production/manifest.json",
+            96143
+          ]
+        ],
+        "errors": []
+      },
+      {
+        "cold": false,
+        "n": 4,
+        "select": {
+          "scrollHeight": 753,
+          "clientHeight": 678,
+          "scrollTop": 0,
+          "initialReadyBottom": 726.921875,
+          "clipBottom": 700,
+          "overflowY": "auto"
+        },
+        "navigationMs": 6256,
+        "stageMs": 4503,
+        "fighters": [
+          "zane-corvo",
+          "velvet-reply",
+          "loopy",
+          "hulk-hoagie"
+        ],
+        "completedResourceBytes": 8804343,
+        "atlasBytes": 3300,
+        "manifests": [
+          [
+            "/assets/manifest.json",
+            300
+          ],
+          [
+            "/fighter-art-newcomers-v1/dojo/manifest.json",
+            300
+          ],
+          [
+            "/fighter-art-pack-03-v1/production/manifest.json",
+            300
+          ],
+          [
+            "/fighter-art-pack-04-v1/production/manifest.json",
+            300
+          ],
+          [
+            "/fighter-art-pilot-v1/production/manifest.json",
+            300
+          ]
+        ],
+        "errors": []
+      }
+    ],
+    "interruption": {
+      "method": "Separate unthrottled compiled local game. Abort all Zane live page 0 WebP reads via test route, both first and retry. P1 primitive visible at match phase.",
+      "cold": true,
+      "n": 2,
+      "select": {
+        "scrollHeight": 732,
+        "clientHeight": 678,
+        "scrollTop": 0,
+        "initialReadyBottom": 705.84375,
+        "clipBottom": 700,
+        "overflowY": "auto"
+      },
+      "navigationMs": 7467,
+      "stageMs": 4134,
+      "fighters": [
+        "zane-corvo",
+        "velvet-reply"
+      ],
+      "completedResourceBytes": 24999514,
+      "atlasBytes": 3581854,
+      "manifests": [
+        [
+          "/assets/manifest.json",
+          1658
+        ],
+        [
+          "/fighter-art-pack-04-v1/production/manifest.json",
+          198830
+        ],
+        [
+          "/fighter-art-pilot-v1/production/manifest.json",
+          96143
+        ]
+      ],
+      "blocked": 2,
+      "alert": [],
+      "hud": "P1\n0%\n■■■\nP2\n0%\n■■■",
+      "errors": []
+    }
+  },
+  "cpu": {
+    "method": "60 Hz. Real local CPU controllers, seed 1337 + seat. First hit within 600 ticks against idle All-Rounder at the top platform center line. Duels are 1800-tick samples or until result, one stage per pair mirrored by slot. Quiet means no damage increase or stock change for 600 ticks. Diagnostic flags only.",
+    "probeSha256": "4e895d0ad0567039be4a6a8092b73b3f339564d60c2fb2627f09c7f61d14865c",
+    "counts": {
+      "probes": 900,
+      "missed": 21,
+      "bySetup": {
+        "targetAbove": 21
+      },
+      "byFighter": {
+        "abe-lincoln": 3,
+        "mrs-tasselbottom": 18
+      },
+      "byStage": {
+        "stage3": 3,
+        "stage2": 3,
+        "stage4": 3,
+        "stage6": 3,
+        "stage7": 3,
+        "stage9": 3,
+        "stage10": 3
+      },
+      "byDifficulty": {
+        "easy": 7,
+        "medium": 7,
+        "hard": 7
+      },
+      "duels": 270,
+      "quiet": 0,
+      "noDamage": 0,
+      "finished": 0
+    },
+    "firstMisses": [
+      {
+        "stageId": "stage3",
+        "difficulty": "easy",
+        "fighters": [
+          "abe-lincoln",
+          "all-rounder"
+        ],
+        "seed": 1337,
+        "facing": 1,
+        "ticks": 600,
+        "firstDamage": null,
+        "states": {
+          "IDLE": 69,
+          "WALK": 35,
+          "DASH": 83,
+          "JUMPSQUAT": 30,
+          "AIRBORNE": 383
+        },
+        "maxTravel": 232.9959814979585,
+        "minY": 315.63999999999993
+      },
+      {
+        "stageId": "stage2",
+        "difficulty": "easy",
+        "fighters": [
+          "mrs-tasselbottom",
+          "all-rounder"
+        ],
+        "seed": 1337,
+        "facing": 1,
+        "ticks": 600,
+        "firstDamage": null,
+        "states": {
+          "IDLE": 51,
+          "WALK": 30,
+          "DASH": 44,
+          "JUMPSQUAT": 30,
+          "AIRBORNE": 435,
+          "DOUBLE_JUMP": 10
+        },
+        "maxTravel": 91.39039007082886,
+        "minY": 292.1000000000001
+      },
+      {
+        "stageId": "stage4",
+        "difficulty": "easy",
+        "fighters": [
+          "mrs-tasselbottom",
+          "all-rounder"
+        ],
+        "seed": 1337,
+        "facing": 1,
+        "ticks": 600,
+        "firstDamage": null,
+        "states": {
+          "IDLE": 44,
+          "WALK": 27,
+          "DASH": 39,
+          "JUMPSQUAT": 27,
+          "AIRBORNE": 455,
+          "DOUBLE_JUMP": 8
+        },
+        "maxTravel": 141.4747646572372,
+        "minY": 327.8000000000001
+      },
+      {
+        "stageId": "stage6",
+        "difficulty": "easy",
+        "fighters": [
+          "mrs-tasselbottom",
+          "all-rounder"
+        ],
+        "seed": 1337,
+        "facing": 1,
+        "ticks": 600,
+        "firstDamage": null,
+        "states": {
+          "IDLE": 48,
+          "WALK": 34,
+          "DASH": 53,
+          "JUMPSQUAT": 27,
+          "AIRBORNE": 430,
+          "DOUBLE_JUMP": 8
+        },
+        "maxTravel": 107.07870616464106,
+        "minY": 281.3200000000001
+      },
+      {
+        "stageId": "stage7",
+        "difficulty": "easy",
+        "fighters": [
+          "mrs-tasselbottom",
+          "all-rounder"
+        ],
+        "seed": 1337,
+        "facing": 1,
+        "ticks": 600,
+        "firstDamage": null,
+        "states": {
+          "IDLE": 53,
+          "WALK": 33,
+          "DASH": 38,
+          "JUMPSQUAT": 27,
+          "AIRBORNE": 441,
+          "DOUBLE_JUMP": 8
+        },
+        "maxTravel": 110.29254559977142,
+        "minY": 330.4400000000001
+      },
+      {
+        "stageId": "stage9",
+        "difficulty": "easy",
+        "fighters": [
+          "mrs-tasselbottom",
+          "all-rounder"
+        ],
+        "seed": 1337,
+        "facing": 1,
+        "ticks": 600,
+        "firstDamage": null,
+        "states": {
+          "IDLE": 45,
+          "WALK": 26,
+          "DASH": 51,
+          "JUMPSQUAT": 29,
+          "AIRBORNE": 440,
+          "DOUBLE_JUMP": 9
+        },
+        "maxTravel": 55.91269286338502,
+        "minY": 300.1000000000001
+      },
+      {
+        "stageId": "stage10",
+        "difficulty": "easy",
+        "fighters": [
+          "mrs-tasselbottom",
+          "all-rounder"
+        ],
+        "seed": 1337,
+        "facing": 1,
+        "ticks": 600,
+        "firstDamage": null,
+        "states": {
+          "IDLE": 59,
+          "WALK": 37,
+          "DASH": 48,
+          "JUMPSQUAT": 24,
+          "AIRBORNE": 424,
+          "DOUBLE_JUMP": 8
+        },
+        "maxTravel": 127.15107060474588,
+        "minY": 291.3400000000001
+      },
+      {
+        "stageId": "stage3",
+        "difficulty": "medium",
+        "fighters": [
+          "abe-lincoln",
+          "all-rounder"
+        ],
+        "seed": 1337,
+        "facing": 1,
+        "ticks": 600,
+        "firstDamage": null,
+        "states": {
+          "WALK": 29,
+          "DASH": 111,
+          "RUN": 3,
+          "IDLE": 27,
+          "JUMPSQUAT": 30,
+          "AIRBORNE": 400
+        },
+        "maxTravel": 240.63714459931737,
+        "minY": 315.63999999999993
+      },
+      {
+        "stageId": "stage2",
+        "difficulty": "medium",
+        "fighters": [
+          "mrs-tasselbottom",
+          "all-rounder"
+        ],
+        "seed": 1337,
+        "facing": 1,
+        "ticks": 600,
+        "firstDamage": null,
+        "states": {
+          "WALK": 20,
+          "DASH": 74,
+          "RUN": 2,
+          "JUMPSQUAT": 27,
+          "AIRBORNE": 455,
+          "DOUBLE_JUMP": 8,
+          "IDLE": 14
+        },
+        "maxTravel": 114.99125016800008,
+        "minY": 292.1000000000001
+      },
+      {
+        "stageId": "stage4",
+        "difficulty": "medium",
+        "fighters": [
+          "mrs-tasselbottom",
+          "all-rounder"
+        ],
+        "seed": 1337,
+        "facing": 1,
+        "ticks": 600,
+        "firstDamage": null,
+        "states": {
+          "WALK": 12,
+          "DASH": 59,
+          "RUN": 3,
+          "IDLE": 11,
+          "JUMPSQUAT": 27,
+          "AIRBORNE": 480,
+          "DOUBLE_JUMP": 8
+        },
+        "maxTravel": 171.05131543670018,
+        "minY": 327.8000000000001
+      },
+      {
+        "stageId": "stage6",
+        "difficulty": "medium",
+        "fighters": [
+          "mrs-tasselbottom",
+          "all-rounder"
+        ],
+        "seed": 1337,
+        "facing": 1,
+        "ticks": 600,
+        "firstDamage": null,
+        "states": {
+          "WALK": 19,
+          "DASH": 92,
+          "RUN": 3,
+          "IDLE": 22,
+          "JUMPSQUAT": 24,
+          "AIRBORNE": 432,
+          "DOUBLE_JUMP": 8
+        },
+        "maxTravel": 112.27525902652394,
+        "minY": 282.1000000000001
+      },
+      {
+        "stageId": "stage7",
+        "difficulty": "medium",
+        "fighters": [
+          "mrs-tasselbottom",
+          "all-rounder"
+        ],
+        "seed": 1337,
+        "facing": 1,
+        "ticks": 600,
+        "firstDamage": null,
+        "states": {
+          "WALK": 18,
+          "DASH": 71,
+          "RUN": 3,
+          "IDLE": 16,
+          "JUMPSQUAT": 24,
+          "AIRBORNE": 460,
+          "DOUBLE_JUMP": 8
+        },
+        "maxTravel": 132.98983399999986,
+        "minY": 298.1000000000001
+      },
+      {
+        "stageId": "stage9",
+        "difficulty": "medium",
+        "fighters": [
+          "mrs-tasselbottom",
+          "all-rounder"
+        ],
+        "seed": 1337,
+        "facing": 1,
+        "ticks": 600,
+        "firstDamage": null,
+        "states": {
+          "WALK": 17,
+          "DASH": 72,
+          "JUMPSQUAT": 30,
+          "AIRBORNE": 461,
+          "DOUBLE_JUMP": 9,
+          "IDLE": 11
+        },
+        "maxTravel": 95.01683974862237,
+        "minY": 299.3400000000001
+      },
+      {
+        "stageId": "stage10",
+        "difficulty": "medium",
+        "fighters": [
+          "mrs-tasselbottom",
+          "all-rounder"
+        ],
+        "seed": 1337,
+        "facing": 1,
+        "ticks": 600,
+        "firstDamage": null,
+        "states": {
+          "WALK": 24,
+          "DASH": 86,
+          "RUN": 3,
+          "IDLE": 29,
+          "JUMPSQUAT": 24,
+          "AIRBORNE": 427,
+          "DOUBLE_JUMP": 7
+        },
+        "maxTravel": 124.98590741535975,
+        "minY": 291.3400000000001
+      },
+      {
+        "stageId": "stage3",
+        "difficulty": "hard",
+        "fighters": [
+          "abe-lincoln",
+          "all-rounder"
+        ],
+        "seed": 1337,
+        "facing": 1,
+        "ticks": 600,
+        "firstDamage": null,
+        "states": {
+          "WALK": 16,
+          "DASH": 113,
+          "RUN": 33,
+          "IDLE": 15,
+          "JUMPSQUAT": 27,
+          "AIRBORNE": 396
+        },
+        "maxTravel": 240.15653723688524,
+        "minY": 315.63999999999993
+      },
+      {
+        "stageId": "stage2",
+        "difficulty": "hard",
+        "fighters": [
+          "mrs-tasselbottom",
+          "all-rounder"
+        ],
+        "seed": 1337,
+        "facing": 1,
+        "ticks": 600,
+        "firstDamage": null,
+        "states": {
+          "WALK": 14,
+          "DASH": 87,
+          "RUN": 4,
+          "JUMPSQUAT": 24,
+          "AIRBORNE": 457,
+          "DOUBLE_JUMP": 8,
+          "IDLE": 6
+        },
+        "maxTravel": 108.9267119499998,
+        "minY": 292.1000000000001
+      },
+      {
+        "stageId": "stage4",
+        "difficulty": "hard",
+        "fighters": [
+          "mrs-tasselbottom",
+          "all-rounder"
+        ],
+        "seed": 1337,
+        "facing": 1,
+        "ticks": 600,
+        "firstDamage": null,
+        "states": {
+          "WALK": 12,
+          "DASH": 73,
+          "RUN": 12,
+          "JUMPSQUAT": 27,
+          "AIRBORNE": 458,
+          "DOUBLE_JUMP": 9,
+          "IDLE": 9
+        },
+        "maxTravel": 177.99490495700013,
+        "minY": 327.8000000000001
+      },
+      {
+        "stageId": "stage6",
+        "difficulty": "hard",
+        "fighters": [
+          "mrs-tasselbottom",
+          "all-rounder"
+        ],
+        "seed": 1337,
+        "facing": 1,
+        "ticks": 600,
+        "firstDamage": null,
+        "states": {
+          "WALK": 10,
+          "DASH": 83,
+          "RUN": 7,
+          "JUMPSQUAT": 24,
+          "AIRBORNE": 463,
+          "DOUBLE_JUMP": 8,
+          "IDLE": 5
+        },
+        "maxTravel": 113.62946509907499,
+        "minY": 285.7000000000001
+      },
+      {
+        "stageId": "stage7",
+        "difficulty": "hard",
+        "fighters": [
+          "mrs-tasselbottom",
+          "all-rounder"
+        ],
+        "seed": 1337,
+        "facing": 1,
+        "ticks": 600,
+        "firstDamage": null,
+        "states": {
+          "WALK": 10,
+          "DASH": 75,
+          "RUN": 8,
+          "JUMPSQUAT": 24,
+          "AIRBORNE": 468,
+          "DOUBLE_JUMP": 8,
+          "IDLE": 7
+        },
+        "maxTravel": 139.52933497908975,
+        "minY": 323.8000000000001
+      },
+      {
+        "stageId": "stage9",
+        "difficulty": "hard",
+        "fighters": [
+          "mrs-tasselbottom",
+          "all-rounder"
+        ],
+        "seed": 1337,
+        "facing": 1,
+        "ticks": 600,
+        "firstDamage": null,
+        "states": {
+          "WALK": 9,
+          "DASH": 75,
+          "JUMPSQUAT": 30,
+          "AIRBORNE": 470,
+          "DOUBLE_JUMP": 9,
+          "RUN": 3,
+          "IDLE": 4
+        },
+        "maxTravel": 80.06495349999977,
+        "minY": 300.1000000000001
+      },
+      {
+        "stageId": "stage10",
+        "difficulty": "hard",
+        "fighters": [
+          "mrs-tasselbottom",
+          "all-rounder"
+        ],
+        "seed": 1337,
+        "facing": 1,
+        "ticks": 600,
+        "firstDamage": null,
+        "states": {
+          "WALK": 18,
+          "DASH": 94,
+          "RUN": 9,
+          "JUMPSQUAT": 24,
+          "AIRBORNE": 435,
+          "DOUBLE_JUMP": 7,
+          "IDLE": 13
+        },
+        "maxTravel": 126.9632499999999,
+        "minY": 298.6400000000001
+      }
+    ],
+    "followup": {
+      "seeds": [
+        1337,
+        17,
+        211
+      ],
+      "facings": [
+        1,
+        -1
+      ],
+      "tickCap": 1800,
+      "runs": 126,
+      "noHit": 124,
+      "hits": [
+        {
+          "stageId": "stage3",
+          "difficulty": "hard",
+          "fighters": [
+            "abe-lincoln",
+            "all-rounder"
+          ],
+          "seed": 211,
+          "facing": 1,
+          "ticks": 868,
+          "firstDamage": 868,
+          "states": {
+            "WALK": 25,
+            "DASH": 168,
+            "RUN": 12,
+            "IDLE": 16,
+            "JUMPSQUAT": 42,
+            "AIRBORNE": 598,
+            "DOUBLE_JUMP": 1,
+            "AIR_ATTACK": 6
+          },
+          "maxTravel": 240.46352402011257,
+          "minY": 315.63999999999993
+        },
+        {
+          "stageId": "stage3",
+          "difficulty": "hard",
+          "fighters": [
+            "abe-lincoln",
+            "all-rounder"
+          ],
+          "seed": 211,
+          "facing": -1,
+          "ticks": 868,
+          "firstDamage": 868,
+          "states": {
+            "WALK": 25,
+            "DASH": 168,
+            "RUN": 12,
+            "IDLE": 16,
+            "JUMPSQUAT": 42,
+            "AIRBORNE": 598,
+            "DOUBLE_JUMP": 1,
+            "AIR_ATTACK": 6
+          },
+          "maxTravel": 240.46352402011257,
+          "minY": 315.63999999999993
+        }
+      ]
+    },
+    "duels": {
+      "pairs": 45,
+      "orders": 2,
+      "tiers": 3,
+      "stockLosses": 281,
+      "maxQuietTicks": 333,
+      "completedMatches": 0
+    },
+    "repeat": "Exact match on all placement, duel and follow-up outputs after fixing the replay cohort to the 21 original misses."
+  },
+  "practice": {
+    "method": "PracticeRoutine startRecording, capture Attack press/release, stop, JSON.stringify, decodeRoutine. Null means rejection before playback.",
+    "routines": [
+      {
+        "fighter": "all-rounder",
+        "frames": 2,
+        "decoded": 2,
+        "exact": true
+      },
+      {
+        "fighter": "abe-lincoln",
+        "frames": 2,
+        "decoded": 2,
+        "exact": true
+      },
+      {
+        "fighter": "swift",
+        "frames": 2,
+        "decoded": 2,
+        "exact": true
+      },
+      {
+        "fighter": "moonshine",
+        "frames": 2,
+        "decoded": 2,
+        "exact": true
+      },
+      {
+        "fighter": "hulk-hoagie",
+        "frames": 2,
+        "decoded": 2,
+        "exact": true
+      },
+      {
+        "fighter": "zane-corvo",
+        "frames": 2,
+        "decoded": null,
+        "exact": false
+      },
+      {
+        "fighter": "velvet-reply",
+        "frames": 2,
+        "decoded": null,
+        "exact": false
+      },
+      {
+        "fighter": "mr-wrong",
+        "frames": 2,
+        "decoded": 2,
+        "exact": true
+      },
+      {
+        "fighter": "loopy",
+        "frames": 2,
+        "decoded": 2,
+        "exact": true
+      },
+      {
+        "fighter": "mrs-tasselbottom",
+        "frames": 2,
+        "decoded": 2,
+        "exact": true
+      }
+    ]
+  },
+  "art": {
+    "method": "Compiled production manifests, Pack 02 dojo. Decode each referenced image once to RGBA. Check positive in-bounds crop, nonempty alpha, finite roots and positive scale. Count SHA-256 hashes per crop per clip including preview entries. Hash variation does not imply unique poses.",
+    "targets": {
+      "jump_squat": 3,
+      "takeoff_neutral": 3,
+      "takeoff_forward": 3,
+      "takeoff_backward": 3,
+      "air_rise_loop": 6,
+      "air_apex_loop": 6,
+      "air_fall_loop": 6,
+      "air_fastfall_loop": 6,
+      "double_jump_transition": 6,
+      "land_soft": 6,
+      "land_heavy": 6
+    },
+    "passedMovementRows": 110,
+    "oneCropEntries": 57,
+    "frames": 6545,
+    "clips": 1400,
+    "failures": [],
+    "fighters": [
+      {
+        "id": "moonshine",
+        "revision": 93,
+        "clips": 146,
+        "frames": 536,
+        "onePose": [
+          "platform_drop",
+          "shield",
+          "ko_launch",
+          "grabbed_hold_preview",
+          "ledge_hang",
+          "helpless_loop",
+          "respawn_wait"
+        ],
+        "sizes": {
+          "idle": 4,
+          "walk": 8,
+          "run": 8,
+          "land_soft": 6,
+          "double_jump_transition": 6,
+          "air_apex_loop": 6,
+          "air_fall_loop": 6,
+          "jump_squat": 3,
+          "air_fastfall_loop": 6,
+          "land_heavy": 6,
+          "takeoff_neutral": 3,
+          "takeoff_forward": 3,
+          "takeoff_backward": 3,
+          "air_rise_loop": 6
+        }
+      },
+      {
+        "id": "hulk-hoagie",
+        "revision": 93,
+        "clips": 146,
+        "frames": 536,
+        "onePose": [
+          "platform_drop",
+          "shield",
+          "ko_launch",
+          "grabbed_hold_preview",
+          "ledge_hang",
+          "helpless_loop",
+          "respawn_wait"
+        ],
+        "sizes": {
+          "idle": 4,
+          "walk": 8,
+          "run": 8,
+          "land_soft": 6,
+          "double_jump_transition": 6,
+          "air_apex_loop": 6,
+          "air_fall_loop": 6,
+          "jump_squat": 3,
+          "air_fastfall_loop": 6,
+          "land_heavy": 6,
+          "takeoff_neutral": 3,
+          "takeoff_forward": 3,
+          "takeoff_backward": 3,
+          "air_rise_loop": 6
+        }
+      },
+      {
+        "id": "mr-wrong",
+        "revision": 108,
+        "clips": 139,
+        "frames": 618,
+        "onePose": [
+          "respawn_wait",
+          "ko_launch",
+          "ko_screen",
+          "ko_star",
+          "defeat",
+          "ledge_hang",
+          "ledge_trump",
+          "helpless_enter",
+          "helpless_loop"
+        ],
+        "sizes": {
+          "idle": 4,
+          "walk": 6,
+          "run": 6,
+          "jump_squat": 3,
+          "takeoff_neutral": 3,
+          "takeoff_forward": 3,
+          "takeoff_backward": 3,
+          "air_rise_loop": 6,
+          "air_apex_loop": 6,
+          "air_fall_loop": 6,
+          "air_fastfall_loop": 6,
+          "double_jump_transition": 6,
+          "land_soft": 6,
+          "land_heavy": 6
+        }
+      },
+      {
+        "id": "loopy",
+        "revision": 108,
+        "clips": 139,
+        "frames": 618,
+        "onePose": [
+          "respawn_wait",
+          "ko_launch",
+          "ko_screen",
+          "ko_star",
+          "defeat",
+          "ledge_hang",
+          "ledge_trump",
+          "helpless_enter",
+          "helpless_loop"
+        ],
+        "sizes": {
+          "idle": 4,
+          "walk": 6,
+          "run": 6,
+          "jump_squat": 3,
+          "takeoff_neutral": 3,
+          "takeoff_forward": 3,
+          "takeoff_backward": 3,
+          "air_rise_loop": 6,
+          "air_apex_loop": 6,
+          "air_fall_loop": 6,
+          "air_fastfall_loop": 6,
+          "double_jump_transition": 6,
+          "land_soft": 6,
+          "land_heavy": 6
+        }
+      },
+      {
+        "id": "mrs-tasselbottom",
+        "revision": 108,
+        "clips": 139,
+        "frames": 618,
+        "onePose": [
+          "respawn_wait",
+          "ko_launch",
+          "ko_screen",
+          "ko_star",
+          "defeat",
+          "ledge_hang",
+          "ledge_trump",
+          "helpless_enter",
+          "helpless_loop"
+        ],
+        "sizes": {
+          "idle": 4,
+          "walk": 6,
+          "run": 6,
+          "jump_squat": 3,
+          "takeoff_neutral": 3,
+          "takeoff_forward": 3,
+          "takeoff_backward": 3,
+          "air_rise_loop": 6,
+          "air_apex_loop": 6,
+          "air_fall_loop": 6,
+          "air_fastfall_loop": 6,
+          "double_jump_transition": 6,
+          "land_soft": 6,
+          "land_heavy": 6
+        }
+      },
+      {
+        "id": "zane-corvo",
+        "revision": 127,
+        "clips": 140,
+        "frames": 665,
+        "onePose": [
+          "reaction",
+          "ledge_hang",
+          "helpless_loop",
+          "respawn_wait",
+          "defeat",
+          "ko_launch",
+          "ko_screen",
+          "ko_star"
+        ],
+        "sizes": {
+          "idle": 4,
+          "walk": 6,
+          "run": 6,
+          "jump_squat": 3,
+          "air_rise_loop": 6,
+          "air_apex_loop": 6,
+          "air_fall_loop": 6,
+          "double_jump_transition": 6,
+          "air_fastfall_loop": 6,
+          "takeoff_neutral": 3,
+          "takeoff_forward": 3,
+          "takeoff_backward": 3,
+          "land_soft": 6,
+          "land_heavy": 6
+        }
+      },
+      {
+        "id": "velvet-reply",
+        "revision": 127,
+        "clips": 140,
+        "frames": 665,
+        "onePose": [
+          "reaction",
+          "ledge_hang",
+          "helpless_loop",
+          "respawn_wait",
+          "defeat",
+          "ko_launch",
+          "ko_screen",
+          "ko_star"
+        ],
+        "sizes": {
+          "idle": 4,
+          "walk": 6,
+          "run": 6,
+          "jump_squat": 3,
+          "air_rise_loop": 6,
+          "air_apex_loop": 6,
+          "air_fall_loop": 6,
+          "double_jump_transition": 6,
+          "air_fastfall_loop": 6,
+          "takeoff_neutral": 3,
+          "takeoff_forward": 3,
+          "takeoff_backward": 3,
+          "land_soft": 6,
+          "land_heavy": 6
+        }
+      },
+      {
+        "id": "all-rounder",
+        "revision": 20,
+        "clips": 137,
+        "frames": 763,
+        "onePose": [],
+        "sizes": {
+          "idle": 4,
+          "walk": 6,
+          "run": 6,
+          "jump_squat": 6,
+          "land_soft": 6,
+          "land_heavy": 6,
+          "takeoff_neutral": 6,
+          "takeoff_forward": 6,
+          "takeoff_backward": 6,
+          "air_rise_loop": 6,
+          "air_apex_loop": 6,
+          "air_fall_loop": 6,
+          "air_fastfall_loop": 6,
+          "double_jump_transition": 6
+        }
+      },
+      {
+        "id": "abe-lincoln",
+        "revision": 20,
+        "clips": 137,
+        "frames": 763,
+        "onePose": [],
+        "sizes": {
+          "idle": 4,
+          "walk": 6,
+          "run": 6,
+          "jump_squat": 6,
+          "land_soft": 6,
+          "land_heavy": 6,
+          "takeoff_neutral": 6,
+          "takeoff_forward": 6,
+          "takeoff_backward": 6,
+          "air_rise_loop": 6,
+          "air_apex_loop": 6,
+          "air_fall_loop": 6,
+          "air_fastfall_loop": 6,
+          "double_jump_transition": 6
+        }
+      },
+      {
+        "id": "swift",
+        "revision": 20,
+        "clips": 137,
+        "frames": 763,
+        "onePose": [],
+        "sizes": {
+          "idle": 4,
+          "walk": 6,
+          "run": 6,
+          "jump_squat": 6,
+          "land_soft": 6,
+          "land_heavy": 6,
+          "takeoff_neutral": 6,
+          "takeoff_forward": 6,
+          "takeoff_backward": 6,
+          "air_rise_loop": 6,
+          "air_apex_loop": 6,
+          "air_fall_loop": 6,
+          "air_fastfall_loop": 6,
+          "double_jump_transition": 6
+        }
+      }
+    ],
+    "bytes": 65403370,
+    "atlasPixels": 118436201
+  },
+  "sourceHashes": {
+    "apps/client/src/main.ts": "5221508d4c6903ec41ab3a6cf2f3f83dab69b7db1b094eacb33bf35657c64c8c",
+    "apps/client/src/ui/UIManager.ts": "e2d2acd838b8a41e6a2225892a262faad65fcf2b672c42f953106f3f631d18ee",
+    "apps/client/src/ui/menuPolish.css": "bae67d22f3c13d7031a3e86486ed8f4f6780153a070605537f47b0dfdf279fa1",
+    "apps/client/src/practice/PracticeRoutine.ts": "8612e3bec330061c7693ec7418a7317a6413e8c0d7a990143bea27f2f88735f8",
+    "apps/client/src/local/AIPlayerController.ts": "dcc53f0b43c7a5976fbbd1579a3c6d993455fd1255552f77b22df4abd8bda1d6",
+    "packages/engine/src/ai/botAI.ts": "565bfc51faf691a7ff4c1e70edfdc17a729b1039d93967df2233574af81fc30b",
+    "packages/engine/src/simulation/GameEngine.ts": "aafd7f5b59c950b66899f7ab99e90d2297dc9ab7d8421e5f6e64a50de916a569",
+    "packages/shared/src/constants/characters.ts": "ca052737aed231b964dec739fe186f841ef5516491db2fc4d8acd703c282b150",
+    "packages/shared/src/constants/stageLayouts.ts": "e5d561f906107b6d70cb437e4d590cd411e7ab2cf82e207ab3187ebf81855b62",
+    "apps/client/dist/index.html": "5825c02b96badc93494e2fb4b66cc77c5becc00a9b889fdae61731605c6ad175"
+  }
+}

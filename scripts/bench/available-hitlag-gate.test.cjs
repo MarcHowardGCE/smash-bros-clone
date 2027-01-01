@@ -1,0 +1,4 @@
+const {test}=require('node:test'),assert=require('node:assert/strict'),{verify}=require('./available-hitlag-gate.cjs');
+test('fails an available contact that was never rendered',()=>{assert.equal(verify([{hitlag:{contacts:[{classification:'available-missed',recoveryShown:false}]}}]).passed,false);});
+test('retains deferred recovery but does not mislabel expired or zero-hitlag contacts as missed',()=>{const r=verify([{hitlag:{contacts:[{classification:'available-missed',recoveryShown:true},{classification:'expired-before-discovery'},{classification:'no-hitlag'}]}}]);assert.equal(r.passed,true);assert.equal(r.deferred.length,1);});
+test('fails unknown evidence and an empty observer set',()=>{assert.equal(verify([]).passed,false);assert.equal(verify([{hitlag:{contacts:[{classification:'unobserved'}]}}]).passed,false);});

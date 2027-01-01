@@ -1,0 +1,1387 @@
+{
+  "date": "2026-12-03",
+  "productionChanged": false,
+  "overallPilotQualified": false,
+  "environment": {
+    "platform": "linux",
+    "node": "v24.22.2",
+    "kernel": "6.18.58.1-microsoft-standard-WSL2",
+    "arch": "x64",
+    "cpuCount": 8,
+    "totalMemory": 16611368960,
+    "method": "Linux container, local headless Chrome; no WAN or display scanout",
+    "browser": "158.0.8127.107",
+    "graphics": {
+      "webgl2": true,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "maxTextureSize": 8192
+    },
+    "passed": true,
+    "image": "sha256:b6dc55d746044acb39a5379e9c9e877559687068b9d0bee0d32c6798f3f23526",
+    "cpus": 8,
+    "memoryLimitBytes": 8589934592,
+    "sharedMemoryBytes": 1073741824,
+    "network": "none",
+    "publishedPorts": []
+  },
+  "source": {
+    "kind": "Filtered current worktree including untracked files; not a clean checkout",
+    "files": 2280,
+    "bytes": 1968893154,
+    "verifiedBefore": true,
+    "verifiedAfter": true,
+    "runtimeMatchesWorkspace": true,
+    "runtimeHashes": {
+      "apps/client/src/input/InputManager.ts": "34185fd3ec97124416f2c60c622c260dbf9568337cfe9b3844a84ca21e1666a9",
+      "apps/client/src/network/GameClient.ts": "fd9567eba87fea773d0837b78267b0910adb14dac421394dffdcdd30681f0cd7",
+      "packages/engine/src/fsm/FSMController.ts": "ea38a6a0ecfaf77a6af17f005b5868f891cce77825872387fdf619ce49dc850b",
+      "apps/client/src/network/CanonicalClientPilot.ts": "f8c475e5444cba367d37cc049d2785f2f53a6b523850a5f6c90795f864d6ad5b",
+      "packages/engine/src/CanonicalInputClock.ts": "ec383c5b0135d30758d8c6ed6072ad0b79774a43a5e4f52847d44dec5769750a"
+    },
+    "overlay": [
+      {
+        "file": "apps/client/src/network/GameClient.ts",
+        "before": "8addfb507b329c442f5284fb67b6227fbe97355e06add23a15eae966eda852ee",
+        "after": "fd9567eba87fea773d0837b78267b0910adb14dac421394dffdcdd30681f0cd7"
+      },
+      {
+        "file": "packages/engine/src/fsm/FSMController.ts",
+        "before": "355ee6918eccf716b21e7cc4acd9dc478e6f66a48ab8ef3f2030a212856b20c9",
+        "after": "ea38a6a0ecfaf77a6af17f005b5868f891cce77825872387fdf619ce49dc850b"
+      },
+      {
+        "file": "packages/engine/src/simulation/walkoff-attack.test.ts",
+        "after": "c2bffdbccb1593387c2eb36df6e9ee7360af72cd3b2bd6add83706397becccd9"
+      },
+      {
+        "file": "packages/engine/src/fsm/fsm.test.ts",
+        "before": "5ccd00555182272ebd237e4f690875f78a5f1f9acc776bab17f09eab31d00c9e",
+        "after": "730cc3293f938b5160a96d543417653288abc212690fa6633629392a7207e474"
+      },
+      {
+        "file": "scripts/bench/startup-response.browser.ts",
+        "before": "a149bcba48a9cab56048dab6e9c7c3774e86364fdc1f4cd389aa58e49a2fb75b",
+        "after": "d4ec45acb8f41f38c1d8d532c6eaee7e8b8c6d890e8bcb502d7d00485cfc0ea7"
+      },
+      {
+        "file": "scripts/bench/startup-pose-response.cjs",
+        "after": "2121d2b5136814287da432548aa4404e7c835eed1b5b9b6c308222a929456c1a"
+      },
+      {
+        "file": "scripts/bench/startup-pose-response.test.cjs",
+        "after": "dd0802178b49d034765cc7e0a2974e0c5e75a9f44d9830214dade0b847a224e9"
+      },
+      {
+        "file": "scripts/bench/canonical-polling-probe.cjs",
+        "after": "952bf7488ca8c7e6be7ec1a4d4cf0274d86c77357b81b9eb57b464a77050308d"
+      }
+    ],
+    "toolHashes": {
+      "run-linux-startup-fix.cjs": "6a1f20efcf423bf2734698d2a209ece97af58bb580149677135b32d63f007806",
+      "canonical-short-tap.cjs": "7cb52b3e786cedff46097b71be6a98a2417348d4dc3fce530550311d8d296818"
+    },
+    "note": "Native container filesystem; filtered dirty-worktree source overlay on cached Linux test image, not a clean checkout or unmodified image"
+  },
+  "jobs": [
+    {
+      "name": "build",
+      "status": 0,
+      "elapsedMs": 34146
+    },
+    {
+      "name": "engine-tests",
+      "status": 0,
+      "elapsedMs": 3548
+    },
+    {
+      "name": "server-canonical",
+      "status": 0,
+      "elapsedMs": 43048
+    },
+    {
+      "name": "client-tests",
+      "status": 0,
+      "elapsedMs": 17373
+    },
+    {
+      "name": "startup-a",
+      "status": 0,
+      "elapsedMs": 96421
+    },
+    {
+      "name": "main-2p",
+      "status": 0,
+      "elapsedMs": 29219
+    },
+    {
+      "name": "main-4p",
+      "status": 1,
+      "elapsedMs": 35595
+    },
+    {
+      "name": "short-tap-4p",
+      "status": 1,
+      "elapsedMs": 34969
+    },
+    {
+      "name": "startup-b",
+      "status": 0,
+      "elapsedMs": 95820
+    },
+    {
+      "name": "warm-4p",
+      "status": 0,
+      "elapsedMs": 224449
+    }
+  ],
+  "rawDriverPassed": false,
+  "unit": {
+    "engine": {
+      "passed": 1300,
+      "skipped": 1,
+      "exit": 0
+    },
+    "serverCanonical": {
+      "passed": 13,
+      "skipped": 0,
+      "exit": 0
+    },
+    "client": {
+      "passed": 1746,
+      "skipped": 0,
+      "exit": 0
+    }
+  },
+  "baseline": {
+    "evidence": "linux-startup-repair-2026-12-03.json",
+    "keyToPollMs": 82.30000000004657,
+    "pollToSendMs": 1.7999999998137355,
+    "attackResponseMs": 84.80000000004657
+  },
+  "startup": [
+    {
+      "name": "startup-a",
+      "passed": true,
+      "cases": 8,
+      "controls": 26,
+      "failed": [],
+      "latencyFlags": [
+        {
+          "seat": 0,
+          "character": "zane-corvo",
+          "action": "Move",
+          "code": "ArrowRight",
+          "firstState": "IDLE",
+          "grounded": true,
+          "clockEstimate": 44,
+          "keyDelayMs": 0.5,
+          "responseMs": 53.699999999953434,
+          "functionalPassed": true,
+          "responseOver50ms": true,
+          "lost": [],
+          "lostReceipts": [],
+          "presses": 1,
+          "releases": 1
+        },
+        {
+          "seat": 1,
+          "character": "velvet-reply",
+          "action": "Attack",
+          "code": "KeyZ",
+          "firstState": "IDLE",
+          "grounded": true,
+          "clockEstimate": 52,
+          "keyDelayMs": 0.5999999998603016,
+          "responseMs": 75.39999999990687,
+          "functionalPassed": true,
+          "responseOver50ms": true,
+          "lost": [],
+          "lostReceipts": [],
+          "presses": 1,
+          "releases": 1
+        },
+        {
+          "seat": 2,
+          "character": "all-rounder",
+          "action": "Shield",
+          "code": "ShiftLeft",
+          "firstState": "IDLE",
+          "grounded": true,
+          "clockEstimate": 58,
+          "keyDelayMs": 0.4000000001396984,
+          "responseMs": 53.699999999953434,
+          "functionalPassed": true,
+          "responseOver50ms": true,
+          "lost": [],
+          "lostReceipts": [],
+          "presses": 1,
+          "releases": 1
+        },
+        {
+          "seat": 3,
+          "character": "abe-lincoln",
+          "action": "Jump",
+          "code": "Space",
+          "firstState": "IDLE",
+          "grounded": true,
+          "clockEstimate": 49,
+          "keyDelayMs": 0.8000000000465661,
+          "responseMs": 69.39999999990687,
+          "functionalPassed": true,
+          "responseOver50ms": true,
+          "lost": [],
+          "lostReceipts": [],
+          "presses": 1,
+          "releases": 1
+        }
+      ],
+      "maxResponseMs": 75.39999999990687,
+      "rawSha256": "b2cacc9d6d183500982f8c9df47f94d0d4f5374b36d2549e59ad1c068ad3bb38"
+    },
+    {
+      "name": "startup-b",
+      "passed": true,
+      "cases": 8,
+      "controls": 26,
+      "failed": [],
+      "latencyFlags": [
+        {
+          "seat": 0,
+          "character": "zane-corvo",
+          "action": "Move",
+          "code": "ArrowRight",
+          "firstState": "IDLE",
+          "grounded": true,
+          "clockEstimate": 45,
+          "keyDelayMs": 0.5999999998603016,
+          "responseMs": 51.800000000046566,
+          "functionalPassed": true,
+          "responseOver50ms": true,
+          "lost": [],
+          "lostReceipts": [],
+          "presses": 1,
+          "releases": 1
+        },
+        {
+          "seat": 1,
+          "character": "velvet-reply",
+          "action": "Attack",
+          "code": "KeyZ",
+          "firstState": "IDLE",
+          "grounded": true,
+          "clockEstimate": 54,
+          "keyDelayMs": 0.6999999999534339,
+          "responseMs": 103.79999999981374,
+          "functionalPassed": true,
+          "responseOver50ms": true,
+          "lost": [],
+          "lostReceipts": [],
+          "presses": 1,
+          "releases": 1
+        },
+        {
+          "seat": 2,
+          "character": "all-rounder",
+          "action": "Shield",
+          "code": "ShiftLeft",
+          "firstState": "IDLE",
+          "grounded": true,
+          "clockEstimate": 52,
+          "keyDelayMs": 0.5,
+          "responseMs": 89.5999999998603,
+          "functionalPassed": true,
+          "responseOver50ms": true,
+          "lost": [],
+          "lostReceipts": [],
+          "presses": 1,
+          "releases": 1
+        },
+        {
+          "seat": 3,
+          "character": "abe-lincoln",
+          "action": "Jump",
+          "code": "Space",
+          "firstState": "IDLE",
+          "grounded": true,
+          "clockEstimate": 50,
+          "keyDelayMs": 0.6999999999534339,
+          "responseMs": 83.30000000004657,
+          "functionalPassed": true,
+          "responseOver50ms": true,
+          "lost": [],
+          "lostReceipts": [],
+          "presses": 1,
+          "releases": 1
+        },
+        {
+          "seat": 0,
+          "character": "all-rounder",
+          "action": "Attack",
+          "code": "KeyZ",
+          "firstState": "IDLE",
+          "grounded": true,
+          "clockEstimate": 51,
+          "keyDelayMs": 0.6000000000931323,
+          "responseMs": 70.10000000009313,
+          "functionalPassed": true,
+          "responseOver50ms": true,
+          "lost": [],
+          "lostReceipts": [],
+          "presses": 1,
+          "releases": 1
+        },
+        {
+          "seat": 1,
+          "character": "abe-lincoln",
+          "action": "Shield",
+          "code": "ShiftLeft",
+          "firstState": "IDLE",
+          "grounded": true,
+          "clockEstimate": 53,
+          "keyDelayMs": 0.5,
+          "responseMs": 51.300000000046566,
+          "functionalPassed": true,
+          "responseOver50ms": true,
+          "lost": [],
+          "lostReceipts": [],
+          "presses": 1,
+          "releases": 1
+        },
+        {
+          "seat": 3,
+          "character": "moonshine",
+          "action": "Move",
+          "code": "ArrowLeft",
+          "firstState": "IDLE",
+          "grounded": true,
+          "clockEstimate": 59,
+          "keyDelayMs": 0.6000000000931323,
+          "responseMs": 61.9000000001397,
+          "functionalPassed": true,
+          "responseOver50ms": true,
+          "lost": [],
+          "lostReceipts": [],
+          "presses": 1,
+          "releases": 1
+        }
+      ],
+      "maxResponseMs": 103.79999999981374,
+      "rawSha256": "ae0cca5be2c238af93e0e299c36518ef389daeaa24e78d951404345d80d3f4e0"
+    }
+  ],
+  "main2p": {
+    "passed": true,
+    "results": [
+      {
+        "seat": 0,
+        "phase": "startup",
+        "action": "Move",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 7440.699999999953,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 394.10000000009313,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 0,
+        "phase": "resume",
+        "action": "Attack",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 10666.399999999907,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 781.2999999998137,
+        "responseAfterCanonicalMs": 50.699999999953434,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "startup",
+        "action": "Jump",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 6032.600000000093,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 754,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "resume",
+        "action": "Shield",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 8881.100000000093,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 739.4000000001397,
+        "responseAfterCanonicalMs": 52.199999999953434,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-Move",
+        "action": "Move",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 11458.699999999953,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 712.0999999998603,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-Jump",
+        "action": "Jump",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 14020.899999999907,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 713,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-Attack",
+        "action": "Attack",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 16582.600000000093,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 731.9000000001397,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-Shield",
+        "action": "Shield",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 19104.800000000047,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 689.8000000000466,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "paused-reconnect-resume",
+        "action": "Shield",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 21920.300000000047,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 741.6999999999534,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-held-Move",
+        "action": "Move",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 24422,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 737.3000000000466,
+        "responseAfterCanonicalMs": 48.800000000046566,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-held-live-Attack",
+        "action": "Attack",
+        "modeAtKey": "canonical",
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 39.60000000009313,
+        "responseAfterCanonicalMs": 39.60000000009313,
+        "passed": true
+      }
+    ],
+    "failed": [],
+    "convergence": {
+      "passed": true,
+      "tick": 966
+    },
+    "errors": [],
+    "keyToPollMs": 0.19999999995343387,
+    "pollToSendMs": 20.700000000186265,
+    "keyToSendMs": 20.9000000001397,
+    "attackResponseMs": 39.60000000009313,
+    "forced": [],
+    "queuesEmpty": true,
+    "artLoaded": true,
+    "rawSha256": "5afa34c3ae4f9b4f953ba0bedb622a4f9692a700f752d5bda3899cd0228cea8c"
+  },
+  "main4p": {
+    "passed": false,
+    "results": [
+      {
+        "seat": 0,
+        "phase": "startup",
+        "action": "Move",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 12783.600000000093,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 543.7000000001863,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 0,
+        "phase": "resume",
+        "action": "Attack",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 16158.600000000093,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 802.9000000001397,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "startup",
+        "action": "Jump",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 10852.600000000093,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 433.80000000004657,
+        "responseAfterCanonicalMs": 61.800000000046566,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "resume",
+        "action": "Shield",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 14151.600000000093,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 514.8000000000466,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-Move",
+        "action": "Move",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 16648.5,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 381.19999999995343,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-Jump",
+        "action": "Jump",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 19632.300000000047,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 811.3999999999069,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-Attack",
+        "action": "Attack",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 22198.90000000014,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 813,
+        "responseAfterCanonicalMs": 73.5999999998603,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-Shield",
+        "action": "Shield",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 24520.5,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 377.79999999981374,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "paused-reconnect-resume",
+        "action": "Shield",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 27273.40000000014,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 401.60000000009313,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-held-Move",
+        "action": "Move",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 29766,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 334.29999999981374,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 2,
+        "phase": "startup",
+        "action": "Attack",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 9237.90000000014,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 153.30000000004657,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 2,
+        "phase": "resume",
+        "action": "Move",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 12790.200000000186,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 1097,
+        "responseAfterCanonicalMs": 269.69999999995343,
+        "passed": true
+      },
+      {
+        "seat": 3,
+        "phase": "startup",
+        "action": "Shield",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 8003.699999999953,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 912.3000000000466,
+        "responseAfterCanonicalMs": 107.30000000004657,
+        "passed": true
+      },
+      {
+        "seat": 3,
+        "phase": "resume",
+        "action": "Jump",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 11096.09999999986,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 776.6999999999534,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-held-live-Attack",
+        "action": "Attack",
+        "modeAtKey": "canonical",
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 65.0999999998603,
+        "responseAfterCanonicalMs": 65.0999999998603,
+        "passed": false
+      }
+    ],
+    "failed": [
+      {
+        "seat": 1,
+        "phase": "reconnect-held-live-Attack",
+        "action": "Attack",
+        "modeAtKey": "canonical",
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 65.0999999998603,
+        "responseAfterCanonicalMs": 65.0999999998603,
+        "passed": false
+      }
+    ],
+    "convergence": {
+      "passed": true,
+      "tick": 1006
+    },
+    "errors": [],
+    "keyToPollMs": 0.09999999986030161,
+    "pollToSendMs": 0.6000000000931323,
+    "keyToSendMs": 0.6999999999534339,
+    "attackResponseMs": 65.0999999998603,
+    "forced": [],
+    "queuesEmpty": true,
+    "artLoaded": true,
+    "rawSha256": "cc23d86c524440fa677af19bdf18f1afcba8153e1ca191fe631373f228996f90"
+  },
+  "shortTap4p": {
+    "passed": false,
+    "results": [
+      {
+        "seat": 0,
+        "phase": "startup",
+        "action": "Move",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 12855.59999999986,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 817.5,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 0,
+        "phase": "resume",
+        "action": "Attack",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 15875.399999999907,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 742.8999999999069,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "startup",
+        "action": "Jump",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 10991.699999999953,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 835.6999999999534,
+        "responseAfterCanonicalMs": 99.5,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "resume",
+        "action": "Shield",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 13756.5,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 392.10000000009313,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-Move",
+        "action": "Move",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 16296.5,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 362.4000000001397,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-Jump",
+        "action": "Jump",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 18922.399999999907,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 423,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-Attack",
+        "action": "Attack",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 21446,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 402.80000000004657,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-Shield",
+        "action": "Shield",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 23991.899999999907,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 394,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "paused-reconnect-resume",
+        "action": "Shield",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 26684,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 371.60000000009313,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-held-Move",
+        "action": "Move",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 29133.299999999814,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 345.79999999981374,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 2,
+        "phase": "startup",
+        "action": "Attack",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 9058.700000000186,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 418.30000000004657,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 2,
+        "phase": "resume",
+        "action": "Move",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 12551.40000000014,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 1019,
+        "responseAfterCanonicalMs": 191.19999999995343,
+        "passed": true
+      },
+      {
+        "seat": 3,
+        "phase": "startup",
+        "action": "Shield",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 7772.199999999953,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 853.6999999999534,
+        "responseAfterCanonicalMs": 101,
+        "passed": true
+      },
+      {
+        "seat": 3,
+        "phase": "resume",
+        "action": "Jump",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 10795.199999999953,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 801.8000000000466,
+        "responseAfterCanonicalMs": 94.80000000004657,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-held-live-Attack",
+        "action": "Attack",
+        "modeAtKey": "canonical",
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 64.69999999995343,
+        "responseAfterCanonicalMs": 64.69999999995343,
+        "passed": false
+      }
+    ],
+    "failed": [
+      {
+        "seat": 1,
+        "phase": "reconnect-held-live-Attack",
+        "action": "Attack",
+        "modeAtKey": "canonical",
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 64.69999999995343,
+        "responseAfterCanonicalMs": 64.69999999995343,
+        "passed": false
+      }
+    ],
+    "convergence": {
+      "passed": true,
+      "tick": 973
+    },
+    "errors": [],
+    "keyToPollMs": 0.09999999986030161,
+    "pollToSendMs": 0.5,
+    "keyToSendMs": 0.5999999998603016,
+    "attackResponseMs": 64.69999999995343,
+    "forced": [
+      {
+        "seat": 2,
+        "phase": "resume",
+        "action": "Move",
+        "commands": [
+          {
+            "tick": 173,
+            "seq": 192,
+            "held": 2,
+            "pressed": 2,
+            "released": 0
+          },
+          {
+            "tick": 174,
+            "seq": 193,
+            "held": 0,
+            "pressed": 0,
+            "released": 2
+          }
+        ],
+        "result": {
+          "seat": 2,
+          "phase": "resume",
+          "action": "Move",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "canonicalAt": 12551.40000000014,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 1019,
+          "responseAfterCanonicalMs": 191.19999999995343,
+          "passed": true
+        }
+      }
+    ],
+    "queuesEmpty": true,
+    "artLoaded": true,
+    "rawSha256": "a37f5739640c03caf0cb1d0a68a6c79db0f6b8204bfa558cffc50d8ed099060b"
+  },
+  "warm4p": {
+    "cases": 9,
+    "passed": true,
+    "independentPassed": true,
+    "samples": 288,
+    "comparisons": 80,
+    "missing": 0,
+    "orderingViolations": 0,
+    "convergences": 6,
+    "groups": [
+      {
+        "mode": "local",
+        "action": "Move",
+        "n": 24,
+        "median": 0.5,
+        "p95": 0.7000000001862645,
+        "max": 0.7000000001862645
+      },
+      {
+        "mode": "local",
+        "action": "Attack",
+        "n": 24,
+        "median": 1.2999999998137355,
+        "p95": 1.5999999998603016,
+        "max": 1.6999999999534339
+      },
+      {
+        "mode": "local",
+        "action": "Shield",
+        "n": 24,
+        "median": 1.1999999999534339,
+        "p95": 1.8000000000465661,
+        "max": 1.8999999999068677
+      },
+      {
+        "mode": "local",
+        "action": "Jump",
+        "n": 24,
+        "median": 0.6999999999534339,
+        "p95": 1,
+        "max": 1.2000000001862645
+      },
+      {
+        "mode": "online",
+        "action": "Move",
+        "n": 48,
+        "median": 1.5999999998603016,
+        "p95": 27.100000000093132,
+        "max": 50.300000000046566
+      },
+      {
+        "mode": "online",
+        "action": "Attack",
+        "n": 48,
+        "median": 2.1000000000931323,
+        "p95": 3,
+        "max": 8.300000000046566
+      },
+      {
+        "mode": "online",
+        "action": "Shield",
+        "n": 48,
+        "median": 2.0999999998603016,
+        "p95": 10.900000000139698,
+        "max": 53
+      },
+      {
+        "mode": "online",
+        "action": "Jump",
+        "n": 48,
+        "median": 1.8000000000465661,
+        "p95": 49.5,
+        "max": 66.30000000004657
+      }
+    ],
+    "above50ms": [
+      {
+        "case": "online-83-4p-4",
+        "mode": "online",
+        "seed": 83,
+        "seats": 4,
+        "character": "loopy",
+        "seat": 2,
+        "facing": -1,
+        "action": "Move",
+        "responseMs": 50.300000000046566,
+        "passed": true
+      },
+      {
+        "case": "online-83-4p-8",
+        "mode": "online",
+        "seed": 83,
+        "seats": 4,
+        "character": "zane-corvo",
+        "seat": 0,
+        "facing": 1,
+        "action": "Jump",
+        "responseMs": 51.699999999953434,
+        "takeoffMs": 106.69999999995343,
+        "passed": true
+      },
+      {
+        "case": "online-86-4p-0",
+        "mode": "online",
+        "seed": 86,
+        "seats": 4,
+        "character": "all-rounder",
+        "seat": 0,
+        "facing": -1,
+        "action": "Jump",
+        "responseMs": 66.30000000004657,
+        "takeoffMs": 103.80000000004657,
+        "passed": true
+      },
+      {
+        "case": "online-86-4p-0",
+        "mode": "online",
+        "seed": 86,
+        "seats": 4,
+        "character": "moonshine",
+        "seat": 3,
+        "facing": 1,
+        "action": "Shield",
+        "responseMs": 53,
+        "passed": true
+      }
+    ]
+  },
+  "auxiliaryChecks": {
+    "pollingLifecycleTests": 7,
+    "startupPoseChecks": 7,
+    "startupReportTests": 5,
+    "walkoffRosterBeforeFix": "10/10 regression cases failed with ATTACK instead of AIR_ATTACK",
+    "walkoffRosterAfterFix": "10 fighters in both facings, first and following tick; included in full engine gate"
+  },
+  "rawEvidence": "test-results-linux-polling-verified-2026-12-03",
+  "history": [
+    "test-results-linux-polling-2026-12-03: first timer candidate; original startup pose observation failures and cancelled walk-off attacks retained",
+    "test-results-linux-polling-model-probe-2026-12-03: read-only model trace; after prepare, airborne WALK became ATTACK with FORWARD_AIR and was cancelled next tick"
+  ],
+  "remaining": [
+    "Four-player observed Attack response remains above unchanged 50ms gate despite fast polling/sending",
+    "Presentation/render scheduling, physical GPU/controller/scanout and independent-machine WAN remain unqualified",
+    "Outstanding hitlag probe arms and sustained 2/4p combat",
+    "Fresh-page recovery and controlled staging; historical unexplained Windows 227ms Jump remains open"
+  ],
+  "pollingScopePassed": true,
+  "crossOS": {
+    "exact": true,
+    "cases": 30,
+    "ticks": 5760,
+    "windowsNode": "v24.13.0",
+    "linuxNode": "v24.22.2"
+  },
+  "browserReplay": {
+    "passed": true,
+    "node": "v24.22.2",
+    "browser": "158.0.8127.107",
+    "cases": [
+      {
+        "fighter": "all-rounder",
+        "seats": 2,
+        "ticks": 180,
+        "exact": true,
+        "browserToNodeRestore": true
+      },
+      {
+        "fighter": "all-rounder",
+        "seats": 3,
+        "ticks": 180,
+        "exact": true,
+        "browserToNodeRestore": true
+      },
+      {
+        "fighter": "all-rounder",
+        "seats": 4,
+        "ticks": 180,
+        "exact": true,
+        "browserToNodeRestore": true
+      },
+      {
+        "fighter": "abe-lincoln",
+        "seats": 2,
+        "ticks": 180,
+        "exact": true,
+        "browserToNodeRestore": true
+      },
+      {
+        "fighter": "abe-lincoln",
+        "seats": 3,
+        "ticks": 180,
+        "exact": true,
+        "browserToNodeRestore": true
+      },
+      {
+        "fighter": "abe-lincoln",
+        "seats": 4,
+        "ticks": 180,
+        "exact": true,
+        "browserToNodeRestore": true
+      },
+      {
+        "fighter": "swift",
+        "seats": 2,
+        "ticks": 180,
+        "exact": true,
+        "browserToNodeRestore": true
+      },
+      {
+        "fighter": "swift",
+        "seats": 3,
+        "ticks": 180,
+        "exact": true,
+        "browserToNodeRestore": true
+      },
+      {
+        "fighter": "swift",
+        "seats": 4,
+        "ticks": 180,
+        "exact": true,
+        "browserToNodeRestore": true
+      },
+      {
+        "fighter": "moonshine",
+        "seats": 2,
+        "ticks": 180,
+        "exact": true,
+        "browserToNodeRestore": true
+      },
+      {
+        "fighter": "moonshine",
+        "seats": 3,
+        "ticks": 180,
+        "exact": true,
+        "browserToNodeRestore": true
+      },
+      {
+        "fighter": "moonshine",
+        "seats": 4,
+        "ticks": 180,
+        "exact": true,
+        "browserToNodeRestore": true
+      },
+      {
+        "fighter": "hulk-hoagie",
+        "seats": 2,
+        "ticks": 180,
+        "exact": true,
+        "browserToNodeRestore": true
+      },
+      {
+        "fighter": "hulk-hoagie",
+        "seats": 3,
+        "ticks": 180,
+        "exact": true,
+        "browserToNodeRestore": true
+      },
+      {
+        "fighter": "hulk-hoagie",
+        "seats": 4,
+        "ticks": 180,
+        "exact": true,
+        "browserToNodeRestore": true
+      },
+      {
+        "fighter": "mr-wrong",
+        "seats": 2,
+        "ticks": 180,
+        "exact": true,
+        "browserToNodeRestore": true
+      },
+      {
+        "fighter": "mr-wrong",
+        "seats": 3,
+        "ticks": 180,
+        "exact": true,
+        "browserToNodeRestore": true
+      },
+      {
+        "fighter": "mr-wrong",
+        "seats": 4,
+        "ticks": 180,
+        "exact": true,
+        "browserToNodeRestore": true
+      },
+      {
+        "fighter": "loopy",
+        "seats": 2,
+        "ticks": 180,
+        "exact": true,
+        "browserToNodeRestore": true
+      },
+      {
+        "fighter": "loopy",
+        "seats": 3,
+        "ticks": 180,
+        "exact": true,
+        "browserToNodeRestore": true
+      },
+      {
+        "fighter": "loopy",
+        "seats": 4,
+        "ticks": 180,
+        "exact": true,
+        "browserToNodeRestore": true
+      },
+      {
+        "fighter": "mrs-tasselbottom",
+        "seats": 2,
+        "ticks": 180,
+        "exact": true,
+        "browserToNodeRestore": true
+      },
+      {
+        "fighter": "mrs-tasselbottom",
+        "seats": 3,
+        "ticks": 180,
+        "exact": true,
+        "browserToNodeRestore": true
+      },
+      {
+        "fighter": "mrs-tasselbottom",
+        "seats": 4,
+        "ticks": 180,
+        "exact": true,
+        "browserToNodeRestore": true
+      },
+      {
+        "fighter": "zane-corvo",
+        "seats": 2,
+        "ticks": 180,
+        "exact": true,
+        "browserToNodeRestore": true
+      },
+      {
+        "fighter": "zane-corvo",
+        "seats": 3,
+        "ticks": 180,
+        "exact": true,
+        "browserToNodeRestore": true
+      },
+      {
+        "fighter": "zane-corvo",
+        "seats": 4,
+        "ticks": 180,
+        "exact": true,
+        "browserToNodeRestore": true
+      },
+      {
+        "fighter": "velvet-reply",
+        "seats": 2,
+        "ticks": 180,
+        "exact": true,
+        "browserToNodeRestore": true
+      },
+      {
+        "fighter": "velvet-reply",
+        "seats": 3,
+        "ticks": 180,
+        "exact": true,
+        "browserToNodeRestore": true
+      },
+      {
+        "fighter": "velvet-reply",
+        "seats": 4,
+        "ticks": 180,
+        "exact": true,
+        "browserToNodeRestore": true
+      }
+    ],
+    "errors": []
+  }
+}

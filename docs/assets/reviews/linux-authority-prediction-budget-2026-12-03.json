@@ -1,0 +1,1486 @@
+{
+  "date": "2026-12-03",
+  "productionChanged": false,
+  "runtimeChanged": true,
+  "source": {
+    "verifiedBefore": true,
+    "verifiedAfter": true,
+    "jobs": [
+      {
+        "name": "build",
+        "status": 0,
+        "elapsedMs": 39248
+      },
+      {
+        "name": "client-tests",
+        "status": 0,
+        "elapsedMs": 18238
+      },
+      {
+        "name": "4p-control",
+        "status": 0,
+        "elapsedMs": 137272
+      },
+      {
+        "name": "half83-a",
+        "status": 1,
+        "elapsedMs": 142154
+      },
+      {
+        "name": "half83-b",
+        "status": 0,
+        "elapsedMs": 132178
+      },
+      {
+        "name": "response-4p",
+        "status": 0,
+        "elapsedMs": 35298
+      },
+      {
+        "name": "startup",
+        "status": 0,
+        "elapsedMs": 95373
+      }
+    ],
+    "manifest": "test-results-linux-authority-budget-final-2026-12-03/report.json"
+  },
+  "environment": "Node 24 / Chrome 158 SwiftShader, eight CPU/eight GiB Docker Desktop WSL2, network none/no published ports; cached image with hashed source overlays.",
+  "clientTests": 1761,
+  "runs": [
+    {
+      "name": "4p-control",
+      "path": "test-results-linux-authority-budget-final-2026-12-03/4p-control",
+      "passed": true,
+      "combatPassed": true,
+      "controls": {
+        "passed": true,
+        "checked": 374,
+        "unaccepted": []
+      },
+      "visual": {
+        "passed": true,
+        "missed": [],
+        "unknown": [],
+        "deferred": []
+      },
+      "hitlagInput": {
+        "completed": 4,
+        "failed": 0,
+        "unavailable": 0
+      },
+      "convergence": {
+        "passed": true,
+        "tick": 6970,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "views": [
+        {
+          "paired": {
+            "uniqueContacts": 32,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 94,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 0,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "artMissing": 0,
+          "recoveries": [],
+          "headConfirmedMaxGap": 49,
+          "overBudgetSamples": 0,
+          "authorityBudgetWaits": 0,
+          "clockChanges": 4841,
+          "receiptChanges": 4487,
+          "authorities": 776,
+          "confirmed": 32,
+          "played": 32
+        },
+        {
+          "paired": {
+            "uniqueContacts": 32,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 92,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 0,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "artMissing": 0,
+          "recoveries": [],
+          "headConfirmedMaxGap": 49,
+          "overBudgetSamples": 0,
+          "authorityBudgetWaits": 0,
+          "clockChanges": 4806,
+          "receiptChanges": 4452,
+          "authorities": 776,
+          "confirmed": 32,
+          "played": 32
+        },
+        {
+          "paired": {
+            "uniqueContacts": 32,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 93,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 76,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "artMissing": 0,
+          "recoveries": [],
+          "headConfirmedMaxGap": 50,
+          "overBudgetSamples": 0,
+          "authorityBudgetWaits": 0,
+          "clockChanges": 4702,
+          "receiptChanges": 4347,
+          "authorities": 776,
+          "confirmed": 32,
+          "played": 32
+        },
+        {
+          "paired": {
+            "uniqueContacts": 32,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 88,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 78,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "artMissing": 0,
+          "recoveries": [],
+          "headConfirmedMaxGap": 51,
+          "overBudgetSamples": 0,
+          "authorityBudgetWaits": 0,
+          "clockChanges": 4823,
+          "receiptChanges": 4468,
+          "authorities": 776,
+          "confirmed": 32,
+          "played": 32
+        }
+      ]
+    },
+    {
+      "name": "half83-a",
+      "path": "test-results-linux-authority-budget-final-2026-12-03/half83-a",
+      "passed": false,
+      "error": "Hitlag input sampling gate failed",
+      "combatPassed": true,
+      "controls": {
+        "passed": true,
+        "checked": 382,
+        "unaccepted": []
+      },
+      "visual": {
+        "passed": true,
+        "missed": [],
+        "unknown": [],
+        "deferred": []
+      },
+      "hitlagInput": {
+        "completed": 2,
+        "failed": 1,
+        "unavailable": 1
+      },
+      "convergence": {
+        "passed": true,
+        "tick": 7379,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "views": [
+        {
+          "paired": {
+            "uniqueContacts": 32,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 97,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 0,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "artMissing": 0,
+          "recoveries": [],
+          "headConfirmedMaxGap": 40,
+          "overBudgetSamples": 0,
+          "authorityBudgetWaits": 0,
+          "clockChanges": 4987,
+          "receiptChanges": 4621,
+          "authorities": 793,
+          "confirmed": 32,
+          "played": 32
+        },
+        {
+          "paired": {
+            "uniqueContacts": 32,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 95,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 0,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "artMissing": 0,
+          "recoveries": [],
+          "headConfirmedMaxGap": 35,
+          "overBudgetSamples": 0,
+          "authorityBudgetWaits": 0,
+          "clockChanges": 4960,
+          "receiptChanges": 4594,
+          "authorities": 793,
+          "confirmed": 32,
+          "played": 32
+        },
+        {
+          "paired": {
+            "uniqueContacts": 32,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 96,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 89,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "artMissing": 0,
+          "recoveries": [],
+          "headConfirmedMaxGap": 37,
+          "overBudgetSamples": 0,
+          "authorityBudgetWaits": 0,
+          "clockChanges": 5104,
+          "receiptChanges": 4737,
+          "authorities": 793,
+          "confirmed": 32,
+          "played": 32
+        },
+        {
+          "paired": {
+            "uniqueContacts": 32,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 89,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 87,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "artMissing": 0,
+          "recoveries": [],
+          "headConfirmedMaxGap": 36,
+          "overBudgetSamples": 0,
+          "authorityBudgetWaits": 0,
+          "clockChanges": 5140,
+          "receiptChanges": 4772,
+          "authorities": 793,
+          "confirmed": 32,
+          "played": 32
+        }
+      ]
+    },
+    {
+      "name": "half83-b",
+      "path": "test-results-linux-authority-budget-final-2026-12-03/half83-b",
+      "passed": true,
+      "combatPassed": true,
+      "controls": {
+        "passed": true,
+        "checked": 350,
+        "unaccepted": []
+      },
+      "visual": {
+        "passed": true,
+        "missed": [],
+        "unknown": [],
+        "deferred": []
+      },
+      "hitlagInput": {
+        "completed": 3,
+        "failed": 0,
+        "unavailable": 1
+      },
+      "convergence": {
+        "passed": true,
+        "tick": 6907,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "views": [
+        {
+          "paired": {
+            "uniqueContacts": 32,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 101,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 0,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "artMissing": 0,
+          "recoveries": [],
+          "headConfirmedMaxGap": 40,
+          "overBudgetSamples": 0,
+          "authorityBudgetWaits": 0,
+          "clockChanges": 4610,
+          "receiptChanges": 4271,
+          "authorities": 740,
+          "confirmed": 32,
+          "played": 32
+        },
+        {
+          "paired": {
+            "uniqueContacts": 32,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 106,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 0,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "artMissing": 0,
+          "recoveries": [],
+          "headConfirmedMaxGap": 39,
+          "overBudgetSamples": 0,
+          "authorityBudgetWaits": 0,
+          "clockChanges": 4600,
+          "receiptChanges": 4261,
+          "authorities": 741,
+          "confirmed": 32,
+          "played": 32
+        },
+        {
+          "paired": {
+            "uniqueContacts": 32,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 99,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 95,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "artMissing": 0,
+          "recoveries": [],
+          "headConfirmedMaxGap": 36,
+          "overBudgetSamples": 0,
+          "authorityBudgetWaits": 0,
+          "clockChanges": 4767,
+          "receiptChanges": 4427,
+          "authorities": 741,
+          "confirmed": 32,
+          "played": 32
+        },
+        {
+          "paired": {
+            "uniqueContacts": 32,
+            "duplicatePackets": 0,
+            "conflictingPackets": 0,
+            "unmatchedCallbacks": 0,
+            "missingCallbacks": 0,
+            "pairFrames": 95,
+            "incoherentPairs": 0,
+            "freezeViolations": 0,
+            "idleReactionFrames": 0,
+            "guardFrames": 0,
+            "groupFrames": 91,
+            "overlapFrames": 0,
+            "passed": true
+          },
+          "artMissing": 0,
+          "recoveries": [],
+          "headConfirmedMaxGap": 38,
+          "overBudgetSamples": 0,
+          "authorityBudgetWaits": 0,
+          "clockChanges": 4747,
+          "receiptChanges": 4407,
+          "authorities": 741,
+          "confirmed": 32,
+          "played": 32
+        }
+      ]
+    }
+  ],
+  "response": {
+    "passed": true,
+    "results": [
+      {
+        "seat": 0,
+        "phase": "startup",
+        "action": "Move",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 12520.099999999977,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 370,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 0,
+        "phase": "resume",
+        "action": "Attack",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 15928.099999999977,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 748,
+        "responseAfterCanonicalMs": 23.5,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "startup",
+        "action": "Jump",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 11052.800000000047,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 543.9000000000233,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "resume",
+        "action": "Shield",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 13752.300000000047,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 404.29999999993015,
+        "responseAfterCanonicalMs": 53.29999999993015,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-Move",
+        "action": "Move",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 16300.599999999977,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 353.79999999993015,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-Jump",
+        "action": "Jump",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 18857.599999999977,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 353.5,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-Attack",
+        "action": "Attack",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 21859.199999999953,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 759.7999999999302,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-Shield",
+        "action": "Shield",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 24085.900000000023,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 333.5,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "paused-reconnect-resume",
+        "action": "Shield",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 26797.300000000047,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 358.0999999999767,
+        "responseAfterCanonicalMs": 17.199999999953434,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-held-Move",
+        "action": "Move",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 29366.5,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 339,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 2,
+        "phase": "startup",
+        "action": "Attack",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 9061.699999999953,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 211.59999999997672,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 2,
+        "phase": "resume",
+        "action": "Move",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 12116,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 348.5,
+        "responseAfterCanonicalMs": 0,
+        "passed": true
+      },
+      {
+        "seat": 3,
+        "phase": "startup",
+        "action": "Shield",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 7758.70000000007,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 744.4000000000233,
+        "responseAfterCanonicalMs": 23.699999999953434,
+        "passed": true
+      },
+      {
+        "seat": 3,
+        "phase": "resume",
+        "action": "Jump",
+        "modeAtKey": "negotiating",
+        "pausedAtKey": true,
+        "canonicalAt": 10833.900000000023,
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 733.0999999999767,
+        "responseAfterCanonicalMs": 22.099999999976717,
+        "passed": true
+      },
+      {
+        "seat": 1,
+        "phase": "reconnect-held-live-Attack",
+        "action": "Attack",
+        "modeAtKey": "canonical",
+        "sentEdges": 2,
+        "lost": [],
+        "responseMs": 1.900000000023283,
+        "responseAfterCanonicalMs": 1.900000000023283,
+        "passed": true
+      }
+    ],
+    "convergence": {
+      "passed": true,
+      "tick": 983
+    },
+    "errors": []
+  },
+  "startup": {
+    "passed": true,
+    "rooms": 8,
+    "controls": 26,
+    "failed": [],
+    "over50ms": [
+      {
+        "seat": 1,
+        "character": "abe-lincoln",
+        "action": "Move",
+        "code": "ArrowLeft",
+        "firstState": "IDLE",
+        "grounded": true,
+        "clockEstimate": 54,
+        "keyDelayMs": 0.5999999999767169,
+        "responseMs": 73.20000000006985,
+        "functionalPassed": true,
+        "responseOver50ms": true,
+        "lost": [],
+        "lostReceipts": [],
+        "presses": 1,
+        "releases": 1
+      },
+      {
+        "seat": 2,
+        "character": "swift",
+        "action": "Attack",
+        "code": "KeyZ",
+        "firstState": "IDLE",
+        "grounded": true,
+        "clockEstimate": 54,
+        "keyDelayMs": 0.5,
+        "responseMs": 106.59999999997672,
+        "functionalPassed": true,
+        "responseOver50ms": true,
+        "lost": [],
+        "lostReceipts": [],
+        "presses": 1,
+        "releases": 1
+      },
+      {
+        "seat": 3,
+        "character": "moonshine",
+        "action": "Shield",
+        "code": "ShiftLeft",
+        "firstState": "IDLE",
+        "grounded": true,
+        "clockEstimate": 53,
+        "keyDelayMs": 0.8000000000465661,
+        "responseMs": 93.40000000002328,
+        "functionalPassed": true,
+        "responseOver50ms": true,
+        "lost": [],
+        "lostReceipts": [],
+        "presses": 1,
+        "releases": 1
+      },
+      {
+        "seat": 1,
+        "character": "velvet-reply",
+        "action": "Attack",
+        "code": "KeyZ",
+        "firstState": "IDLE",
+        "grounded": true,
+        "clockEstimate": 52,
+        "keyDelayMs": 0.6999999999534339,
+        "responseMs": 129.09999999997672,
+        "functionalPassed": true,
+        "responseOver50ms": true,
+        "lost": [],
+        "lostReceipts": [],
+        "presses": 1,
+        "releases": 1
+      },
+      {
+        "seat": 2,
+        "character": "all-rounder",
+        "action": "Shield",
+        "code": "ShiftLeft",
+        "firstState": "IDLE",
+        "grounded": true,
+        "clockEstimate": 56,
+        "keyDelayMs": 0.5,
+        "responseMs": 65.80000000004657,
+        "functionalPassed": true,
+        "responseOver50ms": true,
+        "lost": [],
+        "lostReceipts": [],
+        "presses": 1,
+        "releases": 1
+      },
+      {
+        "seat": 3,
+        "character": "abe-lincoln",
+        "action": "Jump",
+        "code": "Space",
+        "firstState": "IDLE",
+        "grounded": true,
+        "clockEstimate": 52,
+        "keyDelayMs": 1,
+        "responseMs": 61.699999999953434,
+        "functionalPassed": true,
+        "responseOver50ms": true,
+        "lost": [],
+        "lostReceipts": [],
+        "presses": 1,
+        "releases": 1
+      },
+      {
+        "seat": 1,
+        "character": "abe-lincoln",
+        "action": "Shield",
+        "code": "ShiftLeft",
+        "firstState": "IDLE",
+        "grounded": true,
+        "clockEstimate": 57,
+        "keyDelayMs": 0.5999999999767169,
+        "responseMs": 60.199999999953434,
+        "functionalPassed": true,
+        "responseOver50ms": true,
+        "lost": [],
+        "lostReceipts": [],
+        "presses": 1,
+        "releases": 1
+      }
+    ]
+  },
+  "runtimeHashes": {
+    "apps/client/src/network/CanonicalClientPilot.ts": "4a9284ce8f0e9e62076e17d6d99f27ed155db55bb9bbd60fdc582961c808b42e",
+    "apps/client/src/network/CanonicalClientPilot.test.ts": "7e02ed9baf40d2bf94ca1cee3866a6f6b6fb726605f1371970d8944351bc4115",
+    "scripts/bench/canonical-main-combat.browser.ts": "cd57925b30e6ab9aa0704ece919fcef16934ba740eea2bc492be43a1fb57862d"
+  },
+  "limits": [
+    "Fixed profile/seed does not reproduce browser/OS scheduling deterministically.",
+    "Guard prevents prediction beyond accepted-authority replay budget; it does not make over-deadline packets acceptable.",
+    "Unchanged simulation/server rules and suites were not changed or rerun.",
+    "Keyboard headless same-host tests do not qualify physical-controller transitions during prolonged authority waits, native GPU, independent-machine WAN or deployment."
+  ],
+  "hold": {
+    "path": "test-results-linux-authority-hold-2026-12-03",
+    "passed": true,
+    "proof": {
+      "name": "authority-budget-hold",
+      "kind": "authority-hold",
+      "heldMs": 1400,
+      "before": {
+        "waits": 0,
+        "hard": 0,
+        "head": 487,
+        "confirmed": 469
+      },
+      "waiting": {
+        "head": 529,
+        "confirmed": 469,
+        "next": 530
+      },
+      "after": {
+        "waits": 42,
+        "hard": 0,
+        "head": 578,
+        "confirmed": 558,
+        "edges": [
+          {
+            "playerId": "player_1796353777341_73ek8b",
+            "tick": 574,
+            "seq": 574,
+            "pressed": 16,
+            "released": 0
+          },
+          {
+            "playerId": "player_1796353777341_73ek8b",
+            "tick": 576,
+            "seq": 576,
+            "pressed": 0,
+            "released": 16
+          }
+        ]
+      }
+    },
+    "controls": {
+      "passed": true,
+      "checked": 338,
+      "unaccepted": []
+    },
+    "visual": {
+      "passed": true,
+      "missed": [],
+      "unknown": [],
+      "deferred": []
+    },
+    "hitlag": {
+      "passed": true,
+      "completed": 4,
+      "failed": 0,
+      "unavailable": 0,
+      "expectedArms": 4,
+      "views": [
+        {
+          "arms": [
+            {
+              "id": "r0-s0-jab0-actor0",
+              "phase": "r0-s0-jab0",
+              "stage": 3,
+              "completed": true,
+              "unavailable": false,
+              "reason": "completed",
+              "frozenSamples": 3,
+              "observations": [
+                {
+                  "tick": 2106,
+                  "seq": 2106,
+                  "head": 2106,
+                  "hitlag": 7,
+                  "pressed": 0,
+                  "released": 16
+                },
+                {
+                  "tick": 2110,
+                  "seq": 2110,
+                  "head": 2110,
+                  "hitlag": 3,
+                  "pressed": 64,
+                  "released": 0
+                },
+                {
+                  "tick": 2111,
+                  "seq": 2111,
+                  "head": 2111,
+                  "hitlag": 2,
+                  "pressed": 0,
+                  "released": 64
+                },
+                {
+                  "tick": 2113,
+                  "seq": 2113,
+                  "head": 2113,
+                  "hitlag": 0,
+                  "pressed": 64,
+                  "released": 0
+                }
+              ],
+              "matched": [
+                {
+                  "head": 2110,
+                  "tick": 2110,
+                  "seq": 2110,
+                  "hitlag": 4,
+                  "postTickHitlag": 3,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                },
+                {
+                  "head": 2111,
+                  "tick": 2111,
+                  "seq": 2111,
+                  "hitlag": 3,
+                  "postTickHitlag": 2,
+                  "boundary": "command-entry",
+                  "type": "keyup",
+                  "accepted": true
+                },
+                {
+                  "head": 2113,
+                  "tick": 2113,
+                  "seq": 2113,
+                  "hitlag": 1,
+                  "postTickHitlag": 0,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                }
+              ]
+            },
+            {
+              "id": "r0-s1-jab0-actor1",
+              "phase": "r0-s1-jab0",
+              "stage": 3,
+              "completed": true,
+              "unavailable": false,
+              "reason": "completed",
+              "frozenSamples": 4,
+              "observations": [
+                {
+                  "tick": 3898,
+                  "seq": 3898,
+                  "head": 3898,
+                  "hitlag": 6,
+                  "pressed": 0,
+                  "released": 0
+                },
+                {
+                  "tick": 3899,
+                  "seq": 3899,
+                  "head": 3899,
+                  "hitlag": 5,
+                  "pressed": 64,
+                  "released": 0
+                },
+                {
+                  "tick": 3900,
+                  "seq": 3900,
+                  "head": 3900,
+                  "hitlag": 4,
+                  "pressed": 0,
+                  "released": 64
+                },
+                {
+                  "tick": 3901,
+                  "seq": 3901,
+                  "head": 3901,
+                  "hitlag": 3,
+                  "pressed": 64,
+                  "released": 0
+                }
+              ],
+              "matched": [
+                {
+                  "head": 3899,
+                  "tick": 3899,
+                  "seq": 3899,
+                  "hitlag": 6,
+                  "postTickHitlag": 5,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                },
+                {
+                  "head": 3900,
+                  "tick": 3900,
+                  "seq": 3900,
+                  "hitlag": 5,
+                  "postTickHitlag": 4,
+                  "boundary": "command-entry",
+                  "type": "keyup",
+                  "accepted": true
+                },
+                {
+                  "head": 3901,
+                  "tick": 3901,
+                  "seq": 3901,
+                  "hitlag": 4,
+                  "postTickHitlag": 3,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                }
+              ]
+            }
+          ],
+          "completed": 2,
+          "unavailable": 0,
+          "failed": 0
+        },
+        {
+          "arms": [
+            {
+              "id": "r0-s0-jab0-actor1",
+              "phase": "r0-s0-jab0",
+              "stage": 3,
+              "completed": true,
+              "unavailable": false,
+              "reason": "completed",
+              "frozenSamples": 4,
+              "observations": [
+                {
+                  "tick": 2107,
+                  "seq": 2107,
+                  "head": 2107,
+                  "hitlag": 6,
+                  "pressed": 0,
+                  "released": 0
+                },
+                {
+                  "tick": 2108,
+                  "seq": 2108,
+                  "head": 2108,
+                  "hitlag": 5,
+                  "pressed": 64,
+                  "released": 0
+                },
+                {
+                  "tick": 2109,
+                  "seq": 2109,
+                  "head": 2109,
+                  "hitlag": 4,
+                  "pressed": 0,
+                  "released": 64
+                },
+                {
+                  "tick": 2110,
+                  "seq": 2110,
+                  "head": 2110,
+                  "hitlag": 3,
+                  "pressed": 64,
+                  "released": 0
+                }
+              ],
+              "matched": [
+                {
+                  "head": 2108,
+                  "tick": 2108,
+                  "seq": 2108,
+                  "hitlag": 6,
+                  "postTickHitlag": 5,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                },
+                {
+                  "head": 2109,
+                  "tick": 2109,
+                  "seq": 2109,
+                  "hitlag": 5,
+                  "postTickHitlag": 4,
+                  "boundary": "command-entry",
+                  "type": "keyup",
+                  "accepted": true
+                },
+                {
+                  "head": 2110,
+                  "tick": 2110,
+                  "seq": 2110,
+                  "hitlag": 4,
+                  "postTickHitlag": 3,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                }
+              ]
+            },
+            {
+              "id": "r0-s1-jab0-actor0",
+              "phase": "r0-s1-jab0",
+              "stage": 3,
+              "completed": true,
+              "unavailable": false,
+              "reason": "completed",
+              "frozenSamples": 4,
+              "observations": [
+                {
+                  "tick": 3897,
+                  "seq": 3897,
+                  "head": 3897,
+                  "hitlag": 7,
+                  "pressed": 0,
+                  "released": 16
+                },
+                {
+                  "tick": 3900,
+                  "seq": 3900,
+                  "head": 3900,
+                  "hitlag": 4,
+                  "pressed": 64,
+                  "released": 0
+                },
+                {
+                  "tick": 3901,
+                  "seq": 3901,
+                  "head": 3901,
+                  "hitlag": 3,
+                  "pressed": 0,
+                  "released": 64
+                },
+                {
+                  "tick": 3902,
+                  "seq": 3902,
+                  "head": 3902,
+                  "hitlag": 2,
+                  "pressed": 64,
+                  "released": 0
+                }
+              ],
+              "matched": [
+                {
+                  "head": 3900,
+                  "tick": 3900,
+                  "seq": 3900,
+                  "hitlag": 5,
+                  "postTickHitlag": 4,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                },
+                {
+                  "head": 3901,
+                  "tick": 3901,
+                  "seq": 3901,
+                  "hitlag": 4,
+                  "postTickHitlag": 3,
+                  "boundary": "command-entry",
+                  "type": "keyup",
+                  "accepted": true
+                },
+                {
+                  "head": 3902,
+                  "tick": 3902,
+                  "seq": 3902,
+                  "hitlag": 3,
+                  "postTickHitlag": 2,
+                  "boundary": "command-entry",
+                  "type": "keydown",
+                  "accepted": true
+                }
+              ]
+            }
+          ],
+          "completed": 2,
+          "unavailable": 0,
+          "failed": 0
+        },
+        {
+          "arms": [],
+          "completed": 0,
+          "unavailable": 0,
+          "failed": 0
+        },
+        {
+          "arms": [],
+          "completed": 0,
+          "unavailable": 0,
+          "failed": 0
+        }
+      ]
+    },
+    "convergence": {
+      "passed": true,
+      "tick": 6484,
+      "clients": 4,
+      "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+    },
+    "recoveries": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "sourceCheck": {
+      "verified": true,
+      "mismatches": []
+    }
+  },
+  "probeFailure": {
+    "passed": false,
+    "completed": 2,
+    "failed": 1,
+    "unavailable": 1,
+    "expectedArms": 4,
+    "views": [
+      {
+        "arms": [
+          {
+            "id": "r0-s0-jab0-actor0",
+            "phase": "r0-s0-jab0",
+            "stage": 3,
+            "completed": true,
+            "unavailable": false,
+            "reason": "completed",
+            "frozenSamples": 4,
+            "observations": [
+              {
+                "tick": 2347,
+                "seq": 2347,
+                "head": 2347,
+                "hitlag": 4,
+                "pressed": 0,
+                "released": 0
+              },
+              {
+                "tick": 2348,
+                "seq": 2348,
+                "head": 2348,
+                "hitlag": 3,
+                "pressed": 64,
+                "released": 0
+              },
+              {
+                "tick": 2349,
+                "seq": 2349,
+                "head": 2349,
+                "hitlag": 2,
+                "pressed": 0,
+                "released": 64
+              },
+              {
+                "tick": 2350,
+                "seq": 2350,
+                "head": 2350,
+                "hitlag": 1,
+                "pressed": 64,
+                "released": 0
+              }
+            ],
+            "matched": [
+              {
+                "head": 2348,
+                "tick": 2348,
+                "seq": 2348,
+                "hitlag": 4,
+                "postTickHitlag": 3,
+                "boundary": "command-entry",
+                "type": "keydown",
+                "accepted": true
+              },
+              {
+                "head": 2349,
+                "tick": 2349,
+                "seq": 2349,
+                "hitlag": 3,
+                "postTickHitlag": 2,
+                "boundary": "command-entry",
+                "type": "keyup",
+                "accepted": true
+              },
+              {
+                "head": 2350,
+                "tick": 2350,
+                "seq": 2350,
+                "hitlag": 2,
+                "postTickHitlag": 1,
+                "boundary": "command-entry",
+                "type": "keydown",
+                "accepted": true
+              }
+            ]
+          },
+          {
+            "id": "r0-s1-jab0-actor1",
+            "phase": "r0-s1-jab0",
+            "stage": 0,
+            "completed": false,
+            "unavailable": true,
+            "reason": "no-prepared-frozen-sample",
+            "matched": []
+          }
+        ],
+        "completed": 1,
+        "unavailable": 1,
+        "failed": 0
+      },
+      {
+        "arms": [
+          {
+            "id": "r0-s0-jab0-actor1",
+            "phase": "r0-s0-jab0",
+            "stage": 3,
+            "completed": false,
+            "unavailable": false,
+            "reason": "edge-not-sampled-frozen-and-accepted",
+            "frozenSamples": 2,
+            "observations": [
+              {
+                "tick": 2349,
+                "seq": 2349,
+                "head": 2349,
+                "hitlag": 2,
+                "pressed": 0,
+                "released": 0
+              },
+              {
+                "tick": 2350,
+                "seq": 2350,
+                "head": 2350,
+                "hitlag": 1,
+                "pressed": 64,
+                "released": 0
+              },
+              {
+                "tick": 2351,
+                "seq": 2351,
+                "head": 2351,
+                "hitlag": 0,
+                "pressed": 0,
+                "released": 64
+              },
+              {
+                "tick": 2352,
+                "seq": 2352,
+                "head": 2352,
+                "hitlag": 0,
+                "pressed": 64,
+                "released": 0
+              }
+            ],
+            "matched": [
+              {
+                "head": 2350,
+                "tick": 2350,
+                "seq": 2350,
+                "hitlag": 2,
+                "postTickHitlag": 1,
+                "boundary": "command-entry",
+                "type": "keydown",
+                "accepted": true
+              },
+              {
+                "head": 2351,
+                "tick": 2351,
+                "seq": 2351,
+                "hitlag": 1,
+                "postTickHitlag": 0,
+                "boundary": "command-entry",
+                "type": "keyup",
+                "accepted": true
+              },
+              null
+            ]
+          },
+          {
+            "id": "r0-s1-jab0-actor0",
+            "phase": "r0-s1-jab0",
+            "stage": 3,
+            "completed": true,
+            "unavailable": false,
+            "reason": "completed",
+            "frozenSamples": 4,
+            "observations": [
+              {
+                "tick": 4308,
+                "seq": 4308,
+                "head": 4308,
+                "hitlag": 5,
+                "pressed": 0,
+                "released": 0
+              },
+              {
+                "tick": 4309,
+                "seq": 4309,
+                "head": 4309,
+                "hitlag": 4,
+                "pressed": 64,
+                "released": 0
+              },
+              {
+                "tick": 4310,
+                "seq": 4310,
+                "head": 4310,
+                "hitlag": 3,
+                "pressed": 0,
+                "released": 64
+              },
+              {
+                "tick": 4311,
+                "seq": 4311,
+                "head": 4311,
+                "hitlag": 2,
+                "pressed": 64,
+                "released": 0
+              }
+            ],
+            "matched": [
+              {
+                "head": 4309,
+                "tick": 4309,
+                "seq": 4309,
+                "hitlag": 5,
+                "postTickHitlag": 4,
+                "boundary": "command-entry",
+                "type": "keydown",
+                "accepted": true
+              },
+              {
+                "head": 4310,
+                "tick": 4310,
+                "seq": 4310,
+                "hitlag": 4,
+                "postTickHitlag": 3,
+                "boundary": "command-entry",
+                "type": "keyup",
+                "accepted": true
+              },
+              {
+                "head": 4311,
+                "tick": 4311,
+                "seq": 4311,
+                "hitlag": 3,
+                "postTickHitlag": 2,
+                "boundary": "command-entry",
+                "type": "keydown",
+                "accepted": true
+              }
+            ]
+          }
+        ],
+        "completed": 1,
+        "unavailable": 0,
+        "failed": 1
+      },
+      {
+        "arms": [],
+        "completed": 0,
+        "unavailable": 0,
+        "failed": 0
+      },
+      {
+        "arms": [],
+        "completed": 0,
+        "unavailable": 0,
+        "failed": 0
+      }
+    ]
+  },
+  "validation": {
+    "focusedClockQueuePollingTests": 63,
+    "pureAnalysisTests": 21
+  },
+  "releaseReady": false,
+  "originalFailureTransport": {
+    "path": "test-results-linux-contact-handoff-final-2026-12-03/4p-half-seed83",
+    "authorityQueueMaxMsBySeat": [
+      582.1,
+      616.9,
+      551.6,
+      417
+    ],
+    "scope": "Actual enqueue-to-delivery callback residence during round-0-position; includes timer scheduling, FIFO waiting and processing. Not a direct WAN measurement."
+  }
+}

@@ -1,0 +1,1608 @@
+{
+  "date": "2026-12-01",
+  "productionChanged": false,
+  "productRendererChanged": false,
+  "strictCombatPassed": true,
+  "cases": [
+    {
+      "seats": 2,
+      "checks": [
+        {
+          "kind": "hit",
+          "holder": 0,
+          "facing": 1,
+          "connected": true
+        },
+        {
+          "kind": "hit",
+          "holder": 0,
+          "facing": 1,
+          "connected": true
+        },
+        {
+          "kind": "hit",
+          "holder": 0,
+          "facing": 1,
+          "connected": true
+        },
+        {
+          "kind": "shield",
+          "holder": 0,
+          "damageBefore": 10.02438,
+          "damageAfter": 10.02438
+        },
+        {
+          "kind": "throw",
+          "holder": 0,
+          "direction": "forward",
+          "facing": 1
+        },
+        {
+          "kind": "throw",
+          "holder": 0,
+          "direction": "back",
+          "facing": 1
+        },
+        {
+          "kind": "throw",
+          "holder": 0,
+          "direction": "up",
+          "facing": 1
+        },
+        {
+          "kind": "throw",
+          "holder": 0,
+          "direction": "down",
+          "facing": 1
+        },
+        {
+          "kind": "hit",
+          "holder": 1,
+          "facing": -1,
+          "connected": true
+        },
+        {
+          "kind": "hit",
+          "holder": 1,
+          "facing": -1,
+          "connected": true
+        },
+        {
+          "kind": "hit",
+          "holder": 1,
+          "facing": -1,
+          "connected": true
+        },
+        {
+          "kind": "shield",
+          "holder": 1,
+          "damageBefore": 10.02438,
+          "damageAfter": 10.02438
+        },
+        {
+          "kind": "throw",
+          "holder": 1,
+          "direction": "forward",
+          "facing": -1
+        },
+        {
+          "kind": "throw",
+          "holder": 1,
+          "direction": "back",
+          "facing": -1
+        },
+        {
+          "kind": "throw",
+          "holder": 1,
+          "direction": "up",
+          "facing": -1
+        },
+        {
+          "kind": "throw",
+          "holder": 1,
+          "direction": "down",
+          "facing": -1
+        }
+      ],
+      "views": [
+        {
+          "seat": 0,
+          "displayed": {
+            "frames": 87,
+            "actorSamples": 174,
+            "max": 52.01851508344453,
+            "contactStateMax": 43.29731362575092,
+            "heldPairSamples": 4,
+            "heldPairRelativeMax": 17.487033162678358,
+            "historyUnavailable": 0,
+            "decompositionErrors": 0
+          },
+          "events": 26,
+          "unique": 26,
+          "rejectedCommands": 0,
+          "resyncs": 0,
+          "expiredRestarts": 0,
+          "exampleCorrections": [
+            {
+              "time": 61262.700000047684,
+              "previousTick": 3352,
+              "tick": 3353,
+              "actors": [
+                {
+                  "id": "player_1796130156029_aliqw5",
+                  "slot": 0,
+                  "dx": -17.487030380548845,
+                  "dy": 0,
+                  "distance": 17.487030380548845,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": -17.487030380548845,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130156029_aliqw5"
+                },
+                {
+                  "id": "player_1796130156033_fk6z3v",
+                  "slot": 1,
+                  "dx": 0.0000027821295134344837,
+                  "dy": 0,
+                  "distance": 0.0000027821295134344837,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0.0000027821295134344837,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130156033_fk6z3v",
+                  "victim": "player_1796130156029_aliqw5"
+                }
+              ],
+              "pairs": [
+                {
+                  "holder": "player_1796130156033_fk6z3v",
+                  "victim": "player_1796130156029_aliqw5",
+                  "relativeCorrection": 17.487033162678358
+                }
+              ]
+            },
+            {
+              "time": 66814.10000002384,
+              "previousTick": 3685,
+              "tick": 3686,
+              "actors": [
+                {
+                  "id": "player_1796130156029_aliqw5",
+                  "slot": 0,
+                  "dx": -15.072145106858898,
+                  "dy": 0,
+                  "distance": 15.072145106858898,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": -15.072145106858898,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130156029_aliqw5"
+                },
+                {
+                  "id": "player_1796130156033_fk6z3v",
+                  "slot": 1,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130156033_fk6z3v",
+                  "victim": "player_1796130156029_aliqw5"
+                }
+              ],
+              "pairs": [
+                {
+                  "holder": "player_1796130156033_fk6z3v",
+                  "victim": "player_1796130156029_aliqw5",
+                  "relativeCorrection": 15.072145106858898
+                }
+              ]
+            },
+            {
+              "time": 70949.30000007153,
+              "previousTick": 3933,
+              "tick": 3934,
+              "actors": [
+                {
+                  "id": "player_1796130156029_aliqw5",
+                  "slot": 0,
+                  "dx": -10.785331422041736,
+                  "dy": 0,
+                  "distance": 10.785331422041736,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": -10.785331422041736,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130156029_aliqw5"
+                },
+                {
+                  "id": "player_1796130156033_fk6z3v",
+                  "slot": 1,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130156033_fk6z3v",
+                  "victim": "player_1796130156029_aliqw5"
+                }
+              ],
+              "pairs": [
+                {
+                  "holder": "player_1796130156033_fk6z3v",
+                  "victim": "player_1796130156029_aliqw5",
+                  "relativeCorrection": 10.785331422041736
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "seat": 1,
+          "displayed": {
+            "frames": 94,
+            "actorSamples": 188,
+            "max": 58.79233851499987,
+            "contactStateMax": 47.2613407148003,
+            "heldPairSamples": 4,
+            "heldPairRelativeMax": 17.955717174178517,
+            "historyUnavailable": 0,
+            "decompositionErrors": 0
+          },
+          "events": 26,
+          "unique": 26,
+          "rejectedCommands": 0,
+          "resyncs": 0,
+          "expiredRestarts": 0,
+          "exampleCorrections": [
+            {
+              "time": 24373.299999952316,
+              "previousTick": 1215,
+              "tick": 1216,
+              "actors": [
+                {
+                  "id": "player_1796130156029_aliqw5",
+                  "slot": 0,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130156029_aliqw5",
+                  "victim": "player_1796130156033_fk6z3v"
+                },
+                {
+                  "id": "player_1796130156033_fk6z3v",
+                  "slot": 1,
+                  "dx": 10.438585699296823,
+                  "dy": 0,
+                  "distance": 10.438585699296823,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 10.438585699296823,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130156033_fk6z3v"
+                }
+              ],
+              "pairs": [
+                {
+                  "holder": "player_1796130156029_aliqw5",
+                  "victim": "player_1796130156033_fk6z3v",
+                  "relativeCorrection": 10.438585699296823
+                }
+              ]
+            },
+            {
+              "time": 29926.600000023842,
+              "previousTick": 1548,
+              "tick": 1550,
+              "actors": [
+                {
+                  "id": "player_1796130156029_aliqw5",
+                  "slot": 0,
+                  "dx": -0.000003002437324539642,
+                  "dy": 0,
+                  "distance": 0.000003002437324539642,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": -0.000003002437324539642,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130156029_aliqw5",
+                  "victim": "player_1796130156033_fk6z3v"
+                },
+                {
+                  "id": "player_1796130156033_fk6z3v",
+                  "slot": 1,
+                  "dx": 17.955714171741192,
+                  "dy": 0,
+                  "distance": 17.955714171741192,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 17.955714171741192,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130156033_fk6z3v"
+                }
+              ],
+              "pairs": [
+                {
+                  "holder": "player_1796130156029_aliqw5",
+                  "victim": "player_1796130156033_fk6z3v",
+                  "relativeCorrection": 17.955717174178517
+                }
+              ]
+            },
+            {
+              "time": 34898,
+              "previousTick": 1846,
+              "tick": 1847,
+              "actors": [
+                {
+                  "id": "player_1796130156029_aliqw5",
+                  "slot": 0,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130156029_aliqw5",
+                  "victim": "player_1796130156033_fk6z3v"
+                },
+                {
+                  "id": "player_1796130156033_fk6z3v",
+                  "slot": 1,
+                  "dx": 16.05507686057024,
+                  "dy": 0,
+                  "distance": 16.05507686057024,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 16.05507686057024,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130156033_fk6z3v"
+                }
+              ],
+              "pairs": [
+                {
+                  "holder": "player_1796130156029_aliqw5",
+                  "victim": "player_1796130156033_fk6z3v",
+                  "relativeCorrection": 16.05507686057024
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seats": 4,
+      "checks": [
+        {
+          "kind": "hit",
+          "holder": 0,
+          "facing": 1,
+          "connected": true
+        },
+        {
+          "kind": "hit",
+          "holder": 0,
+          "facing": 1,
+          "connected": true
+        },
+        {
+          "kind": "hit",
+          "holder": 0,
+          "facing": 1,
+          "connected": true
+        },
+        {
+          "kind": "shield",
+          "holder": 0,
+          "damageBefore": 8.353650000000002,
+          "damageAfter": 8.353650000000002
+        },
+        {
+          "kind": "throw",
+          "holder": 0,
+          "direction": "forward",
+          "facing": 1
+        },
+        {
+          "kind": "throw",
+          "holder": 0,
+          "direction": "back",
+          "facing": 1
+        },
+        {
+          "kind": "throw",
+          "holder": 0,
+          "direction": "up",
+          "facing": 1
+        },
+        {
+          "kind": "throw",
+          "holder": 0,
+          "direction": "down",
+          "facing": 1
+        },
+        {
+          "kind": "hit",
+          "holder": 1,
+          "facing": -1,
+          "connected": true
+        },
+        {
+          "kind": "hit",
+          "holder": 1,
+          "facing": -1,
+          "connected": true
+        },
+        {
+          "kind": "hit",
+          "holder": 1,
+          "facing": -1,
+          "connected": true
+        },
+        {
+          "kind": "shield",
+          "holder": 1,
+          "damageBefore": 8.353650000000002,
+          "damageAfter": 8.353650000000002
+        },
+        {
+          "kind": "throw",
+          "holder": 1,
+          "direction": "forward",
+          "facing": -1
+        },
+        {
+          "kind": "throw",
+          "holder": 1,
+          "direction": "back",
+          "facing": -1
+        },
+        {
+          "kind": "throw",
+          "holder": 1,
+          "direction": "up",
+          "facing": -1
+        },
+        {
+          "kind": "throw",
+          "holder": 1,
+          "direction": "down",
+          "facing": -1
+        }
+      ],
+      "views": [
+        {
+          "seat": 0,
+          "displayed": {
+            "frames": 142,
+            "actorSamples": 568,
+            "max": 63.90240250979468,
+            "contactStateMax": 47.64270663554339,
+            "heldPairSamples": 4,
+            "heldPairRelativeMax": 20.699737368496585,
+            "historyUnavailable": 0,
+            "decompositionErrors": 0
+          },
+          "events": 26,
+          "unique": 26,
+          "rejectedCommands": 0,
+          "resyncs": 0,
+          "expiredRestarts": 0,
+          "exampleCorrections": [
+            {
+              "time": 68754.39999997616,
+              "previousTick": 3598,
+              "tick": 3599,
+              "actors": [
+                {
+                  "id": "player_1796130236331_7jirx7",
+                  "slot": 0,
+                  "dx": -10.296900292486498,
+                  "dy": 0,
+                  "distance": 10.296900292486498,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": -10.296900292486498,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130236331_7jirx7"
+                },
+                {
+                  "id": "player_1796130236334_7fmx5l",
+                  "slot": 1,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130236334_7fmx5l",
+                  "victim": "player_1796130236331_7jirx7"
+                },
+                {
+                  "id": "player_1796130236336_hlfnlu",
+                  "slot": 2,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "IDLE",
+                  "currentState": "IDLE",
+                  "previousMove": null,
+                  "correctedMove": null
+                },
+                {
+                  "id": "player_1796130236338_yuqw1p",
+                  "slot": 3,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "IDLE",
+                  "currentState": "IDLE",
+                  "previousMove": null,
+                  "correctedMove": null
+                }
+              ],
+              "pairs": [
+                {
+                  "holder": "player_1796130236334_7fmx5l",
+                  "victim": "player_1796130236331_7jirx7",
+                  "relativeCorrection": 10.296900292486498
+                }
+              ]
+            },
+            {
+              "time": 74057.79999995232,
+              "previousTick": 3915,
+              "tick": 3917,
+              "actors": [
+                {
+                  "id": "player_1796130236331_7jirx7",
+                  "slot": 0,
+                  "dx": -20.699733287018944,
+                  "dy": 0,
+                  "distance": 20.699733287018944,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": -20.699733287018944,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130236331_7jirx7"
+                },
+                {
+                  "id": "player_1796130236334_7fmx5l",
+                  "slot": 1,
+                  "dx": 0.000004081477641193487,
+                  "dy": 0,
+                  "distance": 0.000004081477641193487,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0.000004081477641193487,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130236334_7fmx5l",
+                  "victim": "player_1796130236331_7jirx7"
+                },
+                {
+                  "id": "player_1796130236336_hlfnlu",
+                  "slot": 2,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "IDLE",
+                  "currentState": "IDLE",
+                  "previousMove": null,
+                  "correctedMove": null
+                },
+                {
+                  "id": "player_1796130236338_yuqw1p",
+                  "slot": 3,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "IDLE",
+                  "currentState": "IDLE",
+                  "previousMove": null,
+                  "correctedMove": null
+                }
+              ],
+              "pairs": [
+                {
+                  "holder": "player_1796130236334_7fmx5l",
+                  "victim": "player_1796130236331_7jirx7",
+                  "relativeCorrection": 20.699737368496585
+                }
+              ]
+            },
+            {
+              "time": 78816.39999997616,
+              "previousTick": 4201,
+              "tick": 4203,
+              "actors": [
+                {
+                  "id": "player_1796130236331_7jirx7",
+                  "slot": 0,
+                  "dx": -16.12314497503303,
+                  "dy": 0,
+                  "distance": 16.12314497503303,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": -16.12314497503303,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130236331_7jirx7"
+                },
+                {
+                  "id": "player_1796130236334_7fmx5l",
+                  "slot": 1,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130236334_7fmx5l",
+                  "victim": "player_1796130236331_7jirx7"
+                },
+                {
+                  "id": "player_1796130236336_hlfnlu",
+                  "slot": 2,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "IDLE",
+                  "currentState": "IDLE",
+                  "previousMove": null,
+                  "correctedMove": null
+                },
+                {
+                  "id": "player_1796130236338_yuqw1p",
+                  "slot": 3,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "IDLE",
+                  "currentState": "IDLE",
+                  "previousMove": null,
+                  "correctedMove": null
+                }
+              ],
+              "pairs": [
+                {
+                  "holder": "player_1796130236334_7fmx5l",
+                  "victim": "player_1796130236331_7jirx7",
+                  "relativeCorrection": 16.12314497503303
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "seat": 1,
+          "displayed": {
+            "frames": 134,
+            "actorSamples": 536,
+            "max": 77.52637308371936,
+            "contactStateMax": 24.59668753504502,
+            "heldPairSamples": 4,
+            "heldPairRelativeMax": 18.991749445883784,
+            "historyUnavailable": 0,
+            "decompositionErrors": 0
+          },
+          "events": 26,
+          "unique": 26,
+          "rejectedCommands": 0,
+          "resyncs": 0,
+          "expiredRestarts": 0,
+          "exampleCorrections": [
+            {
+              "time": 35321.10000002384,
+              "previousTick": 1679,
+              "tick": 1680,
+              "actors": [
+                {
+                  "id": "player_1796130236331_7jirx7",
+                  "slot": 0,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130236331_7jirx7",
+                  "victim": "player_1796130236334_7fmx5l"
+                },
+                {
+                  "id": "player_1796130236334_7fmx5l",
+                  "slot": 1,
+                  "dx": 12.167317040507555,
+                  "dy": 0,
+                  "distance": 12.167317040507555,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 12.167317040507555,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130236334_7fmx5l"
+                },
+                {
+                  "id": "player_1796130236336_hlfnlu",
+                  "slot": 2,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "IDLE",
+                  "currentState": "IDLE",
+                  "previousMove": null,
+                  "correctedMove": null
+                },
+                {
+                  "id": "player_1796130236338_yuqw1p",
+                  "slot": 3,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "IDLE",
+                  "currentState": "IDLE",
+                  "previousMove": null,
+                  "correctedMove": null
+                }
+              ],
+              "pairs": [
+                {
+                  "holder": "player_1796130236331_7jirx7",
+                  "victim": "player_1796130236334_7fmx5l",
+                  "relativeCorrection": 12.167317040507555
+                }
+              ]
+            },
+            {
+              "time": 42346.799999952316,
+              "previousTick": 2101,
+              "tick": 2102,
+              "actors": [
+                {
+                  "id": "player_1796130236331_7jirx7",
+                  "slot": 0,
+                  "dx": -0.000003002437324539642,
+                  "dy": 0,
+                  "distance": 0.000003002437324539642,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": -0.000003002437324539642,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130236331_7jirx7",
+                  "victim": "player_1796130236334_7fmx5l"
+                },
+                {
+                  "id": "player_1796130236334_7fmx5l",
+                  "slot": 1,
+                  "dx": 18.99174644344646,
+                  "dy": 0,
+                  "distance": 18.99174644344646,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 18.99174644344646,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130236334_7fmx5l"
+                },
+                {
+                  "id": "player_1796130236336_hlfnlu",
+                  "slot": 2,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "IDLE",
+                  "currentState": "IDLE",
+                  "previousMove": null,
+                  "correctedMove": null
+                },
+                {
+                  "id": "player_1796130236338_yuqw1p",
+                  "slot": 3,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "IDLE",
+                  "currentState": "IDLE",
+                  "previousMove": null,
+                  "correctedMove": null
+                }
+              ],
+              "pairs": [
+                {
+                  "holder": "player_1796130236331_7jirx7",
+                  "victim": "player_1796130236334_7fmx5l",
+                  "relativeCorrection": 18.991749445883784
+                }
+              ]
+            },
+            {
+              "time": 47026.699999928474,
+              "previousTick": 2381,
+              "tick": 2382,
+              "actors": [
+                {
+                  "id": "player_1796130236331_7jirx7",
+                  "slot": 0,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130236331_7jirx7",
+                  "victim": "player_1796130236334_7fmx5l"
+                },
+                {
+                  "id": "player_1796130236334_7fmx5l",
+                  "slot": 1,
+                  "dx": 11.721176515077673,
+                  "dy": 0,
+                  "distance": 11.721176515077673,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 11.721176515077673,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130236334_7fmx5l"
+                },
+                {
+                  "id": "player_1796130236336_hlfnlu",
+                  "slot": 2,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "IDLE",
+                  "currentState": "IDLE",
+                  "previousMove": null,
+                  "correctedMove": null
+                },
+                {
+                  "id": "player_1796130236338_yuqw1p",
+                  "slot": 3,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "IDLE",
+                  "currentState": "IDLE",
+                  "previousMove": null,
+                  "correctedMove": null
+                }
+              ],
+              "pairs": [
+                {
+                  "holder": "player_1796130236331_7jirx7",
+                  "victim": "player_1796130236334_7fmx5l",
+                  "relativeCorrection": 11.721176515077673
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "seat": 2,
+          "displayed": {
+            "frames": 191,
+            "actorSamples": 764,
+            "max": 77.91762644999983,
+            "contactStateMax": 47.64270663554339,
+            "heldPairSamples": 8,
+            "heldPairRelativeMax": 20.699737368496585,
+            "historyUnavailable": 0,
+            "decompositionErrors": 0
+          },
+          "events": 26,
+          "unique": 26,
+          "rejectedCommands": 0,
+          "resyncs": 0,
+          "expiredRestarts": 0,
+          "exampleCorrections": [
+            {
+              "time": 33767.10000002384,
+              "previousTick": 1675,
+              "tick": 1675,
+              "actors": [
+                {
+                  "id": "player_1796130236331_7jirx7",
+                  "slot": 0,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130236331_7jirx7",
+                  "victim": "player_1796130236334_7fmx5l"
+                },
+                {
+                  "id": "player_1796130236334_7fmx5l",
+                  "slot": 1,
+                  "dx": 12.167317040507555,
+                  "dy": 0,
+                  "distance": 12.167317040507555,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 12.167317040507555,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130236334_7fmx5l"
+                },
+                {
+                  "id": "player_1796130236336_hlfnlu",
+                  "slot": 2,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "IDLE",
+                  "currentState": "IDLE",
+                  "previousMove": null,
+                  "correctedMove": null
+                },
+                {
+                  "id": "player_1796130236338_yuqw1p",
+                  "slot": 3,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "IDLE",
+                  "currentState": "IDLE",
+                  "previousMove": null,
+                  "correctedMove": null
+                }
+              ],
+              "pairs": [
+                {
+                  "holder": "player_1796130236331_7jirx7",
+                  "victim": "player_1796130236334_7fmx5l",
+                  "relativeCorrection": 12.167317040507555
+                }
+              ]
+            },
+            {
+              "time": 40904.700000047684,
+              "previousTick": 2102,
+              "tick": 2103,
+              "actors": [
+                {
+                  "id": "player_1796130236331_7jirx7",
+                  "slot": 0,
+                  "dx": -0.000003011249759765633,
+                  "dy": 0,
+                  "distance": 0.000003011249759765633,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": -0.000003011249759765633,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130236331_7jirx7",
+                  "victim": "player_1796130236334_7fmx5l"
+                },
+                {
+                  "id": "player_1796130236334_7fmx5l",
+                  "slot": 1,
+                  "dx": 18.991746443467036,
+                  "dy": 0,
+                  "distance": 18.991746443467036,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 18.991746443467036,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130236334_7fmx5l"
+                },
+                {
+                  "id": "player_1796130236336_hlfnlu",
+                  "slot": 2,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "IDLE",
+                  "currentState": "IDLE",
+                  "previousMove": null,
+                  "correctedMove": null
+                },
+                {
+                  "id": "player_1796130236338_yuqw1p",
+                  "slot": 3,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "IDLE",
+                  "currentState": "IDLE",
+                  "previousMove": null,
+                  "correctedMove": null
+                }
+              ],
+              "pairs": [
+                {
+                  "holder": "player_1796130236331_7jirx7",
+                  "victim": "player_1796130236334_7fmx5l",
+                  "relativeCorrection": 18.991749454716796
+                }
+              ]
+            },
+            {
+              "time": 45556.800000071526,
+              "previousTick": 2381,
+              "tick": 2381,
+              "actors": [
+                {
+                  "id": "player_1796130236331_7jirx7",
+                  "slot": 0,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130236331_7jirx7",
+                  "victim": "player_1796130236334_7fmx5l"
+                },
+                {
+                  "id": "player_1796130236334_7fmx5l",
+                  "slot": 1,
+                  "dx": 11.721176515077673,
+                  "dy": 0,
+                  "distance": 11.721176515077673,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 11.721176515077673,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130236334_7fmx5l"
+                },
+                {
+                  "id": "player_1796130236336_hlfnlu",
+                  "slot": 2,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "IDLE",
+                  "currentState": "IDLE",
+                  "previousMove": null,
+                  "correctedMove": null
+                },
+                {
+                  "id": "player_1796130236338_yuqw1p",
+                  "slot": 3,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "IDLE",
+                  "currentState": "IDLE",
+                  "previousMove": null,
+                  "correctedMove": null
+                }
+              ],
+              "pairs": [
+                {
+                  "holder": "player_1796130236331_7jirx7",
+                  "victim": "player_1796130236334_7fmx5l",
+                  "relativeCorrection": 11.721176515077673
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "seat": 3,
+          "displayed": {
+            "frames": 185,
+            "actorSamples": 740,
+            "max": 84.48820069556461,
+            "contactStateMax": 52.548937149313815,
+            "heldPairSamples": 8,
+            "heldPairRelativeMax": 20.699737496270814,
+            "historyUnavailable": 0,
+            "decompositionErrors": 0
+          },
+          "events": 26,
+          "unique": 26,
+          "rejectedCommands": 0,
+          "resyncs": 0,
+          "expiredRestarts": 0,
+          "exampleCorrections": [
+            {
+              "time": 32273.700000047684,
+              "previousTick": 1675,
+              "tick": 1675,
+              "actors": [
+                {
+                  "id": "player_1796130236331_7jirx7",
+                  "slot": 0,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130236331_7jirx7",
+                  "victim": "player_1796130236334_7fmx5l"
+                },
+                {
+                  "id": "player_1796130236334_7fmx5l",
+                  "slot": 1,
+                  "dx": 12.167317040507555,
+                  "dy": 0,
+                  "distance": 12.167317040507555,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 12.167317040507555,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130236334_7fmx5l"
+                },
+                {
+                  "id": "player_1796130236336_hlfnlu",
+                  "slot": 2,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "IDLE",
+                  "currentState": "IDLE",
+                  "previousMove": null,
+                  "correctedMove": null
+                },
+                {
+                  "id": "player_1796130236338_yuqw1p",
+                  "slot": 3,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "IDLE",
+                  "currentState": "IDLE",
+                  "previousMove": null,
+                  "correctedMove": null
+                }
+              ],
+              "pairs": [
+                {
+                  "holder": "player_1796130236331_7jirx7",
+                  "victim": "player_1796130236334_7fmx5l",
+                  "relativeCorrection": 12.167317040507555
+                }
+              ]
+            },
+            {
+              "time": 39377,
+              "previousTick": 2100,
+              "tick": 2102,
+              "actors": [
+                {
+                  "id": "player_1796130236331_7jirx7",
+                  "slot": 0,
+                  "dx": -0.000002989848098877701,
+                  "dy": 0,
+                  "distance": 0.000002989848098877701,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": -0.000002989848098877701,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130236331_7jirx7",
+                  "victim": "player_1796130236334_7fmx5l"
+                },
+                {
+                  "id": "player_1796130236334_7fmx5l",
+                  "slot": 1,
+                  "dx": 18.991746443417128,
+                  "dy": 0,
+                  "distance": 18.991746443417128,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 18.991746443417128,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130236334_7fmx5l"
+                },
+                {
+                  "id": "player_1796130236336_hlfnlu",
+                  "slot": 2,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "IDLE",
+                  "currentState": "IDLE",
+                  "previousMove": null,
+                  "correctedMove": null
+                },
+                {
+                  "id": "player_1796130236338_yuqw1p",
+                  "slot": 3,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "IDLE",
+                  "currentState": "IDLE",
+                  "previousMove": null,
+                  "correctedMove": null
+                }
+              ],
+              "pairs": [
+                {
+                  "holder": "player_1796130236331_7jirx7",
+                  "victim": "player_1796130236334_7fmx5l",
+                  "relativeCorrection": 18.991749433265227
+                }
+              ]
+            },
+            {
+              "time": 44063.10000002384,
+              "previousTick": 2381,
+              "tick": 2381,
+              "actors": [
+                {
+                  "id": "player_1796130236331_7jirx7",
+                  "slot": 0,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130236331_7jirx7",
+                  "victim": "player_1796130236334_7fmx5l"
+                },
+                {
+                  "id": "player_1796130236334_7fmx5l",
+                  "slot": 1,
+                  "dx": 11.721176515077673,
+                  "dy": 0,
+                  "distance": 11.721176515077673,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 11.721176515077673,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "GRAB_HOLDING",
+                  "currentState": "GRAB_HOLDING",
+                  "previousMove": null,
+                  "correctedMove": null,
+                  "holder": "player_1796130236334_7fmx5l"
+                },
+                {
+                  "id": "player_1796130236336_hlfnlu",
+                  "slot": 2,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "IDLE",
+                  "currentState": "IDLE",
+                  "previousMove": null,
+                  "correctedMove": null
+                },
+                {
+                  "id": "player_1796130236338_yuqw1p",
+                  "slot": 3,
+                  "dx": 0,
+                  "dy": 0,
+                  "distance": 0,
+                  "motionX": 0,
+                  "motionY": 0,
+                  "displayedX": 0,
+                  "displayedY": 0,
+                  "previousState": "IDLE",
+                  "correctedState": "IDLE",
+                  "currentState": "IDLE",
+                  "previousMove": null,
+                  "correctedMove": null
+                }
+              ],
+              "pairs": [
+                {
+                  "holder": "player_1796130236331_7jirx7",
+                  "victim": "player_1796130236334_7fmx5l",
+                  "relativeCorrection": 11.721176515077673
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "method": "Compare actual last-drawn fighter-container positions with revised simulation history at the SAME tick. Decompose the next displayed displacement into revised-history correction plus normal progression. Fixed 1280x720 Pixi fixture at 1:1 world/stage units; no camera transform.",
+  "limits": [
+    "Container translation only, not full sprite silhouette, pivot/scale/pose drift, camera motion or physical display pixels.",
+    "Maxima include keyboard staging between contacts. Contact-state filter is based on FSM states, not proof of an exact collision frame.",
+    "Held-pair metrics apply when the current frame still has an active grab relation; release rows retain actor measurements but are not classified as held pairs.",
+    "Synthetic selective ordered jitter, two active fighters, parked extra observers. Not a production/WAN signoff.",
+    "No smoothing implementation was enabled and no correction reduction is claimed."
+  ]
+}

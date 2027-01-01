@@ -1,0 +1,501 @@
+{
+  "date": "2026-12-01",
+  "productionChanged": false,
+  "change": "Default-off optional diagnostic checkpoint capture/fingerprint comparison; mandatory graph/core authority validation retained.",
+  "clientTests": 1617,
+  "clientBuild": "passed",
+  "diagnosticsOn": {
+    "passed": true,
+    "views": [
+      {
+        "phaseP95": {
+          "wireDecodeMs": 0.19999992847442627,
+          "graphDecodeMs": 0.20000004768371582,
+          "diagnosticCaptureMs": 0.20000004768371582,
+          "reconcileMs": 6.200000047683716,
+          "committedCloneMs": 0.10000002384185791,
+          "diagnosticCompareMs": 1
+        },
+        "frameGapP95": 16.799999999999272,
+        "authorityP95Ms": 7.199999928474426,
+        "authorityMaxMs": 7.600000023841858,
+        "packetBytes": 1664839,
+        "packetsByType": {
+          "canonical:command": {
+            "count": 1622,
+            "bytes": 355276
+          },
+          "canonical:authority": {
+            "count": 52,
+            "bytes": 656387
+          },
+          "canonical:events": {
+            "count": 0,
+            "bytes": 0
+          },
+          "game:state": {
+            "count": 151,
+            "bytes": 653176
+          }
+        },
+        "effects": 0,
+        "ackPackets": 465,
+        "ackBytes": 20473
+      },
+      {
+        "phaseP95": {
+          "wireDecodeMs": 0.20000004768371582,
+          "graphDecodeMs": 0.20000004768371582,
+          "diagnosticCaptureMs": 0.20000004768371582,
+          "reconcileMs": 6.800000071525574,
+          "committedCloneMs": 0.10000002384185791,
+          "diagnosticCompareMs": 1
+        },
+        "frameGapP95": 16.799999999999272,
+        "authorityP95Ms": 7.699999928474426,
+        "authorityMaxMs": 8.200000047683716,
+        "packetBytes": 1664839,
+        "packetsByType": {
+          "canonical:command": {
+            "count": 1622,
+            "bytes": 355276
+          },
+          "canonical:authority": {
+            "count": 52,
+            "bytes": 656387
+          },
+          "canonical:events": {
+            "count": 0,
+            "bytes": 0
+          },
+          "game:state": {
+            "count": 151,
+            "bytes": 653176
+          }
+        },
+        "effects": 0,
+        "ackPackets": 426,
+        "ackBytes": 18922
+      },
+      {
+        "phaseP95": {
+          "wireDecodeMs": 0.20000004768371582,
+          "graphDecodeMs": 0.20000004768371582,
+          "diagnosticCaptureMs": 0.20000004768371582,
+          "reconcileMs": 6.100000023841858,
+          "committedCloneMs": 0.10000002384185791,
+          "diagnosticCompareMs": 0.8000000715255737
+        },
+        "frameGapP95": 16.800000000000182,
+        "authorityP95Ms": 7,
+        "authorityMaxMs": 7.399999976158142,
+        "packetBytes": 1664839,
+        "packetsByType": {
+          "canonical:command": {
+            "count": 1622,
+            "bytes": 355276
+          },
+          "canonical:authority": {
+            "count": 52,
+            "bytes": 656387
+          },
+          "canonical:events": {
+            "count": 0,
+            "bytes": 0
+          },
+          "game:state": {
+            "count": 151,
+            "bytes": 653176
+          }
+        },
+        "effects": 0,
+        "ackPackets": 437,
+        "ackBytes": 19340
+      },
+      {
+        "phaseP95": {
+          "wireDecodeMs": 0.20000004768371582,
+          "graphDecodeMs": 0.20000004768371582,
+          "diagnosticCaptureMs": 0.20000004768371582,
+          "reconcileMs": 6.699999928474426,
+          "committedCloneMs": 0.10000002384185791,
+          "diagnosticCompareMs": 1
+        },
+        "frameGapP95": 16.800000000000182,
+        "authorityP95Ms": 8,
+        "authorityMaxMs": 9,
+        "packetBytes": 1664839,
+        "packetsByType": {
+          "canonical:command": {
+            "count": 1622,
+            "bytes": 355276
+          },
+          "canonical:authority": {
+            "count": 52,
+            "bytes": 656387
+          },
+          "canonical:events": {
+            "count": 0,
+            "bytes": 0
+          },
+          "game:state": {
+            "count": 151,
+            "bytes": 653176
+          }
+        },
+        "effects": 0,
+        "ackPackets": 461,
+        "ackBytes": 20215
+      }
+    ],
+    "status": {
+      "commands": 1217,
+      "inputReplays": 428,
+      "authorities": 55,
+      "predictedMatches": 55,
+      "predictedMismatches": 0,
+      "anchorBytes": 692315,
+      "resyncs": 0,
+      "hardRecoveries": 0,
+      "pacingWaits": 31,
+      "unissuedSlots": 43,
+      "commandRetry": {
+        "retried": 12,
+        "exhausted": 0,
+        "expired": 0,
+        "untracked": 0,
+        "pending": 1
+      },
+      "mismatches": [],
+      "tick": 473,
+      "needsResync": false,
+      "percents": {
+        "player_1796135192734_pkgq02": 0,
+        "player_1796135192739_ql3bcn": 0,
+        "player_1796135192740_a6yjug": 0,
+        "player_1796135192745_zp2hmm": 0
+      },
+      "positions": {
+        "player_1796135192734_pkgq02": {
+          "x": 415,
+          "y": 322
+        },
+        "player_1796135192739_ql3bcn": {
+          "x": 865,
+          "y": 472
+        },
+        "player_1796135192740_a6yjug": {
+          "x": 640,
+          "y": 472
+        },
+        "player_1796135192745_zp2hmm": {
+          "x": 640,
+          "y": 472
+        }
+      }
+    }
+  },
+  "diagnosticsOff": {
+    "passed": true,
+    "views": [
+      {
+        "phaseP95": {
+          "wireDecodeMs": 0.20000004768371582,
+          "graphDecodeMs": 0.20000004768371582,
+          "diagnosticCaptureMs": 0,
+          "reconcileMs": 6.699999928474426,
+          "committedCloneMs": 0.10000002384185791,
+          "diagnosticCompareMs": 0
+        },
+        "frameGapP95": 16.799999999999272,
+        "authorityP95Ms": 6.899999976158142,
+        "authorityMaxMs": 7.799999952316284,
+        "packetBytes": 1791163,
+        "packetsByType": {
+          "canonical:command": {
+            "count": 1719,
+            "bytes": 376306
+          },
+          "canonical:authority": {
+            "count": 60,
+            "bytes": 757408
+          },
+          "canonical:events": {
+            "count": 0,
+            "bytes": 0
+          },
+          "game:state": {
+            "count": 152,
+            "bytes": 657449
+          }
+        },
+        "effects": 0,
+        "ackPackets": 458,
+        "ackBytes": 20218
+      },
+      {
+        "phaseP95": {
+          "wireDecodeMs": 0.20000004768371582,
+          "graphDecodeMs": 0.20000004768371582,
+          "diagnosticCaptureMs": 0,
+          "reconcileMs": 6.699999928474426,
+          "committedCloneMs": 0.10000002384185791,
+          "diagnosticCompareMs": 0
+        },
+        "frameGapP95": 16.799999999999272,
+        "authorityP95Ms": 6.899999976158142,
+        "authorityMaxMs": 7.100000023841858,
+        "packetBytes": 1796088,
+        "packetsByType": {
+          "canonical:command": {
+            "count": 1722,
+            "bytes": 376948
+          },
+          "canonical:authority": {
+            "count": 60,
+            "bytes": 757408
+          },
+          "canonical:events": {
+            "count": 0,
+            "bytes": 0
+          },
+          "game:state": {
+            "count": 153,
+            "bytes": 661732
+          }
+        },
+        "effects": 0,
+        "ackPackets": 477,
+        "ackBytes": 20908
+      },
+      {
+        "phaseP95": {
+          "wireDecodeMs": 0.20000004768371582,
+          "graphDecodeMs": 0.20000004768371582,
+          "diagnosticCaptureMs": 0,
+          "reconcileMs": 6.600000023841858,
+          "committedCloneMs": 0.10000002384185791,
+          "diagnosticCompareMs": 0
+        },
+        "frameGapP95": 16.799999999999272,
+        "authorityP95Ms": 6.900000095367432,
+        "authorityMaxMs": 7.600000023841858,
+        "packetBytes": 1791163,
+        "packetsByType": {
+          "canonical:command": {
+            "count": 1719,
+            "bytes": 376306
+          },
+          "canonical:authority": {
+            "count": 60,
+            "bytes": 757408
+          },
+          "canonical:events": {
+            "count": 0,
+            "bytes": 0
+          },
+          "game:state": {
+            "count": 152,
+            "bytes": 657449
+          }
+        },
+        "effects": 0,
+        "ackPackets": 475,
+        "ackBytes": 20845
+      },
+      {
+        "phaseP95": {
+          "wireDecodeMs": 0.20000004768371582,
+          "graphDecodeMs": 0.20000004768371582,
+          "diagnosticCaptureMs": 0,
+          "reconcileMs": 7.699999928474426,
+          "committedCloneMs": 0.10000002384185791,
+          "diagnosticCompareMs": 0
+        },
+        "frameGapP95": 16.799999999999272,
+        "authorityP95Ms": 7.899999976158142,
+        "authorityMaxMs": 8.700000047683716,
+        "packetBytes": 1786238,
+        "packetsByType": {
+          "canonical:command": {
+            "count": 1716,
+            "bytes": 375664
+          },
+          "canonical:authority": {
+            "count": 60,
+            "bytes": 757408
+          },
+          "canonical:events": {
+            "count": 0,
+            "bytes": 0
+          },
+          "game:state": {
+            "count": 151,
+            "bytes": 653166
+          }
+        },
+        "effects": 0,
+        "ackPackets": 483,
+        "ackBytes": 21152
+      }
+    ],
+    "status": {
+      "commands": 1324,
+      "inputReplays": 377,
+      "authorities": 61,
+      "predictedMatches": 0,
+      "predictedMismatches": 0,
+      "anchorBytes": 768355,
+      "resyncs": 0,
+      "hardRecoveries": 0,
+      "pacingWaits": 37,
+      "unissuedSlots": 37,
+      "commandRetry": {
+        "retried": 14,
+        "exhausted": 0,
+        "expired": 0,
+        "untracked": 0,
+        "pending": 0
+      },
+      "mismatches": [],
+      "tick": 461,
+      "needsResync": false,
+      "percents": {
+        "player_1796135307305_onemsd": 0,
+        "player_1796135307312_1ha97d": 0,
+        "player_1796135307315_o2qaja": 0,
+        "player_1796135307320_8sdrl8": 0
+      },
+      "positions": {
+        "player_1796135307305_onemsd": {
+          "x": 415,
+          "y": 322
+        },
+        "player_1796135307312_1ha97d": {
+          "x": 865,
+          "y": 472
+        },
+        "player_1796135307315_o2qaja": {
+          "x": 640,
+          "y": 472
+        },
+        "player_1796135307320_8sdrl8": {
+          "x": 640,
+          "y": 472
+        }
+      }
+    }
+  },
+  "combat": {
+    "passed": true,
+    "cases": [
+      {
+        "seats": 2,
+        "views": [
+          {
+            "seat": 0,
+            "events": 26,
+            "unique": 26,
+            "unmatched": 0,
+            "expiredRestarts": 0,
+            "resyncs": 0,
+            "retry": {
+              "retried": 0,
+              "exhausted": 0,
+              "expired": 0,
+              "untracked": 0,
+              "pending": 8
+            }
+          },
+          {
+            "seat": 1,
+            "events": 26,
+            "unique": 26,
+            "unmatched": 0,
+            "expiredRestarts": 0,
+            "resyncs": 0,
+            "retry": {
+              "retried": 0,
+              "exhausted": 0,
+              "expired": 0,
+              "untracked": 0,
+              "pending": 9
+            }
+          }
+        ]
+      },
+      {
+        "seats": 4,
+        "views": [
+          {
+            "seat": 0,
+            "events": 26,
+            "unique": 26,
+            "unmatched": 0,
+            "expiredRestarts": 0,
+            "resyncs": 0,
+            "retry": {
+              "retried": 0,
+              "exhausted": 0,
+              "expired": 0,
+              "untracked": 0,
+              "pending": 7
+            }
+          },
+          {
+            "seat": 1,
+            "events": 26,
+            "unique": 26,
+            "unmatched": 0,
+            "expiredRestarts": 0,
+            "resyncs": 0,
+            "retry": {
+              "retried": 0,
+              "exhausted": 0,
+              "expired": 0,
+              "untracked": 0,
+              "pending": 8
+            }
+          },
+          {
+            "seat": 2,
+            "events": 26,
+            "unique": 26,
+            "unmatched": 0,
+            "expiredRestarts": 0,
+            "resyncs": 0,
+            "retry": {
+              "retried": 0,
+              "exhausted": 0,
+              "expired": 0,
+              "untracked": 0,
+              "pending": 6
+            }
+          },
+          {
+            "seat": 3,
+            "events": 26,
+            "unique": 26,
+            "unmatched": 0,
+            "expiredRestarts": 0,
+            "resyncs": 0,
+            "retry": {
+              "retried": 0,
+              "exhausted": 0,
+              "expired": 0,
+              "untracked": 0,
+              "pending": 7
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "limits": [
+    "One short four-player scene run per diagnostic setting, with differing replay/publication timing; no statistical speedup or identical A/B replay claimed.",
+    "Phase p95 values are independent distributions and cannot be added to reconstruct total p95.",
+    "Main workload is jump/whiff attacks; strict combat coverage is a separate fixed-stage fixture.",
+    "Raw snapshot traffic is retained pending settled-cache/final-result migration tests.",
+    "Client tests/build overlapped combat correctness checks; no new combat frame-performance claim."
+  ]
+}

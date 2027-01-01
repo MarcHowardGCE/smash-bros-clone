@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-18",
+  "base": "307e28f plus working tree changes on audit/live-online-parity",
+  "scope": "Local Windows, headless Chrome at 1280 × 720 DPR 1, isolated Vite and compiled quality-96 builds with a loopback server. No deployment.",
+  "before": {
+    "roundTrips": 30,
+    "failedRoundTrips": [
+      "zane-corvo 1",
+      "zane-corvo 2",
+      "zane-corvo 3",
+      "velvet-reply 1",
+      "velvet-reply 2",
+      "velvet-reply 3"
+    ],
+    "alsoRejected": "A valid 900-tick Velvet Reply digital tape"
+  },
+  "after": {
+    "sharedTests": 35,
+    "clientTests": 1868,
+    "guidedCasesIncluded": 410,
+    "serverSelectionAndSocketTests": 14,
+    "browser": {
+      "spec": "apps/client/e2e/dojo-routines.spec.ts",
+      "procedure": "Record three different Shift + Right + Attack holds per fighter. Reload the page once per fighter. Compare each charged attack tick and release against the partner in both mirror modes. Verify progress and the three raw tapes after slot wrap.",
+      "fighters": [
+        "all-rounder",
+        "abe-lincoln",
+        "swift",
+        "moonshine",
+        "hulk-hoagie",
+        "zane-corvo",
+        "velvet-reply",
+        "mr-wrong",
+        "loopy",
+        "mrs-tasselbottom"
+      ],
+      "recordings": 30,
+      "playbacks": 60,
+      "definitions": "Identical measurements for each fighter below. Ticks include one leading neutral frame. Release tick is one-based in the recording. Charge is the retained charge frame count at release.",
+      "perFighter": [
+        {
+          "slot": 1,
+          "mirror": true,
+          "ticks": 10,
+          "charge": 6,
+          "releaseTick": 9
+        },
+        {
+          "slot": 1,
+          "mirror": false,
+          "ticks": 10,
+          "charge": 6,
+          "releaseTick": 9
+        },
+        {
+          "slot": 2,
+          "mirror": true,
+          "ticks": 11,
+          "charge": 7,
+          "releaseTick": 10
+        },
+        {
+          "slot": 2,
+          "mirror": false,
+          "ticks": 11,
+          "charge": 7,
+          "releaseTick": 10
+        },
+        {
+          "slot": 3,
+          "mirror": true,
+          "ticks": 12,
+          "charge": 8,
+          "releaseTick": 11
+        },
+        {
+          "slot": 3,
+          "mirror": false,
+          "ticks": 12,
+          "charge": 8,
+          "releaseTick": 11
+        }
+      ],
+      "separateLegacyCase": "One digital Velvet Reply frame reproduced a mirrored forward tilt as All-Rounder between an unknown-ID slot and a malformed later frame. Both invalid slots disabled playback. Storage bytes stayed unchanged.",
+      "developmentRun": {
+        "startTime": "2026-12-18T17:48:13.904Z",
+        "duration": 41226.722,
+        "expected": 11,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "compiledRun": {
+        "startTime": "2026-12-18T17:51:57.481Z",
+        "duration": 39321.009,
+        "expected": 11,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "comparison": "Counts and measurements are per build. All test outcomes and 60 playback measurements matched between builds. Durations in milliseconds."
+    },
+    "inputTests": "Three release orders with both analog sticks, masks, Attack source flags and both mirror modes. Valid 900-frame boundary, invalid 901-frame and over-500,000-character payloads, inherited IDs and malformed fields checked.",
+    "artworkRecoveryTests": 8
+  }
+}

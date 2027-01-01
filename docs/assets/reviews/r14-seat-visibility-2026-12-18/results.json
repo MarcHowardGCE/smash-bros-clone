@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-18",
+  "scope": "Local headless Chrome, Windows, 1 CSS pixel per device pixel. Separate contexts and loopback rooms. Four simulated standard gamepads. No production or physical controller checks.",
+  "test": "apps/client/e2e/selection-fit.spec.ts",
+  "before": {
+    "method": "Development build, local play, Mrs. Tasselbottom in every seat, before scrolling. Rows give available height followed by content height in CSS pixels.",
+    "viewports": [
+      "1024x576",
+      "1280x720",
+      "1366x768",
+      "1920x1080"
+    ],
+    "two": [
+      [
+        558,
+        563
+      ],
+      [
+        678,
+        773
+      ],
+      [
+        726,
+        794
+      ],
+      [
+        884,
+        884
+      ]
+    ],
+    "three": [
+      [
+        558,
+        625
+      ],
+      [
+        678,
+        753
+      ],
+      [
+        726,
+        762
+      ],
+      [
+        808,
+        808
+      ]
+    ],
+    "four": [
+      [
+        558,
+        625
+      ],
+      [
+        678,
+        753
+      ],
+      [
+        726,
+        762
+      ],
+      [
+        808,
+        808
+      ]
+    ]
+  },
+  "compiledQuality96": {
+    "tests": 7,
+    "pickerChecks": 233,
+    "viewportSummary": [
+      {
+        "size": [
+          1024,
+          576
+        ],
+        "checks": 65,
+        "maxHeight": 529,
+        "maxVerticalOverflow": 0,
+        "minPromptSize": 12,
+        "localMirrorHeightsBySeatCount": {
+          "2": 486,
+          "3": 529,
+          "4": 529
+        }
+      },
+      {
+        "size": [
+          1280,
+          720
+        ],
+        "checks": 56,
+        "maxHeight": 657,
+        "maxVerticalOverflow": 0,
+        "minPromptSize": 12,
+        "localMirrorHeightsBySeatCount": {
+          "2": 612,
+          "3": 657,
+          "4": 657
+        }
+      },
+      {
+        "size": [
+          1366,
+          768
+        ],
+        "checks": 56,
+        "maxHeight": 677,
+        "maxVerticalOverflow": 0,
+        "minPromptSize": 12,
+        "localMirrorHeightsBySeatCount": {
+          "2": 642,
+          "3": 677,
+          "4": 677
+        }
+      },
+      {
+        "size": [
+          1920,
+          1080
+        ],
+        "checks": 56,
+        "maxHeight": 874,
+        "maxVerticalOverflow": 0,
+        "minPromptSize": 12,
+        "localMirrorHeightsBySeatCount": {
+          "2": 874,
+          "3": 780,
+          "4": 780
+        }
+      }
+    ],
+    "worldPreviewChecks": 480
+  },
+  "development": {
+    "tests": 7,
+    "pickerChecks": 233,
+    "viewportSummary": [
+      {
+        "size": [
+          1024,
+          576
+        ],
+        "checks": 65,
+        "maxHeight": 529,
+        "maxVerticalOverflow": 0,
+        "minPromptSize": 12,
+        "localMirrorHeightsBySeatCount": {
+          "2": 486,
+          "3": 529,
+          "4": 529
+        }
+      },
+      {
+        "size": [
+          1280,
+          720
+        ],
+        "checks": 56,
+        "maxHeight": 657,
+        "maxVerticalOverflow": 0,
+        "minPromptSize": 12,
+        "localMirrorHeightsBySeatCount": {
+          "2": 612,
+          "3": 657,
+          "4": 657
+        }
+      },
+      {
+        "size": [
+          1366,
+          768
+        ],
+        "checks": 56,
+        "maxHeight": 677,
+        "maxVerticalOverflow": 0,
+        "minPromptSize": 12,
+        "localMirrorHeightsBySeatCount": {
+          "2": 642,
+          "3": 677,
+          "4": 677
+        }
+      },
+      {
+        "size": [
+          1920,
+          1080
+        ],
+        "checks": 56,
+        "maxHeight": 874,
+        "maxVerticalOverflow": 0,
+        "minPromptSize": 12,
+        "localMirrorHeightsBySeatCount": {
+          "2": 874,
+          "3": 780,
+          "4": 780
+        }
+      }
+    ],
+    "worldPreviewChecks": 480
+  },
+  "developmentSettings": "Forced colors and reduced motion emulated in the test fixture. Extra online guests use independent browser defaults.",
+  "worldPreviewMethod": "10 worlds × 4 resolutions × (3 local setups plus 2, 3 and 4 browser contexts). Decode the displayed preview, compare the guest story with the host and check story, panel and viewport geometry.",
+  "buildWarning": "Existing Vite chunk over 500 kB.",
+  "assetFollowUp": {
+    "observation": "Initial compiled sweep logged three Windows EPERM opens for background files. They did not recur on the compiled rerun with preview decoding and image HTTP error checks. Cause unconfirmed.",
+    "method": "Five batches of four concurrent loopback downloads per file compared with the SHA-256 of the corresponding public asset.",
+    "expected": {
+      "stage07.webp": "856a2027f5785e909b15843a44f6a4b022813e78102a11f1aca88a200be29ab7",
+      "stage08.webp": "ce0abc4cdd98abb0a26bc125e557539640021e35d0fb3901a55e919f4d1a431a",
+      "stage09.webp": "ee002d85eafe4accfb6673b6ddb21c3271e9d3bb791ef916a4cd2fa28d054d6d"
+    },
+    "reads": 60,
+    "failed": []
+  }
+}

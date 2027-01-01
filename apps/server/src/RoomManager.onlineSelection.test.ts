@@ -63,3 +63,20 @@ it('preserves the host Zanda visual through preparation and rejects invalid vari
  x.m.markStagePrepared(code,x.h.playerId,id);x.m.markStagePrepared(code,x.g.playerId,id);
  expect(x.m.getRoom(code)).toMatchObject({phase:'COUNTDOWN',stageId:'stage10',stageBackgroundVariant:2});
 });
+
+it('revokes readiness until a returning browser has prepared the lineup again', () => {
+  const x = setup();
+  ready(x);
+  const { m, h, g } = x;
+  const code = h.roomCode;
+  m.confirmStage(code, h.playerId);
+  const id = m.getSelectionState(code)!.preparation!.id;
+  m.markStagePrepared(code, g.playerId, id);
+  m.markDisconnected(g.playerId);
+  expect(m.getSelectionState(code)!.preparation!.readyPlayerIds).toEqual([]);
+  expect(m.markStagePrepared(code, g.playerId, id)).toHaveProperty('error');
+  expect(m.markStagePrepared(code, h.playerId, id)).toEqual({ ok: true, allPrepared: false });
+  expect(m.rejoinRoom(code, g.playerId, g.rejoinToken, 'replacement')).toMatchObject({ ok: true });
+  expect(m.getRoom(code)?.phase).toBe('STAGE_SELECT');
+  expect(m.markStagePrepared(code, g.playerId, id)).toEqual({ ok: true, allPrepared: true });
+});

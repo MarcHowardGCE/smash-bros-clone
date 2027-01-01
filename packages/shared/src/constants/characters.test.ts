@@ -7,6 +7,7 @@ import {
   CHARACTER_IDS,
   getCharacterStats,
   isCharacterId,
+  isPlayableCharacterId,
   PHYSICS,
 } from '@smash/shared';
 
@@ -179,5 +180,22 @@ describe('Character Stats Registry', () => {
     it('should return false for array', () => {
       expect(isCharacterId([])).toBe(false);
     });
+  });
+});
+
+describe('playable fighter validation', () => {
+  it('accepts every registered fighter while keeping the legacy parts scope', () => {
+    expect(Object.keys(CHARACTER_REGISTRY)).toHaveLength(10);
+    for (const id of Object.keys(CHARACTER_REGISTRY)) {
+      expect(isPlayableCharacterId(id)).toBe(true);
+      expect(isCharacterId(id)).toBe(['all-rounder', 'abe-lincoln', 'swift'].includes(id));
+    }
+  });
+
+  it('rejects inherited and coerced keys and falls back to real stats', () => {
+    for (const id of ['constructor', '__proto__', 'toString', 'unknown', '', ['swift'], {}, 2, null, undefined]) {
+      expect(isPlayableCharacterId(id)).toBe(false);
+      expect(getCharacterStats(id as keyof typeof CHARACTER_REGISTRY)).toBe(ALL_ROUNDER_STATS);
+    }
   });
 });

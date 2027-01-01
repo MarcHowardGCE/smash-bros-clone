@@ -1,0 +1,1008 @@
+{
+  "date": "2026-12-03",
+  "productionChanged": false,
+  "method": "Private actual main.ts; native keyboard; ordered asymmetric packet jitter; full-payload callback matching and paired/freeze trace audit",
+  "cases": [
+    {
+      "name": "2p-17",
+      "passed": true,
+      "network": {
+        "seed": 17,
+        "uplinks": [
+          80,
+          20
+        ],
+        "packetDelay": true,
+        "replayDirections": false,
+        "adaptiveLead": true
+      },
+      "seats": 2,
+      "expected": 52,
+      "checks": 32,
+      "acceptedEdges": 481,
+      "allEdgesAccepted": true,
+      "convergence": true,
+      "earlyHeldJumpDidNotFire": 1,
+      "observedHitlagBeforeReactionPress": 0,
+      "workloadRecoveries": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        }
+      ],
+      "postExportRecoveries": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        }
+      ],
+      "views": [
+        {
+          "seat": 0,
+          "uniqueContacts": 52,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 610,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 0,
+          "overlapFrames": 0,
+          "passed": true,
+          "hitlag": {
+            "recovery-shown": 0,
+            "available-shown": 15,
+            "available-missed": 0,
+            "expired-before-discovery": 21,
+            "no-hitlag": 16,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "frames": 8555
+        },
+        {
+          "seat": 1,
+          "uniqueContacts": 52,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 618,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 38,
+          "overlapFrames": 0,
+          "passed": true,
+          "hitlag": {
+            "recovery-shown": 0,
+            "available-shown": 15,
+            "available-missed": 0,
+            "expired-before-discovery": 21,
+            "no-hitlag": 16,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "frames": 8555
+        }
+      ]
+    },
+    {
+      "name": "2p-84",
+      "passed": true,
+      "network": {
+        "seed": 84,
+        "uplinks": [
+          20,
+          80
+        ],
+        "packetDelay": true,
+        "replayDirections": false,
+        "adaptiveLead": true
+      },
+      "seats": 2,
+      "expected": 52,
+      "checks": 32,
+      "acceptedEdges": 478,
+      "allEdgesAccepted": true,
+      "convergence": true,
+      "earlyHeldJumpDidNotFire": 1,
+      "observedHitlagBeforeReactionPress": 0,
+      "workloadRecoveries": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        }
+      ],
+      "postExportRecoveries": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        }
+      ],
+      "views": [
+        {
+          "seat": 0,
+          "uniqueContacts": 52,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 618,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 0,
+          "overlapFrames": 0,
+          "passed": true,
+          "hitlag": {
+            "recovery-shown": 0,
+            "available-shown": 16,
+            "available-missed": 0,
+            "expired-before-discovery": 20,
+            "no-hitlag": 16,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "frames": 8566
+        },
+        {
+          "seat": 1,
+          "uniqueContacts": 52,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 616,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 37,
+          "overlapFrames": 0,
+          "passed": true,
+          "hitlag": {
+            "recovery-shown": 0,
+            "available-shown": 14,
+            "available-missed": 0,
+            "expired-before-discovery": 22,
+            "no-hitlag": 16,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "frames": 8565
+        }
+      ]
+    },
+    {
+      "name": "3p-211",
+      "passed": true,
+      "network": {
+        "seed": 211,
+        "uplinks": [
+          80,
+          20,
+          20
+        ],
+        "packetDelay": true,
+        "replayDirections": false,
+        "adaptiveLead": true
+      },
+      "seats": 3,
+      "expected": 52,
+      "checks": 32,
+      "acceptedEdges": 551,
+      "allEdgesAccepted": true,
+      "convergence": true,
+      "earlyHeldJumpDidNotFire": 1,
+      "observedHitlagBeforeReactionPress": 0,
+      "workloadRecoveries": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        }
+      ],
+      "postExportRecoveries": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        }
+      ],
+      "views": [
+        {
+          "seat": 0,
+          "uniqueContacts": 52,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 625,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 695,
+          "overlapFrames": 0,
+          "passed": true,
+          "hitlag": {
+            "recovery-shown": 16,
+            "available-shown": 9,
+            "available-missed": 0,
+            "expired-before-discovery": 11,
+            "no-hitlag": 16,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "frames": 9514
+        },
+        {
+          "seat": 1,
+          "uniqueContacts": 52,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 644,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 29,
+          "overlapFrames": 0,
+          "passed": true,
+          "hitlag": {
+            "recovery-shown": 0,
+            "available-shown": 18,
+            "available-missed": 0,
+            "expired-before-discovery": 18,
+            "no-hitlag": 16,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "frames": 9514
+        },
+        {
+          "seat": 2,
+          "uniqueContacts": 52,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 603,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 591,
+          "overlapFrames": 0,
+          "passed": true,
+          "hitlag": {
+            "recovery-shown": 18,
+            "available-shown": 9,
+            "available-missed": 0,
+            "expired-before-discovery": 9,
+            "no-hitlag": 16,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "frames": 9514
+        }
+      ]
+    },
+    {
+      "name": "3p-83",
+      "passed": true,
+      "network": {
+        "seed": 83,
+        "uplinks": [
+          20,
+          80,
+          20
+        ],
+        "packetDelay": true,
+        "replayDirections": false,
+        "adaptiveLead": true
+      },
+      "seats": 3,
+      "expected": 52,
+      "checks": 32,
+      "acceptedEdges": 568,
+      "allEdgesAccepted": true,
+      "convergence": true,
+      "earlyHeldJumpDidNotFire": 1,
+      "observedHitlagBeforeReactionPress": 0,
+      "workloadRecoveries": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        }
+      ],
+      "postExportRecoveries": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        }
+      ],
+      "views": [
+        {
+          "seat": 0,
+          "uniqueContacts": 52,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 604,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 584,
+          "overlapFrames": 0,
+          "passed": true,
+          "hitlag": {
+            "recovery-shown": 18,
+            "available-shown": 9,
+            "available-missed": 0,
+            "expired-before-discovery": 9,
+            "no-hitlag": 16,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "frames": 9712
+        },
+        {
+          "seat": 1,
+          "uniqueContacts": 52,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 618,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 43,
+          "overlapFrames": 0,
+          "passed": true,
+          "hitlag": {
+            "recovery-shown": 0,
+            "available-shown": 18,
+            "available-missed": 0,
+            "expired-before-discovery": 18,
+            "no-hitlag": 16,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "frames": 9712
+        },
+        {
+          "seat": 2,
+          "uniqueContacts": 52,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 609,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 559,
+          "overlapFrames": 0,
+          "passed": true,
+          "hitlag": {
+            "recovery-shown": 17,
+            "available-shown": 9,
+            "available-missed": 0,
+            "expired-before-discovery": 10,
+            "no-hitlag": 16,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "frames": 9712
+        }
+      ]
+    },
+    {
+      "name": "4p-17",
+      "passed": true,
+      "network": {
+        "seed": 17,
+        "uplinks": [
+          20,
+          20,
+          80,
+          20
+        ],
+        "packetDelay": true,
+        "replayDirections": false,
+        "adaptiveLead": true
+      },
+      "seats": 4,
+      "expected": 52,
+      "checks": 32,
+      "acceptedEdges": 599,
+      "allEdgesAccepted": true,
+      "convergence": true,
+      "earlyHeldJumpDidNotFire": 0,
+      "observedHitlagBeforeReactionPress": 0,
+      "workloadRecoveries": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        }
+      ],
+      "postExportRecoveries": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        }
+      ],
+      "views": [
+        {
+          "seat": 0,
+          "uniqueContacts": 52,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 619,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 630,
+          "overlapFrames": 0,
+          "passed": true,
+          "hitlag": {
+            "recovery-shown": 18,
+            "available-shown": 9,
+            "available-missed": 0,
+            "expired-before-discovery": 9,
+            "no-hitlag": 16,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "frames": 10216
+        },
+        {
+          "seat": 1,
+          "uniqueContacts": 52,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 606,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 658,
+          "overlapFrames": 0,
+          "passed": true,
+          "hitlag": {
+            "recovery-shown": 18,
+            "available-shown": 9,
+            "available-missed": 0,
+            "expired-before-discovery": 9,
+            "no-hitlag": 16,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "frames": 10217
+        },
+        {
+          "seat": 2,
+          "uniqueContacts": 52,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 597,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 733,
+          "overlapFrames": 0,
+          "passed": true,
+          "hitlag": {
+            "recovery-shown": 16,
+            "available-shown": 9,
+            "available-missed": 0,
+            "expired-before-discovery": 11,
+            "no-hitlag": 16,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "frames": 10217
+        },
+        {
+          "seat": 3,
+          "uniqueContacts": 52,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 608,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 652,
+          "overlapFrames": 0,
+          "passed": true,
+          "hitlag": {
+            "recovery-shown": 17,
+            "available-shown": 9,
+            "available-missed": 0,
+            "expired-before-discovery": 10,
+            "no-hitlag": 16,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "frames": 10217
+        }
+      ]
+    },
+    {
+      "name": "4p-84",
+      "passed": true,
+      "network": {
+        "seed": 84,
+        "uplinks": [
+          80,
+          20,
+          20,
+          20
+        ],
+        "packetDelay": true,
+        "replayDirections": false,
+        "adaptiveLead": true
+      },
+      "seats": 4,
+      "expected": 52,
+      "checks": 32,
+      "acceptedEdges": 579,
+      "allEdgesAccepted": true,
+      "convergence": true,
+      "earlyHeldJumpDidNotFire": 0,
+      "observedHitlagBeforeReactionPress": 0,
+      "workloadRecoveries": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        }
+      ],
+      "postExportRecoveries": [
+        {
+          "resyncs": 1,
+          "hardRecoveries": 0
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        }
+      ],
+      "views": [
+        {
+          "seat": 0,
+          "uniqueContacts": 52,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 604,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 649,
+          "overlapFrames": 0,
+          "passed": true,
+          "hitlag": {
+            "recovery-shown": 17,
+            "available-shown": 9,
+            "available-missed": 0,
+            "expired-before-discovery": 10,
+            "no-hitlag": 16,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "frames": 9993
+        },
+        {
+          "seat": 1,
+          "uniqueContacts": 52,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 615,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 659,
+          "overlapFrames": 0,
+          "passed": true,
+          "hitlag": {
+            "recovery-shown": 18,
+            "available-shown": 9,
+            "available-missed": 0,
+            "expired-before-discovery": 9,
+            "no-hitlag": 16,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "frames": 9993
+        },
+        {
+          "seat": 2,
+          "uniqueContacts": 52,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 612,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 627,
+          "overlapFrames": 0,
+          "passed": true,
+          "hitlag": {
+            "recovery-shown": 17,
+            "available-shown": 10,
+            "available-missed": 0,
+            "expired-before-discovery": 9,
+            "no-hitlag": 16,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "frames": 9993
+        },
+        {
+          "seat": 3,
+          "uniqueContacts": 52,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 612,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 636,
+          "overlapFrames": 0,
+          "passed": true,
+          "hitlag": {
+            "recovery-shown": 17,
+            "available-shown": 10,
+            "available-missed": 0,
+            "expired-before-discovery": 9,
+            "no-hitlag": 16,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "frames": 9993
+        }
+      ]
+    },
+    {
+      "name": "failed-early-held-jump-2p-17",
+      "passed": false,
+      "network": {
+        "seed": 17,
+        "uplinks": [
+          80,
+          20
+        ],
+        "packetDelay": true,
+        "replayDirections": false,
+        "adaptiveLead": true
+      },
+      "seats": 2,
+      "expected": 52,
+      "checks": 18,
+      "failure": "page.waitForFunction: Timeout 3500ms exceeded.\n    at exports.run (<repo>\\scripts\\bench\\canonical-sustained-combat.cjs:20:86)\n    at async <repo>\\scripts\\bench\\canonical-main-scene.cjs:48:29",
+      "acceptedEdges": 258,
+      "allEdgesAccepted": true,
+      "convergence": true,
+      "earlyHeldJumpDidNotFire": 0,
+      "observedHitlagBeforeReactionPress": 0,
+      "workloadRecoveries": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        }
+      ],
+      "postExportRecoveries": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        }
+      ],
+      "views": [
+        {
+          "seat": 0,
+          "uniqueContacts": 29,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 313,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 0,
+          "overlapFrames": 0,
+          "passed": true,
+          "hitlag": {
+            "recovery-shown": 0,
+            "available-shown": 11,
+            "available-missed": 0,
+            "expired-before-discovery": 10,
+            "no-hitlag": 8,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "frames": 4931
+        },
+        {
+          "seat": 1,
+          "uniqueContacts": 29,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 309,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 29,
+          "overlapFrames": 0,
+          "passed": true,
+          "hitlag": {
+            "recovery-shown": 0,
+            "available-shown": 7,
+            "available-missed": 0,
+            "expired-before-discovery": 14,
+            "no-hitlag": 8,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "frames": 4931
+        }
+      ]
+    },
+    {
+      "name": "preflight-2p-17",
+      "passed": true,
+      "network": {
+        "seed": 17,
+        "uplinks": [
+          80,
+          20
+        ],
+        "packetDelay": true,
+        "replayDirections": false,
+        "adaptiveLead": true
+      },
+      "seats": 2,
+      "expected": 26,
+      "checks": 16,
+      "acceptedEdges": 232,
+      "allEdgesAccepted": true,
+      "convergence": true,
+      "earlyHeldJumpDidNotFire": 0,
+      "observedHitlagBeforeReactionPress": 0,
+      "workloadRecoveries": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        }
+      ],
+      "postExportRecoveries": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0
+        }
+      ],
+      "views": [
+        {
+          "seat": 0,
+          "uniqueContacts": 26,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 308,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 0,
+          "overlapFrames": 0,
+          "passed": true,
+          "hitlag": {
+            "recovery-shown": 0,
+            "available-shown": 8,
+            "available-missed": 0,
+            "expired-before-discovery": 10,
+            "no-hitlag": 8,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "frames": 4243
+        },
+        {
+          "seat": 1,
+          "uniqueContacts": 26,
+          "duplicatePackets": 0,
+          "conflictingPackets": 0,
+          "unmatchedCallbacks": 0,
+          "missingCallbacks": 0,
+          "pairFrames": 304,
+          "incoherentPairs": 0,
+          "freezeViolations": 0,
+          "idleReactionFrames": 0,
+          "guardFrames": 0,
+          "groupFrames": 33,
+          "overlapFrames": 0,
+          "passed": true,
+          "hitlag": {
+            "recovery-shown": 0,
+            "available-shown": 7,
+            "available-missed": 0,
+            "expired-before-discovery": 11,
+            "no-hitlag": 8,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "frames": 4243
+        }
+      ]
+    }
+  ]
+}

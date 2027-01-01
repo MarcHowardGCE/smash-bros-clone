@@ -211,6 +211,8 @@ export interface PlayerState {
   moveStaleMultiplier?:number;
   /** Frames a smash attack has been charged (0 when not charging). */
   chargeFrames: number;
+  /** Smash initiator owns the hold; released prevents another input from resuming it. */
+  smashChargeSource?: 'face' | 'stick' | 'released';
   /** Last explicitly enabled hitlag-exit displacement; retained legacy field name. */
   asdiDriftAccumulated?: number;
   queuedShortHop?:boolean;
@@ -279,6 +281,10 @@ export interface GameState {
  * Used by the client to trigger hit-effects and sound.
  */
 export interface HitEventData {
+  /** Resolved before practice damage is suppressed. Older snapshots can omit it. */
+  contact?: 'light' | 'heavy' | 'block' | 'parry';
+  /** Optional sprite contact, independent of the launch origin used by the Dojo. */
+  impactPoint?: Vec2;
   attackerId: PlayerId;
   defenderId: PlayerId;
   moveId: MoveId;

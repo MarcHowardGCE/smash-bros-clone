@@ -1,0 +1,3315 @@
+{
+  "date": "2026-11-30",
+  "scope": "Same-machine installed Chrome GPU; production server; no added packet delay; not independent geographical connections",
+  "runs": {
+    "localVsOnline": {
+      "date": "2026-11-30T13:56:12.916Z",
+      "host": "https://play.zandarecords.com",
+      "proof": [
+        {
+          "url": "https://play.zandarecords.com/assets/index-no6jG8U4.js",
+          "sha256": "a39542dffb0dbb0455c5cc217ac5c7ea348223f195d0c4ea7b089aa9c0cfc54d",
+          "hooks": [
+            "local",
+            "client"
+          ]
+        },
+        {
+          "url": "https://play.zandarecords.com/assets/index-no6jG8U4.js",
+          "sha256": "a39542dffb0dbb0455c5cc217ac5c7ea348223f195d0c4ea7b089aa9c0cfc54d",
+          "hooks": [
+            "local",
+            "client"
+          ]
+        }
+      ],
+      "cases": [
+        {
+          "mode": "local",
+          "errors": [],
+          "summary": {
+            "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "frames": 699,
+            "rafP50": 16.69999999999891,
+            "rafP95": 16.799999999999272,
+            "snapshotGapP95": 0,
+            "serverSendGapP95": 0,
+            "ackAgeP50": 0,
+            "ackAgeP95": 0,
+            "longTasks": [],
+            "actions": [
+              {
+                "key": "Space",
+                "visualMs": 14.300000071525574,
+                "confirmedMs": 14.300000071525574
+              },
+              {
+                "key": "KeyZ",
+                "visualMs": 7.700000047683716,
+                "confirmedMs": 7.700000047683716
+              },
+              {
+                "key": "Space",
+                "visualMs": 13.399999976158142,
+                "confirmedMs": 13.399999976158142
+              },
+              {
+                "key": "KeyZ",
+                "visualMs": 6.399999976158142,
+                "confirmedMs": 6.399999976158142
+              },
+              {
+                "key": "Space",
+                "visualMs": 13.700000047683716,
+                "confirmedMs": 13.700000047683716
+              },
+              {
+                "key": "KeyZ",
+                "visualMs": 8.299999952316284,
+                "confirmedMs": 8.299999952316284
+              },
+              {
+                "key": "Space",
+                "visualMs": 2.100000023841858,
+                "confirmedMs": 2.100000023841858
+              },
+              {
+                "key": "KeyZ",
+                "visualMs": 10.799999952316284,
+                "confirmedMs": 10.799999952316284
+              }
+            ]
+          }
+        },
+        {
+          "mode": "online",
+          "errors": [],
+          "summary": {
+            "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "frames": 693,
+            "rafP50": 16.69999999999891,
+            "rafP95": 16.799999999999272,
+            "snapshotGapP95": 54,
+            "serverSendGapP95": 50.14240900008008,
+            "ackAgeP50": 153.5,
+            "ackAgeP95": 168.60000002384186,
+            "longTasks": [],
+            "actions": [
+              {
+                "key": "Space",
+                "visualMs": 4,
+                "confirmedMs": 186.70000004768372
+              },
+              {
+                "key": "KeyZ",
+                "visualMs": 14.5,
+                "confirmedMs": 214.40000009536743
+              },
+              {
+                "key": "Space",
+                "visualMs": 14.899999976158142,
+                "confirmedMs": 198.29999995231628
+              },
+              {
+                "key": "KeyZ",
+                "visualMs": 14.800000071525574,
+                "confirmedMs": 214.89999997615814
+              },
+              {
+                "key": "Space",
+                "visualMs": 14.199999928474426,
+                "confirmedMs": 214.29999995231628
+              },
+              {
+                "key": "KeyZ",
+                "visualMs": 15.099999904632568,
+                "confirmedMs": 215.19999992847443
+              },
+              {
+                "key": "Space",
+                "visualMs": 15.400000095367432,
+                "confirmedMs": 215.40000009536743
+              },
+              {
+                "key": "KeyZ",
+                "visualMs": 15.400000095367432,
+                "confirmedMs": 181.80000007152557
+              }
+            ]
+          }
+        }
+      ],
+      "clientRevision": "1ac7448821e7cf5f14e9878c972f56182ea9dfdd",
+      "peerStates": [
+        {
+          "time": 30266.6134,
+          "tick": 3,
+          "serverTime": 1073316.863528,
+          "bytes": 2211
+        },
+        {
+          "time": 30315.0754,
+          "tick": 6,
+          "serverTime": 1073366.813963,
+          "bytes": 2211
+        },
+        {
+          "time": 30363.6764,
+          "tick": 9,
+          "serverTime": 1073416.85059,
+          "bytes": 2211
+        },
+        {
+          "time": 30415.3559,
+          "tick": 12,
+          "serverTime": 1073466.828526,
+          "bytes": 2211
+        },
+        {
+          "time": 30463.4934,
+          "tick": 15,
+          "serverTime": 1073516.894563,
+          "bytes": 2183
+        },
+        {
+          "time": 30521.0072,
+          "tick": 18,
+          "serverTime": 1073574.288148,
+          "bytes": 2195
+        },
+        {
+          "time": 30563.6764,
+          "tick": 21,
+          "serverTime": 1073616.850594,
+          "bytes": 2195
+        },
+        {
+          "time": 30622.1232,
+          "tick": 24,
+          "serverTime": 1073674.614597,
+          "bytes": 2195
+        },
+        {
+          "time": 30663.7516,
+          "tick": 27,
+          "serverTime": 1073716.865287,
+          "bytes": 2195
+        },
+        {
+          "time": 30713.7238,
+          "tick": 30,
+          "serverTime": 1073766.855263,
+          "bytes": 2195
+        },
+        {
+          "time": 30765.6575,
+          "tick": 33,
+          "serverTime": 1073816.822548,
+          "bytes": 2195
+        },
+        {
+          "time": 30813.5864,
+          "tick": 36,
+          "serverTime": 1073866.831424,
+          "bytes": 2195
+        },
+        {
+          "time": 30864.1376,
+          "tick": 39,
+          "serverTime": 1073916.82649,
+          "bytes": 2195
+        },
+        {
+          "time": 30914.0071,
+          "tick": 42,
+          "serverTime": 1073966.918018,
+          "bytes": 2195
+        },
+        {
+          "time": 30963.6133,
+          "tick": 45,
+          "serverTime": 1074016.915475,
+          "bytes": 2195
+        },
+        {
+          "time": 31014.1075,
+          "tick": 48,
+          "serverTime": 1074066.922491,
+          "bytes": 2195
+        },
+        {
+          "time": 31063.6954,
+          "tick": 51,
+          "serverTime": 1074116.837965,
+          "bytes": 2195
+        },
+        {
+          "time": 31115.2659,
+          "tick": 54,
+          "serverTime": 1074166.852761,
+          "bytes": 2185
+        },
+        {
+          "time": 31163.978,
+          "tick": 57,
+          "serverTime": 1074216.865598,
+          "bytes": 2185
+        },
+        {
+          "time": 31216.0995,
+          "tick": 60,
+          "serverTime": 1074266.856344,
+          "bytes": 2185
+        },
+        {
+          "time": 31264.2344,
+          "tick": 63,
+          "serverTime": 1074316.86007,
+          "bytes": 2185
+        },
+        {
+          "time": 31313.6885,
+          "tick": 66,
+          "serverTime": 1074366.912677,
+          "bytes": 2185
+        },
+        {
+          "time": 31363.5473,
+          "tick": 69,
+          "serverTime": 1074416.886463,
+          "bytes": 2185
+        },
+        {
+          "time": 31413.6398,
+          "tick": 72,
+          "serverTime": 1074466.94172,
+          "bytes": 2185
+        },
+        {
+          "time": 31463.7352,
+          "tick": 75,
+          "serverTime": 1074516.843804,
+          "bytes": 2185
+        },
+        {
+          "time": 31513.851,
+          "tick": 78,
+          "serverTime": 1074566.958792,
+          "bytes": 2185
+        },
+        {
+          "time": 31563.6479,
+          "tick": 81,
+          "serverTime": 1074616.854746,
+          "bytes": 2185
+        },
+        {
+          "time": 31614.1728,
+          "tick": 84,
+          "serverTime": 1074666.836962,
+          "bytes": 2185
+        },
+        {
+          "time": 31663.6631,
+          "tick": 87,
+          "serverTime": 1074716.985031,
+          "bytes": 2185
+        },
+        {
+          "time": 31713.596,
+          "tick": 90,
+          "serverTime": 1074766.881415,
+          "bytes": 2185
+        },
+        {
+          "time": 31763.9532,
+          "tick": 93,
+          "serverTime": 1074816.892212,
+          "bytes": 2185
+        },
+        {
+          "time": 31813.6536,
+          "tick": 96,
+          "serverTime": 1074866.901638,
+          "bytes": 2185
+        },
+        {
+          "time": 31864.1101,
+          "tick": 99,
+          "serverTime": 1074917.058247,
+          "bytes": 2185
+        },
+        {
+          "time": 31913.2435,
+          "tick": 102,
+          "serverTime": 1074966.87753,
+          "bytes": 2185
+        },
+        {
+          "time": 31963.7737,
+          "tick": 105,
+          "serverTime": 1075016.861835,
+          "bytes": 2185
+        },
+        {
+          "time": 32014.1022,
+          "tick": 108,
+          "serverTime": 1075066.934023,
+          "bytes": 2185
+        },
+        {
+          "time": 32063.5211,
+          "tick": 111,
+          "serverTime": 1075116.872938,
+          "bytes": 2185
+        },
+        {
+          "time": 32113.8045,
+          "tick": 114,
+          "serverTime": 1075166.892664,
+          "bytes": 2185
+        },
+        {
+          "time": 32164.0538,
+          "tick": 117,
+          "serverTime": 1075216.905821,
+          "bytes": 2185
+        },
+        {
+          "time": 32213.3551,
+          "tick": 120,
+          "serverTime": 1075266.839415,
+          "bytes": 2185
+        },
+        {
+          "time": 32263.7012,
+          "tick": 123,
+          "serverTime": 1075316.929643,
+          "bytes": 2185
+        },
+        {
+          "time": 32313.3382,
+          "tick": 126,
+          "serverTime": 1075366.898019,
+          "bytes": 2185
+        },
+        {
+          "time": 32364.206,
+          "tick": 129,
+          "serverTime": 1075416.859264,
+          "bytes": 2186
+        },
+        {
+          "time": 32413.2803,
+          "tick": 132,
+          "serverTime": 1075466.904681,
+          "bytes": 2186
+        },
+        {
+          "time": 32463.377,
+          "tick": 135,
+          "serverTime": 1075516.904027,
+          "bytes": 2186
+        },
+        {
+          "time": 32514.4312,
+          "tick": 138,
+          "serverTime": 1075566.823062,
+          "bytes": 2187
+        },
+        {
+          "time": 32563.2424,
+          "tick": 141,
+          "serverTime": 1075616.828988,
+          "bytes": 2187
+        },
+        {
+          "time": 32613.4907,
+          "tick": 144,
+          "serverTime": 1075666.818924,
+          "bytes": 2189
+        },
+        {
+          "time": 32663.4556,
+          "tick": 147,
+          "serverTime": 1075716.891241,
+          "bytes": 2189
+        },
+        {
+          "time": 32714.2248,
+          "tick": 150,
+          "serverTime": 1075766.880857,
+          "bytes": 2189
+        },
+        {
+          "time": 32763.1036,
+          "tick": 153,
+          "serverTime": 1075816.828262,
+          "bytes": 2189
+        },
+        {
+          "time": 32813.3351,
+          "tick": 156,
+          "serverTime": 1075866.832168,
+          "bytes": 2189
+        },
+        {
+          "time": 32863.166,
+          "tick": 159,
+          "serverTime": 1075916.837025,
+          "bytes": 2189
+        },
+        {
+          "time": 32913.608,
+          "tick": 162,
+          "serverTime": 1075967.001374,
+          "bytes": 2189
+        },
+        {
+          "time": 32963.5512,
+          "tick": 165,
+          "serverTime": 1076016.866377,
+          "bytes": 2189
+        },
+        {
+          "time": 33013.296,
+          "tick": 168,
+          "serverTime": 1076066.829103,
+          "bytes": 2189
+        },
+        {
+          "time": 33063.3124,
+          "tick": 171,
+          "serverTime": 1076116.87796,
+          "bytes": 2189
+        },
+        {
+          "time": 33113.3249,
+          "tick": 174,
+          "serverTime": 1076166.904356,
+          "bytes": 2189
+        },
+        {
+          "time": 33163.7901,
+          "tick": 177,
+          "serverTime": 1076216.899072,
+          "bytes": 2189
+        },
+        {
+          "time": 33213.1485,
+          "tick": 180,
+          "serverTime": 1076266.851657,
+          "bytes": 2189
+        },
+        {
+          "time": 33263.5149,
+          "tick": 183,
+          "serverTime": 1076316.917245,
+          "bytes": 2189
+        },
+        {
+          "time": 33313.4123,
+          "tick": 186,
+          "serverTime": 1076366.926301,
+          "bytes": 2189
+        },
+        {
+          "time": 33363.583,
+          "tick": 189,
+          "serverTime": 1076416.853276,
+          "bytes": 2189
+        },
+        {
+          "time": 33413.3854,
+          "tick": 192,
+          "serverTime": 1076466.878402,
+          "bytes": 2189
+        },
+        {
+          "time": 33463.2828,
+          "tick": 195,
+          "serverTime": 1076516.846208,
+          "bytes": 2189
+        },
+        {
+          "time": 33513.4454,
+          "tick": 198,
+          "serverTime": 1076566.853684,
+          "bytes": 2189
+        },
+        {
+          "time": 33563.1395,
+          "tick": 201,
+          "serverTime": 1076616.84511,
+          "bytes": 2189
+        },
+        {
+          "time": 33613.9756,
+          "tick": 204,
+          "serverTime": 1076666.852386,
+          "bytes": 2189
+        },
+        {
+          "time": 33664.0945,
+          "tick": 207,
+          "serverTime": 1076716.904893,
+          "bytes": 2189
+        },
+        {
+          "time": 33713.8312,
+          "tick": 210,
+          "serverTime": 1076766.849708,
+          "bytes": 2189
+        },
+        {
+          "time": 33763.3708,
+          "tick": 213,
+          "serverTime": 1076816.836224,
+          "bytes": 2189
+        },
+        {
+          "time": 33813.3632,
+          "tick": 216,
+          "serverTime": 1076866.881681,
+          "bytes": 2189
+        },
+        {
+          "time": 33863.2115,
+          "tick": 219,
+          "serverTime": 1076916.829866,
+          "bytes": 2189
+        },
+        {
+          "time": 33913.526,
+          "tick": 222,
+          "serverTime": 1076966.880743,
+          "bytes": 2189
+        },
+        {
+          "time": 33963.6238,
+          "tick": 225,
+          "serverTime": 1077016.857619,
+          "bytes": 2189
+        },
+        {
+          "time": 34013.4077,
+          "tick": 228,
+          "serverTime": 1077066.915866,
+          "bytes": 2189
+        },
+        {
+          "time": 34064.1178,
+          "tick": 231,
+          "serverTime": 1077116.868471,
+          "bytes": 2189
+        },
+        {
+          "time": 34113.4706,
+          "tick": 234,
+          "serverTime": 1077166.906788,
+          "bytes": 2189
+        },
+        {
+          "time": 34163.6495,
+          "tick": 237,
+          "serverTime": 1077216.926185,
+          "bytes": 2189
+        },
+        {
+          "time": 34213.1492,
+          "tick": 240,
+          "serverTime": 1077266.88244,
+          "bytes": 2189
+        },
+        {
+          "time": 34263.4345,
+          "tick": 243,
+          "serverTime": 1077316.875896,
+          "bytes": 2189
+        },
+        {
+          "time": 34313.3161,
+          "tick": 246,
+          "serverTime": 1077366.868442,
+          "bytes": 2189
+        },
+        {
+          "time": 34363.2908,
+          "tick": 249,
+          "serverTime": 1077416.897828,
+          "bytes": 2189
+        },
+        {
+          "time": 34413.4697,
+          "tick": 252,
+          "serverTime": 1077466.996127,
+          "bytes": 2189
+        },
+        {
+          "time": 34463.6203,
+          "tick": 255,
+          "serverTime": 1077516.8692,
+          "bytes": 2189
+        },
+        {
+          "time": 34513.4069,
+          "tick": 258,
+          "serverTime": 1077566.905047,
+          "bytes": 2190
+        },
+        {
+          "time": 34564.6372,
+          "tick": 261,
+          "serverTime": 1077616.843772,
+          "bytes": 2190
+        },
+        {
+          "time": 34613.7391,
+          "tick": 264,
+          "serverTime": 1077666.96679,
+          "bytes": 2190
+        },
+        {
+          "time": 34663.4716,
+          "tick": 267,
+          "serverTime": 1077716.964247,
+          "bytes": 2204
+        },
+        {
+          "time": 34715.6692,
+          "tick": 270,
+          "serverTime": 1077766.892741,
+          "bytes": 2204
+        },
+        {
+          "time": 34763.3701,
+          "tick": 273,
+          "serverTime": 1077816.825946,
+          "bytes": 2205
+        },
+        {
+          "time": 34813.8971,
+          "tick": 276,
+          "serverTime": 1077866.873233,
+          "bytes": 2205
+        },
+        {
+          "time": 34863.5134,
+          "tick": 279,
+          "serverTime": 1077916.92934,
+          "bytes": 2205
+        },
+        {
+          "time": 34913.4941,
+          "tick": 282,
+          "serverTime": 1077966.997798,
+          "bytes": 2205
+        },
+        {
+          "time": 34963.6837,
+          "tick": 285,
+          "serverTime": 1078016.908672,
+          "bytes": 2205
+        },
+        {
+          "time": 35015.088,
+          "tick": 288,
+          "serverTime": 1078066.906808,
+          "bytes": 2205
+        },
+        {
+          "time": 35063.554,
+          "tick": 291,
+          "serverTime": 1078116.917434,
+          "bytes": 2205
+        },
+        {
+          "time": 35116.687,
+          "tick": 294,
+          "serverTime": 1078168.523813,
+          "bytes": 2205
+        },
+        {
+          "time": 35164.0591,
+          "tick": 297,
+          "serverTime": 1078217.007618,
+          "bytes": 2205
+        },
+        {
+          "time": 35213.8612,
+          "tick": 300,
+          "serverTime": 1078266.971994,
+          "bytes": 2215
+        },
+        {
+          "time": 35263.3759,
+          "tick": 303,
+          "serverTime": 1078316.896098,
+          "bytes": 2215
+        },
+        {
+          "time": 35313.6763,
+          "tick": 306,
+          "serverTime": 1078366.900114,
+          "bytes": 2215
+        },
+        {
+          "time": 35363.5271,
+          "tick": 309,
+          "serverTime": 1078416.903211,
+          "bytes": 2215
+        },
+        {
+          "time": 35414.0517,
+          "tick": 312,
+          "serverTime": 1078467.111621,
+          "bytes": 2215
+        },
+        {
+          "time": 35463.5564,
+          "tick": 315,
+          "serverTime": 1078517.175858,
+          "bytes": 2215
+        },
+        {
+          "time": 35513.3233,
+          "tick": 318,
+          "serverTime": 1078566.837228,
+          "bytes": 2205
+        },
+        {
+          "time": 35563.5126,
+          "tick": 321,
+          "serverTime": 1078616.972616,
+          "bytes": 2205
+        },
+        {
+          "time": 35613.3105,
+          "tick": 324,
+          "serverTime": 1078666.83923,
+          "bytes": 2205
+        },
+        {
+          "time": 35663.5096,
+          "tick": 327,
+          "serverTime": 1078716.908347,
+          "bytes": 2205
+        },
+        {
+          "time": 35713.4571,
+          "tick": 330,
+          "serverTime": 1078766.942584,
+          "bytes": 2260
+        },
+        {
+          "time": 35767.224,
+          "tick": 333,
+          "serverTime": 1078816.969281,
+          "bytes": 2280
+        },
+        {
+          "time": 35813.5313,
+          "tick": 336,
+          "serverTime": 1078866.840594,
+          "bytes": 2280
+        },
+        {
+          "time": 35863.5426,
+          "tick": 339,
+          "serverTime": 1078916.884301,
+          "bytes": 2280
+        },
+        {
+          "time": 35915.7659,
+          "tick": 342,
+          "serverTime": 1078966.856327,
+          "bytes": 2280
+        },
+        {
+          "time": 35963.5967,
+          "tick": 345,
+          "serverTime": 1079017.006176,
+          "bytes": 2274
+        },
+        {
+          "time": 36013.3812,
+          "tick": 348,
+          "serverTime": 1079066.841389,
+          "bytes": 2280
+        },
+        {
+          "time": 36063.4395,
+          "tick": 351,
+          "serverTime": 1079116.857075,
+          "bytes": 2265
+        },
+        {
+          "time": 36113.3138,
+          "tick": 354,
+          "serverTime": 1079166.829821,
+          "bytes": 2265
+        },
+        {
+          "time": 36163.3683,
+          "tick": 357,
+          "serverTime": 1079216.970319,
+          "bytes": 2265
+        },
+        {
+          "time": 36213.2947,
+          "tick": 360,
+          "serverTime": 1079266.843033,
+          "bytes": 2265
+        },
+        {
+          "time": 36263.4494,
+          "tick": 363,
+          "serverTime": 1079316.842449,
+          "bytes": 2265
+        },
+        {
+          "time": 36313.2659,
+          "tick": 366,
+          "serverTime": 1079366.866415,
+          "bytes": 2251
+        },
+        {
+          "time": 36363.3867,
+          "tick": 369,
+          "serverTime": 1079416.847031,
+          "bytes": 2247
+        },
+        {
+          "time": 36413.4929,
+          "tick": 372,
+          "serverTime": 1079466.844647,
+          "bytes": 2247
+        },
+        {
+          "time": 36463.5271,
+          "tick": 375,
+          "serverTime": 1079516.818243,
+          "bytes": 2247
+        },
+        {
+          "time": 36513.4454,
+          "tick": 378,
+          "serverTime": 1079566.854,
+          "bytes": 2247
+        },
+        {
+          "time": 36565.7612,
+          "tick": 381,
+          "serverTime": 1079616.820665,
+          "bytes": 2247
+        },
+        {
+          "time": 36613.5231,
+          "tick": 384,
+          "serverTime": 1079666.861992,
+          "bytes": 2247
+        },
+        {
+          "time": 36665.2538,
+          "tick": 387,
+          "serverTime": 1079716.909409,
+          "bytes": 2247
+        },
+        {
+          "time": 36713.8057,
+          "tick": 390,
+          "serverTime": 1079766.866754,
+          "bytes": 2247
+        },
+        {
+          "time": 36764.1966,
+          "tick": 393,
+          "serverTime": 1079816.86711,
+          "bytes": 2247
+        },
+        {
+          "time": 36813.6261,
+          "tick": 396,
+          "serverTime": 1079866.937458,
+          "bytes": 2294
+        },
+        {
+          "time": 36864.0759,
+          "tick": 399,
+          "serverTime": 1079916.854812,
+          "bytes": 2415
+        },
+        {
+          "time": 36913.8928,
+          "tick": 402,
+          "serverTime": 1079966.898149,
+          "bytes": 2294
+        },
+        {
+          "time": 36964.619,
+          "tick": 405,
+          "serverTime": 1080016.860065,
+          "bytes": 2294
+        },
+        {
+          "time": 37013.418,
+          "tick": 408,
+          "serverTime": 1080066.857221,
+          "bytes": 2294
+        },
+        {
+          "time": 37063.8398,
+          "tick": 411,
+          "serverTime": 1080116.831806,
+          "bytes": 2266
+        },
+        {
+          "time": 37113.4686,
+          "tick": 414,
+          "serverTime": 1080166.875983,
+          "bytes": 2266
+        },
+        {
+          "time": 37163.5113,
+          "tick": 417,
+          "serverTime": 1080216.852329,
+          "bytes": 2266
+        },
+        {
+          "time": 37213.543,
+          "tick": 420,
+          "serverTime": 1080266.881325,
+          "bytes": 2266
+        },
+        {
+          "time": 37263.3957,
+          "tick": 423,
+          "serverTime": 1080316.838751,
+          "bytes": 2266
+        },
+        {
+          "time": 37313.6658,
+          "tick": 426,
+          "serverTime": 1080366.893578,
+          "bytes": 2266
+        },
+        {
+          "time": 37363.5066,
+          "tick": 429,
+          "serverTime": 1080416.822982,
+          "bytes": 2266
+        },
+        {
+          "time": 37414.0084,
+          "tick": 432,
+          "serverTime": 1080466.91355,
+          "bytes": 2266
+        },
+        {
+          "time": 37463.3301,
+          "tick": 435,
+          "serverTime": 1080516.882766,
+          "bytes": 2266
+        },
+        {
+          "time": 37513.3032,
+          "tick": 438,
+          "serverTime": 1080566.848011,
+          "bytes": 2266
+        },
+        {
+          "time": 37563.277,
+          "tick": 441,
+          "serverTime": 1080616.846527,
+          "bytes": 2284
+        },
+        {
+          "time": 37613.157,
+          "tick": 444,
+          "serverTime": 1080666.846013,
+          "bytes": 2284
+        },
+        {
+          "time": 37663.6233,
+          "tick": 447,
+          "serverTime": 1080716.885851,
+          "bytes": 2302
+        },
+        {
+          "time": 37713.8734,
+          "tick": 450,
+          "serverTime": 1080766.922477,
+          "bytes": 2302
+        },
+        {
+          "time": 37763.6362,
+          "tick": 453,
+          "serverTime": 1080816.962584,
+          "bytes": 2302
+        },
+        {
+          "time": 37813.6213,
+          "tick": 456,
+          "serverTime": 1080866.897979,
+          "bytes": 2302
+        },
+        {
+          "time": 37863.6197,
+          "tick": 459,
+          "serverTime": 1080916.895275,
+          "bytes": 2292
+        },
+        {
+          "time": 37913.6072,
+          "tick": 462,
+          "serverTime": 1080967.002103,
+          "bytes": 2292
+        },
+        {
+          "time": 37966.8207,
+          "tick": 465,
+          "serverTime": 1081016.896237,
+          "bytes": 2292
+        },
+        {
+          "time": 38013.8823,
+          "tick": 468,
+          "serverTime": 1081066.857273,
+          "bytes": 2284
+        },
+        {
+          "time": 38063.2269,
+          "tick": 471,
+          "serverTime": 1081116.835598,
+          "bytes": 2284
+        },
+        {
+          "time": 38113.4753,
+          "tick": 474,
+          "serverTime": 1081166.994217,
+          "bytes": 2284
+        },
+        {
+          "time": 38163.9872,
+          "tick": 477,
+          "serverTime": 1081216.894621,
+          "bytes": 2284
+        },
+        {
+          "time": 38214.4601,
+          "tick": 480,
+          "serverTime": 1081267.00963,
+          "bytes": 2284
+        },
+        {
+          "time": 38267.2832,
+          "tick": 483,
+          "serverTime": 1081317.569687,
+          "bytes": 2284
+        },
+        {
+          "time": 38314.3292,
+          "tick": 486,
+          "serverTime": 1081367.712096,
+          "bytes": 2284
+        },
+        {
+          "time": 38365.4553,
+          "tick": 489,
+          "serverTime": 1081416.989938,
+          "bytes": 2274
+        },
+        {
+          "time": 38413.5788,
+          "tick": 492,
+          "serverTime": 1081466.984744,
+          "bytes": 2274
+        },
+        {
+          "time": 38464.7641,
+          "tick": 495,
+          "serverTime": 1081516.99496,
+          "bytes": 2274
+        },
+        {
+          "time": 38514.0552,
+          "tick": 498,
+          "serverTime": 1081566.994486,
+          "bytes": 2274
+        },
+        {
+          "time": 38565.7559,
+          "tick": 501,
+          "serverTime": 1081617.002283,
+          "bytes": 2274
+        },
+        {
+          "time": 38615.1303,
+          "tick": 504,
+          "serverTime": 1081666.977108,
+          "bytes": 2279
+        },
+        {
+          "time": 38664.3351,
+          "tick": 507,
+          "serverTime": 1081716.984314,
+          "bytes": 2299
+        },
+        {
+          "time": 38714.4323,
+          "tick": 510,
+          "serverTime": 1081767.008421,
+          "bytes": 2299
+        },
+        {
+          "time": 38763.722,
+          "tick": 513,
+          "serverTime": 1081816.990267,
+          "bytes": 2299
+        },
+        {
+          "time": 38813.8476,
+          "tick": 516,
+          "serverTime": 1081867.003823,
+          "bytes": 2299
+        },
+        {
+          "time": 38868.2411,
+          "tick": 519,
+          "serverTime": 1081920.726924,
+          "bytes": 2293
+        },
+        {
+          "time": 38916.755,
+          "tick": 522,
+          "serverTime": 1081966.982325,
+          "bytes": 2299
+        },
+        {
+          "time": 38964.4142,
+          "tick": 525,
+          "serverTime": 1082017.018692,
+          "bytes": 2284
+        },
+        {
+          "time": 39015.4985,
+          "tick": 528,
+          "serverTime": 1082066.992417,
+          "bytes": 2284
+        },
+        {
+          "time": 39063.8837,
+          "tick": 531,
+          "serverTime": 1082117.003624,
+          "bytes": 2284
+        },
+        {
+          "time": 39113.5842,
+          "tick": 534,
+          "serverTime": 1082166.986019,
+          "bytes": 2284
+        },
+        {
+          "time": 39164.7985,
+          "tick": 537,
+          "serverTime": 1082217.012476,
+          "bytes": 2284
+        },
+        {
+          "time": 39215.8074,
+          "tick": 540,
+          "serverTime": 1082266.993231,
+          "bytes": 2284
+        },
+        {
+          "time": 39266.9926,
+          "tick": 543,
+          "serverTime": 1082317.000108,
+          "bytes": 2284
+        },
+        {
+          "time": 39314.3568,
+          "tick": 546,
+          "serverTime": 1082367.013114,
+          "bytes": 2284
+        },
+        {
+          "time": 39373.1756,
+          "tick": 549,
+          "serverTime": 1082424.607983,
+          "bytes": 2284
+        },
+        {
+          "time": 39417.3776,
+          "tick": 552,
+          "serverTime": 1082469.550767,
+          "bytes": 2284
+        },
+        {
+          "time": 39468.7804,
+          "tick": 555,
+          "serverTime": 1082517.147505,
+          "bytes": 2276
+        },
+        {
+          "time": 39516.6148,
+          "tick": 558,
+          "serverTime": 1082567.040239,
+          "bytes": 2276
+        },
+        {
+          "time": 39564.1844,
+          "tick": 561,
+          "serverTime": 1082616.904612,
+          "bytes": 2276
+        },
+        {
+          "time": 39614.2219,
+          "tick": 564,
+          "serverTime": 1082666.894888,
+          "bytes": 2276
+        },
+        {
+          "time": 39665.0231,
+          "tick": 567,
+          "serverTime": 1082716.891204,
+          "bytes": 2276
+        },
+        {
+          "time": 39718.6764,
+          "tick": 570,
+          "serverTime": 1082767.009752,
+          "bytes": 2294
+        },
+        {
+          "time": 39763.9423,
+          "tick": 573,
+          "serverTime": 1082816.892846,
+          "bytes": 2294
+        },
+        {
+          "time": 39814.1457,
+          "tick": 576,
+          "serverTime": 1082866.916042,
+          "bytes": 2294
+        },
+        {
+          "time": 39864.2864,
+          "tick": 579,
+          "serverTime": 1082916.863927,
+          "bytes": 2294
+        },
+        {
+          "time": 39914.0741,
+          "tick": 582,
+          "serverTime": 1082966.897603,
+          "bytes": 2294
+        },
+        {
+          "time": 39963.2465,
+          "tick": 585,
+          "serverTime": 1083016.825668,
+          "bytes": 2266
+        },
+        {
+          "time": 40014.1634,
+          "tick": 588,
+          "serverTime": 1083066.890195,
+          "bytes": 2266
+        },
+        {
+          "time": 40063.5474,
+          "tick": 591,
+          "serverTime": 1083116.909681,
+          "bytes": 2266
+        },
+        {
+          "time": 40113.8216,
+          "tick": 594,
+          "serverTime": 1083166.837526,
+          "bytes": 2266
+        },
+        {
+          "time": 40163.9715,
+          "tick": 597,
+          "serverTime": 1083217.026135,
+          "bytes": 2266
+        },
+        {
+          "time": 40214.026,
+          "tick": 600,
+          "serverTime": 1083266.823037,
+          "bytes": 2266
+        },
+        {
+          "time": 40263.7542,
+          "tick": 603,
+          "serverTime": 1083316.825543,
+          "bytes": 2266
+        },
+        {
+          "time": 40313.3793,
+          "tick": 606,
+          "serverTime": 1083366.918311,
+          "bytes": 2266
+        },
+        {
+          "time": 40363.3547,
+          "tick": 609,
+          "serverTime": 1083416.818685,
+          "bytes": 2266
+        },
+        {
+          "time": 40413.4853,
+          "tick": 612,
+          "serverTime": 1083466.865022,
+          "bytes": 2266
+        },
+        {
+          "time": 40463.3012,
+          "tick": 615,
+          "serverTime": 1083516.830207,
+          "bytes": 2284
+        },
+        {
+          "time": 40515.4566,
+          "tick": 618,
+          "serverTime": 1083566.853063,
+          "bytes": 2284
+        },
+        {
+          "time": 40563.7898,
+          "tick": 621,
+          "serverTime": 1083616.88171,
+          "bytes": 2284
+        },
+        {
+          "time": 40613.4239,
+          "tick": 624,
+          "serverTime": 1083666.848345,
+          "bytes": 2284
+        },
+        {
+          "time": 40663.3991,
+          "tick": 627,
+          "serverTime": 1083716.869871,
+          "bytes": 2284
+        },
+        {
+          "time": 40714.0804,
+          "tick": 630,
+          "serverTime": 1083766.934198,
+          "bytes": 2284
+        },
+        {
+          "time": 40763.1169,
+          "tick": 633,
+          "serverTime": 1083816.821882,
+          "bytes": 2274
+        },
+        {
+          "time": 40813.3081,
+          "tick": 636,
+          "serverTime": 1083866.815178,
+          "bytes": 2274
+        },
+        {
+          "time": 40864.0831,
+          "tick": 639,
+          "serverTime": 1083916.825214,
+          "bytes": 2274
+        },
+        {
+          "time": 40913.5534,
+          "tick": 642,
+          "serverTime": 1083966.83206,
+          "bytes": 2274
+        },
+        {
+          "time": 40963.76,
+          "tick": 645,
+          "serverTime": 1084016.912807,
+          "bytes": 2274
+        },
+        {
+          "time": 41014.6943,
+          "tick": 648,
+          "serverTime": 1084066.866422,
+          "bytes": 2284
+        },
+        {
+          "time": 41063.811,
+          "tick": 651,
+          "serverTime": 1084116.884219,
+          "bytes": 2284
+        },
+        {
+          "time": 41113.4435,
+          "tick": 654,
+          "serverTime": 1084166.850734,
+          "bytes": 2284
+        },
+        {
+          "time": 41163.2703,
+          "tick": 657,
+          "serverTime": 1084216.87096,
+          "bytes": 2284
+        },
+        {
+          "time": 41213.1866,
+          "tick": 660,
+          "serverTime": 1084266.825685,
+          "bytes": 2284
+        },
+        {
+          "time": 41264.3345,
+          "tick": 663,
+          "serverTime": 1084316.880232,
+          "bytes": 2284
+        },
+        {
+          "time": 41313.4222,
+          "tick": 666,
+          "serverTime": 1084366.895108,
+          "bytes": 2274
+        },
+        {
+          "time": 41363.219,
+          "tick": 669,
+          "serverTime": 1084416.841743,
+          "bytes": 2274
+        },
+        {
+          "time": 41413.4489,
+          "tick": 672,
+          "serverTime": 1084466.977832,
+          "bytes": 2274
+        },
+        {
+          "time": 41463.5936,
+          "tick": 675,
+          "serverTime": 1084516.853125,
+          "bytes": 2274
+        },
+        {
+          "time": 41513.3637,
+          "tick": 678,
+          "serverTime": 1084566.863651,
+          "bytes": 2279
+        },
+        {
+          "time": 41564.8874,
+          "tick": 681,
+          "serverTime": 1084616.915078,
+          "bytes": 2299
+        },
+        {
+          "time": 41613.5402,
+          "tick": 684,
+          "serverTime": 1084666.858453,
+          "bytes": 2299
+        },
+        {
+          "time": 41664.0178,
+          "tick": 687,
+          "serverTime": 1084716.868689,
+          "bytes": 2299
+        },
+        {
+          "time": 41714.1931,
+          "tick": 690,
+          "serverTime": 1084766.884505,
+          "bytes": 2299
+        },
+        {
+          "time": 41763.7419,
+          "tick": 693,
+          "serverTime": 1084816.864621,
+          "bytes": 2293
+        },
+        {
+          "time": 41813.7235,
+          "tick": 696,
+          "serverTime": 1084866.852566,
+          "bytes": 2299
+        },
+        {
+          "time": 41864.6215,
+          "tick": 699,
+          "serverTime": 1084916.842412,
+          "bytes": 2284
+        },
+        {
+          "time": 41913.6537,
+          "tick": 702,
+          "serverTime": 1084966.889248,
+          "bytes": 2278
+        },
+        {
+          "time": 41963.5044,
+          "tick": 705,
+          "serverTime": 1085016.851444,
+          "bytes": 2284
+        },
+        {
+          "time": 42013.4004,
+          "tick": 708,
+          "serverTime": 1085066.85428,
+          "bytes": 2270
+        },
+        {
+          "time": 42063.5278,
+          "tick": 711,
+          "serverTime": 1085116.862766,
+          "bytes": 2266
+        },
+        {
+          "time": 42113.3071,
+          "tick": 714,
+          "serverTime": 1085166.840821,
+          "bytes": 2266
+        },
+        {
+          "time": 42163.4206,
+          "tick": 717,
+          "serverTime": 1085216.829117,
+          "bytes": 2266
+        },
+        {
+          "time": 42213.6737,
+          "tick": 720,
+          "serverTime": 1085266.887894,
+          "bytes": 2266
+        },
+        {
+          "time": 42263.765,
+          "tick": 723,
+          "serverTime": 1085316.842849,
+          "bytes": 2266
+        },
+        {
+          "time": 42313.7512,
+          "tick": 726,
+          "serverTime": 1085366.868095,
+          "bytes": 2266
+        },
+        {
+          "time": 42364.9746,
+          "tick": 729,
+          "serverTime": 1085416.889632,
+          "bytes": 2266
+        },
+        {
+          "time": 42413.8549,
+          "tick": 732,
+          "serverTime": 1085466.968549,
+          "bytes": 2266
+        },
+        {
+          "time": 42463.5541,
+          "tick": 735,
+          "serverTime": 1085516.889283,
+          "bytes": 2266
+        },
+        {
+          "time": 42514.0971,
+          "tick": 738,
+          "serverTime": 1085566.890969,
+          "bytes": 2266
+        },
+        {
+          "time": 42563.5987,
+          "tick": 741,
+          "serverTime": 1085616.824684,
+          "bytes": 2266
+        },
+        {
+          "time": 42613.454,
+          "tick": 744,
+          "serverTime": 1085666.879711,
+          "bytes": 2294
+        },
+        {
+          "time": 42663.4125,
+          "tick": 747,
+          "serverTime": 1085716.892357,
+          "bytes": 2294
+        },
+        {
+          "time": 42714.4883,
+          "tick": 750,
+          "serverTime": 1085766.822651,
+          "bytes": 2294
+        },
+        {
+          "time": 42764.2963,
+          "tick": 753,
+          "serverTime": 1085816.814717,
+          "bytes": 2294
+        },
+        {
+          "time": 42813.6915,
+          "tick": 756,
+          "serverTime": 1085866.830093,
+          "bytes": 2294
+        },
+        {
+          "time": 42863.3194,
+          "tick": 759,
+          "serverTime": 1085916.824589,
+          "bytes": 2266
+        },
+        {
+          "time": 42913.4827,
+          "tick": 762,
+          "serverTime": 1085966.937387,
+          "bytes": 2266
+        },
+        {
+          "time": 42963.6125,
+          "tick": 765,
+          "serverTime": 1086016.898502,
+          "bytes": 2266
+        },
+        {
+          "time": 43014.2825,
+          "tick": 768,
+          "serverTime": 1086066.864068,
+          "bytes": 2266
+        },
+        {
+          "time": 43063.5343,
+          "tick": 771,
+          "serverTime": 1086116.806922,
+          "bytes": 2266
+        },
+        {
+          "time": 43113.6821,
+          "tick": 774,
+          "serverTime": 1086166.92401,
+          "bytes": 2266
+        },
+        {
+          "time": 43164.7372,
+          "tick": 777,
+          "serverTime": 1086216.858545,
+          "bytes": 2266
+        },
+        {
+          "time": 43213.4657,
+          "tick": 780,
+          "serverTime": 1086266.80772,
+          "bytes": 2266
+        },
+        {
+          "time": 43263.8056,
+          "tick": 783,
+          "serverTime": 1086316.808876,
+          "bytes": 2266
+        },
+        {
+          "time": 43313.749,
+          "tick": 786,
+          "serverTime": 1086366.965585,
+          "bytes": 2284
+        },
+        {
+          "time": 43363.6027,
+          "tick": 789,
+          "serverTime": 1086416.904419,
+          "bytes": 2284
+        },
+        {
+          "time": 43413.7273,
+          "tick": 792,
+          "serverTime": 1086466.825724,
+          "bytes": 2284
+        },
+        {
+          "time": 43463.5468,
+          "tick": 795,
+          "serverTime": 1086516.821129,
+          "bytes": 2284
+        },
+        {
+          "time": 43513.7938,
+          "tick": 798,
+          "serverTime": 1086566.812435,
+          "bytes": 2284
+        },
+        {
+          "time": 43563.3941,
+          "tick": 801,
+          "serverTime": 1086616.900443,
+          "bytes": 2284
+        },
+        {
+          "time": 43613.6138,
+          "tick": 804,
+          "serverTime": 1086666.841268,
+          "bytes": 2274
+        },
+        {
+          "time": 43663.6544,
+          "tick": 807,
+          "serverTime": 1086716.879474,
+          "bytes": 2274
+        },
+        {
+          "time": 43713.6996,
+          "tick": 810,
+          "serverTime": 1086766.963642,
+          "bytes": 2274
+        },
+        {
+          "time": 43763.9647,
+          "tick": 813,
+          "serverTime": 1086816.944207,
+          "bytes": 2274
+        },
+        {
+          "time": 43813.7991,
+          "tick": 816,
+          "serverTime": 1086866.858622,
+          "bytes": 2274
+        },
+        {
+          "time": 43864.8552,
+          "tick": 819,
+          "serverTime": 1086916.823267,
+          "bytes": 2284
+        },
+        {
+          "time": 43913.7801,
+          "tick": 822,
+          "serverTime": 1086966.848953,
+          "bytes": 2284
+        },
+        {
+          "time": 43963.4795,
+          "tick": 825,
+          "serverTime": 1087016.833459,
+          "bytes": 2284
+        },
+        {
+          "time": 44013.4817,
+          "tick": 828,
+          "serverTime": 1087066.843725,
+          "bytes": 2284
+        },
+        {
+          "time": 44063.4037,
+          "tick": 831,
+          "serverTime": 1087116.847331,
+          "bytes": 2284
+        },
+        {
+          "time": 44113.5812,
+          "tick": 834,
+          "serverTime": 1087166.956569,
+          "bytes": 2284
+        },
+        {
+          "time": 44163.3016,
+          "tick": 837,
+          "serverTime": 1087216.875163,
+          "bytes": 2274
+        },
+        {
+          "time": 44214.7587,
+          "tick": 840,
+          "serverTime": 1087267.060743,
+          "bytes": 2274
+        },
+        {
+          "time": 44263.6588,
+          "tick": 843,
+          "serverTime": 1087316.990997,
+          "bytes": 2274
+        },
+        {
+          "time": 44313.3503,
+          "tick": 846,
+          "serverTime": 1087366.83252,
+          "bytes": 2274
+        },
+        {
+          "time": 44368.29,
+          "tick": 849,
+          "serverTime": 1087416.883177,
+          "bytes": 2274
+        },
+        {
+          "time": 44413.1182,
+          "tick": 852,
+          "serverTime": 1087466.827432,
+          "bytes": 2279
+        },
+        {
+          "time": 44463.2158,
+          "tick": 855,
+          "serverTime": 1087516.816127,
+          "bytes": 2299
+        },
+        {
+          "time": 44513.8788,
+          "tick": 858,
+          "serverTime": 1087566.900155,
+          "bytes": 2299
+        },
+        {
+          "time": 44563.4174,
+          "tick": 861,
+          "serverTime": 1087616.836179,
+          "bytes": 2299
+        },
+        {
+          "time": 44613.449,
+          "tick": 864,
+          "serverTime": 1087666.819945,
+          "bytes": 2299
+        },
+        {
+          "time": 44663.3267,
+          "tick": 867,
+          "serverTime": 1087716.852271,
+          "bytes": 2293
+        },
+        {
+          "time": 44716.166,
+          "tick": 870,
+          "serverTime": 1087766.936289,
+          "bytes": 2299
+        },
+        {
+          "time": 44763.331,
+          "tick": 873,
+          "serverTime": 1087816.854123,
+          "bytes": 2284
+        },
+        {
+          "time": 44813.5871,
+          "tick": 876,
+          "serverTime": 1087866.826959,
+          "bytes": 2278
+        },
+        {
+          "time": 44863.4916,
+          "tick": 879,
+          "serverTime": 1087916.985448,
+          "bytes": 2284
+        },
+        {
+          "time": 44913.4848,
+          "tick": 882,
+          "serverTime": 1087966.861781,
+          "bytes": 2270
+        },
+        {
+          "time": 44963.4047,
+          "tick": 885,
+          "serverTime": 1088016.9898,
+          "bytes": 2266
+        },
+        {
+          "time": 45013.5107,
+          "tick": 888,
+          "serverTime": 1088066.822112,
+          "bytes": 2266
+        },
+        {
+          "time": 45065.0667,
+          "tick": 891,
+          "serverTime": 1088116.852258,
+          "bytes": 2266
+        },
+        {
+          "time": 45113.4355,
+          "tick": 894,
+          "serverTime": 1088166.896355,
+          "bytes": 2266
+        },
+        {
+          "time": 45163.8999,
+          "tick": 897,
+          "serverTime": 1088216.924422,
+          "bytes": 2266
+        },
+        {
+          "time": 45213.6616,
+          "tick": 900,
+          "serverTime": 1088266.959018,
+          "bytes": 2266
+        },
+        {
+          "time": 45263.6245,
+          "tick": 903,
+          "serverTime": 1088316.906413,
+          "bytes": 2266
+        },
+        {
+          "time": 45313.2422,
+          "tick": 906,
+          "serverTime": 1088366.821167,
+          "bytes": 2266
+        },
+        {
+          "time": 45364.0308,
+          "tick": 909,
+          "serverTime": 1088416.804743,
+          "bytes": 2266
+        },
+        {
+          "time": 45413.3656,
+          "tick": 912,
+          "serverTime": 1088466.830059,
+          "bytes": 2266
+        },
+        {
+          "time": 45463.3074,
+          "tick": 915,
+          "serverTime": 1088516.857546,
+          "bytes": 2294
+        },
+        {
+          "time": 45513.6164,
+          "tick": 918,
+          "serverTime": 1088566.810531,
+          "bytes": 2294
+        },
+        {
+          "time": 45563.4308,
+          "tick": 921,
+          "serverTime": 1088616.798486,
+          "bytes": 2294
+        },
+        {
+          "time": 45613.7244,
+          "tick": 924,
+          "serverTime": 1088666.799142,
+          "bytes": 2294
+        },
+        {
+          "time": 45664.307,
+          "tick": 927,
+          "serverTime": 1088716.819099,
+          "bytes": 2294
+        },
+        {
+          "time": 45713.5764,
+          "tick": 930,
+          "serverTime": 1088766.831515,
+          "bytes": 2266
+        },
+        {
+          "time": 45763.2583,
+          "tick": 933,
+          "serverTime": 1088816.80631,
+          "bytes": 2266
+        },
+        {
+          "time": 45813.5975,
+          "tick": 936,
+          "serverTime": 1088866.891028,
+          "bytes": 2266
+        },
+        {
+          "time": 45863.8348,
+          "tick": 939,
+          "serverTime": 1088916.921084,
+          "bytes": 2266
+        },
+        {
+          "time": 45913.9405,
+          "tick": 942,
+          "serverTime": 1088966.819028,
+          "bytes": 2266
+        },
+        {
+          "time": 45963.2167,
+          "tick": 945,
+          "serverTime": 1089016.806214,
+          "bytes": 2266
+        },
+        {
+          "time": 46013.9134,
+          "tick": 948,
+          "serverTime": 1089066.82055,
+          "bytes": 2266
+        },
+        {
+          "time": 46063.6582,
+          "tick": 951,
+          "serverTime": 1089116.820155,
+          "bytes": 2266
+        },
+        {
+          "time": 46203.1937,
+          "tick": 954,
+          "serverTime": 1089166.908003,
+          "bytes": 2266
+        },
+        {
+          "time": 46203.2416,
+          "tick": 957,
+          "serverTime": 1089216.841948,
+          "bytes": 2266
+        },
+        {
+          "time": 46256.5062,
+          "tick": 960,
+          "serverTime": 1089266.807143,
+          "bytes": 2266
+        },
+        {
+          "time": 46263.4884,
+          "tick": 963,
+          "serverTime": 1089316.84809,
+          "bytes": 2266
+        },
+        {
+          "time": 46313.1875,
+          "tick": 966,
+          "serverTime": 1089366.803195,
+          "bytes": 2266
+        },
+        {
+          "time": 46363.2101,
+          "tick": 969,
+          "serverTime": 1089416.836151,
+          "bytes": 2266
+        },
+        {
+          "time": 46413.3782,
+          "tick": 972,
+          "serverTime": 1089466.808336,
+          "bytes": 2266
+        },
+        {
+          "time": 46463.8579,
+          "tick": 975,
+          "serverTime": 1089516.789172,
+          "bytes": 2266
+        },
+        {
+          "time": 46513.7139,
+          "tick": 978,
+          "serverTime": 1089566.811058,
+          "bytes": 2266
+        },
+        {
+          "time": 46563.2611,
+          "tick": 981,
+          "serverTime": 1089616.816194,
+          "bytes": 2266
+        },
+        {
+          "time": 46621.644,
+          "tick": 984,
+          "serverTime": 1089666.840261,
+          "bytes": 2266
+        },
+        {
+          "time": 46663.1969,
+          "tick": 987,
+          "serverTime": 1089716.841917,
+          "bytes": 2266
+        },
+        {
+          "time": 46715.2207,
+          "tick": 990,
+          "serverTime": 1089766.811412,
+          "bytes": 2266
+        },
+        {
+          "time": 46763.177,
+          "tick": 993,
+          "serverTime": 1089816.826008,
+          "bytes": 2266
+        },
+        {
+          "time": 46813.6368,
+          "tick": 996,
+          "serverTime": 1089866.795923,
+          "bytes": 2266
+        },
+        {
+          "time": 46863.6536,
+          "tick": 999,
+          "serverTime": 1089916.856921,
+          "bytes": 2266
+        },
+        {
+          "time": 46913.721,
+          "tick": 1002,
+          "serverTime": 1089966.935948,
+          "bytes": 2266
+        },
+        {
+          "time": 46963.266,
+          "tick": 1005,
+          "serverTime": 1090016.877203,
+          "bytes": 2266
+        },
+        {
+          "time": 47013.6543,
+          "tick": 1008,
+          "serverTime": 1090066.869308,
+          "bytes": 2266
+        },
+        {
+          "time": 47063.1867,
+          "tick": 1011,
+          "serverTime": 1090116.817553,
+          "bytes": 2266
+        },
+        {
+          "time": 47113.5905,
+          "tick": 1014,
+          "serverTime": 1090166.88178,
+          "bytes": 2266
+        },
+        {
+          "time": 47163.0949,
+          "tick": 1017,
+          "serverTime": 1090216.822685,
+          "bytes": 2266
+        },
+        {
+          "time": 47222.1207,
+          "tick": 1020,
+          "serverTime": 1090266.79027,
+          "bytes": 2266
+        },
+        {
+          "time": 47263.2906,
+          "tick": 1023,
+          "serverTime": 1090316.884908,
+          "bytes": 2266
+        },
+        {
+          "time": 47314.0161,
+          "tick": 1026,
+          "serverTime": 1090366.840193,
+          "bytes": 2266
+        },
+        {
+          "time": 47363.0196,
+          "tick": 1029,
+          "serverTime": 1090416.809838,
+          "bytes": 2266
+        },
+        {
+          "time": 47413.4845,
+          "tick": 1032,
+          "serverTime": 1090466.870295,
+          "bytes": 2266
+        },
+        {
+          "time": 47463.3199,
+          "tick": 1035,
+          "serverTime": 1090516.889782,
+          "bytes": 2266
+        },
+        {
+          "time": 47516.8837,
+          "tick": 1038,
+          "serverTime": 1090566.815616,
+          "bytes": 2266
+        },
+        {
+          "time": 47563.155,
+          "tick": 1041,
+          "serverTime": 1090616.799962,
+          "bytes": 2266
+        },
+        {
+          "time": 47613.1468,
+          "tick": 1044,
+          "serverTime": 1090666.811758,
+          "bytes": 2266
+        },
+        {
+          "time": 47663.5812,
+          "tick": 1047,
+          "serverTime": 1090716.842834,
+          "bytes": 2266
+        },
+        {
+          "time": 47713.5941,
+          "tick": 1050,
+          "serverTime": 1090766.83843,
+          "bytes": 2266
+        },
+        {
+          "time": 47763.425,
+          "tick": 1053,
+          "serverTime": 1090816.818266,
+          "bytes": 2266
+        },
+        {
+          "time": 47813.5958,
+          "tick": 1056,
+          "serverTime": 1090866.896103,
+          "bytes": 2267
+        },
+        {
+          "time": 47863.7127,
+          "tick": 1059,
+          "serverTime": 1090916.852958,
+          "bytes": 2267
+        },
+        {
+          "time": 47914.3214,
+          "tick": 1062,
+          "serverTime": 1090966.862614,
+          "bytes": 2267
+        },
+        {
+          "time": 47963.2694,
+          "tick": 1065,
+          "serverTime": 1091016.83851,
+          "bytes": 2267
+        },
+        {
+          "time": 48014.6892,
+          "tick": 1068,
+          "serverTime": 1091066.803915,
+          "bytes": 2267
+        },
+        {
+          "time": 48063.2472,
+          "tick": 1071,
+          "serverTime": 1091116.809461,
+          "bytes": 2267
+        },
+        {
+          "time": 48113.5767,
+          "tick": 1074,
+          "serverTime": 1091166.804847,
+          "bytes": 2267
+        },
+        {
+          "time": 48163.8171,
+          "tick": 1077,
+          "serverTime": 1091216.811253,
+          "bytes": 2267
+        },
+        {
+          "time": 48213.695,
+          "tick": 1080,
+          "serverTime": 1091266.829589,
+          "bytes": 2267
+        },
+        {
+          "time": 48263.6084,
+          "tick": 1083,
+          "serverTime": 1091316.942517,
+          "bytes": 2267
+        },
+        {
+          "time": 48315.1144,
+          "tick": 1086,
+          "serverTime": 1091366.81331,
+          "bytes": 2267
+        },
+        {
+          "time": 48363.512,
+          "tick": 1089,
+          "serverTime": 1091416.847367,
+          "bytes": 2267
+        },
+        {
+          "time": 48413.9716,
+          "tick": 1092,
+          "serverTime": 1091466.860673,
+          "bytes": 2267
+        },
+        {
+          "time": 48463.198,
+          "tick": 1095,
+          "serverTime": 1091516.820568,
+          "bytes": 2267
+        },
+        {
+          "time": 48513.1789,
+          "tick": 1098,
+          "serverTime": 1091566.809444,
+          "bytes": 2267
+        },
+        {
+          "time": 48563.6867,
+          "tick": 1101,
+          "serverTime": 1091616.82412,
+          "bytes": 2267
+        },
+        {
+          "time": 48613.6733,
+          "tick": 1104,
+          "serverTime": 1091666.804635,
+          "bytes": 2267
+        },
+        {
+          "time": 48663.31,
+          "tick": 1107,
+          "serverTime": 1091716.830202,
+          "bytes": 2267
+        },
+        {
+          "time": 48713.51,
+          "tick": 1110,
+          "serverTime": 1091766.818678,
+          "bytes": 2267
+        },
+        {
+          "time": 48769.5357,
+          "tick": 1113,
+          "serverTime": 1091816.826193,
+          "bytes": 2267
+        },
+        {
+          "time": 48813.2429,
+          "tick": 1116,
+          "serverTime": 1091866.792189,
+          "bytes": 2267
+        },
+        {
+          "time": 48866.9165,
+          "tick": 1119,
+          "serverTime": 1091916.819425,
+          "bytes": 2267
+        },
+        {
+          "time": 48913.2694,
+          "tick": 1122,
+          "serverTime": 1091966.794821,
+          "bytes": 2267
+        }
+      ],
+      "peerRTTs": [
+        105.41990000000078,
+        105.73189999999886,
+        106.14910000000236,
+        104.8637000000017,
+        104.9809000000023,
+        104.70400000000518,
+        109.58480000000418,
+        106.38099999999395,
+        107.65269999999873,
+        106.42089999999735,
+        105.58320000000094,
+        105.16350000000239
+      ],
+      "browserRTTs": [
+        125.19999992847443,
+        169.79999995231628,
+        163.29999995231628,
+        125.5,
+        123.30000007152557,
+        130.89999997615814,
+        119.10000002384186,
+        124.29999995231628,
+        126.20000004768372,
+        128.90000009536743,
+        126.39999997615814,
+        142.79999995231628
+      ]
+    },
+    "twoPlayers": {
+      "date": "2026-11-30T14:02:18.514Z",
+      "url": "https://play.zandarecords.com",
+      "proof": [
+        {
+          "url": "https://play.zandarecords.com/assets/index-no6jG8U4.js",
+          "sha256": "a39542dffb0dbb0455c5cc217ac5c7ea348223f195d0c4ea7b089aa9c0cfc54d",
+          "hooks": [
+            "local",
+            "client"
+          ]
+        },
+        {
+          "url": "https://play.zandarecords.com/assets/index-no6jG8U4.js",
+          "sha256": "a39542dffb0dbb0455c5cc217ac5c7ea348223f195d0c4ea7b089aa9c0cfc54d",
+          "hooks": [
+            "local",
+            "client"
+          ]
+        }
+      ],
+      "errors": [],
+      "revision": "1ac7448821e7cf5f14e9878c972f56182ea9dfdd",
+      "motion": [
+        {
+          "key": "ArrowLeft",
+          "rawMs": 175.89990234375,
+          "shownMs": 275.49990236759186
+        },
+        {
+          "key": "ArrowRight",
+          "rawMs": 264.59995114803314,
+          "shownMs": 331.29995119571686
+        },
+        {
+          "key": "ArrowLeft",
+          "rawMs": 214.69990229606628,
+          "shownMs": 314.5999023914337
+        },
+        {
+          "key": "ArrowRight",
+          "rawMs": 207.699951171875,
+          "shownMs": 307.8999512195587
+        },
+        {
+          "key": "ArrowLeft",
+          "rawMs": 200.70009768009186,
+          "shownMs": 300.50009763240814
+        },
+        {
+          "key": "ArrowRight",
+          "rawMs": 190.69990229606628,
+          "shownMs": 290.5999023914337
+        }
+      ],
+      "summaries": [
+        {
+          "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "frames": 1432,
+          "rafP50": 16.69999999999709,
+          "rafP95": 16.799999999999272,
+          "snapshotGapP95": 53.700000047683716,
+          "serverSendGapP95": 50.20556899998337,
+          "ackAgeP50": 152.80000007152557,
+          "ackAgeP95": 160.10000002384186,
+          "longTasks": [],
+          "actions": [
+            {
+              "key": "KeyZ",
+              "visualMs": 8.100000023841858,
+              "confirmedMs": 157.79999995231628
+            },
+            {
+              "key": "KeyZ",
+              "visualMs": 13.200000047683716,
+              "confirmedMs": 129.70000004768372
+            },
+            {
+              "key": "KeyZ",
+              "visualMs": 15.400000095367432,
+              "confirmedMs": 15.400000095367432
+            },
+            {
+              "key": "KeyZ",
+              "visualMs": 11.100000023841858,
+              "confirmedMs": 211.10000002384186
+            },
+            {
+              "key": "KeyZ",
+              "visualMs": 11.399999976158142,
+              "confirmedMs": 194.5
+            },
+            {
+              "key": "KeyZ",
+              "visualMs": 12.300000071525574,
+              "confirmedMs": 145.5
+            },
+            {
+              "key": "KeyZ",
+              "visualMs": 5.600000023841858,
+              "confirmedMs": 5.600000023841858
+            },
+            {
+              "key": "KeyZ",
+              "visualMs": 189.10000002384186,
+              "confirmedMs": 189.10000002384186
+            }
+          ]
+        },
+        {
+          "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "frames": 1432,
+          "rafP50": 16.700000000000728,
+          "rafP95": 16.799999999999272,
+          "snapshotGapP95": 53.300000071525574,
+          "serverSendGapP95": 50.20556899998337,
+          "ackAgeP50": 161.29999995231628,
+          "ackAgeP95": 168,
+          "longTasks": [],
+          "actions": [
+            {
+              "key": "KeyZ",
+              "visualMs": 10.300000071525574,
+              "confirmedMs": 10.300000071525574
+            },
+            {
+              "key": "KeyZ",
+              "visualMs": 712.6000000238419,
+              "confirmedMs": 612
+            },
+            {
+              "key": "KeyZ",
+              "visualMs": 11.5,
+              "confirmedMs": 11.5
+            },
+            {
+              "key": "KeyZ",
+              "visualMs": 809.9000000953674,
+              "confirmedMs": 709.9000000953674
+            },
+            {
+              "key": "KeyZ",
+              "visualMs": 11,
+              "confirmedMs": 11
+            },
+            {
+              "key": "KeyZ",
+              "visualMs": 736.5,
+              "confirmedMs": 636.5
+            },
+            {
+              "key": "KeyZ",
+              "visualMs": 7.899999976158142,
+              "confirmedMs": 7.899999976158142
+            },
+            {
+              "key": "KeyZ",
+              "visualMs": 771.5999999046326,
+              "confirmedMs": 671.5999999046326
+            }
+          ]
+        }
+      ],
+      "effectDelays": [
+        [
+          112.69999992847443,
+          113.39999997615814,
+          112.59999990463257,
+          114.09999990463257,
+          111.79999995231628,
+          115.59999990463257,
+          98.39999997615814
+        ],
+        [
+          105,
+          106,
+          106.60000002384186,
+          106.5,
+          105.70000004768372,
+          108.39999997615814,
+          109.39999997615814
+        ]
+      ],
+      "startupOffsetBias": [
+        {
+          "initialAnchor": 13726.399999976158,
+          "minimumObserved": 13724.799999952316,
+          "excessMs": 1.600000023841858
+        },
+        {
+          "initialAnchor": 7398.399999976158,
+          "minimumObserved": 7396.899999976158,
+          "excessMs": 1.5
+        }
+      ],
+      "rtts": [
+        [
+          109.60000002384186,
+          145.40000009536743,
+          112.09999990463257,
+          110.60000002384186,
+          113.10000002384186,
+          112.70000004768372,
+          115.60000002384186,
+          113.60000002384186,
+          116.79999995231628,
+          110,
+          122,
+          113.19999992847443
+        ],
+        [
+          126.10000002384186,
+          110.5,
+          106.79999995231628,
+          110.5,
+          107.69999992847443,
+          115.09999990463257,
+          113,
+          113.60000002384186,
+          107.39999997615814,
+          107.90000009536743,
+          107.10000002384186,
+          116.19999992847443
+        ]
+      ],
+      "damageObserved": true
+    },
+    "private60ms": {
+      "date": "2026-11-30T14:05:47.982Z",
+      "url": "https://play.zandarecords.com",
+      "experiment": {
+        "playbackDelayMs": 60,
+        "browserOnly": true,
+        "serverUnchanged": true
+      },
+      "proof": [
+        {
+          "url": "https://play.zandarecords.com/assets/index-no6jG8U4.js",
+          "sha256": "a39542dffb0dbb0455c5cc217ac5c7ea348223f195d0c4ea7b089aa9c0cfc54d",
+          "hooks": [
+            "local",
+            "client"
+          ]
+        },
+        {
+          "url": "https://play.zandarecords.com/assets/index-no6jG8U4.js",
+          "sha256": "a39542dffb0dbb0455c5cc217ac5c7ea348223f195d0c4ea7b089aa9c0cfc54d",
+          "hooks": [
+            "local",
+            "client"
+          ]
+        }
+      ],
+      "errors": [],
+      "revision": "1ac7448821e7cf5f14e9878c972f56182ea9dfdd",
+      "motion": [
+        {
+          "key": "ArrowRight",
+          "rawMs": 214.79995107650757,
+          "shownMs": 231.49995112419128
+        },
+        {
+          "key": "ArrowLeft",
+          "rawMs": 218.99990224838257,
+          "shownMs": 269.0999022722244
+        },
+        {
+          "key": "ArrowRight",
+          "rawMs": 197.99995112419128,
+          "shownMs": 214.59995114803314
+        },
+        {
+          "key": "ArrowLeft",
+          "rawMs": 189.09995114803314,
+          "shownMs": 255.89995110034943
+        },
+        {
+          "key": "ArrowRight",
+          "rawMs": 181.29990231990814,
+          "shownMs": 248.09990227222443
+        }
+      ],
+      "summaries": [
+        {
+          "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "frames": 1354,
+          "rafP50": 16.69999999999709,
+          "rafP95": 16.80000000000291,
+          "snapshotGapP95": 53.800000071525574,
+          "serverSendGapP95": 50.15750500001013,
+          "ackAgeP50": 155.70000004768372,
+          "ackAgeP95": 163.29999995231628,
+          "longTasks": [],
+          "actions": [
+            {
+              "key": "KeyZ",
+              "visualMs": 13,
+              "confirmedMs": 195.80000007152557
+            },
+            {
+              "key": "KeyZ",
+              "visualMs": 196,
+              "confirmedMs": 196
+            },
+            {
+              "key": "KeyZ",
+              "visualMs": 14.700000047683716,
+              "confirmedMs": 181.29999995231628
+            },
+            {
+              "key": "KeyZ",
+              "visualMs": 2.299999952316284,
+              "confirmedMs": 169.09999990463257
+            },
+            {
+              "key": "KeyZ",
+              "visualMs": 8,
+              "confirmedMs": 8
+            },
+            {
+              "key": "KeyZ",
+              "visualMs": 12.100000023841858,
+              "confirmedMs": 212.29999995231628
+            },
+            {
+              "key": "KeyZ",
+              "visualMs": 12.299999952316284,
+              "confirmedMs": 195.79999995231628
+            },
+            {
+              "key": "KeyZ",
+              "visualMs": 12.5,
+              "confirmedMs": 145.89999997615814
+            }
+          ]
+        },
+        {
+          "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "frames": 1354,
+          "rafP50": 16.700000000000728,
+          "rafP95": 16.799999999999272,
+          "snapshotGapP95": 54.10000002384186,
+          "serverSendGapP95": 50.15750500001013,
+          "ackAgeP50": 158.70000004768372,
+          "ackAgeP95": 168,
+          "longTasks": [],
+          "actions": [
+            {
+              "key": "KeyZ",
+              "visualMs": 7.199999928474426,
+              "confirmedMs": 7.199999928474426
+            },
+            {
+              "key": "KeyZ",
+              "visualMs": 752.8000000715256,
+              "confirmedMs": 685.8999999761581
+            },
+            {
+              "key": "KeyZ",
+              "visualMs": 12,
+              "confirmedMs": 12
+            },
+            {
+              "key": "KeyZ",
+              "visualMs": 725.6999999284744,
+              "confirmedMs": 659.1999999284744
+            },
+            {
+              "key": "KeyZ",
+              "visualMs": 12.399999976158142,
+              "confirmedMs": 12.399999976158142
+            },
+            {
+              "key": "KeyZ",
+              "visualMs": 746.1999999284744,
+              "confirmedMs": 696.2999999523163
+            },
+            {
+              "key": "KeyZ",
+              "visualMs": 8.299999952316284,
+              "confirmedMs": 8.299999952316284
+            },
+            {
+              "key": "KeyZ",
+              "visualMs": 696.3000000715256,
+              "confirmedMs": 646.1000000238419
+            }
+          ]
+        }
+      ],
+      "effectDelays": [
+        [
+          61.5,
+          61.90000009536743,
+          62.699999928474426,
+          62.5,
+          63.10000002384186,
+          63,
+          64.89999997615814,
+          65.40000009536743
+        ],
+        [
+          73.39999997615814,
+          75.29999995231628,
+          76.5,
+          76.39999997615814,
+          76.39999997615814,
+          58.39999997615814,
+          61.60000002384186,
+          62.10000002384186
+        ]
+      ],
+      "startupOffsetBias": [
+        {
+          "initialAnchor": 13782.299999952316,
+          "minimumObserved": 13780.899999976158,
+          "excessMs": 1.399999976158142
+        },
+        {
+          "initialAnchor": 7400.5,
+          "minimumObserved": 7399.100000023842,
+          "excessMs": 1.399999976158142
+        }
+      ],
+      "rtts": [
+        [
+          105.79999995231628,
+          136.70000004768372,
+          111.40000009536743,
+          117.39999997615814,
+          119.69999992847443,
+          119.70000004768372,
+          120.5,
+          113.09999990463257,
+          109.69999992847443,
+          118.10000002384186,
+          119.69999992847443,
+          117.70000004768372
+        ],
+        [
+          126.29999995231628,
+          107.30000007152557,
+          110.90000009536743,
+          115.69999992847443,
+          114.40000009536743,
+          110.89999997615814,
+          104.5,
+          121,
+          115.60000002384186,
+          113.89999997615814,
+          111,
+          123.29999995231628
+        ]
+      ],
+      "damageObserved": true
+    },
+    "threePlayers": {
+      "date": "2026-11-30T14:17:11.478Z",
+      "url": "https://play.zandarecords.com",
+      "seats": 3,
+      "method": "Installed Chrome GPU, no video recording, simultaneous contexts on one machine; read-only bundle hooks",
+      "proof": [
+        {
+          "url": "https://play.zandarecords.com/assets/index-no6jG8U4.js",
+          "sha256": "a39542dffb0dbb0455c5cc217ac5c7ea348223f195d0c4ea7b089aa9c0cfc54d",
+          "hooks": [
+            "local",
+            "client"
+          ]
+        },
+        {
+          "url": "https://play.zandarecords.com/assets/index-no6jG8U4.js",
+          "sha256": "a39542dffb0dbb0455c5cc217ac5c7ea348223f195d0c4ea7b089aa9c0cfc54d",
+          "hooks": [
+            "local",
+            "client"
+          ]
+        },
+        {
+          "url": "https://play.zandarecords.com/assets/index-no6jG8U4.js",
+          "sha256": "a39542dffb0dbb0455c5cc217ac5c7ea348223f195d0c4ea7b089aa9c0cfc54d",
+          "hooks": [
+            "local",
+            "client"
+          ]
+        }
+      ],
+      "errors": [],
+      "revision": "1ac7448821e7cf5f14e9878c972f56182ea9dfdd",
+      "motion": [
+        {
+          "key": "ArrowLeft",
+          "rawMs": 197.60000002384186,
+          "shownMs": 264.8000000715256
+        },
+        {
+          "key": "ArrowRight",
+          "rawMs": 234.89995121955872,
+          "shownMs": 284.59995126724243
+        },
+        {
+          "key": "ArrowLeft",
+          "rawMs": 231.400146484375,
+          "shownMs": 298.00014650821686
+        },
+        {
+          "key": "ArrowRight",
+          "rawMs": 260.80014657974243,
+          "shownMs": 277.6001465320587
+        },
+        {
+          "key": "ArrowLeft",
+          "rawMs": 202.59995126724243,
+          "shownMs": 253.09995126724243
+        },
+        {
+          "key": "ArrowRight",
+          "rawMs": 236.800048828125,
+          "shownMs": 270.1000488996506
+        }
+      ],
+      "summaries": [
+        {
+          "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "frames": 1315,
+          "rafP50": 16.69999999999709,
+          "rafP95": 16.799999999999272,
+          "snapshotGapP95": 95.70000004768372,
+          "serverSendGapP95": 95.62859799992293,
+          "ackAgeP50": 161.60000002384186,
+          "ackAgeP95": 208.59999990463257,
+          "longTasks": []
+        },
+        {
+          "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "frames": 1315,
+          "rafP50": 16.700000000000728,
+          "rafP95": 16.799999999999272,
+          "snapshotGapP95": 95.70000004768372,
+          "serverSendGapP95": 95.62859799992293,
+          "ackAgeP50": 163.5,
+          "ackAgeP95": 196.90000009536743,
+          "longTasks": []
+        },
+        {
+          "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "frames": 1314,
+          "rafP50": 16.700000000000728,
+          "rafP95": 16.799999999999272,
+          "snapshotGapP95": 96.10000002384186,
+          "serverSendGapP95": 95.62859799992293,
+          "ackAgeP50": 162.90000009536743,
+          "ackAgeP95": 197.29999995231628,
+          "longTasks": []
+        }
+      ],
+      "effectDelays": [
+        [
+          104,
+          98.79999995231628,
+          105.60000002384186,
+          88,
+          106.39999997615814,
+          107.29999995231628,
+          108.10000002384186,
+          108.80000007152557
+        ],
+        [
+          101,
+          101.60000002384186,
+          102.29999995231628,
+          102.5,
+          103.09999990463257,
+          103.39999997615814,
+          104.10000002384186,
+          105.10000002384186
+        ],
+        [
+          115.39999997615814,
+          117.20000004768372,
+          100.20000004768372,
+          98.89999997615814,
+          102,
+          102.30000007152557,
+          102.70000004768372,
+          103.89999997615814
+        ]
+      ],
+      "startupOffsetBias": [
+        {
+          "initialAnchor": 15116.300000071526,
+          "minimumObserved": 15114.200000047684,
+          "excessMs": 2.100000023841858
+        },
+        {
+          "initialAnchor": 8949.799999952316,
+          "minimumObserved": 8948.5,
+          "excessMs": 1.2999999523162842
+        },
+        {
+          "initialAnchor": 7119.699999928474,
+          "minimumObserved": 7117.899999976158,
+          "excessMs": 1.7999999523162842
+        }
+      ],
+      "rtts": [
+        [
+          158.89999997615814,
+          117.19999992847443,
+          172.5,
+          165.39999997615814,
+          165.40000009536743,
+          166.69999992847443,
+          118.60000002384186,
+          124.70000004768372,
+          151.79999995231628,
+          120.29999995231628,
+          116.10000002384186,
+          121.10000002384186
+        ],
+        [
+          144.29999995231628,
+          124.10000002384186,
+          115.20000004768372,
+          110.5,
+          114.30000007152557,
+          116.79999995231628,
+          114.5,
+          117.69999992847443,
+          119.30000007152557,
+          113,
+          117.29999995231628,
+          127.5
+        ],
+        [
+          118.80000007152557,
+          152.40000009536743,
+          114.60000002384186,
+          117.30000007152557,
+          120,
+          113.60000002384186,
+          113.89999997615814,
+          114.29999995231628,
+          119.29999995231628,
+          114.5,
+          118.90000009536743,
+          112.40000009536743
+        ]
+      ],
+      "damageObserved": true,
+      "actionTimingExcluded": "Combat inputs can overlap recovery/hitstun; generic next-attack scanning is not isolated causal latency evidence."
+    },
+    "fourPlayers": {
+      "date": "2026-11-30T14:16:13.711Z",
+      "url": "https://play.zandarecords.com",
+      "seats": 4,
+      "method": "Installed Chrome GPU, no video recording, simultaneous contexts on one machine; read-only bundle hooks",
+      "proof": [
+        {
+          "url": "https://play.zandarecords.com/assets/index-no6jG8U4.js",
+          "sha256": "a39542dffb0dbb0455c5cc217ac5c7ea348223f195d0c4ea7b089aa9c0cfc54d",
+          "hooks": [
+            "local",
+            "client"
+          ]
+        },
+        {
+          "url": "https://play.zandarecords.com/assets/index-no6jG8U4.js",
+          "sha256": "a39542dffb0dbb0455c5cc217ac5c7ea348223f195d0c4ea7b089aa9c0cfc54d",
+          "hooks": [
+            "local",
+            "client"
+          ]
+        },
+        {
+          "url": "https://play.zandarecords.com/assets/index-no6jG8U4.js",
+          "sha256": "a39542dffb0dbb0455c5cc217ac5c7ea348223f195d0c4ea7b089aa9c0cfc54d",
+          "hooks": [
+            "local",
+            "client"
+          ]
+        },
+        {
+          "url": "https://play.zandarecords.com/assets/index-no6jG8U4.js",
+          "sha256": "a39542dffb0dbb0455c5cc217ac5c7ea348223f195d0c4ea7b089aa9c0cfc54d",
+          "hooks": [
+            "local",
+            "client"
+          ]
+        }
+      ],
+      "errors": [],
+      "revision": "1ac7448821e7cf5f14e9878c972f56182ea9dfdd",
+      "motion": [
+        {
+          "key": "ArrowLeft",
+          "rawMs": 213.60009765625,
+          "shownMs": 313.3000975847244
+        },
+        {
+          "key": "ArrowRight",
+          "rawMs": 155.09999990463257,
+          "shownMs": 255.09999990463257
+        },
+        {
+          "key": "ArrowLeft",
+          "rawMs": 202.70009756088257,
+          "shownMs": 285.8000975847244
+        },
+        {
+          "key": "ArrowRight",
+          "rawMs": 198.90019524097443,
+          "shownMs": 298.9001952409744
+        },
+        {
+          "key": "ArrowLeft",
+          "rawMs": 192.800048828125,
+          "shownMs": 292.90004873275757
+        },
+        {
+          "key": "ArrowRight",
+          "rawMs": 185.40009760856628,
+          "shownMs": 285.60009765625
+        }
+      ],
+      "summaries": [
+        {
+          "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "frames": 1402,
+          "rafP50": 16.69999999999709,
+          "rafP95": 16.799999999999272,
+          "snapshotGapP95": 54.40000009536743,
+          "serverSendGapP95": 50.187140999827534,
+          "ackAgeP50": 156.40000009536743,
+          "ackAgeP95": 163.29999995231628,
+          "longTasks": []
+        },
+        {
+          "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "frames": 1402,
+          "rafP50": 16.700000000000728,
+          "rafP95": 16.799999999999272,
+          "snapshotGapP95": 53.10000002384186,
+          "serverSendGapP95": 50.187140999827534,
+          "ackAgeP50": 161.19999992847443,
+          "ackAgeP95": 168,
+          "longTasks": []
+        },
+        {
+          "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "frames": 1402,
+          "rafP50": 16.69999999999891,
+          "rafP95": 16.799999999999272,
+          "snapshotGapP95": 51.800000071525574,
+          "serverSendGapP95": 50.187140999827534,
+          "ackAgeP50": 160.09999990463257,
+          "ackAgeP95": 165.29999995231628,
+          "longTasks": []
+        },
+        {
+          "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "frames": 1401,
+          "rafP50": 16.700000000000728,
+          "rafP95": 16.799999999999272,
+          "snapshotGapP95": 53,
+          "serverSendGapP95": 50.187140999827534,
+          "ackAgeP50": 161.30000007152557,
+          "ackAgeP95": 167.79999995231628,
+          "longTasks": []
+        }
+      ],
+      "effectDelays": [
+        [
+          111.39999997615814,
+          108.39999997615814,
+          112.10000002384186,
+          111.79999995231628,
+          112,
+          109.89999997615814,
+          114,
+          114
+        ],
+        [
+          106.60000002384186,
+          106.30000007152557,
+          104.29999995231628,
+          106.29999995231628,
+          107.29999995231628,
+          108.79999995231628,
+          109.10000002384186,
+          102.89999997615814
+        ],
+        [
+          108,
+          107.10000002384186,
+          108.59999990463257,
+          108.69999992847443,
+          108.20000004768372,
+          109.5,
+          109.69999992847443,
+          111
+        ],
+        [
+          106.89999997615814,
+          105.29999995231628,
+          105.39999997615814,
+          107.5,
+          106.80000007152557,
+          107.79999995231628,
+          108.60000002384186,
+          108.80000007152557
+        ]
+      ],
+      "startupOffsetBias": [
+        {
+          "initialAnchor": 17880.099999904633,
+          "minimumObserved": 17878.5,
+          "excessMs": 1.5999999046325684
+        },
+        {
+          "initialAnchor": 12111.5,
+          "minimumObserved": 12109.299999952316,
+          "excessMs": 2.200000047683716
+        },
+        {
+          "initialAnchor": 10331,
+          "minimumObserved": 10328.700000047684,
+          "excessMs": 2.299999952316284
+        },
+        {
+          "initialAnchor": 8499.100000023842,
+          "minimumObserved": 8496.600000023842,
+          "excessMs": 2.5
+        }
+      ],
+      "rtts": [
+        [
+          116,
+          118.79999995231628,
+          117.5,
+          117.79999995231628,
+          117.10000002384186,
+          117.10000002384186,
+          118.79999995231628,
+          125.80000007152557,
+          124.79999995231628,
+          144.19999992847443,
+          114.70000004768372,
+          119.39999997615814
+        ],
+        [
+          142.29999995231628,
+          141,
+          113.19999992847443,
+          109.29999995231628,
+          108,
+          124,
+          109.5,
+          113.79999995231628,
+          208,
+          108.60000002384186,
+          133.40000009536743,
+          121.30000007152557
+        ],
+        [
+          147.19999992847443,
+          170,
+          163.60000002384186,
+          179.69999992847443,
+          150.20000004768372,
+          165,
+          119.20000004768372,
+          160.70000004768372,
+          166.69999992847443,
+          125.70000004768372,
+          159.79999995231628,
+          118.59999990463257
+        ],
+        [
+          143.29999995231628,
+          116.5,
+          117.40000009536743,
+          120.69999992847443,
+          106.10000002384186,
+          146.89999997615814,
+          139.40000009536743,
+          111.70000004768372,
+          117.79999995231628,
+          112.10000002384186,
+          119.5,
+          116.89999997615814
+        ]
+      ],
+      "damageObserved": true,
+      "actionTimingExcluded": "Combat inputs can overlap recovery/hitstun; generic next-attack scanning is not isolated causal latency evidence."
+    }
+  }
+}

@@ -1,0 +1,4938 @@
+{
+  "date": "2026-12-02",
+  "productionChanged": false,
+  "scope": "Local opt-in canonical presentation candidate. Not release signoff or WAN evidence.",
+  "tests": {
+    "clientPassed": 1652,
+    "clientBuild": true,
+    "focusedPassed": 42
+  },
+  "paired": {
+    "passed": true,
+    "presentationSignoffPassed": true,
+    "cases": [
+      {
+        "seats": 2,
+        "views": [
+          {
+            "contacts": 26,
+            "played": 26,
+            "unmatched": 0,
+            "restarts": 0,
+            "idleLeakage": 0,
+            "freezeViolations": 0,
+            "incoherentPairs": 0,
+            "hitlagCounts": {
+              "recovery-shown": 0,
+              "available-shown": 7,
+              "available-missed": 0,
+              "expired-before-discovery": 11,
+              "no-hitlag": 8,
+              "unmeasured": 0,
+              "revised-payload-unmeasured": 0,
+              "unobserved": 0
+            },
+            "resyncs": 0
+          },
+          {
+            "contacts": 26,
+            "played": 26,
+            "unmatched": 0,
+            "restarts": 0,
+            "idleLeakage": 0,
+            "freezeViolations": 0,
+            "incoherentPairs": 0,
+            "hitlagCounts": {
+              "recovery-shown": 0,
+              "available-shown": 9,
+              "available-missed": 0,
+              "expired-before-discovery": 9,
+              "no-hitlag": 8,
+              "unmeasured": 0,
+              "revised-payload-unmeasured": 0,
+              "unobserved": 0
+            },
+            "resyncs": 0
+          }
+        ]
+      },
+      {
+        "seats": 4,
+        "views": [
+          {
+            "contacts": 26,
+            "played": 26,
+            "unmatched": 0,
+            "restarts": 0,
+            "idleLeakage": 0,
+            "freezeViolations": 0,
+            "incoherentPairs": 0,
+            "hitlagCounts": {
+              "recovery-shown": 0,
+              "available-shown": 9,
+              "available-missed": 0,
+              "expired-before-discovery": 9,
+              "no-hitlag": 8,
+              "unmeasured": 0,
+              "revised-payload-unmeasured": 0,
+              "unobserved": 0
+            },
+            "resyncs": 0
+          },
+          {
+            "contacts": 26,
+            "played": 26,
+            "unmatched": 0,
+            "restarts": 0,
+            "idleLeakage": 0,
+            "freezeViolations": 0,
+            "incoherentPairs": 0,
+            "hitlagCounts": {
+              "recovery-shown": 0,
+              "available-shown": 9,
+              "available-missed": 0,
+              "expired-before-discovery": 9,
+              "no-hitlag": 8,
+              "unmeasured": 0,
+              "revised-payload-unmeasured": 0,
+              "unobserved": 0
+            },
+            "resyncs": 0
+          },
+          {
+            "contacts": 26,
+            "played": 26,
+            "unmatched": 0,
+            "restarts": 0,
+            "idleLeakage": 0,
+            "freezeViolations": 0,
+            "incoherentPairs": 0,
+            "hitlagCounts": {
+              "recovery-shown": 17,
+              "available-shown": 0,
+              "available-missed": 0,
+              "expired-before-discovery": 1,
+              "no-hitlag": 8,
+              "unmeasured": 0,
+              "revised-payload-unmeasured": 0,
+              "unobserved": 0
+            },
+            "resyncs": 0
+          },
+          {
+            "contacts": 26,
+            "played": 26,
+            "unmatched": 0,
+            "restarts": 0,
+            "idleLeakage": 0,
+            "freezeViolations": 0,
+            "incoherentPairs": 0,
+            "hitlagCounts": {
+              "recovery-shown": 16,
+              "available-shown": 1,
+              "available-missed": 0,
+              "expired-before-discovery": 1,
+              "no-hitlag": 8,
+              "unmeasured": 0,
+              "revised-payload-unmeasured": 0,
+              "unobserved": 0
+            },
+            "resyncs": 0
+          }
+        ]
+      }
+    ]
+  },
+  "main": [
+    {
+      "name": "2p-retry",
+      "passed": true,
+      "convergence": {
+        "passed": true,
+        "tick": 2570,
+        "clients": 2,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "replay": {
+        "pulses": 3,
+        "exactOneTickPulses": 2,
+        "acceptedEdges": 6,
+        "totalEdges": 6,
+        "finiteResponses": true,
+        "passed": true
+      },
+      "activeLostEdges": [],
+      "views": [
+        {
+          "actionsMs": [
+            8.199999928474426,
+            5.299999952316284,
+            7.600000023841858,
+            4.099999904632568,
+            3.3000000715255737,
+            16.100000023841858
+          ],
+          "platform": {
+            "maxRenderedVerticalStep": 17.55000000000001,
+            "frames": 61,
+            "remoteCorrectionSamples": 0,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 0,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 0
+          },
+          "hitlagCounts": {
+            "recovery-shown": 0,
+            "available-shown": 6,
+            "available-missed": 0,
+            "expired-before-discovery": 6,
+            "no-hitlag": 0,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "artMissing": 0,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "recovery": {
+            "drops": 0,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 0,
+            "historicalProximityAborts": 0,
+            "tick": 2509
+          }
+        },
+        {
+          "actionsMs": [
+            10.300000071525574,
+            3.799999952316284,
+            10.899999976158142,
+            3.299999952316284,
+            2.700000047683716,
+            9.299999952316284
+          ],
+          "platform": {
+            "maxRenderedVerticalStep": 38.85000000000002,
+            "frames": 61,
+            "remoteCorrectionSamples": 1,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 78,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "hitlagCounts": {
+            "recovery-shown": 0,
+            "available-shown": 6,
+            "available-missed": 0,
+            "expired-before-discovery": 6,
+            "no-hitlag": 0,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "artMissing": 0,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "recovery": {
+            "drops": 1,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 16,
+            "historicalProximityAborts": 0,
+            "tick": 2504
+          }
+        }
+      ]
+    },
+    {
+      "name": "4p",
+      "passed": true,
+      "convergence": {
+        "passed": true,
+        "tick": 3437,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "replay": {
+        "pulses": 3,
+        "exactOneTickPulses": 3,
+        "acceptedEdges": 6,
+        "totalEdges": 6,
+        "finiteResponses": true,
+        "passed": true
+      },
+      "activeLostEdges": [],
+      "views": [
+        {
+          "actionsMs": [
+            7,
+            2,
+            10.200000047683716,
+            11.200000047683716,
+            9.600000023841858,
+            4.599999904632568
+          ],
+          "platform": {
+            "maxRenderedVerticalStep": 13.5,
+            "frames": 63,
+            "remoteCorrectionSamples": 0,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 0,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 0
+          },
+          "hitlagCounts": {
+            "recovery-shown": 0,
+            "available-shown": 6,
+            "available-missed": 0,
+            "expired-before-discovery": 6,
+            "no-hitlag": 0,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "artMissing": 0,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "recovery": {
+            "drops": 0,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 0,
+            "historicalProximityAborts": 0,
+            "tick": 3291
+          }
+        },
+        {
+          "actionsMs": [
+            15.300000071525574,
+            2.100000023841858,
+            14.799999952316284,
+            18,
+            9.5,
+            14.200000047683716
+          ],
+          "platform": {
+            "maxRenderedVerticalStep": 20,
+            "frames": 63,
+            "remoteCorrectionSamples": 9,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 136.5,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "hitlagCounts": {
+            "recovery-shown": 0,
+            "available-shown": 6,
+            "available-missed": 0,
+            "expired-before-discovery": 6,
+            "no-hitlag": 0,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "artMissing": 0,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "recovery": {
+            "drops": 1,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 21,
+            "historicalProximityAborts": 0,
+            "tick": 3294
+          }
+        },
+        {
+          "actionsMs": [],
+          "platform": {
+            "maxRenderedVerticalStep": 20,
+            "frames": 62,
+            "remoteCorrectionSamples": 8,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 99.44999999999999,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "hitlagCounts": {
+            "recovery-shown": 12,
+            "available-shown": 0,
+            "available-missed": 0,
+            "expired-before-discovery": 0,
+            "no-hitlag": 0,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "artMissing": 0,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "recovery": {
+            "drops": 1,
+            "contacts": 12,
+            "aborts": 0,
+            "maxLag": 19,
+            "historicalProximityAborts": 0,
+            "tick": 3292
+          }
+        },
+        {
+          "actionsMs": [],
+          "platform": {
+            "maxRenderedVerticalStep": 38.85000000000002,
+            "frames": 62,
+            "remoteCorrectionSamples": 1,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 88.39999999999998,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "hitlagCounts": {
+            "recovery-shown": 12,
+            "available-shown": 0,
+            "available-missed": 0,
+            "expired-before-discovery": 0,
+            "no-hitlag": 0,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "artMissing": 0,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "recovery": {
+            "drops": 1,
+            "contacts": 12,
+            "aborts": 0,
+            "maxLag": 18,
+            "historicalProximityAborts": 0,
+            "tick": 3290
+          }
+        }
+      ]
+    }
+  ],
+  "preview": {
+    "method": "Offline deterministic GameEngine drop history, shipped Pixi artwork, fixed framing; 2x discrete reference vs candidate; frame cadence encoded at60Hz, not network/latency measurement.",
+    "cases": [
+      {
+        "mode": "far",
+        "maxStep": [
+          25.350000000000023,
+          20
+        ],
+        "metrics": {
+          "drops": 1,
+          "contacts": 0,
+          "aborts": 0,
+          "maxLag": 15,
+          "historicalProximityAborts": 0
+        },
+        "allLocalUnchanged": true
+      },
+      {
+        "mode": "approach",
+        "maxStep": [
+          97.5,
+          98.15000000000003
+        ],
+        "metrics": {
+          "drops": 1,
+          "contacts": 0,
+          "aborts": 1,
+          "maxLag": 15,
+          "historicalProximityAborts": 0
+        },
+        "allLocalUnchanged": true
+      }
+    ]
+  },
+  "lifecycle": {
+    "date": "2026-12-02T17:30:34.308Z",
+    "method": "Actual GameClient + native keyboard/rAF in two isolated Chrome contexts against local createApp opt-in pilot; no Pixi/menu rendering and no artificial network delay",
+    "checks": [
+      {
+        "name": "canonical movement and acknowledgement",
+        "before": {
+          "rendered": {
+            "players": {
+              "player_1796232636682_8biqbc": {
+                "x": 415,
+                "y": 472,
+                "percent": 0,
+                "stocks": 3
+              },
+              "player_1796232636686_lhosjl": {
+                "x": 865,
+                "y": 472,
+                "percent": 0,
+                "stocks": 3
+              }
+            },
+            "phase": "match"
+          },
+          "renderFrames": 77,
+          "hitCount": 0,
+          "id": "player_1796232636682_8biqbc",
+          "room": "MXLZ9Z",
+          "paused": false,
+          "snapshotPhase": "match",
+          "winnerId": null,
+          "stocks": {
+            "player_1796232636682_8biqbc": 3,
+            "player_1796232636686_lhosjl": 3
+          },
+          "mode": "canonical",
+          "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+          "tick": 61,
+          "seq": 62,
+          "x": 415,
+          "shadow": {
+            "commands": 65,
+            "inputReplays": 718,
+            "authorities": 9,
+            "authorityReuses": 8,
+            "predictedMatches": 0,
+            "predictedMismatches": 0,
+            "anchorBytes": 58726,
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "pacingWaits": 0,
+            "unissuedSlots": 2,
+            "remoteRecovery": {
+              "drops": 0,
+              "contacts": 0,
+              "aborts": 0,
+              "maxLag": 0,
+              "historicalProximityAborts": 0,
+              "tick": 82
+            },
+            "inputTransit": {
+              "lead": 6,
+              "observations": 68,
+              "adjustments": 0,
+              "maxLead": 8,
+              "activeLead": 6,
+              "adaptive": true
+            },
+            "checkpointDiagnostics": false,
+            "commandRetry": {
+              "retried": 0,
+              "hedged": 0,
+              "exhausted": 0,
+              "expired": 0,
+              "untracked": 0,
+              "pending": 8
+            },
+            "mismatches": [],
+            "tick": 82,
+            "needsResync": false,
+            "percents": {
+              "player_1796232636682_8biqbc": 0,
+              "player_1796232636686_lhosjl": 0
+            },
+            "positions": {
+              "player_1796232636682_8biqbc": {
+                "x": 415,
+                "y": 472
+              },
+              "player_1796232636686_lhosjl": {
+                "x": 865,
+                "y": 472
+              }
+            }
+          },
+          "held": 0,
+          "sent": [
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 45,
+              "seq": 46,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 45,
+                "seq": 46
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 46,
+              "seq": 47,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 46,
+                "seq": 47
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 47,
+              "seq": 48,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 47,
+                "seq": 48
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 48,
+              "seq": 49,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 48,
+                "seq": 49
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 49,
+              "seq": 50,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 49,
+                "seq": 50
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 50,
+              "seq": 51,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 50,
+                "seq": 51
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 51,
+              "seq": 52,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 51,
+                "seq": 52
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 52,
+              "seq": 53,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 52,
+                "seq": 53
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 53,
+              "seq": 54,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 53,
+                "seq": 54
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 54,
+              "seq": 55,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 54,
+                "seq": 55
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 55,
+              "seq": 56,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 55,
+                "seq": 56
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 56,
+              "seq": 57,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 56,
+                "seq": 57
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 57,
+              "seq": 58,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 57,
+                "seq": 58
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 58,
+              "seq": 59,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 58,
+                "seq": 59
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 59,
+              "seq": 60,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 59,
+                "seq": 60
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 60,
+              "seq": 61,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 60,
+                "seq": 61
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 61,
+              "seq": 62,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 61,
+                "seq": 62
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 62,
+              "seq": 63,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 62,
+                "seq": 63
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 63,
+              "seq": 64,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 63,
+                "seq": 64
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 64,
+              "seq": 65,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 64,
+                "seq": 65
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 65,
+              "seq": 66,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 65,
+                "seq": 66
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 66,
+              "seq": 67,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 66,
+                "seq": 67
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 67,
+              "seq": 68,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 67,
+                "seq": 68
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 68,
+              "seq": 69,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 68,
+                "seq": 69
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 69,
+              "seq": 70,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 69,
+                "seq": 70
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 70,
+              "seq": 71,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 70,
+                "seq": 71
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 71,
+              "seq": 72,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 71,
+                "seq": 72
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 72,
+              "seq": 73,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 72,
+                "seq": 73
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 73,
+              "seq": 74,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 73,
+                "seq": 74
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 74,
+              "seq": 75,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 74,
+                "seq": 75
+              }
+            }
+          ],
+          "events": [
+            {
+              "phase": "countdown"
+            },
+            {
+              "phase": "match"
+            },
+            {
+              "paused": true
+            },
+            {
+              "paused": false
+            }
+          ]
+        },
+        "moved": {
+          "rendered": {
+            "players": {
+              "player_1796232636682_8biqbc": {
+                "x": 534.4644999999999,
+                "y": 472,
+                "percent": 0,
+                "stocks": 3
+              },
+              "player_1796232636686_lhosjl": {
+                "x": 865,
+                "y": 472,
+                "percent": 0,
+                "stocks": 3
+              }
+            },
+            "phase": "match"
+          },
+          "renderFrames": 101,
+          "hitCount": 0,
+          "id": "player_1796232636682_8biqbc",
+          "room": "MXLZ9Z",
+          "paused": false,
+          "snapshotPhase": "match",
+          "winnerId": null,
+          "stocks": {
+            "player_1796232636682_8biqbc": 3,
+            "player_1796232636686_lhosjl": 3
+          },
+          "mode": "canonical",
+          "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+          "tick": 85,
+          "seq": 86,
+          "x": 419.2,
+          "shadow": {
+            "commands": 89,
+            "inputReplays": 1022,
+            "authorities": 13,
+            "authorityReuses": 12,
+            "predictedMatches": 0,
+            "predictedMismatches": 0,
+            "anchorBytes": 85184,
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "pacingWaits": 0,
+            "unissuedSlots": 2,
+            "remoteRecovery": {
+              "drops": 0,
+              "contacts": 0,
+              "aborts": 0,
+              "maxLag": 0,
+              "historicalProximityAborts": 0,
+              "tick": 106
+            },
+            "inputTransit": {
+              "lead": 6,
+              "observations": 92,
+              "adjustments": 0,
+              "maxLead": 8,
+              "activeLead": 6,
+              "adaptive": true
+            },
+            "checkpointDiagnostics": false,
+            "commandRetry": {
+              "retried": 1,
+              "hedged": 1,
+              "exhausted": 0,
+              "expired": 0,
+              "untracked": 0,
+              "pending": 8
+            },
+            "mismatches": [],
+            "tick": 106,
+            "needsResync": false,
+            "percents": {
+              "player_1796232636682_8biqbc": 0,
+              "player_1796232636686_lhosjl": 0
+            },
+            "positions": {
+              "player_1796232636682_8biqbc": {
+                "x": 534.4644999999999,
+                "y": 472
+              },
+              "player_1796232636686_lhosjl": {
+                "x": 865,
+                "y": 472
+              }
+            }
+          },
+          "held": 0,
+          "sent": [
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 70,
+              "seq": 71,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 70,
+                "seq": 71
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 71,
+              "seq": 72,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 71,
+                "seq": 72
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 72,
+              "seq": 73,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 72,
+                "seq": 73
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 73,
+              "seq": 74,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 73,
+                "seq": 74
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 74,
+              "seq": 75,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 74,
+                "seq": 75
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 75,
+              "seq": 76,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 75,
+                "seq": 76
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 76,
+              "seq": 77,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 76,
+                "seq": 77
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 77,
+              "seq": 78,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 77,
+                "seq": 78
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 78,
+              "seq": 79,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 78,
+                "seq": 79
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 79,
+              "seq": 80,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 79,
+                "seq": 80
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 80,
+              "seq": 81,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 80,
+                "seq": 81
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 81,
+              "seq": 82,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 81,
+                "seq": 82
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 82,
+              "seq": 83,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 82,
+                "seq": 83
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 83,
+              "seq": 84,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 2,
+                "pressed": 2,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 83,
+                "seq": 84
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 84,
+              "seq": 85,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 2,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 84,
+                "seq": 85
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 85,
+              "seq": 86,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 2,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 85,
+                "seq": 86
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 86,
+              "seq": 87,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 2,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 86,
+                "seq": 87
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 83,
+              "seq": 84,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 2,
+                "pressed": 2,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 83,
+                "seq": 84
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 87,
+              "seq": 88,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 2,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 87,
+                "seq": 88
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 88,
+              "seq": 89,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 2,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 88,
+                "seq": 89
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 89,
+              "seq": 90,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 2,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 89,
+                "seq": 90
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 90,
+              "seq": 91,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 2,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 90,
+                "seq": 91
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 91,
+              "seq": 92,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 2,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 91,
+                "seq": 92
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 92,
+              "seq": 93,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 2,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 92,
+                "seq": 93
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 93,
+              "seq": 94,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 2,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 93,
+                "seq": 94
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 94,
+              "seq": 95,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 2,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 94,
+                "seq": 95
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 95,
+              "seq": 96,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 2,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 95,
+                "seq": 96
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 96,
+              "seq": 97,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 2,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 96,
+                "seq": 97
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 97,
+              "seq": 98,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 2,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 97,
+                "seq": 98
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 98,
+              "seq": 99,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 2,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 98,
+                "seq": 99
+              }
+            }
+          ],
+          "events": [
+            {
+              "phase": "countdown"
+            },
+            {
+              "phase": "match"
+            },
+            {
+              "paused": true
+            },
+            {
+              "paused": false
+            }
+          ]
+        }
+      },
+      {
+        "name": "confirmed hit reaches shadow replay",
+        "summary": {
+          "rendered": {
+            "players": {
+              "player_1796232636682_8biqbc": {
+                "x": 866.0408801463384,
+                "y": 472,
+                "percent": 0,
+                "stocks": 3
+              },
+              "player_1796232636686_lhosjl": {
+                "x": 870.893715325508,
+                "y": 472,
+                "percent": 3.7800000000000002,
+                "stocks": 3
+              }
+            },
+            "phase": "match"
+          },
+          "renderFrames": 233,
+          "hitCount": 1,
+          "id": "player_1796232636682_8biqbc",
+          "room": "MXLZ9Z",
+          "paused": false,
+          "snapshotPhase": "match",
+          "winnerId": null,
+          "stocks": {
+            "player_1796232636682_8biqbc": 3,
+            "player_1796232636686_lhosjl": 3
+          },
+          "mode": "canonical",
+          "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+          "tick": 214,
+          "seq": 215,
+          "x": 866.0408801463384,
+          "shadow": {
+            "commands": 222,
+            "inputReplays": 2626,
+            "authorities": 34,
+            "authorityReuses": 30,
+            "predictedMatches": 0,
+            "predictedMismatches": 0,
+            "anchorBytes": 226706,
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "pacingWaits": 0,
+            "unissuedSlots": 2,
+            "remoteRecovery": {
+              "drops": 0,
+              "contacts": 0,
+              "aborts": 0,
+              "maxLag": 0,
+              "historicalProximityAborts": 0,
+              "tick": 238
+            },
+            "inputTransit": {
+              "lead": 6,
+              "observations": 225,
+              "adjustments": 0,
+              "maxLead": 8,
+              "activeLead": 6,
+              "adaptive": true
+            },
+            "checkpointDiagnostics": false,
+            "commandRetry": {
+              "retried": 7,
+              "hedged": 7,
+              "exhausted": 0,
+              "expired": 0,
+              "untracked": 0,
+              "pending": 7
+            },
+            "mismatches": [],
+            "tick": 238,
+            "needsResync": false,
+            "percents": {
+              "player_1796232636682_8biqbc": 0,
+              "player_1796232636686_lhosjl": 3.7800000000000002
+            },
+            "positions": {
+              "player_1796232636682_8biqbc": {
+                "x": 866.0408801463384,
+                "y": 472
+              },
+              "player_1796232636686_lhosjl": {
+                "x": 870.893715325508,
+                "y": 472
+              }
+            }
+          },
+          "held": 0,
+          "sent": [
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 202,
+              "seq": 203,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 202,
+                "seq": 203
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 203,
+              "seq": 204,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 203,
+                "seq": 204
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 204,
+              "seq": 205,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 204,
+                "seq": 205
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 205,
+              "seq": 206,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 205,
+                "seq": 206
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 206,
+              "seq": 207,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 206,
+                "seq": 207
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 207,
+              "seq": 208,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 207,
+                "seq": 208
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 208,
+              "seq": 209,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 208,
+                "seq": 209
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 209,
+              "seq": 210,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 209,
+                "seq": 210
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 210,
+              "seq": 211,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 210,
+                "seq": 211
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 211,
+              "seq": 212,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 211,
+                "seq": 212
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 212,
+              "seq": 213,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 212,
+                "seq": 213
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 213,
+              "seq": 214,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 213,
+                "seq": 214
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 214,
+              "seq": 215,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 214,
+                "seq": 215
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 215,
+              "seq": 216,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 215,
+                "seq": 216
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 216,
+              "seq": 217,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 216,
+                "seq": 217
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 217,
+              "seq": 218,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 217,
+                "seq": 218
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 218,
+              "seq": 219,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 218,
+                "seq": 219
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 219,
+              "seq": 220,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 219,
+                "seq": 220
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 220,
+              "seq": 221,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 220,
+                "seq": 221
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 221,
+              "seq": 222,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 221,
+                "seq": 222
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 222,
+              "seq": 223,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 222,
+                "seq": 223
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 223,
+              "seq": 224,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 223,
+                "seq": 224
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 224,
+              "seq": 225,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 224,
+                "seq": 225
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 225,
+              "seq": 226,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 225,
+                "seq": 226
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 226,
+              "seq": 227,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 226,
+                "seq": 227
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 227,
+              "seq": 228,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 227,
+                "seq": 228
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 228,
+              "seq": 229,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 228,
+                "seq": 229
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 229,
+              "seq": 230,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 229,
+                "seq": 230
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 230,
+              "seq": 231,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 230,
+                "seq": 231
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 231,
+              "seq": 232,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 231,
+                "seq": 232
+              }
+            }
+          ],
+          "events": [
+            {
+              "phase": "countdown"
+            },
+            {
+              "phase": "match"
+            },
+            {
+              "paused": true
+            },
+            {
+              "paused": false
+            }
+          ]
+        },
+        "players": [
+          {
+            "id": "player_1796232636682_8biqbc",
+            "percent": 0
+          },
+          {
+            "id": "player_1796232636686_lhosjl",
+            "percent": 3.7800000000000002
+          }
+        ]
+      },
+      {
+        "name": "pause/resume rebased",
+        "summary": {
+          "rendered": {
+            "players": {
+              "player_1796232636682_8biqbc": {
+                "x": 866.0408801463384,
+                "y": 472,
+                "percent": 0,
+                "stocks": 3
+              },
+              "player_1796232636686_lhosjl": {
+                "x": 870.8933781175803,
+                "y": 472,
+                "percent": 3.7800000000000002,
+                "stocks": 3
+              }
+            },
+            "phase": "match"
+          },
+          "renderFrames": 236,
+          "hitCount": 1,
+          "id": "player_1796232636682_8biqbc",
+          "room": "MXLZ9Z",
+          "paused": false,
+          "snapshotPhase": "match",
+          "winnerId": null,
+          "stocks": {
+            "player_1796232636682_8biqbc": 3,
+            "player_1796232636686_lhosjl": 3
+          },
+          "mode": "canonical",
+          "epoch": "5782a51d-83ae-44c5-af8c-f5ffcaf45634",
+          "tick": 230,
+          "x": 866.0408801463384,
+          "shadow": {
+            "commands": 222,
+            "inputReplays": 2641,
+            "authorities": 34,
+            "authorityReuses": 30,
+            "predictedMatches": 0,
+            "predictedMismatches": 0,
+            "anchorBytes": 226706,
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "pacingWaits": 0,
+            "unissuedSlots": 2,
+            "remoteRecovery": {
+              "drops": 0,
+              "contacts": 0,
+              "aborts": 0,
+              "maxLag": 0,
+              "historicalProximityAborts": 0,
+              "tick": 235
+            },
+            "inputTransit": {
+              "lead": 6,
+              "observations": 0,
+              "adjustments": 0,
+              "maxLead": 8,
+              "activeLead": 6,
+              "adaptive": true
+            },
+            "checkpointDiagnostics": false,
+            "commandRetry": {
+              "retried": 7,
+              "hedged": 7,
+              "exhausted": 0,
+              "expired": 0,
+              "untracked": 0,
+              "pending": 1
+            },
+            "mismatches": [],
+            "tick": 235,
+            "needsResync": false,
+            "percents": {
+              "player_1796232636682_8biqbc": 0,
+              "player_1796232636686_lhosjl": 3.7800000000000002
+            },
+            "positions": {
+              "player_1796232636682_8biqbc": {
+                "x": 866.0408801463384,
+                "y": 472
+              },
+              "player_1796232636686_lhosjl": {
+                "x": 870.8933781175803,
+                "y": 472
+              }
+            }
+          },
+          "held": 0,
+          "sent": [
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 204,
+              "seq": 205,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 204,
+                "seq": 205
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 205,
+              "seq": 206,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 205,
+                "seq": 206
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 206,
+              "seq": 207,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 206,
+                "seq": 207
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 207,
+              "seq": 208,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 207,
+                "seq": 208
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 208,
+              "seq": 209,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 208,
+                "seq": 209
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 209,
+              "seq": 210,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 209,
+                "seq": 210
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 210,
+              "seq": 211,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 210,
+                "seq": 211
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 211,
+              "seq": 212,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 211,
+                "seq": 212
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 212,
+              "seq": 213,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 212,
+                "seq": 213
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 213,
+              "seq": 214,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 213,
+                "seq": 214
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 214,
+              "seq": 215,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 214,
+                "seq": 215
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 215,
+              "seq": 216,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 215,
+                "seq": 216
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 216,
+              "seq": 217,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 216,
+                "seq": 217
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 217,
+              "seq": 218,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 217,
+                "seq": 218
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 218,
+              "seq": 219,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 218,
+                "seq": 219
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 219,
+              "seq": 220,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 219,
+                "seq": 220
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 220,
+              "seq": 221,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 220,
+                "seq": 221
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 221,
+              "seq": 222,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 221,
+                "seq": 222
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 222,
+              "seq": 223,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 222,
+                "seq": 223
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 223,
+              "seq": 224,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 223,
+                "seq": 224
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 224,
+              "seq": 225,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 224,
+                "seq": 225
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 225,
+              "seq": 226,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 225,
+                "seq": 226
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 226,
+              "seq": 227,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 226,
+                "seq": 227
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 227,
+              "seq": 228,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 227,
+                "seq": 228
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 228,
+              "seq": 229,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 228,
+                "seq": 229
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 229,
+              "seq": 230,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 229,
+                "seq": 230
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 230,
+              "seq": 231,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 230,
+                "seq": 231
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 231,
+              "seq": 232,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 231,
+                "seq": 232
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 232,
+              "seq": 233,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 232,
+                "seq": 233
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 233,
+              "seq": 234,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 233,
+                "seq": 234
+              }
+            }
+          ],
+          "events": [
+            {
+              "phase": "countdown"
+            },
+            {
+              "phase": "match"
+            },
+            {
+              "paused": true
+            },
+            {
+              "paused": false
+            },
+            {
+              "paused": true
+            },
+            {
+              "paused": false
+            }
+          ]
+        }
+      },
+      {
+        "name": "credentialed reconnect",
+        "summary": {
+          "rendered": {
+            "players": {
+              "player_1796232636682_8biqbc": {
+                "x": 866.0408801463384,
+                "y": 472,
+                "percent": 0,
+                "stocks": 3
+              },
+              "player_1796232636686_lhosjl": {
+                "x": 870.893715325508,
+                "y": 472,
+                "percent": 3.7800000000000002,
+                "stocks": 3
+              }
+            },
+            "phase": "match"
+          },
+          "renderFrames": 238,
+          "hitCount": 1,
+          "id": "player_1796232636682_8biqbc",
+          "room": "MXLZ9Z",
+          "paused": false,
+          "snapshotPhase": "match",
+          "winnerId": null,
+          "stocks": {
+            "player_1796232636682_8biqbc": 3,
+            "player_1796232636686_lhosjl": 3
+          },
+          "mode": "canonical",
+          "epoch": "2e8632e5-2cad-4f63-9ce8-ce4abed89632",
+          "tick": 231,
+          "x": 866.0408801463384,
+          "shadow": {
+            "commands": 222,
+            "inputReplays": 2641,
+            "authorities": 34,
+            "authorityReuses": 30,
+            "predictedMatches": 0,
+            "predictedMismatches": 0,
+            "anchorBytes": 226706,
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "pacingWaits": 0,
+            "unissuedSlots": 4,
+            "remoteRecovery": {
+              "drops": 0,
+              "contacts": 0,
+              "aborts": 0,
+              "maxLag": 0,
+              "historicalProximityAborts": 0,
+              "tick": 238
+            },
+            "inputTransit": {
+              "lead": 6,
+              "observations": 0,
+              "adjustments": 0,
+              "maxLead": 8,
+              "activeLead": 6,
+              "adaptive": true
+            },
+            "checkpointDiagnostics": false,
+            "commandRetry": {
+              "retried": 7,
+              "hedged": 7,
+              "exhausted": 0,
+              "expired": 0,
+              "untracked": 0,
+              "pending": 1
+            },
+            "mismatches": [],
+            "tick": 238,
+            "needsResync": false,
+            "percents": {
+              "player_1796232636682_8biqbc": 0,
+              "player_1796232636686_lhosjl": 3.7800000000000002
+            },
+            "positions": {
+              "player_1796232636682_8biqbc": {
+                "x": 866.0408801463384,
+                "y": 472
+              },
+              "player_1796232636686_lhosjl": {
+                "x": 870.893715325508,
+                "y": 472
+              }
+            }
+          },
+          "held": 0,
+          "sent": [
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 206,
+              "seq": 207,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 206,
+                "seq": 207
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 207,
+              "seq": 208,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 207,
+                "seq": 208
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 208,
+              "seq": 209,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 208,
+                "seq": 209
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 209,
+              "seq": 210,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 209,
+                "seq": 210
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 210,
+              "seq": 211,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 210,
+                "seq": 211
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 211,
+              "seq": 212,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 211,
+                "seq": 212
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 212,
+              "seq": 213,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 212,
+                "seq": 213
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 213,
+              "seq": 214,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 213,
+                "seq": 214
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 214,
+              "seq": 215,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 214,
+                "seq": 215
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 215,
+              "seq": 216,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 215,
+                "seq": 216
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 216,
+              "seq": 217,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 216,
+                "seq": 217
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 217,
+              "seq": 218,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 217,
+                "seq": 218
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 218,
+              "seq": 219,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 218,
+                "seq": 219
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 219,
+              "seq": 220,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 219,
+                "seq": 220
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 220,
+              "seq": 221,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 220,
+                "seq": 221
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 221,
+              "seq": 222,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 221,
+                "seq": 222
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 222,
+              "seq": 223,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 222,
+                "seq": 223
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 223,
+              "seq": 224,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 223,
+                "seq": 224
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 224,
+              "seq": 225,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 224,
+                "seq": 225
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 225,
+              "seq": 226,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 225,
+                "seq": 226
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 226,
+              "seq": 227,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 226,
+                "seq": 227
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 227,
+              "seq": 228,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 227,
+                "seq": 228
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 228,
+              "seq": 229,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 228,
+                "seq": 229
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 229,
+              "seq": 230,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 229,
+                "seq": 230
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 230,
+              "seq": 231,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 230,
+                "seq": 231
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 231,
+              "seq": 232,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 231,
+                "seq": 232
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 232,
+              "seq": 233,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 232,
+                "seq": 233
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 233,
+              "seq": 234,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 233,
+                "seq": 234
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 234,
+              "seq": 235,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 234,
+                "seq": 235
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636682_8biqbc",
+              "tick": 235,
+              "seq": 236,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636682_8biqbc",
+                "tick": 235,
+                "seq": 236
+              }
+            }
+          ],
+          "events": [
+            {
+              "phase": "countdown"
+            },
+            {
+              "phase": "match"
+            },
+            {
+              "paused": true
+            },
+            {
+              "paused": false
+            },
+            {
+              "paused": true
+            },
+            {
+              "paused": false
+            },
+            {
+              "phase": "match"
+            },
+            {
+              "paused": true
+            },
+            {
+              "paused": false
+            }
+          ]
+        }
+      },
+      {
+        "name": "settled result survives disposal",
+        "summary": {
+          "rendered": {
+            "players": {
+              "player_1796232636682_8biqbc": {
+                "x": 866.0408801463384,
+                "y": 472,
+                "percent": 0,
+                "stocks": 3
+              },
+              "player_1796232636686_lhosjl": {
+                "x": 870.893715325508,
+                "y": 472,
+                "percent": 3.7800000000000002,
+                "stocks": 3
+              }
+            },
+            "phase": "match"
+          },
+          "renderFrames": 238,
+          "hitCount": 1,
+          "id": "player_1796232636686_lhosjl",
+          "room": "MXLZ9Z",
+          "paused": false,
+          "snapshotPhase": "result",
+          "winnerId": "player_1796232636686_lhosjl",
+          "stocks": {
+            "player_1796232636682_8biqbc": 0,
+            "player_1796232636686_lhosjl": 3
+          },
+          "mode": "legacy",
+          "tick": 232,
+          "seq": 247,
+          "x": 870.8923950040884,
+          "shadow": {
+            "commands": 222,
+            "inputReplays": 2655,
+            "authorities": 34,
+            "authorityReuses": 30,
+            "predictedMatches": 0,
+            "predictedMismatches": 0,
+            "anchorBytes": 226706,
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "pacingWaits": 0,
+            "unissuedSlots": 4,
+            "remoteRecovery": {
+              "drops": 0,
+              "contacts": 0,
+              "aborts": 0,
+              "maxLag": 0,
+              "historicalProximityAborts": 0,
+              "tick": 238
+            },
+            "inputTransit": {
+              "lead": 6,
+              "observations": 0,
+              "adjustments": 0,
+              "maxLead": 8,
+              "activeLead": 6,
+              "adaptive": true
+            },
+            "checkpointDiagnostics": false,
+            "commandRetry": {
+              "retried": 0,
+              "hedged": 0,
+              "exhausted": 0,
+              "expired": 0,
+              "untracked": 0,
+              "pending": 0
+            },
+            "mismatches": []
+          },
+          "held": 0,
+          "sent": [
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636686_lhosjl",
+              "tick": 207,
+              "seq": 208,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636686_lhosjl",
+                "tick": 207,
+                "seq": 208
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636686_lhosjl",
+              "tick": 208,
+              "seq": 209,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636686_lhosjl",
+                "tick": 208,
+                "seq": 209
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636686_lhosjl",
+              "tick": 209,
+              "seq": 210,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636686_lhosjl",
+                "tick": 209,
+                "seq": 210
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636686_lhosjl",
+              "tick": 210,
+              "seq": 211,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636686_lhosjl",
+                "tick": 210,
+                "seq": 211
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636686_lhosjl",
+              "tick": 211,
+              "seq": 212,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636686_lhosjl",
+                "tick": 211,
+                "seq": 212
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636686_lhosjl",
+              "tick": 212,
+              "seq": 213,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636686_lhosjl",
+                "tick": 212,
+                "seq": 213
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636686_lhosjl",
+              "tick": 213,
+              "seq": 214,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636686_lhosjl",
+                "tick": 213,
+                "seq": 214
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636686_lhosjl",
+              "tick": 214,
+              "seq": 215,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636686_lhosjl",
+                "tick": 214,
+                "seq": 215
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636686_lhosjl",
+              "tick": 215,
+              "seq": 216,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636686_lhosjl",
+                "tick": 215,
+                "seq": 216
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636686_lhosjl",
+              "tick": 216,
+              "seq": 217,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636686_lhosjl",
+                "tick": 216,
+                "seq": 217
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636686_lhosjl",
+              "tick": 217,
+              "seq": 218,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636686_lhosjl",
+                "tick": 217,
+                "seq": 218
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636686_lhosjl",
+              "tick": 218,
+              "seq": 219,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636686_lhosjl",
+                "tick": 218,
+                "seq": 219
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636686_lhosjl",
+              "tick": 219,
+              "seq": 220,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636686_lhosjl",
+                "tick": 219,
+                "seq": 220
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636686_lhosjl",
+              "tick": 220,
+              "seq": 221,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636686_lhosjl",
+                "tick": 220,
+                "seq": 221
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636686_lhosjl",
+              "tick": 221,
+              "seq": 222,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636686_lhosjl",
+                "tick": 221,
+                "seq": 222
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636686_lhosjl",
+              "tick": 222,
+              "seq": 223,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636686_lhosjl",
+                "tick": 222,
+                "seq": 223
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636686_lhosjl",
+              "tick": 223,
+              "seq": 224,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636686_lhosjl",
+                "tick": 223,
+                "seq": 224
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636686_lhosjl",
+              "tick": 224,
+              "seq": 225,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636686_lhosjl",
+                "tick": 224,
+                "seq": 225
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636686_lhosjl",
+              "tick": 225,
+              "seq": 226,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636686_lhosjl",
+                "tick": 225,
+                "seq": 226
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636686_lhosjl",
+              "tick": 226,
+              "seq": 227,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636686_lhosjl",
+                "tick": 226,
+                "seq": 227
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636686_lhosjl",
+              "tick": 227,
+              "seq": 228,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636686_lhosjl",
+                "tick": 227,
+                "seq": 228
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636686_lhosjl",
+              "tick": 228,
+              "seq": 229,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636686_lhosjl",
+                "tick": 228,
+                "seq": 229
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636686_lhosjl",
+              "tick": 229,
+              "seq": 230,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636686_lhosjl",
+                "tick": 229,
+                "seq": 230
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636686_lhosjl",
+              "tick": 230,
+              "seq": 231,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636686_lhosjl",
+                "tick": 230,
+                "seq": 231
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636686_lhosjl",
+              "tick": 231,
+              "seq": 232,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636686_lhosjl",
+                "tick": 231,
+                "seq": 232
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636686_lhosjl",
+              "tick": 232,
+              "seq": 233,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636686_lhosjl",
+                "tick": 232,
+                "seq": 233
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636686_lhosjl",
+              "tick": 233,
+              "seq": 234,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636686_lhosjl",
+                "tick": 233,
+                "seq": 234
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636686_lhosjl",
+              "tick": 234,
+              "seq": 235,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636686_lhosjl",
+                "tick": 234,
+                "seq": 235
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636686_lhosjl",
+              "tick": 235,
+              "seq": 236,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636686_lhosjl",
+                "tick": 235,
+                "seq": 236
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "f013c9f3-42cb-4543-af1e-9d6e644f4c1b",
+              "playerId": "player_1796232636686_lhosjl",
+              "tick": 236,
+              "seq": 237,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232636686_lhosjl",
+                "tick": 236,
+                "seq": 237
+              }
+            }
+          ],
+          "events": [
+            {
+              "phase": "countdown"
+            },
+            {
+              "phase": "match"
+            },
+            {
+              "paused": true
+            },
+            {
+              "paused": false
+            },
+            {
+              "paused": true
+            },
+            {
+              "paused": false
+            },
+            {
+              "paused": true
+            },
+            {
+              "paused": false
+            },
+            {
+              "phase": "result"
+            }
+          ]
+        }
+      },
+      {
+        "name": "paused forfeit retains raw final fallback",
+        "summary": {
+          "rendered": {
+            "players": {
+              "player_1796232645869_ihsmv6": {
+                "x": 415,
+                "y": 472,
+                "percent": 0,
+                "stocks": 3
+              },
+              "player_1796232645871_5uz6ma": {
+                "x": 865,
+                "y": 472,
+                "percent": 0,
+                "stocks": 3
+              }
+            },
+            "phase": "match"
+          },
+          "renderFrames": 35,
+          "hitCount": 0,
+          "id": "player_1796232645871_5uz6ma",
+          "room": "UBXRKT",
+          "paused": false,
+          "snapshotPhase": "result",
+          "winnerId": "player_1796232645871_5uz6ma",
+          "stocks": {
+            "player_1796232645869_ihsmv6": 0,
+            "player_1796232645871_5uz6ma": 3
+          },
+          "mode": "legacy",
+          "tick": 31,
+          "seq": 32,
+          "x": 865,
+          "shadow": {
+            "commands": 22,
+            "inputReplays": 226,
+            "authorities": 3,
+            "authorityReuses": 2,
+            "predictedMatches": 0,
+            "predictedMismatches": 0,
+            "anchorBytes": 19006,
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "pacingWaits": 0,
+            "unissuedSlots": 3,
+            "remoteRecovery": {
+              "drops": 0,
+              "contacts": 0,
+              "aborts": 0,
+              "maxLag": 0,
+              "historicalProximityAborts": 0,
+              "tick": 40
+            },
+            "inputTransit": {
+              "lead": 6,
+              "observations": 0,
+              "adjustments": 0,
+              "maxLead": 8,
+              "activeLead": 6,
+              "adaptive": true
+            },
+            "checkpointDiagnostics": false,
+            "commandRetry": {
+              "retried": 0,
+              "hedged": 0,
+              "exhausted": 0,
+              "expired": 0,
+              "untracked": 0,
+              "pending": 0
+            },
+            "mismatches": []
+          },
+          "held": 0,
+          "sent": [
+            {
+              "version": 2,
+              "epoch": "b1c36d14-106f-454e-a900-404bbfbe2f33",
+              "playerId": "player_1796232645871_5uz6ma",
+              "tick": 8,
+              "seq": 9,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232645871_5uz6ma",
+                "tick": 8,
+                "seq": 9
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "b1c36d14-106f-454e-a900-404bbfbe2f33",
+              "playerId": "player_1796232645871_5uz6ma",
+              "tick": 9,
+              "seq": 10,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232645871_5uz6ma",
+                "tick": 9,
+                "seq": 10
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "b1c36d14-106f-454e-a900-404bbfbe2f33",
+              "playerId": "player_1796232645871_5uz6ma",
+              "tick": 10,
+              "seq": 11,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232645871_5uz6ma",
+                "tick": 10,
+                "seq": 11
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "b1c36d14-106f-454e-a900-404bbfbe2f33",
+              "playerId": "player_1796232645871_5uz6ma",
+              "tick": 11,
+              "seq": 12,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232645871_5uz6ma",
+                "tick": 11,
+                "seq": 12
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "b1c36d14-106f-454e-a900-404bbfbe2f33",
+              "playerId": "player_1796232645871_5uz6ma",
+              "tick": 12,
+              "seq": 13,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232645871_5uz6ma",
+                "tick": 12,
+                "seq": 13
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "b1c36d14-106f-454e-a900-404bbfbe2f33",
+              "playerId": "player_1796232645871_5uz6ma",
+              "tick": 13,
+              "seq": 14,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232645871_5uz6ma",
+                "tick": 13,
+                "seq": 14
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "b1c36d14-106f-454e-a900-404bbfbe2f33",
+              "playerId": "player_1796232645871_5uz6ma",
+              "tick": 14,
+              "seq": 15,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232645871_5uz6ma",
+                "tick": 14,
+                "seq": 15
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "b1c36d14-106f-454e-a900-404bbfbe2f33",
+              "playerId": "player_1796232645871_5uz6ma",
+              "tick": 15,
+              "seq": 16,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232645871_5uz6ma",
+                "tick": 15,
+                "seq": 16
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "b1c36d14-106f-454e-a900-404bbfbe2f33",
+              "playerId": "player_1796232645871_5uz6ma",
+              "tick": 16,
+              "seq": 17,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232645871_5uz6ma",
+                "tick": 16,
+                "seq": 17
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "b1c36d14-106f-454e-a900-404bbfbe2f33",
+              "playerId": "player_1796232645871_5uz6ma",
+              "tick": 17,
+              "seq": 18,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232645871_5uz6ma",
+                "tick": 17,
+                "seq": 18
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "b1c36d14-106f-454e-a900-404bbfbe2f33",
+              "playerId": "player_1796232645871_5uz6ma",
+              "tick": 18,
+              "seq": 19,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232645871_5uz6ma",
+                "tick": 18,
+                "seq": 19
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "b1c36d14-106f-454e-a900-404bbfbe2f33",
+              "playerId": "player_1796232645871_5uz6ma",
+              "tick": 19,
+              "seq": 20,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232645871_5uz6ma",
+                "tick": 19,
+                "seq": 20
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "b1c36d14-106f-454e-a900-404bbfbe2f33",
+              "playerId": "player_1796232645871_5uz6ma",
+              "tick": 20,
+              "seq": 21,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232645871_5uz6ma",
+                "tick": 20,
+                "seq": 21
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "b1c36d14-106f-454e-a900-404bbfbe2f33",
+              "playerId": "player_1796232645871_5uz6ma",
+              "tick": 21,
+              "seq": 22,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232645871_5uz6ma",
+                "tick": 21,
+                "seq": 22
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "b1c36d14-106f-454e-a900-404bbfbe2f33",
+              "playerId": "player_1796232645871_5uz6ma",
+              "tick": 22,
+              "seq": 23,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232645871_5uz6ma",
+                "tick": 22,
+                "seq": 23
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "b1c36d14-106f-454e-a900-404bbfbe2f33",
+              "playerId": "player_1796232645871_5uz6ma",
+              "tick": 23,
+              "seq": 24,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232645871_5uz6ma",
+                "tick": 23,
+                "seq": 24
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "b1c36d14-106f-454e-a900-404bbfbe2f33",
+              "playerId": "player_1796232645871_5uz6ma",
+              "tick": 24,
+              "seq": 25,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232645871_5uz6ma",
+                "tick": 24,
+                "seq": 25
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "b1c36d14-106f-454e-a900-404bbfbe2f33",
+              "playerId": "player_1796232645871_5uz6ma",
+              "tick": 25,
+              "seq": 26,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232645871_5uz6ma",
+                "tick": 25,
+                "seq": 26
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "b1c36d14-106f-454e-a900-404bbfbe2f33",
+              "playerId": "player_1796232645871_5uz6ma",
+              "tick": 26,
+              "seq": 27,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232645871_5uz6ma",
+                "tick": 26,
+                "seq": 27
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "b1c36d14-106f-454e-a900-404bbfbe2f33",
+              "playerId": "player_1796232645871_5uz6ma",
+              "tick": 27,
+              "seq": 28,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232645871_5uz6ma",
+                "tick": 27,
+                "seq": 28
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "b1c36d14-106f-454e-a900-404bbfbe2f33",
+              "playerId": "player_1796232645871_5uz6ma",
+              "tick": 28,
+              "seq": 29,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232645871_5uz6ma",
+                "tick": 28,
+                "seq": 29
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "b1c36d14-106f-454e-a900-404bbfbe2f33",
+              "playerId": "player_1796232645871_5uz6ma",
+              "tick": 29,
+              "seq": 30,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232645871_5uz6ma",
+                "tick": 29,
+                "seq": 30
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "b1c36d14-106f-454e-a900-404bbfbe2f33",
+              "playerId": "player_1796232645871_5uz6ma",
+              "tick": 30,
+              "seq": 31,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232645871_5uz6ma",
+                "tick": 30,
+                "seq": 31
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "b1c36d14-106f-454e-a900-404bbfbe2f33",
+              "playerId": "player_1796232645871_5uz6ma",
+              "tick": 31,
+              "seq": 32,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232645871_5uz6ma",
+                "tick": 31,
+                "seq": 32
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "b1c36d14-106f-454e-a900-404bbfbe2f33",
+              "playerId": "player_1796232645871_5uz6ma",
+              "tick": 32,
+              "seq": 33,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232645871_5uz6ma",
+                "tick": 32,
+                "seq": 33
+              }
+            },
+            {
+              "version": 2,
+              "epoch": "b1c36d14-106f-454e-a900-404bbfbe2f33",
+              "playerId": "player_1796232645871_5uz6ma",
+              "tick": 33,
+              "seq": 34,
+              "input": {
+                "faceAttackHeld": false,
+                "rightStickHeld": false,
+                "held": 0,
+                "pressed": 0,
+                "released": 0,
+                "playerId": "player_1796232645871_5uz6ma",
+                "tick": 33,
+                "seq": 34
+              }
+            }
+          ],
+          "events": [
+            {
+              "phase": "countdown"
+            },
+            {
+              "phase": "match"
+            },
+            {
+              "paused": true
+            },
+            {
+              "paused": false
+            },
+            {
+              "paused": true
+            },
+            {
+              "phase": "result"
+            }
+          ]
+        }
+      },
+      {
+        "name": "mixed-capability timeout falls back to legacy",
+        "summaries": [
+          {
+            "rendered": {
+              "players": {
+                "player_1796232651637_curwkr": {
+                  "x": 415,
+                  "y": 459.15,
+                  "percent": 0,
+                  "stocks": 3
+                },
+                "player_1796232651640_f3j7d3": {
+                  "x": 865,
+                  "y": 414.1491999702453,
+                  "percent": 0,
+                  "stocks": 3
+                }
+              },
+              "phase": "match"
+            },
+            "renderFrames": 130,
+            "hitCount": 0,
+            "id": "player_1796232651637_curwkr",
+            "room": "F5H4WN",
+            "paused": false,
+            "snapshotPhase": "match",
+            "winnerId": null,
+            "stocks": {
+              "player_1796232651637_curwkr": 3,
+              "player_1796232651640_f3j7d3": 3
+            },
+            "mode": "legacy",
+            "tick": 12,
+            "seq": 17,
+            "x": 415,
+            "shadow": {
+              "commands": 0,
+              "inputReplays": 0,
+              "authorities": 0,
+              "authorityReuses": 0,
+              "predictedMatches": 0,
+              "predictedMismatches": 0,
+              "anchorBytes": 0,
+              "resyncs": 0,
+              "hardRecoveries": 0,
+              "pacingWaits": 0,
+              "unissuedSlots": 0,
+              "remoteRecovery": {
+                "drops": 0,
+                "contacts": 0,
+                "aborts": 0,
+                "maxLag": 0,
+                "historicalProximityAborts": 0,
+                "tick": 4
+              },
+              "inputTransit": {
+                "lead": 6,
+                "observations": 0,
+                "adjustments": 0,
+                "maxLead": 8,
+                "activeLead": 6,
+                "adaptive": true
+              },
+              "checkpointDiagnostics": false,
+              "commandRetry": {
+                "retried": 0,
+                "hedged": 0,
+                "exhausted": 0,
+                "expired": 0,
+                "untracked": 0,
+                "pending": 0
+              },
+              "mismatches": []
+            },
+            "held": 0,
+            "sent": [],
+            "events": [
+              {
+                "phase": "countdown"
+              },
+              {
+                "phase": "match"
+              },
+              {
+                "paused": true
+              },
+              {
+                "paused": false
+              }
+            ]
+          },
+          {
+            "rendered": {
+              "players": {
+                "player_1796232651637_curwkr": {
+                  "x": 415,
+                  "y": 414.1491999702453,
+                  "percent": 0,
+                  "stocks": 3
+                },
+                "player_1796232651640_f3j7d3": {
+                  "x": 865,
+                  "y": 459.15,
+                  "percent": 0,
+                  "stocks": 3
+                }
+              },
+              "phase": "match"
+            },
+            "renderFrames": 10,
+            "hitCount": 0,
+            "id": "player_1796232651640_f3j7d3",
+            "room": "F5H4WN",
+            "paused": false,
+            "snapshotPhase": "match",
+            "winnerId": null,
+            "stocks": {
+              "player_1796232651637_curwkr": 3,
+              "player_1796232651640_f3j7d3": 3
+            },
+            "mode": "legacy",
+            "tick": 12,
+            "seq": 12,
+            "x": 865,
+            "held": 0,
+            "sent": [],
+            "events": [
+              {
+                "phase": "countdown"
+              },
+              {
+                "phase": "match"
+              },
+              {
+                "paused": true
+              },
+              {
+                "paused": false
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "upstreamDelayMs": 120,
+    "commandDelayMs": 120,
+    "authorityDelayMs": 200,
+    "browser": "158.0.8127.37",
+    "passed": true
+  },
+  "landingException": {
+    "step": 38.85000000000002,
+    "previous": {
+      "time": 13322.800000071526,
+      "head": 488,
+      "source": 478,
+      "fraction": 0,
+      "y": 433.15,
+      "grounded": false,
+      "state": "AIRBORNE",
+      "clip": "air_fall_loop"
+    },
+    "current": {
+      "time": 13339.5,
+      "head": 490,
+      "source": 481,
+      "fraction": 0,
+      "y": 472,
+      "grounded": true,
+      "state": "AIRBORNE",
+      "clip": "land_heavy"
+    }
+  },
+  "excludedAttempts": [
+    {
+      "trial": "2p initial",
+      "reason": "Vite audio stage1.mp3 EPERM before combat. Log retained at test-results-recovery-polish/2p.log. Retest succeeded; original is not a product pass."
+    },
+    {
+      "trial": "preview setup",
+      "reason": "Aliased engine snapshots, then insufficient DOWN hold produced no valid drop. Assertions now require one real drop; excluded from comparisons."
+    }
+  ],
+  "limits": [
+    "Close approach intentionally snaps to live state; offline candidate step98.15 versus97.5 discrete reference.",
+    "Live two/four-client landing step38.85 remains when head advances2 and historical cursor advances3 across landing.",
+    "Offline25.35 to20 improvement does not establish consistent live improvement; no simultaneous baseline comparison.",
+    "Expired local hitlag is never restarted; remote-only safe history and adjacent locomotion positions are presentation only.",
+    "Linux/WAN, full-roster/3-player, wider jitter and controlled staging remain open."
+  ]
+}

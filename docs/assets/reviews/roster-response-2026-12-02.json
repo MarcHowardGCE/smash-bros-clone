@@ -1,0 +1,5353 @@
+{
+  "date": "2026-12-02",
+  "productionChanged": false,
+  "method": "Actual LocalMatch vs canonical GameClient with native keyboard and shipped Pixi artwork. Equivalent per-seat browser/render load; no main menu/camera/HUD/audio. Ordered packet/probe/ack jitter and asymmetric uplinks. Loopback injection is not WAN or scanout latency.",
+  "roster": [
+    "all-rounder",
+    "abe-lincoln",
+    "swift",
+    "moonshine",
+    "hulk-hoagie",
+    "mr-wrong",
+    "loopy",
+    "mrs-tasselbottom",
+    "zane-corvo",
+    "velvet-reply"
+  ],
+  "seeds": [
+    17,
+    83,
+    211,
+    84
+  ],
+  "sizes": [
+    2,
+    3,
+    4
+  ],
+  "browser": "158.0.8127.37",
+  "gpu": [
+    "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  ],
+  "cases": 60,
+  "localCases": 12,
+  "onlineCases": 48,
+  "samples": 1360,
+  "localSamples": 272,
+  "onlineSamples": 1088,
+  "coverageComplete": true,
+  "missing": [],
+  "groups": [
+    {
+      "mode": "local",
+      "action": "Move",
+      "n": 68,
+      "median": 8.200000047683716,
+      "p95": 16.399999856948853,
+      "max": 16.5
+    },
+    {
+      "mode": "local",
+      "action": "Attack",
+      "n": 68,
+      "median": 9.200000047683716,
+      "p95": 17.40000009536743,
+      "max": 18.700000047683716
+    },
+    {
+      "mode": "local",
+      "action": "Shield",
+      "n": 68,
+      "median": 10.200000047683716,
+      "p95": 16.40000009536743,
+      "max": 16.600000143051147
+    },
+    {
+      "mode": "local",
+      "action": "Jump",
+      "n": 68,
+      "median": 9.200000047683716,
+      "p95": 16.299999952316284,
+      "max": 16.799999952316284
+    },
+    {
+      "mode": "online",
+      "action": "Move",
+      "n": 272,
+      "median": 8.5,
+      "p95": 18.799999952316284,
+      "max": 51.299999952316284
+    },
+    {
+      "mode": "online",
+      "action": "Attack",
+      "n": 272,
+      "median": 10,
+      "p95": 19.90000009536743,
+      "max": 38.39999985694885
+    },
+    {
+      "mode": "online",
+      "action": "Shield",
+      "n": 272,
+      "median": 8.400000095367432,
+      "p95": 16.800000190734863,
+      "max": 78.10000014305115
+    },
+    {
+      "mode": "online",
+      "action": "Jump",
+      "n": 272,
+      "median": 9.599999904632568,
+      "p95": 17.100000143051147,
+      "max": 46.299999952316284
+    }
+  ],
+  "bySize": [
+    {
+      "seats": 2,
+      "local": {
+        "n": 80,
+        "median": 10.199999809265137,
+        "p95": 16.5,
+        "max": 17.59999990463257
+      },
+      "online": {
+        "n": 320,
+        "median": 9.5,
+        "p95": 17,
+        "max": 46.299999952316284
+      }
+    },
+    {
+      "seats": 3,
+      "local": {
+        "n": 96,
+        "median": 9.200000047683716,
+        "p95": 16.40000009536743,
+        "max": 17.40000009536743
+      },
+      "online": {
+        "n": 384,
+        "median": 8.5,
+        "p95": 17.09999990463257,
+        "max": 44.60000014305115
+      }
+    },
+    {
+      "seats": 4,
+      "local": {
+        "n": 96,
+        "median": 8,
+        "p95": 15.799999952316284,
+        "max": 18.700000047683716
+      },
+      "online": {
+        "n": 384,
+        "median": 9.099999904632568,
+        "p95": 20.09999990463257,
+        "max": 78.10000014305115
+      }
+    }
+  ],
+  "perFighter": [
+    {
+      "character": "all-rounder",
+      "local": {
+        "n": 40,
+        "median": 9.799999952316284,
+        "p95": 16.5,
+        "max": 17.40000009536743
+      },
+      "online": {
+        "n": 160,
+        "median": 8.600000143051147,
+        "p95": 16.899999856948853,
+        "max": 36
+      },
+      "worstMedianDelta": 9.300000190734863
+    },
+    {
+      "character": "abe-lincoln",
+      "local": {
+        "n": 40,
+        "median": 9.899999856948853,
+        "p95": 16.200000047683716,
+        "max": 16.5
+      },
+      "online": {
+        "n": 160,
+        "median": 8.599999904632568,
+        "p95": 16.899999856948853,
+        "max": 30.799999952316284
+      },
+      "worstMedianDelta": 9.599999904632568
+    },
+    {
+      "character": "swift",
+      "local": {
+        "n": 24,
+        "median": 7,
+        "p95": 16.09999990463257,
+        "max": 16.600000143051147
+      },
+      "online": {
+        "n": 96,
+        "median": 8.900000095367432,
+        "p95": 16.899999856948853,
+        "max": 30.399999856948853
+      },
+      "worstMedianDelta": 11.000000238418579
+    },
+    {
+      "character": "moonshine",
+      "local": {
+        "n": 24,
+        "median": 7.299999952316284,
+        "p95": 16.399999856948853,
+        "max": 16.399999856948853
+      },
+      "online": {
+        "n": 96,
+        "median": 9,
+        "p95": 16,
+        "max": 30.399999856948853
+      },
+      "worstMedianDelta": 10.200000047683716
+    },
+    {
+      "character": "hulk-hoagie",
+      "local": {
+        "n": 24,
+        "median": 10,
+        "p95": 16.299999952316284,
+        "max": 16.5
+      },
+      "online": {
+        "n": 96,
+        "median": 8.900000095367432,
+        "p95": 17.100000143051147,
+        "max": 34.40000009536743
+      },
+      "worstMedianDelta": 10.899999618530273
+    },
+    {
+      "character": "mr-wrong",
+      "local": {
+        "n": 24,
+        "median": 11.299999952316284,
+        "p95": 16.399999856948853,
+        "max": 18.700000047683716
+      },
+      "online": {
+        "n": 96,
+        "median": 9.700000047683716,
+        "p95": 18.200000047683716,
+        "max": 78.10000014305115
+      },
+      "worstMedianDelta": 14.099999904632568
+    },
+    {
+      "character": "loopy",
+      "local": {
+        "n": 24,
+        "median": 9.200000047683716,
+        "p95": 16.5,
+        "max": 16.799999952316284
+      },
+      "online": {
+        "n": 96,
+        "median": 9.599999904632568,
+        "p95": 22.40000009536743,
+        "max": 51.299999952316284
+      },
+      "worstMedianDelta": 14.5
+    },
+    {
+      "character": "mrs-tasselbottom",
+      "local": {
+        "n": 24,
+        "median": 10.099999904632568,
+        "p95": 17.59999990463257,
+        "max": 18.40000009536743
+      },
+      "online": {
+        "n": 96,
+        "median": 9.599999904632568,
+        "p95": 22.299999952316284,
+        "max": 35.09999990463257
+      },
+      "worstMedianDelta": 13.400000095367432
+    },
+    {
+      "character": "zane-corvo",
+      "local": {
+        "n": 24,
+        "median": 8.200000047683716,
+        "p95": 15.299999952316284,
+        "max": 15.899999856948853
+      },
+      "online": {
+        "n": 96,
+        "median": 10.100000143051147,
+        "p95": 22.799999952316284,
+        "max": 46.299999952316284
+      },
+      "worstMedianDelta": 25.40000009536743
+    },
+    {
+      "character": "velvet-reply",
+      "local": {
+        "n": 24,
+        "median": 9.700000047683716,
+        "p95": 16,
+        "max": 16.5
+      },
+      "online": {
+        "n": 96,
+        "median": 9.700000047683716,
+        "p95": 18.59999990463257,
+        "max": 30.09999990463257
+      },
+      "worstMedianDelta": 14.099999904632568
+    }
+  ],
+  "comparisons": [
+    {
+      "seats": 2,
+      "character": "all-rounder",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.5,
+      "onlineMedian": 4.400000095367432,
+      "deltaMedian": -12.099999904632568
+    },
+    {
+      "seats": 2,
+      "character": "all-rounder",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 1.2000000476837158,
+      "onlineMedian": 8.600000143051147,
+      "deltaMedian": 7.400000095367432
+    },
+    {
+      "seats": 2,
+      "character": "all-rounder",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 11.700000047683716,
+      "onlineMedian": 11.200000047683716,
+      "deltaMedian": -0.5
+    },
+    {
+      "seats": 2,
+      "character": "all-rounder",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 12.799999952316284,
+      "onlineMedian": 10.200000047683716,
+      "deltaMedian": -2.5999999046325684
+    },
+    {
+      "seats": 2,
+      "character": "all-rounder",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 2.0999999046325684,
+      "onlineMedian": 11.400000095367432,
+      "deltaMedian": 9.300000190734863
+    },
+    {
+      "seats": 2,
+      "character": "all-rounder",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 12.5,
+      "onlineMedian": 15.699999809265137,
+      "deltaMedian": 3.1999998092651367
+    },
+    {
+      "seats": 2,
+      "character": "all-rounder",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 9.900000095367432,
+      "onlineMedian": 9.300000190734863,
+      "deltaMedian": -0.5999999046325684
+    },
+    {
+      "seats": 2,
+      "character": "all-rounder",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 14.099999904632568,
+      "onlineMedian": 7.799999952316284,
+      "deltaMedian": -6.299999952316284
+    },
+    {
+      "seats": 2,
+      "character": "abe-lincoln",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.200000047683716,
+      "onlineMedian": 2.5,
+      "deltaMedian": -13.700000047683716
+    },
+    {
+      "seats": 2,
+      "character": "abe-lincoln",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 1.2000000476837158,
+      "onlineMedian": 10.799999952316284,
+      "deltaMedian": 9.599999904632568
+    },
+    {
+      "seats": 2,
+      "character": "abe-lincoln",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 12,
+      "onlineMedian": 11.200000047683716,
+      "deltaMedian": -0.7999999523162842
+    },
+    {
+      "seats": 2,
+      "character": "abe-lincoln",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 12.700000047683716,
+      "onlineMedian": 8.599999904632568,
+      "deltaMedian": -4.1000001430511475
+    },
+    {
+      "seats": 2,
+      "character": "abe-lincoln",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 2.0999999046325684,
+      "onlineMedian": 11.599999904632568,
+      "deltaMedian": 9.5
+    },
+    {
+      "seats": 2,
+      "character": "abe-lincoln",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 12.5,
+      "onlineMedian": 15.399999856948853,
+      "deltaMedian": 2.8999998569488525
+    },
+    {
+      "seats": 2,
+      "character": "abe-lincoln",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.200000047683716,
+      "onlineMedian": 9.400000095367432,
+      "deltaMedian": -0.7999999523162842
+    },
+    {
+      "seats": 2,
+      "character": "abe-lincoln",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 13.799999952316284,
+      "onlineMedian": 7.5,
+      "deltaMedian": -6.299999952316284
+    },
+    {
+      "seats": 2,
+      "character": "swift",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 8.799999952316284,
+      "onlineMedian": 11.900000095367432,
+      "deltaMedian": 3.1000001430511475
+    },
+    {
+      "seats": 2,
+      "character": "swift",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 6.5,
+      "onlineMedian": 13.399999856948853,
+      "deltaMedian": 6.8999998569488525
+    },
+    {
+      "seats": 2,
+      "character": "swift",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 15.299999952316284,
+      "onlineMedian": 9.299999952316284,
+      "deltaMedian": -6
+    },
+    {
+      "seats": 2,
+      "character": "swift",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 1.7000000476837158,
+      "onlineMedian": 11.700000047683716,
+      "deltaMedian": 10
+    },
+    {
+      "seats": 2,
+      "character": "swift",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.199999809265137,
+      "onlineMedian": 4.400000095367432,
+      "deltaMedian": -5.799999713897705
+    },
+    {
+      "seats": 2,
+      "character": "swift",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.799999952316284,
+      "onlineMedian": 8.900000095367432,
+      "deltaMedian": -1.8999998569488525
+    },
+    {
+      "seats": 2,
+      "character": "swift",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 1.3999998569488525,
+      "onlineMedian": 12.400000095367432,
+      "deltaMedian": 11.000000238418579
+    },
+    {
+      "seats": 2,
+      "character": "swift",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 2.5999999046325684,
+      "onlineMedian": 10.299999952316284,
+      "deltaMedian": 7.700000047683716
+    },
+    {
+      "seats": 2,
+      "character": "moonshine",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 8.700000047683716,
+      "onlineMedian": 11.900000095367432,
+      "deltaMedian": 3.200000047683716
+    },
+    {
+      "seats": 2,
+      "character": "moonshine",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 6.5,
+      "onlineMedian": 10.700000047683716,
+      "deltaMedian": 4.200000047683716
+    },
+    {
+      "seats": 2,
+      "character": "moonshine",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 15.400000095367432,
+      "onlineMedian": 10.399999856948853,
+      "deltaMedian": -5.000000238418579
+    },
+    {
+      "seats": 2,
+      "character": "moonshine",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 1.7000000476837158,
+      "onlineMedian": 11.700000047683716,
+      "deltaMedian": 10
+    },
+    {
+      "seats": 2,
+      "character": "moonshine",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.200000047683716,
+      "onlineMedian": 7.200000047683716,
+      "deltaMedian": -3
+    },
+    {
+      "seats": 2,
+      "character": "moonshine",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.799999952316284,
+      "onlineMedian": 9,
+      "deltaMedian": -1.7999999523162842
+    },
+    {
+      "seats": 2,
+      "character": "moonshine",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 1.2999999523162842,
+      "onlineMedian": 11.200000047683716,
+      "deltaMedian": 9.900000095367432
+    },
+    {
+      "seats": 2,
+      "character": "moonshine",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 2.5999999046325684,
+      "onlineMedian": 10.200000047683716,
+      "deltaMedian": 7.6000001430511475
+    },
+    {
+      "seats": 2,
+      "character": "hulk-hoagie",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 6.699999809265137,
+      "onlineMedian": 14.399999856948853,
+      "deltaMedian": 7.700000047683716
+    },
+    {
+      "seats": 2,
+      "character": "hulk-hoagie",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 4.299999952316284,
+      "onlineMedian": 7.599999904632568,
+      "deltaMedian": 3.299999952316284
+    },
+    {
+      "seats": 2,
+      "character": "hulk-hoagie",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.5,
+      "onlineMedian": 9.799999952316284,
+      "deltaMedian": -6.700000047683716
+    },
+    {
+      "seats": 2,
+      "character": "hulk-hoagie",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 5.599999904632568,
+      "onlineMedian": 15.199999809265137,
+      "deltaMedian": 9.599999904632568
+    },
+    {
+      "seats": 2,
+      "character": "hulk-hoagie",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.200000047683716,
+      "onlineMedian": 12.400000095367432,
+      "deltaMedian": -3.799999952316284
+    },
+    {
+      "seats": 2,
+      "character": "hulk-hoagie",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 14.399999856948853,
+      "onlineMedian": 12.200000047683716,
+      "deltaMedian": -2.1999998092651367
+    },
+    {
+      "seats": 2,
+      "character": "hulk-hoagie",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 7.5,
+      "onlineMedian": 11.799999952316284,
+      "deltaMedian": 4.299999952316284
+    },
+    {
+      "seats": 2,
+      "character": "hulk-hoagie",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10,
+      "onlineMedian": 16.5,
+      "deltaMedian": 6.5
+    },
+    {
+      "seats": 2,
+      "character": "mr-wrong",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 6.699999809265137,
+      "onlineMedian": 14.399999856948853,
+      "deltaMedian": 7.700000047683716
+    },
+    {
+      "seats": 2,
+      "character": "mr-wrong",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.200000047683716,
+      "onlineMedian": 13.200000047683716,
+      "deltaMedian": 3
+    },
+    {
+      "seats": 2,
+      "character": "mr-wrong",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.299999952316284,
+      "onlineMedian": 9.700000047683716,
+      "deltaMedian": -6.599999904632568
+    },
+    {
+      "seats": 2,
+      "character": "mr-wrong",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 5.599999904632568,
+      "onlineMedian": 12.399999856948853,
+      "deltaMedian": 6.799999952316284
+    },
+    {
+      "seats": 2,
+      "character": "mr-wrong",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.399999856948853,
+      "onlineMedian": 8.800000190734863,
+      "deltaMedian": -7.599999666213989
+    },
+    {
+      "seats": 2,
+      "character": "mr-wrong",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 14.5,
+      "onlineMedian": 12.099999904632568,
+      "deltaMedian": -2.4000000953674316
+    },
+    {
+      "seats": 2,
+      "character": "mr-wrong",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 7.5,
+      "onlineMedian": 11.700000047683716,
+      "deltaMedian": 4.200000047683716
+    },
+    {
+      "seats": 2,
+      "character": "mr-wrong",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10,
+      "onlineMedian": 8.600000143051147,
+      "deltaMedian": -1.3999998569488525
+    },
+    {
+      "seats": 2,
+      "character": "loopy",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.5,
+      "onlineMedian": 13.200000047683716,
+      "deltaMedian": -3.299999952316284
+    },
+    {
+      "seats": 2,
+      "character": "loopy",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 11.5,
+      "onlineMedian": 13.599999904632568,
+      "deltaMedian": 2.0999999046325684
+    },
+    {
+      "seats": 2,
+      "character": "loopy",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 2,
+      "onlineMedian": 7.900000095367432,
+      "deltaMedian": 5.900000095367432
+    },
+    {
+      "seats": 2,
+      "character": "loopy",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.799999952316284,
+      "onlineMedian": 9.699999809265137,
+      "deltaMedian": -7.1000001430511475
+    },
+    {
+      "seats": 2,
+      "character": "loopy",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 7.400000095367432,
+      "onlineMedian": 7.700000047683716,
+      "deltaMedian": 0.2999999523162842
+    },
+    {
+      "seats": 2,
+      "character": "loopy",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 9,
+      "onlineMedian": 8,
+      "deltaMedian": -1
+    },
+    {
+      "seats": 2,
+      "character": "loopy",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 13.300000190734863,
+      "onlineMedian": 10.399999856948853,
+      "deltaMedian": -2.9000003337860107
+    },
+    {
+      "seats": 2,
+      "character": "loopy",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 1.9000000953674316,
+      "onlineMedian": 10.300000190734863,
+      "deltaMedian": 8.400000095367432
+    },
+    {
+      "seats": 2,
+      "character": "mrs-tasselbottom",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.200000047683716,
+      "onlineMedian": 13.099999904632568,
+      "deltaMedian": -3.1000001430511475
+    },
+    {
+      "seats": 2,
+      "character": "mrs-tasselbottom",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 17.59999990463257,
+      "onlineMedian": 19.40000009536743,
+      "deltaMedian": 1.8000001907348633
+    },
+    {
+      "seats": 2,
+      "character": "mrs-tasselbottom",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 2.1000001430511475,
+      "onlineMedian": 8,
+      "deltaMedian": 5.8999998569488525
+    },
+    {
+      "seats": 2,
+      "character": "mrs-tasselbottom",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.399999856948853,
+      "onlineMedian": 9.599999904632568,
+      "deltaMedian": -6.799999952316284
+    },
+    {
+      "seats": 2,
+      "character": "mrs-tasselbottom",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 7.8999998569488525,
+      "onlineMedian": 7.599999904632568,
+      "deltaMedian": -0.2999999523162842
+    },
+    {
+      "seats": 2,
+      "character": "mrs-tasselbottom",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 8.900000095367432,
+      "onlineMedian": 8,
+      "deltaMedian": -0.9000000953674316
+    },
+    {
+      "seats": 2,
+      "character": "mrs-tasselbottom",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 13.5,
+      "onlineMedian": 10.299999952316284,
+      "deltaMedian": -3.200000047683716
+    },
+    {
+      "seats": 2,
+      "character": "mrs-tasselbottom",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 1.7999999523162842,
+      "onlineMedian": 10.300000190734863,
+      "deltaMedian": 8.500000238418579
+    },
+    {
+      "seats": 2,
+      "character": "zane-corvo",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.400000095367432,
+      "onlineMedian": 8.100000143051147,
+      "deltaMedian": -2.299999952316284
+    },
+    {
+      "seats": 2,
+      "character": "zane-corvo",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 8.600000143051147,
+      "onlineMedian": 12.899999856948853,
+      "deltaMedian": 4.299999713897705
+    },
+    {
+      "seats": 2,
+      "character": "zane-corvo",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 13.799999952316284,
+      "onlineMedian": 13.299999952316284,
+      "deltaMedian": -0.5
+    },
+    {
+      "seats": 2,
+      "character": "zane-corvo",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 0.8999998569488525,
+      "onlineMedian": 14.700000047683716,
+      "deltaMedian": 13.800000190734863
+    },
+    {
+      "seats": 2,
+      "character": "zane-corvo",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 3.799999952316284,
+      "onlineMedian": 8.299999952316284,
+      "deltaMedian": 4.5
+    },
+    {
+      "seats": 2,
+      "character": "zane-corvo",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 2.9000000953674316,
+      "onlineMedian": 8,
+      "deltaMedian": 5.099999904632568
+    },
+    {
+      "seats": 2,
+      "character": "zane-corvo",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 11.900000095367432,
+      "onlineMedian": 9.799999952316284,
+      "deltaMedian": -2.1000001430511475
+    },
+    {
+      "seats": 2,
+      "character": "zane-corvo",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 15.899999856948853,
+      "onlineMedian": 10.599999904632568,
+      "deltaMedian": -5.299999952316284
+    },
+    {
+      "seats": 2,
+      "character": "velvet-reply",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.299999952316284,
+      "onlineMedian": 7,
+      "deltaMedian": -3.299999952316284
+    },
+    {
+      "seats": 2,
+      "character": "velvet-reply",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 8.700000047683716,
+      "onlineMedian": 12.799999952316284,
+      "deltaMedian": 4.099999904632568
+    },
+    {
+      "seats": 2,
+      "character": "velvet-reply",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 13.900000095367432,
+      "onlineMedian": 13.399999856948853,
+      "deltaMedian": -0.5000002384185791
+    },
+    {
+      "seats": 2,
+      "character": "velvet-reply",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 1,
+      "onlineMedian": 13.799999952316284,
+      "deltaMedian": 12.799999952316284
+    },
+    {
+      "seats": 2,
+      "character": "velvet-reply",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 3.799999952316284,
+      "onlineMedian": 8.5,
+      "deltaMedian": 4.700000047683716
+    },
+    {
+      "seats": 2,
+      "character": "velvet-reply",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 2.700000047683716,
+      "onlineMedian": 16.799999952316284,
+      "deltaMedian": 14.099999904632568
+    },
+    {
+      "seats": 2,
+      "character": "velvet-reply",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 11.900000095367432,
+      "onlineMedian": 9.899999856948853,
+      "deltaMedian": -2.000000238418579
+    },
+    {
+      "seats": 2,
+      "character": "velvet-reply",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16,
+      "onlineMedian": 11.900000095367432,
+      "deltaMedian": -4.099999904632568
+    },
+    {
+      "seats": 3,
+      "character": "all-rounder",
+      "facing": 1,
+      "action": "Move",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 9.5,
+      "onlineMedian": 9.799999952316284,
+      "deltaMedian": 0.2999999523162842
+    },
+    {
+      "seats": 3,
+      "character": "all-rounder",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 17.40000009536743,
+      "onlineMedian": 8.299999952316284,
+      "deltaMedian": -9.100000143051147
+    },
+    {
+      "seats": 3,
+      "character": "all-rounder",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 16.40000009536743,
+      "onlineMedian": 10.099999904632568,
+      "deltaMedian": -6.300000190734863
+    },
+    {
+      "seats": 3,
+      "character": "all-rounder",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 16.09999990463257,
+      "onlineMedian": 8.5,
+      "deltaMedian": -7.599999904632568
+    },
+    {
+      "seats": 3,
+      "character": "all-rounder",
+      "facing": -1,
+      "action": "Move",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 10.200000047683716,
+      "onlineMedian": 9.799999952316284,
+      "deltaMedian": -0.40000009536743164
+    },
+    {
+      "seats": 3,
+      "character": "all-rounder",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 9.900000095367432,
+      "onlineMedian": 9,
+      "deltaMedian": -0.9000000953674316
+    },
+    {
+      "seats": 3,
+      "character": "all-rounder",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 14,
+      "onlineMedian": 5.6000001430511475,
+      "deltaMedian": -8.399999856948853
+    },
+    {
+      "seats": 3,
+      "character": "all-rounder",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 11.700000047683716,
+      "onlineMedian": 8.200000047683716,
+      "deltaMedian": -3.5
+    },
+    {
+      "seats": 3,
+      "character": "abe-lincoln",
+      "facing": 1,
+      "action": "Move",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 9.300000190734863,
+      "onlineMedian": 6.200000047683716,
+      "deltaMedian": -3.1000001430511475
+    },
+    {
+      "seats": 3,
+      "character": "abe-lincoln",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 15.899999856948853,
+      "onlineMedian": 7.900000095367432,
+      "deltaMedian": -7.999999761581421
+    },
+    {
+      "seats": 3,
+      "character": "abe-lincoln",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 16.5,
+      "onlineMedian": 10.5,
+      "deltaMedian": -6
+    },
+    {
+      "seats": 3,
+      "character": "abe-lincoln",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 16.09999990463257,
+      "onlineMedian": 11.200000047683716,
+      "deltaMedian": -4.8999998569488525
+    },
+    {
+      "seats": 3,
+      "character": "abe-lincoln",
+      "facing": -1,
+      "action": "Move",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 10.099999904632568,
+      "onlineMedian": 11.099999904632568,
+      "deltaMedian": 1
+    },
+    {
+      "seats": 3,
+      "character": "abe-lincoln",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 10.100000143051147,
+      "onlineMedian": 9,
+      "deltaMedian": -1.1000001430511475
+    },
+    {
+      "seats": 3,
+      "character": "abe-lincoln",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 14.099999904632568,
+      "onlineMedian": 5.900000095367432,
+      "deltaMedian": -8.199999809265137
+    },
+    {
+      "seats": 3,
+      "character": "abe-lincoln",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 11.700000047683716,
+      "onlineMedian": 9.400000095367432,
+      "deltaMedian": -2.299999952316284
+    },
+    {
+      "seats": 3,
+      "character": "swift",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 4.799999952316284,
+      "onlineMedian": 6.800000190734863,
+      "deltaMedian": 2.000000238418579
+    },
+    {
+      "seats": 3,
+      "character": "swift",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 7,
+      "onlineMedian": 9.900000095367432,
+      "deltaMedian": 2.9000000953674316
+    },
+    {
+      "seats": 3,
+      "character": "swift",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.600000143051147,
+      "onlineMedian": 9.5,
+      "deltaMedian": -7.1000001430511475
+    },
+    {
+      "seats": 3,
+      "character": "swift",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.09999990463257,
+      "onlineMedian": 7.599999904632568,
+      "deltaMedian": -8.5
+    },
+    {
+      "seats": 3,
+      "character": "swift",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.200000047683716,
+      "onlineMedian": 10.700000047683716,
+      "deltaMedian": 0.5
+    },
+    {
+      "seats": 3,
+      "character": "swift",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10,
+      "onlineMedian": 8.899999856948853,
+      "deltaMedian": -1.1000001430511475
+    },
+    {
+      "seats": 3,
+      "character": "swift",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 4.5,
+      "onlineMedian": 10.400000095367432,
+      "deltaMedian": 5.900000095367432
+    },
+    {
+      "seats": 3,
+      "character": "swift",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 3.6999998092651367,
+      "onlineMedian": 9.099999904632568,
+      "deltaMedian": 5.400000095367432
+    },
+    {
+      "seats": 3,
+      "character": "moonshine",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 8.099999904632568,
+      "onlineMedian": 8.5,
+      "deltaMedian": 0.40000009536743164
+    },
+    {
+      "seats": 3,
+      "character": "moonshine",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 7.299999952316284,
+      "onlineMedian": 7.3999998569488525,
+      "deltaMedian": 0.09999990463256836
+    },
+    {
+      "seats": 3,
+      "character": "moonshine",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 3.1000001430511475,
+      "onlineMedian": 5.799999952316284,
+      "deltaMedian": 2.6999998092651367
+    },
+    {
+      "seats": 3,
+      "character": "moonshine",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 3.8000001907348633,
+      "onlineMedian": 11.5,
+      "deltaMedian": 7.699999809265137
+    },
+    {
+      "seats": 3,
+      "character": "moonshine",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.399999856948853,
+      "onlineMedian": 14.899999856948853,
+      "deltaMedian": -1.5
+    },
+    {
+      "seats": 3,
+      "character": "moonshine",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 13.400000095367432,
+      "onlineMedian": 9.099999904632568,
+      "deltaMedian": -4.300000190734863
+    },
+    {
+      "seats": 3,
+      "character": "moonshine",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 1.5,
+      "onlineMedian": 7.5,
+      "deltaMedian": 6
+    },
+    {
+      "seats": 3,
+      "character": "moonshine",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.399999856948853,
+      "onlineMedian": 11.200000047683716,
+      "deltaMedian": -5.199999809265137
+    },
+    {
+      "seats": 3,
+      "character": "hulk-hoagie",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 8.200000047683716,
+      "onlineMedian": 9,
+      "deltaMedian": 0.7999999523162842
+    },
+    {
+      "seats": 3,
+      "character": "hulk-hoagie",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 7.299999952316284,
+      "onlineMedian": 6.8999998569488525,
+      "deltaMedian": -0.40000009536743164
+    },
+    {
+      "seats": 3,
+      "character": "hulk-hoagie",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 3.3000001907348633,
+      "onlineMedian": 5.799999952316284,
+      "deltaMedian": 2.499999761581421
+    },
+    {
+      "seats": 3,
+      "character": "hulk-hoagie",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 4,
+      "onlineMedian": 6.3999998569488525,
+      "deltaMedian": 2.3999998569488525
+    },
+    {
+      "seats": 3,
+      "character": "hulk-hoagie",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.299999952316284,
+      "onlineMedian": 8.900000095367432,
+      "deltaMedian": -7.3999998569488525
+    },
+    {
+      "seats": 3,
+      "character": "hulk-hoagie",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 13.400000095367432,
+      "onlineMedian": 7.099999904632568,
+      "deltaMedian": -6.300000190734863
+    },
+    {
+      "seats": 3,
+      "character": "hulk-hoagie",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 1.3999998569488525,
+      "onlineMedian": 8.599999904632568,
+      "deltaMedian": 7.200000047683716
+    },
+    {
+      "seats": 3,
+      "character": "hulk-hoagie",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.200000047683716,
+      "onlineMedian": 9.899999856948853,
+      "deltaMedian": -6.300000190734863
+    },
+    {
+      "seats": 3,
+      "character": "mr-wrong",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 8.200000047683716,
+      "onlineMedian": 8.799999952316284,
+      "deltaMedian": 0.5999999046325684
+    },
+    {
+      "seats": 3,
+      "character": "mr-wrong",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 13.299999952316284,
+      "onlineMedian": 13.5,
+      "deltaMedian": 0.20000004768371582
+    },
+    {
+      "seats": 3,
+      "character": "mr-wrong",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 2.8999998569488525,
+      "onlineMedian": 6.700000047683716,
+      "deltaMedian": 3.8000001907348633
+    },
+    {
+      "seats": 3,
+      "character": "mr-wrong",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 3.9000000953674316,
+      "onlineMedian": 11,
+      "deltaMedian": 7.099999904632568
+    },
+    {
+      "seats": 3,
+      "character": "mr-wrong",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.200000047683716,
+      "onlineMedian": 10,
+      "deltaMedian": -6.200000047683716
+    },
+    {
+      "seats": 3,
+      "character": "mr-wrong",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 13.5,
+      "onlineMedian": 12.200000047683716,
+      "deltaMedian": -1.2999999523162842
+    },
+    {
+      "seats": 3,
+      "character": "mr-wrong",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 1.5,
+      "onlineMedian": 11.799999952316284,
+      "deltaMedian": 10.299999952316284
+    },
+    {
+      "seats": 3,
+      "character": "mr-wrong",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.299999952316284,
+      "onlineMedian": 10.899999856948853,
+      "deltaMedian": -5.400000095367432
+    },
+    {
+      "seats": 3,
+      "character": "loopy",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 7,
+      "onlineMedian": 7,
+      "deltaMedian": 0
+    },
+    {
+      "seats": 3,
+      "character": "loopy",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 4,
+      "onlineMedian": 14.900000095367432,
+      "deltaMedian": 10.900000095367432
+    },
+    {
+      "seats": 3,
+      "character": "loopy",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16,
+      "onlineMedian": 7.799999952316284,
+      "deltaMedian": -8.200000047683716
+    },
+    {
+      "seats": 3,
+      "character": "loopy",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 1.2000000476837158,
+      "onlineMedian": 12.699999809265137,
+      "deltaMedian": 11.499999761581421
+    },
+    {
+      "seats": 3,
+      "character": "loopy",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.099999904632568,
+      "onlineMedian": 14.600000143051147,
+      "deltaMedian": 4.500000238418579
+    },
+    {
+      "seats": 3,
+      "character": "loopy",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 9.200000047683716,
+      "onlineMedian": 16.59999990463257,
+      "deltaMedian": 7.3999998569488525
+    },
+    {
+      "seats": 3,
+      "character": "loopy",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 2,
+      "onlineMedian": 16.5,
+      "deltaMedian": 14.5
+    },
+    {
+      "seats": 3,
+      "character": "loopy",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 0.7000000476837158,
+      "onlineMedian": 6.800000190734863,
+      "deltaMedian": 6.1000001430511475
+    },
+    {
+      "seats": 3,
+      "character": "mrs-tasselbottom",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 6.900000095367432,
+      "onlineMedian": 9.900000095367432,
+      "deltaMedian": 3
+    },
+    {
+      "seats": 3,
+      "character": "mrs-tasselbottom",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.099999904632568,
+      "onlineMedian": 15.300000190734863,
+      "deltaMedian": 5.200000286102295
+    },
+    {
+      "seats": 3,
+      "character": "mrs-tasselbottom",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 15.799999952316284,
+      "onlineMedian": 6.5,
+      "deltaMedian": -9.299999952316284
+    },
+    {
+      "seats": 3,
+      "character": "mrs-tasselbottom",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 1,
+      "onlineMedian": 14.400000095367432,
+      "deltaMedian": 13.400000095367432
+    },
+    {
+      "seats": 3,
+      "character": "mrs-tasselbottom",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.199999809265137,
+      "onlineMedian": 11.200000047683716,
+      "deltaMedian": 1.000000238418579
+    },
+    {
+      "seats": 3,
+      "character": "mrs-tasselbottom",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 9.099999904632568,
+      "onlineMedian": 16.59999990463257,
+      "deltaMedian": 7.5
+    },
+    {
+      "seats": 3,
+      "character": "mrs-tasselbottom",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 2.1000001430511475,
+      "onlineMedian": 5.5,
+      "deltaMedian": 3.3999998569488525
+    },
+    {
+      "seats": 3,
+      "character": "mrs-tasselbottom",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 0.7999999523162842,
+      "onlineMedian": 8.799999952316284,
+      "deltaMedian": 8
+    },
+    {
+      "seats": 3,
+      "character": "zane-corvo",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 7,
+      "onlineMedian": 11.200000047683716,
+      "deltaMedian": 4.200000047683716
+    },
+    {
+      "seats": 3,
+      "character": "zane-corvo",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 3.9000000953674316,
+      "onlineMedian": 8.399999856948853,
+      "deltaMedian": 4.499999761581421
+    },
+    {
+      "seats": 3,
+      "character": "zane-corvo",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 15.299999952316284,
+      "onlineMedian": 6.900000095367432,
+      "deltaMedian": -8.399999856948853
+    },
+    {
+      "seats": 3,
+      "character": "zane-corvo",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 1,
+      "onlineMedian": 12.299999952316284,
+      "deltaMedian": 11.299999952316284
+    },
+    {
+      "seats": 3,
+      "character": "zane-corvo",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.099999904632568,
+      "onlineMedian": 11.199999809265137,
+      "deltaMedian": 1.0999999046325684
+    },
+    {
+      "seats": 3,
+      "character": "zane-corvo",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 9.200000047683716,
+      "onlineMedian": 16.59999990463257,
+      "deltaMedian": 7.3999998569488525
+    },
+    {
+      "seats": 3,
+      "character": "zane-corvo",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 2,
+      "onlineMedian": 6.700000047683716,
+      "deltaMedian": 4.700000047683716
+    },
+    {
+      "seats": 3,
+      "character": "zane-corvo",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 0.9000000953674316,
+      "onlineMedian": 12.400000095367432,
+      "deltaMedian": 11.5
+    },
+    {
+      "seats": 3,
+      "character": "velvet-reply",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 9.300000190734863,
+      "onlineMedian": 7.3999998569488525,
+      "deltaMedian": -1.9000003337860107
+    },
+    {
+      "seats": 3,
+      "character": "velvet-reply",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.5,
+      "onlineMedian": 11.5,
+      "deltaMedian": -5
+    },
+    {
+      "seats": 3,
+      "character": "velvet-reply",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 9.799999952316284,
+      "onlineMedian": 10.5,
+      "deltaMedian": 0.7000000476837158
+    },
+    {
+      "seats": 3,
+      "character": "velvet-reply",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 11.5,
+      "onlineMedian": 11.799999952316284,
+      "deltaMedian": 0.2999999523162842
+    },
+    {
+      "seats": 3,
+      "character": "velvet-reply",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 7.6000001430511475,
+      "onlineMedian": 11.099999904632568,
+      "deltaMedian": 3.499999761581421
+    },
+    {
+      "seats": 3,
+      "character": "velvet-reply",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 6.700000047683716,
+      "onlineMedian": 11.900000095367432,
+      "deltaMedian": 5.200000047683716
+    },
+    {
+      "seats": 3,
+      "character": "velvet-reply",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 14,
+      "onlineMedian": 4.700000047683716,
+      "deltaMedian": -9.299999952316284
+    },
+    {
+      "seats": 3,
+      "character": "velvet-reply",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 11.700000047683716,
+      "onlineMedian": 11.800000190734863,
+      "deltaMedian": 0.10000014305114746
+    },
+    {
+      "seats": 4,
+      "character": "all-rounder",
+      "facing": 1,
+      "action": "Move",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 7.5,
+      "onlineMedian": 7.799999952316284,
+      "deltaMedian": 0.2999999523162842
+    },
+    {
+      "seats": 4,
+      "character": "all-rounder",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 8.099999904632568,
+      "onlineMedian": 8.799999952316284,
+      "deltaMedian": 0.7000000476837158
+    },
+    {
+      "seats": 4,
+      "character": "all-rounder",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 10.700000047683716,
+      "onlineMedian": 8.5,
+      "deltaMedian": -2.200000047683716
+    },
+    {
+      "seats": 4,
+      "character": "all-rounder",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 12.800000190734863,
+      "onlineMedian": 9.399999856948853,
+      "deltaMedian": -3.4000003337860107
+    },
+    {
+      "seats": 4,
+      "character": "all-rounder",
+      "facing": -1,
+      "action": "Move",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 13.200000047683716,
+      "onlineMedian": 12.100000143051147,
+      "deltaMedian": -1.0999999046325684
+    },
+    {
+      "seats": 4,
+      "character": "all-rounder",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 10.299999952316284,
+      "onlineMedian": 12.5,
+      "deltaMedian": 2.200000047683716
+    },
+    {
+      "seats": 4,
+      "character": "all-rounder",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 15,
+      "onlineMedian": 8.299999952316284,
+      "deltaMedian": -6.700000047683716
+    },
+    {
+      "seats": 4,
+      "character": "all-rounder",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 9.200000047683716,
+      "onlineMedian": 10.200000047683716,
+      "deltaMedian": 1
+    },
+    {
+      "seats": 4,
+      "character": "abe-lincoln",
+      "facing": 1,
+      "action": "Move",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 7.5,
+      "onlineMedian": 8.5,
+      "deltaMedian": 1
+    },
+    {
+      "seats": 4,
+      "character": "abe-lincoln",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 8,
+      "onlineMedian": 10,
+      "deltaMedian": 2
+    },
+    {
+      "seats": 4,
+      "character": "abe-lincoln",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 11,
+      "onlineMedian": 8.399999856948853,
+      "deltaMedian": -2.6000001430511475
+    },
+    {
+      "seats": 4,
+      "character": "abe-lincoln",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 12.700000047683716,
+      "onlineMedian": 11.200000047683716,
+      "deltaMedian": -1.5
+    },
+    {
+      "seats": 4,
+      "character": "abe-lincoln",
+      "facing": -1,
+      "action": "Move",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 13.100000143051147,
+      "onlineMedian": 9.5,
+      "deltaMedian": -3.6000001430511475
+    },
+    {
+      "seats": 4,
+      "character": "abe-lincoln",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 10.200000047683716,
+      "onlineMedian": 12.400000095367432,
+      "deltaMedian": 2.200000047683716
+    },
+    {
+      "seats": 4,
+      "character": "abe-lincoln",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 15,
+      "onlineMedian": 6.700000047683716,
+      "deltaMedian": -8.299999952316284
+    },
+    {
+      "seats": 4,
+      "character": "abe-lincoln",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 2,
+      "onlineN": 8,
+      "localMedian": 9.899999856948853,
+      "onlineMedian": 9.200000047683716,
+      "deltaMedian": -0.6999998092651367
+    },
+    {
+      "seats": 4,
+      "character": "swift",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 4.6000001430511475,
+      "onlineMedian": 8.900000095367432,
+      "deltaMedian": 4.299999952316284
+    },
+    {
+      "seats": 4,
+      "character": "swift",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 5,
+      "onlineMedian": 11.200000047683716,
+      "deltaMedian": 6.200000047683716
+    },
+    {
+      "seats": 4,
+      "character": "swift",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.700000047683716,
+      "onlineMedian": 9.5,
+      "deltaMedian": -1.2000000476837158
+    },
+    {
+      "seats": 4,
+      "character": "swift",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 12.799999952316284,
+      "onlineMedian": 10.100000143051147,
+      "deltaMedian": -2.6999998092651367
+    },
+    {
+      "seats": 4,
+      "character": "swift",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 4.6000001430511475,
+      "onlineMedian": 13.200000047683716,
+      "deltaMedian": 8.599999904632568
+    },
+    {
+      "seats": 4,
+      "character": "swift",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 2.700000047683716,
+      "onlineMedian": 11.399999856948853,
+      "deltaMedian": 8.699999809265137
+    },
+    {
+      "seats": 4,
+      "character": "swift",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 13.899999856948853,
+      "onlineMedian": 6,
+      "deltaMedian": -7.8999998569488525
+    },
+    {
+      "seats": 4,
+      "character": "swift",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 1.3000001907348633,
+      "onlineMedian": 9.200000047683716,
+      "deltaMedian": 7.8999998569488525
+    },
+    {
+      "seats": 4,
+      "character": "moonshine",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 4.799999952316284,
+      "onlineMedian": 6.5,
+      "deltaMedian": 1.7000000476837158
+    },
+    {
+      "seats": 4,
+      "character": "moonshine",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 5,
+      "onlineMedian": 9.700000047683716,
+      "deltaMedian": 4.700000047683716
+    },
+    {
+      "seats": 4,
+      "character": "moonshine",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.700000047683716,
+      "onlineMedian": 9,
+      "deltaMedian": -1.7000000476837158
+    },
+    {
+      "seats": 4,
+      "character": "moonshine",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 12.600000143051147,
+      "onlineMedian": 13.700000047683716,
+      "deltaMedian": 1.0999999046325684
+    },
+    {
+      "seats": 4,
+      "character": "moonshine",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 4.5,
+      "onlineMedian": 13.300000190734863,
+      "deltaMedian": 8.800000190734863
+    },
+    {
+      "seats": 4,
+      "character": "moonshine",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 2.799999952316284,
+      "onlineMedian": 13,
+      "deltaMedian": 10.200000047683716
+    },
+    {
+      "seats": 4,
+      "character": "moonshine",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 13.799999952316284,
+      "onlineMedian": 11.200000047683716,
+      "deltaMedian": -2.5999999046325684
+    },
+    {
+      "seats": 4,
+      "character": "moonshine",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 1.2000000476837158,
+      "onlineMedian": 9,
+      "deltaMedian": 7.799999952316284
+    },
+    {
+      "seats": 4,
+      "character": "hulk-hoagie",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 13.299999952316284,
+      "onlineMedian": 9.399999856948853,
+      "deltaMedian": -3.9000000953674316
+    },
+    {
+      "seats": 4,
+      "character": "hulk-hoagie",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.899999856948853,
+      "onlineMedian": 12.900000095367432,
+      "deltaMedian": 2.000000238418579
+    },
+    {
+      "seats": 4,
+      "character": "hulk-hoagie",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 5.299999952316284,
+      "onlineMedian": 10.400000095367432,
+      "deltaMedian": 5.1000001430511475
+    },
+    {
+      "seats": 4,
+      "character": "hulk-hoagie",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 7.800000190734863,
+      "onlineMedian": 11.400000095367432,
+      "deltaMedian": 3.5999999046325684
+    },
+    {
+      "seats": 4,
+      "character": "hulk-hoagie",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 1.8000001907348633,
+      "onlineMedian": 12.699999809265137,
+      "deltaMedian": 10.899999618530273
+    },
+    {
+      "seats": 4,
+      "character": "hulk-hoagie",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 15.799999952316284,
+      "onlineMedian": 8.900000095367432,
+      "deltaMedian": -6.8999998569488525
+    },
+    {
+      "seats": 4,
+      "character": "hulk-hoagie",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 11.200000047683716,
+      "onlineMedian": 11.400000095367432,
+      "deltaMedian": 0.20000004768371582
+    },
+    {
+      "seats": 4,
+      "character": "hulk-hoagie",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 14.700000047683716,
+      "onlineMedian": 15,
+      "deltaMedian": 0.2999999523162842
+    },
+    {
+      "seats": 4,
+      "character": "mr-wrong",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 13.399999856948853,
+      "onlineMedian": 9.899999856948853,
+      "deltaMedian": -3.5
+    },
+    {
+      "seats": 4,
+      "character": "mr-wrong",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 18.700000047683716,
+      "onlineMedian": 22.700000047683716,
+      "deltaMedian": 4
+    },
+    {
+      "seats": 4,
+      "character": "mr-wrong",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 5.5,
+      "onlineMedian": 8.200000047683716,
+      "deltaMedian": 2.700000047683716
+    },
+    {
+      "seats": 4,
+      "character": "mr-wrong",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 6.799999952316284,
+      "onlineMedian": 12.699999809265137,
+      "deltaMedian": 5.8999998569488525
+    },
+    {
+      "seats": 4,
+      "character": "mr-wrong",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 1.9000000953674316,
+      "onlineMedian": 16,
+      "deltaMedian": 14.099999904632568
+    },
+    {
+      "seats": 4,
+      "character": "mr-wrong",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 15.699999809265137,
+      "onlineMedian": 12.100000143051147,
+      "deltaMedian": -3.5999996662139893
+    },
+    {
+      "seats": 4,
+      "character": "mr-wrong",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 11.299999952316284,
+      "onlineMedian": 10.300000190734863,
+      "deltaMedian": -0.9999997615814209
+    },
+    {
+      "seats": 4,
+      "character": "mr-wrong",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 14.900000095367432,
+      "onlineMedian": 8.599999904632568,
+      "deltaMedian": -6.300000190734863
+    },
+    {
+      "seats": 4,
+      "character": "loopy",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 13.200000047683716,
+      "onlineMedian": 17.09999990463257,
+      "deltaMedian": 3.8999998569488525
+    },
+    {
+      "seats": 4,
+      "character": "loopy",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 11,
+      "onlineMedian": 22.40000009536743,
+      "deltaMedian": 11.400000095367432
+    },
+    {
+      "seats": 4,
+      "character": "loopy",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 5.400000095367432,
+      "onlineMedian": 6.099999904632568,
+      "deltaMedian": 0.6999998092651367
+    },
+    {
+      "seats": 4,
+      "character": "loopy",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 6.6000001430511475,
+      "onlineMedian": 5.5,
+      "deltaMedian": -1.1000001430511475
+    },
+    {
+      "seats": 4,
+      "character": "loopy",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 1.8000001907348633,
+      "onlineMedian": 16.299999952316284,
+      "deltaMedian": 14.499999761581421
+    },
+    {
+      "seats": 4,
+      "character": "loopy",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.199999809265137,
+      "onlineMedian": 17.799999952316284,
+      "deltaMedian": 1.6000001430511475
+    },
+    {
+      "seats": 4,
+      "character": "loopy",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 11,
+      "onlineMedian": 15.100000143051147,
+      "deltaMedian": 4.1000001430511475
+    },
+    {
+      "seats": 4,
+      "character": "loopy",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 14.700000047683716,
+      "onlineMedian": 16,
+      "deltaMedian": 1.2999999523162842
+    },
+    {
+      "seats": 4,
+      "character": "mrs-tasselbottom",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 13.5,
+      "onlineMedian": 9,
+      "deltaMedian": -4.5
+    },
+    {
+      "seats": 4,
+      "character": "mrs-tasselbottom",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 18.40000009536743,
+      "onlineMedian": 22.399999856948853,
+      "deltaMedian": 3.999999761581421
+    },
+    {
+      "seats": 4,
+      "character": "mrs-tasselbottom",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 5.099999904632568,
+      "onlineMedian": 7.5,
+      "deltaMedian": 2.4000000953674316
+    },
+    {
+      "seats": 4,
+      "character": "mrs-tasselbottom",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 6.599999904632568,
+      "onlineMedian": 14.599999904632568,
+      "deltaMedian": 8
+    },
+    {
+      "seats": 4,
+      "character": "mrs-tasselbottom",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 2,
+      "onlineMedian": 8.099999904632568,
+      "deltaMedian": 6.099999904632568
+    },
+    {
+      "seats": 4,
+      "character": "mrs-tasselbottom",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 16.199999809265137,
+      "onlineMedian": 8.5,
+      "deltaMedian": -7.699999809265137
+    },
+    {
+      "seats": 4,
+      "character": "mrs-tasselbottom",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 11.100000143051147,
+      "onlineMedian": 17.800000190734863,
+      "deltaMedian": 6.700000047683716
+    },
+    {
+      "seats": 4,
+      "character": "mrs-tasselbottom",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 14.700000047683716,
+      "onlineMedian": 17,
+      "deltaMedian": 2.299999952316284
+    },
+    {
+      "seats": 4,
+      "character": "zane-corvo",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 7.700000047683716,
+      "onlineMedian": 12.099999904632568,
+      "deltaMedian": 4.3999998569488525
+    },
+    {
+      "seats": 4,
+      "character": "zane-corvo",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 8.200000047683716,
+      "onlineMedian": 8.099999904632568,
+      "deltaMedian": -0.10000014305114746
+    },
+    {
+      "seats": 4,
+      "character": "zane-corvo",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 2.8000001907348633,
+      "onlineMedian": 9.200000047683716,
+      "deltaMedian": 6.3999998569488525
+    },
+    {
+      "seats": 4,
+      "character": "zane-corvo",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 1.9000000953674316,
+      "onlineMedian": 9,
+      "deltaMedian": 7.099999904632568
+    },
+    {
+      "seats": 4,
+      "character": "zane-corvo",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 13.200000047683716,
+      "onlineMedian": 15.100000143051147,
+      "deltaMedian": 1.9000000953674316
+    },
+    {
+      "seats": 4,
+      "character": "zane-corvo",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.5,
+      "onlineMedian": 19,
+      "deltaMedian": 8.5
+    },
+    {
+      "seats": 4,
+      "character": "zane-corvo",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 5.8999998569488525,
+      "onlineMedian": 31.299999952316284,
+      "deltaMedian": 25.40000009536743
+    },
+    {
+      "seats": 4,
+      "character": "zane-corvo",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 9.200000047683716,
+      "onlineMedian": 15,
+      "deltaMedian": 5.799999952316284
+    },
+    {
+      "seats": 4,
+      "character": "velvet-reply",
+      "facing": 1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 7.599999904632568,
+      "onlineMedian": 8.299999952316284,
+      "deltaMedian": 0.7000000476837158
+    },
+    {
+      "seats": 4,
+      "character": "velvet-reply",
+      "facing": 1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 8.799999952316284,
+      "onlineMedian": 10.099999904632568,
+      "deltaMedian": 1.2999999523162842
+    },
+    {
+      "seats": 4,
+      "character": "velvet-reply",
+      "facing": 1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 2.4000000953674316,
+      "onlineMedian": 8.899999856948853,
+      "deltaMedian": 6.499999761581421
+    },
+    {
+      "seats": 4,
+      "character": "velvet-reply",
+      "facing": 1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 1.8000001907348633,
+      "onlineMedian": 11,
+      "deltaMedian": 9.199999809265137
+    },
+    {
+      "seats": 4,
+      "character": "velvet-reply",
+      "facing": -1,
+      "action": "Move",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 13.200000047683716,
+      "onlineMedian": 9.400000095367432,
+      "deltaMedian": -3.799999952316284
+    },
+    {
+      "seats": 4,
+      "character": "velvet-reply",
+      "facing": -1,
+      "action": "Attack",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 10.800000190734863,
+      "onlineMedian": 12.399999856948853,
+      "deltaMedian": 1.5999996662139893
+    },
+    {
+      "seats": 4,
+      "character": "velvet-reply",
+      "facing": -1,
+      "action": "Shield",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 5.8999998569488525,
+      "onlineMedian": 8.199999809265137,
+      "deltaMedian": 2.299999952316284
+    },
+    {
+      "seats": 4,
+      "character": "velvet-reply",
+      "facing": -1,
+      "action": "Jump",
+      "localN": 1,
+      "onlineN": 4,
+      "localMedian": 9.700000047683716,
+      "onlineMedian": 11.600000143051147,
+      "deltaMedian": 1.9000000953674316
+    }
+  ],
+  "orderingViolations": [],
+  "unrecoveredEdges": [],
+  "convergence": [
+    {
+      "name": "online-17-2p-0",
+      "passed": true,
+      "tick": 931
+    },
+    {
+      "name": "online-17-2p-2",
+      "passed": true,
+      "tick": 904
+    },
+    {
+      "name": "online-17-2p-4",
+      "passed": true,
+      "tick": 890
+    },
+    {
+      "name": "online-17-2p-6",
+      "passed": true,
+      "tick": 950
+    },
+    {
+      "name": "online-17-2p-8",
+      "passed": true,
+      "tick": 880
+    },
+    {
+      "name": "online-17-3p-0",
+      "passed": true,
+      "tick": 973
+    },
+    {
+      "name": "online-17-3p-3",
+      "passed": true,
+      "tick": 911
+    },
+    {
+      "name": "online-17-3p-6",
+      "passed": true,
+      "tick": 968
+    },
+    {
+      "name": "online-17-3p-9",
+      "passed": true,
+      "tick": 902
+    },
+    {
+      "name": "online-17-4p-0",
+      "passed": true,
+      "tick": 936
+    },
+    {
+      "name": "online-17-4p-4",
+      "passed": true,
+      "tick": 1007
+    },
+    {
+      "name": "online-17-4p-8",
+      "passed": true,
+      "tick": 966
+    },
+    {
+      "name": "online-83-2p-0",
+      "passed": true,
+      "tick": 913
+    },
+    {
+      "name": "online-83-2p-2",
+      "passed": true,
+      "tick": 881
+    },
+    {
+      "name": "online-83-2p-4",
+      "passed": true,
+      "tick": 885
+    },
+    {
+      "name": "online-83-2p-6",
+      "passed": true,
+      "tick": 952
+    },
+    {
+      "name": "online-83-2p-8",
+      "passed": true,
+      "tick": 891
+    },
+    {
+      "name": "online-83-3p-0",
+      "passed": true,
+      "tick": 936
+    },
+    {
+      "name": "online-83-3p-3",
+      "passed": true,
+      "tick": 936
+    },
+    {
+      "name": "online-83-3p-6",
+      "passed": true,
+      "tick": 953
+    },
+    {
+      "name": "online-83-3p-9",
+      "passed": true,
+      "tick": 895
+    },
+    {
+      "name": "online-83-4p-0",
+      "passed": true,
+      "tick": 952
+    },
+    {
+      "name": "online-83-4p-4",
+      "passed": true,
+      "tick": 958
+    },
+    {
+      "name": "online-83-4p-8",
+      "passed": true,
+      "tick": 971
+    },
+    {
+      "name": "online-211-2p-0",
+      "passed": true,
+      "tick": 954
+    },
+    {
+      "name": "online-211-2p-2",
+      "passed": true,
+      "tick": 902
+    },
+    {
+      "name": "online-211-2p-4",
+      "passed": true,
+      "tick": 925
+    },
+    {
+      "name": "online-211-2p-6",
+      "passed": true,
+      "tick": 986
+    },
+    {
+      "name": "online-211-2p-8",
+      "passed": true,
+      "tick": 891
+    },
+    {
+      "name": "online-211-3p-0",
+      "passed": true,
+      "tick": 935
+    },
+    {
+      "name": "online-211-3p-3",
+      "passed": true,
+      "tick": 921
+    },
+    {
+      "name": "online-211-3p-6",
+      "passed": true,
+      "tick": 954
+    },
+    {
+      "name": "online-211-3p-9",
+      "passed": true,
+      "tick": 891
+    },
+    {
+      "name": "online-211-4p-0",
+      "passed": true,
+      "tick": 965
+    },
+    {
+      "name": "online-211-4p-4",
+      "passed": true,
+      "tick": 1004
+    },
+    {
+      "name": "online-211-4p-8",
+      "passed": true,
+      "tick": 949
+    },
+    {
+      "name": "online-84-2p-0",
+      "passed": true,
+      "tick": 931
+    },
+    {
+      "name": "online-84-2p-2",
+      "passed": true,
+      "tick": 872
+    },
+    {
+      "name": "online-84-2p-4",
+      "passed": true,
+      "tick": 907
+    },
+    {
+      "name": "online-84-2p-6",
+      "passed": true,
+      "tick": 954
+    },
+    {
+      "name": "online-84-2p-8",
+      "passed": true,
+      "tick": 882
+    },
+    {
+      "name": "online-84-3p-0",
+      "passed": true,
+      "tick": 935
+    },
+    {
+      "name": "online-84-3p-3",
+      "passed": true,
+      "tick": 932
+    },
+    {
+      "name": "online-84-3p-6",
+      "passed": true,
+      "tick": 955
+    },
+    {
+      "name": "online-84-3p-9",
+      "passed": true,
+      "tick": 912
+    },
+    {
+      "name": "online-84-4p-0",
+      "passed": true,
+      "tick": 963
+    },
+    {
+      "name": "online-84-4p-4",
+      "passed": true,
+      "tick": 998
+    },
+    {
+      "name": "online-84-4p-8",
+      "passed": true,
+      "tick": 952
+    }
+  ],
+  "recovery": [
+    {
+      "name": "online-17-2p-0",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 869,
+            "adjustments": 2,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 885,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-17-2p-2",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 849,
+            "adjustments": 2,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 861,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-17-2p-4",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 849,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 849,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-17-2p-6",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 896,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 885,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-17-2p-8",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 834,
+            "adjustments": 2,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 839,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-17-3p-0",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 913,
+            "adjustments": 2,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 922,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 928,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-17-3p-3",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 871,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 857,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 831,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-17-3p-6",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 928,
+            "adjustments": 2,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 919,
+            "adjustments": 2,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 883,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-17-3p-9",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 847,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 867,
+            "adjustments": 2,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 827,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-17-4p-0",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 867,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 863,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 890,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 883,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-17-4p-4",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 907,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 906,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 902,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 923,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-17-4p-8",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 863,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 916,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 927,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 919,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-83-2p-0",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 865,
+            "adjustments": 2,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 860,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-83-2p-2",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 831,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 834,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-83-2p-4",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 830,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 834,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-83-2p-6",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 905,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 892,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-83-2p-8",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 855,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 852,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-83-3p-0",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 839,
+            "adjustments": 2,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 879,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 849,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-83-3p-3",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 908,
+            "adjustments": 2,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 906,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 850,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-83-3p-6",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 904,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 910,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 843,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-83-3p-9",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 856,
+            "adjustments": 2,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 850,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 804,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-83-4p-0",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 864,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 881,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 864,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 860,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-83-4p-4",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 902,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 859,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 878,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 873,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-83-4p-8",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 903,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 912,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 927,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 884,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-211-2p-0",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 881,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 908,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-211-2p-2",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 842,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 827,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-211-2p-4",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 900,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 857,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-211-2p-6",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 953,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 921,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-211-2p-8",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 854,
+            "adjustments": 2,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 854,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-211-3p-0",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 894,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 891,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 888,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-211-3p-3",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 837,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 874,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 870,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-211-3p-6",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 919,
+            "adjustments": 2,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 898,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 918,
+            "adjustments": 2,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-211-3p-9",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 845,
+            "adjustments": 2,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 845,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 833,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-211-4p-0",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 900,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 876,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 916,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 846,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-211-4p-4",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 889,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 951,
+            "adjustments": 2,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 912,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 914,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-211-4p-8",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 870,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 891,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 896,
+            "adjustments": 2,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 804,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-84-2p-0",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 891,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 870,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-84-2p-2",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 824,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 827,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-84-2p-4",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 795,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 845,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-84-2p-6",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 899,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 874,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-84-2p-8",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 822,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 834,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-84-3p-0",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 883,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 889,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 888,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-84-3p-3",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 846,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 878,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 883,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-84-3p-6",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 847,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 866,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 866,
+            "adjustments": 2,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-84-3p-9",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 820,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 838,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 812,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-84-4p-0",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 899,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 895,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 910,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 907,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-84-4p-4",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 906,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 921,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 916,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 942,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "online-84-4p-8",
+      "views": [
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 881,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 861,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 907,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        },
+        {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "transit": {
+            "lead": 8,
+            "observations": 869,
+            "adjustments": 1,
+            "maxLead": 8,
+            "activeLead": 8,
+            "adaptive": true
+          }
+        }
+      ]
+    }
+  ],
+  "frameGapP95": {
+    "n": 170,
+    "median": 22.399999856948853,
+    "p95": 26,
+    "max": 27.90000009536743
+  },
+  "missingArt": 0,
+  "jumpTakeoff": {
+    "local": {
+      "n": 68,
+      "median": 59.10000014305115,
+      "p95": 66.5,
+      "max": 73.09999990463257
+    },
+    "online": {
+      "n": 272,
+      "median": 60.299999952316284,
+      "p95": 76.69999980926514,
+      "max": 98.29999995231628
+    }
+  },
+  "excludedPreflights": [
+    "Vite CJS build export compatibility fixed before browser measurements.",
+    "Private server initially routed mjs chunks to public artwork, preventing module boot; excluded.",
+    "Private GameClient fixture lacked required room/phase callbacks; excluded. Corrected3-client preflight passed before the full matrix."
+  ],
+  "limits": [
+    "Native keyboard to completed Pixi render callback, not GPU fence, screen scanout or controller hardware latency.",
+    "Actual local/canonical input and shipped-art render paths; main menu/camera/HUD/audio excluded.",
+    "Each offline context controls one slot with neutral peers; all online seats probe concurrently. Rendered roster and browser count match, but simulation input workloads are not identical.",
+    "One local baseline sample per unique cell, with duplicate fillers in some lineups; four online seeds. Percentiles are descriptive samples, not statistically powered equivalence.",
+    "No physical WAN/Linux, charged controls, ledge routes, sustained combat or all-matchup balance claim.",
+    "Known proximity snap and expired reaction feedback limitations from preceding review remain.",
+    "Four-player slow uplinks covered seats0/1/3, not seat2. Response outliers remain open; original per-action records do not isolate sampling/pacing/render causes."
+  ],
+  "performanceSignoff": false,
+  "worstResponses": [
+    {
+      "case": "online-84-4p-4",
+      "mode": "online",
+      "seed": 84,
+      "seats": 4,
+      "character": "mr-wrong",
+      "seat": 1,
+      "facing": -1,
+      "action": "Shield",
+      "responseMs": 78.10000014305115,
+      "passed": true
+    },
+    {
+      "case": "online-83-4p-4",
+      "mode": "online",
+      "seed": 83,
+      "seats": 4,
+      "character": "loopy",
+      "seat": 2,
+      "facing": -1,
+      "action": "Move",
+      "responseMs": 51.299999952316284,
+      "passed": true
+    },
+    {
+      "case": "online-84-2p-8",
+      "mode": "online",
+      "seed": 84,
+      "seats": 2,
+      "character": "zane-corvo",
+      "seat": 0,
+      "facing": 1,
+      "action": "Jump",
+      "responseMs": 46.299999952316284,
+      "takeoffMs": 92.20000004768372,
+      "passed": true
+    },
+    {
+      "case": "online-84-3p-6",
+      "mode": "online",
+      "seed": 84,
+      "seats": 3,
+      "character": "loopy",
+      "seat": 0,
+      "facing": -1,
+      "action": "Move",
+      "responseMs": 44.60000014305115,
+      "passed": true
+    },
+    {
+      "case": "online-84-4p-8",
+      "mode": "online",
+      "seed": 84,
+      "seats": 4,
+      "character": "zane-corvo",
+      "seat": 0,
+      "facing": -1,
+      "action": "Shield",
+      "responseMs": 40.89999985694885,
+      "passed": true
+    },
+    {
+      "case": "online-17-4p-8",
+      "mode": "online",
+      "seed": 17,
+      "seats": 4,
+      "character": "zane-corvo",
+      "seat": 0,
+      "facing": -1,
+      "action": "Attack",
+      "responseMs": 38.39999985694885,
+      "passed": true
+    },
+    {
+      "case": "online-83-3p-0",
+      "mode": "online",
+      "seed": 83,
+      "seats": 3,
+      "character": "all-rounder",
+      "seat": 0,
+      "facing": 1,
+      "action": "Move",
+      "responseMs": 36,
+      "passed": true
+    },
+    {
+      "case": "online-84-2p-6",
+      "mode": "online",
+      "seed": 84,
+      "seats": 2,
+      "character": "mrs-tasselbottom",
+      "seat": 1,
+      "facing": 1,
+      "action": "Jump",
+      "responseMs": 35.09999990463257,
+      "takeoffMs": 98.29999995231628,
+      "passed": true
+    },
+    {
+      "case": "online-84-2p-4",
+      "mode": "online",
+      "seed": 84,
+      "seats": 2,
+      "character": "hulk-hoagie",
+      "seat": 0,
+      "facing": -1,
+      "action": "Move",
+      "responseMs": 34.40000009536743,
+      "passed": true
+    },
+    {
+      "case": "online-84-3p-0",
+      "mode": "online",
+      "seed": 84,
+      "seats": 3,
+      "character": "all-rounder",
+      "seat": 0,
+      "facing": -1,
+      "action": "Move",
+      "responseMs": 33.60000014305115,
+      "passed": true
+    },
+    {
+      "case": "online-211-4p-4",
+      "mode": "online",
+      "seed": 211,
+      "seats": 4,
+      "character": "hulk-hoagie",
+      "seat": 0,
+      "facing": 1,
+      "action": "Move",
+      "responseMs": 32.89999985694885,
+      "passed": true
+    },
+    {
+      "case": "online-84-3p-9",
+      "mode": "online",
+      "seed": 84,
+      "seats": 3,
+      "character": "all-rounder",
+      "seat": 1,
+      "facing": 1,
+      "action": "Attack",
+      "responseMs": 32.60000014305115,
+      "passed": true
+    }
+  ],
+  "functionalPassMeaning": "Coverage, input acceptance, art availability, no resync and settled convergence; not a latency SLA.",
+  "sourceRuns": [
+    "Original48-lineup local/three-seed matrix",
+    "Additional12-lineup seed84 slow-host matrix"
+  ],
+  "uplinkProfiles": [
+    {
+      "seats": 2,
+      "profiles": [
+        {
+          "seed": 17,
+          "slowSeat": 1,
+          "slowMs": 80,
+          "otherMs": 20
+        },
+        {
+          "seed": 83,
+          "slowSeat": 1,
+          "slowMs": 80,
+          "otherMs": 20
+        },
+        {
+          "seed": 211,
+          "slowSeat": 1,
+          "slowMs": 80,
+          "otherMs": 20
+        },
+        {
+          "seed": 84,
+          "slowSeat": 0,
+          "slowMs": 80,
+          "otherMs": 20
+        }
+      ]
+    },
+    {
+      "seats": 3,
+      "profiles": [
+        {
+          "seed": 17,
+          "slowSeat": 2,
+          "slowMs": 80,
+          "otherMs": 20
+        },
+        {
+          "seed": 83,
+          "slowSeat": 2,
+          "slowMs": 80,
+          "otherMs": 20
+        },
+        {
+          "seed": 211,
+          "slowSeat": 1,
+          "slowMs": 80,
+          "otherMs": 20
+        },
+        {
+          "seed": 84,
+          "slowSeat": 0,
+          "slowMs": 80,
+          "otherMs": 20
+        }
+      ]
+    },
+    {
+      "seats": 4,
+      "profiles": [
+        {
+          "seed": 17,
+          "slowSeat": 1,
+          "slowMs": 80,
+          "otherMs": 20
+        },
+        {
+          "seed": 83,
+          "slowSeat": 3,
+          "slowMs": 80,
+          "otherMs": 20
+        },
+        {
+          "seed": 211,
+          "slowSeat": 3,
+          "slowMs": 80,
+          "otherMs": 20
+        },
+        {
+          "seed": 84,
+          "slowSeat": 0,
+          "slowMs": 80,
+          "otherMs": 20
+        }
+      ]
+    }
+  ]
+}

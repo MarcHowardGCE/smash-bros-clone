@@ -1,0 +1,1159 @@
+{
+  "date": "2026-12-03",
+  "productionChanged": false,
+  "serverLateTicks": 12,
+  "changes": [
+    "Capture normalized but unissued samples while negotiating, including the server readiness pause.",
+    "Assign tick/sequence only through the existing canonical clock after activation.",
+    "FIFO retains completed holds and edges; prune redundant still-physical holds to avoid a live-input backlog.",
+    "Before activation calibrate the actual input path using the immutable final neutral prefill; allocate no new tick or sequence.",
+    "Clear at negotiation, menu pause, disconnect, fallback and focus boundaries; fail closed and request resynchronization on512-frame overflow."
+  ],
+  "main": [
+    {
+      "path": "test-results-negotiation-releasecheck-main-2p-2026-12-03/report.json",
+      "passed": true,
+      "seats": 2,
+      "stageId": "stage1",
+      "scope": "Actual main, menus, camera, HUD and art. DOM 75ms keys 30ms after checkpoint adoption while negotiating. First/all probes delayed350ms; loopback, not WAN. Real pause/resume and same-page transport disconnect/rejoin.",
+      "delayedLastReady": true,
+      "results": [
+        {
+          "seat": 0,
+          "phase": "startup",
+          "action": "Move",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "canonicalAt": 9920.700000047684,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 752.3000001907349,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 0,
+          "phase": "resume",
+          "action": "Attack",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "canonicalAt": 12687,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 752.7999999523163,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "startup",
+          "action": "Jump",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "canonicalAt": 5491.700000047684,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 718.5,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "resume",
+          "action": "Shield",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "canonicalAt": 8242.200000047684,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 703.5,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-Move",
+          "action": "Move",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "canonicalAt": 10826.700000047684,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 706.3000001907349,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-Jump",
+          "action": "Jump",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "canonicalAt": 13344.399999856949,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 693.5,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-Attack",
+          "action": "Attack",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "canonicalAt": 15945.5,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 712.2999999523163,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-Shield",
+          "action": "Shield",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "canonicalAt": 18529.799999952316,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 715.2000000476837,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "paused-reconnect-resume",
+          "action": "Shield",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "canonicalAt": 21198.599999904633,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 705.7999999523163,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-held-Move",
+          "action": "Move",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "canonicalAt": 23765.5,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 703.1000001430511,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-held-live-Attack",
+          "action": "Attack",
+          "modeAtKey": "canonical",
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 13,
+          "responseAfterCanonicalMs": 13,
+          "passed": true
+        }
+      ],
+      "convergence": {
+        "passed": true,
+        "tick": 1029
+      },
+      "pausedTapLeaked": false,
+      "pausedRejoin": {
+        "paused": true,
+        "mode": "negotiating"
+      },
+      "checks": [
+        {
+          "seat": 0,
+          "phase": "startup",
+          "action": "Move",
+          "presses": 1,
+          "releases": 1,
+          "commands": 2,
+          "lost": []
+        },
+        {
+          "seat": 0,
+          "phase": "resume",
+          "action": "Attack",
+          "presses": 1,
+          "releases": 1,
+          "commands": 2,
+          "lost": []
+        },
+        {
+          "seat": 1,
+          "phase": "startup",
+          "action": "Jump",
+          "presses": 1,
+          "releases": 1,
+          "commands": 2,
+          "lost": []
+        },
+        {
+          "seat": 1,
+          "phase": "resume",
+          "action": "Shield",
+          "presses": 1,
+          "releases": 1,
+          "commands": 2,
+          "lost": []
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-Move",
+          "action": "Move",
+          "presses": 1,
+          "releases": 1,
+          "commands": 2,
+          "lost": []
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-Jump",
+          "action": "Jump",
+          "presses": 1,
+          "releases": 1,
+          "commands": 2,
+          "lost": []
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-Attack",
+          "action": "Attack",
+          "presses": 1,
+          "releases": 1,
+          "commands": 2,
+          "lost": []
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-Shield",
+          "action": "Shield",
+          "presses": 1,
+          "releases": 1,
+          "commands": 2,
+          "lost": []
+        },
+        {
+          "seat": 1,
+          "phase": "paused-reconnect-resume",
+          "action": "Shield",
+          "presses": 1,
+          "releases": 1,
+          "commands": 2,
+          "lost": []
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-held-Move",
+          "action": "Move",
+          "presses": 1,
+          "releases": 1,
+          "commands": 2,
+          "lost": []
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-held-live-Attack",
+          "action": "Attack",
+          "presses": 1,
+          "releases": 1,
+          "commands": 2,
+          "lost": []
+        }
+      ],
+      "views": [
+        {
+          "id": "player_1796326317595_oxpc68",
+          "pendingInputs": 0,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "art": {
+            "ko": [],
+            "packing": "atlas",
+            "players": [
+              {
+                "bodyX": 433.66666666666646,
+                "bodyY": 500,
+                "slot": 0,
+                "character": "zane-corvo",
+                "clip": "idle",
+                "frameRect": "200,2,96,164",
+                "bodyVisible": true,
+                "markerVisible": true,
+                "bodyFacing": 1,
+                "markerFacing": 1
+              },
+              {
+                "bodyX": 580.9066666823918,
+                "bodyY": 500,
+                "slot": 1,
+                "character": "velvet-reply",
+                "clip": "idle",
+                "frameRect": "2,2,91,164",
+                "bodyVisible": true,
+                "markerVisible": true,
+                "bodyFacing": -1,
+                "markerFacing": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "player_1796326317599_veb9li",
+          "pendingInputs": 0,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "art": {
+            "ko": [],
+            "packing": "atlas",
+            "players": [
+              {
+                "bodyX": 433.66666666666646,
+                "bodyY": 500,
+                "slot": 0,
+                "character": "zane-corvo",
+                "clip": "idle",
+                "frameRect": "200,2,96,164",
+                "bodyVisible": true,
+                "markerVisible": true,
+                "bodyFacing": 1,
+                "markerFacing": 1
+              },
+              {
+                "bodyX": 580.9066666823918,
+                "bodyY": 500,
+                "slot": 1,
+                "character": "velvet-reply",
+                "clip": "idle",
+                "frameRect": "2,2,91,164",
+                "bodyVisible": true,
+                "markerVisible": true,
+                "bodyFacing": -1,
+                "markerFacing": 1
+              }
+            ]
+          }
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "test-results-negotiation-releasecheck-main-4p-2026-12-03/report.json",
+      "passed": true,
+      "seats": 4,
+      "stageId": "stage2",
+      "scope": "Actual main, menus, camera, HUD and art. DOM 75ms keys 30ms after checkpoint adoption while negotiating. First/all probes delayed350ms; loopback, not WAN. Real pause/resume and same-page transport disconnect/rejoin.",
+      "delayedLastReady": true,
+      "results": [
+        {
+          "seat": 0,
+          "phase": "startup",
+          "action": "Move",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "canonicalAt": 12747.799999952316,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 747.7000000476837,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 0,
+          "phase": "resume",
+          "action": "Attack",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "canonicalAt": 15095.700000047684,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 340.2000000476837,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "startup",
+          "action": "Jump",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "canonicalAt": 8730.599999904633,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 751.7999999523163,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "resume",
+          "action": "Shield",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "canonicalAt": 11077.599999904633,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 334.7999999523163,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-Move",
+          "action": "Move",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "canonicalAt": 14050.900000095367,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 755.8000001907349,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-Jump",
+          "action": "Jump",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "canonicalAt": 16652.299999952316,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 755.7000000476837,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-Attack",
+          "action": "Attack",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "canonicalAt": 19234.299999952316,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 746.8999998569489,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-Shield",
+          "action": "Shield",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "canonicalAt": 21820.5,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 750.9000000953674,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "paused-reconnect-resume",
+          "action": "Shield",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "canonicalAt": 24520.5,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 773.5999999046326,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-held-Move",
+          "action": "Move",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "canonicalAt": 26701.099999904633,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 342.59999990463257,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 2,
+          "phase": "startup",
+          "action": "Attack",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "canonicalAt": 7454.300000190735,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 751.6000001430511,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 2,
+          "phase": "resume",
+          "action": "Move",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "canonicalAt": 9801.300000190735,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 339.2000000476837,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 3,
+          "phase": "startup",
+          "action": "Shield",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "canonicalAt": 6453.700000047684,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 714.0999999046326,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 3,
+          "phase": "resume",
+          "action": "Jump",
+          "modeAtKey": "negotiating",
+          "pausedAtKey": true,
+          "canonicalAt": 9206.400000095367,
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 712,
+          "responseAfterCanonicalMs": 0,
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-held-live-Attack",
+          "action": "Attack",
+          "modeAtKey": "canonical",
+          "sentEdges": 2,
+          "lost": [],
+          "responseMs": 15.300000190734863,
+          "responseAfterCanonicalMs": 15.300000190734863,
+          "passed": true
+        }
+      ],
+      "convergence": {
+        "passed": true,
+        "tick": 1029
+      },
+      "pausedTapLeaked": false,
+      "pausedRejoin": {
+        "paused": true,
+        "mode": "negotiating"
+      },
+      "checks": [
+        {
+          "seat": 0,
+          "phase": "startup",
+          "action": "Move",
+          "presses": 1,
+          "releases": 1,
+          "commands": 2,
+          "lost": []
+        },
+        {
+          "seat": 0,
+          "phase": "resume",
+          "action": "Attack",
+          "presses": 1,
+          "releases": 1,
+          "commands": 2,
+          "lost": []
+        },
+        {
+          "seat": 1,
+          "phase": "startup",
+          "action": "Jump",
+          "presses": 1,
+          "releases": 1,
+          "commands": 2,
+          "lost": []
+        },
+        {
+          "seat": 1,
+          "phase": "resume",
+          "action": "Shield",
+          "presses": 1,
+          "releases": 1,
+          "commands": 2,
+          "lost": []
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-Move",
+          "action": "Move",
+          "presses": 1,
+          "releases": 1,
+          "commands": 2,
+          "lost": []
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-Jump",
+          "action": "Jump",
+          "presses": 1,
+          "releases": 1,
+          "commands": 2,
+          "lost": []
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-Attack",
+          "action": "Attack",
+          "presses": 1,
+          "releases": 1,
+          "commands": 2,
+          "lost": []
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-Shield",
+          "action": "Shield",
+          "presses": 1,
+          "releases": 1,
+          "commands": 2,
+          "lost": []
+        },
+        {
+          "seat": 1,
+          "phase": "paused-reconnect-resume",
+          "action": "Shield",
+          "presses": 1,
+          "releases": 1,
+          "commands": 2,
+          "lost": []
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-held-Move",
+          "action": "Move",
+          "presses": 1,
+          "releases": 1,
+          "commands": 2,
+          "lost": []
+        },
+        {
+          "seat": 1,
+          "phase": "reconnect-held-live-Attack",
+          "action": "Attack",
+          "presses": 1,
+          "releases": 1,
+          "commands": 2,
+          "lost": []
+        },
+        {
+          "seat": 2,
+          "phase": "startup",
+          "action": "Attack",
+          "presses": 1,
+          "releases": 1,
+          "commands": 2,
+          "lost": []
+        },
+        {
+          "seat": 2,
+          "phase": "resume",
+          "action": "Move",
+          "presses": 1,
+          "releases": 1,
+          "commands": 2,
+          "lost": []
+        },
+        {
+          "seat": 3,
+          "phase": "startup",
+          "action": "Shield",
+          "presses": 1,
+          "releases": 1,
+          "commands": 2,
+          "lost": []
+        },
+        {
+          "seat": 3,
+          "phase": "resume",
+          "action": "Jump",
+          "presses": 1,
+          "releases": 1,
+          "commands": 2,
+          "lost": []
+        }
+      ],
+      "views": [
+        {
+          "id": "player_1796326569782_g0s1o7",
+          "pendingInputs": 0,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "art": {
+            "ko": [],
+            "packing": "atlas",
+            "players": [
+              {
+                "bodyX": 453.66666666666646,
+                "bodyY": 510,
+                "slot": 0,
+                "character": "zane-corvo",
+                "clip": "idle",
+                "frameRect": "2,2,96,164",
+                "bodyVisible": true,
+                "markerVisible": true,
+                "bodyFacing": 1,
+                "markerFacing": 1
+              },
+              {
+                "bodyX": 413.1100000458447,
+                "bodyY": 510,
+                "slot": 1,
+                "character": "velvet-reply",
+                "clip": "idle",
+                "frameRect": "2,2,91,164",
+                "bodyVisible": true,
+                "markerVisible": true,
+                "bodyFacing": -1,
+                "markerFacing": 1
+              },
+              {
+                "bodyX": 560.2666666666664,
+                "bodyY": 510,
+                "slot": 2,
+                "character": "all-rounder",
+                "clip": "idle",
+                "frameRect": "88,2,83,162",
+                "bodyVisible": true,
+                "markerVisible": true,
+                "bodyFacing": 1,
+                "markerFacing": 1
+              },
+              {
+                "bodyX": 738.4,
+                "bodyY": 510,
+                "slot": 3,
+                "character": "loopy",
+                "clip": "idle",
+                "frameRect": "240,1042,115,212",
+                "bodyVisible": true,
+                "markerVisible": true,
+                "bodyFacing": -1,
+                "markerFacing": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "player_1796326569789_8k5yob",
+          "pendingInputs": 0,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "art": {
+            "ko": [],
+            "packing": "atlas",
+            "players": [
+              {
+                "bodyX": 453.66666666666646,
+                "bodyY": 510,
+                "slot": 0,
+                "character": "zane-corvo",
+                "clip": "idle",
+                "frameRect": "2,2,96,164",
+                "bodyVisible": true,
+                "markerVisible": true,
+                "bodyFacing": 1,
+                "markerFacing": 1
+              },
+              {
+                "bodyX": 413.1100000458447,
+                "bodyY": 510,
+                "slot": 1,
+                "character": "velvet-reply",
+                "clip": "idle",
+                "frameRect": "2,2,91,164",
+                "bodyVisible": true,
+                "markerVisible": true,
+                "bodyFacing": -1,
+                "markerFacing": 1
+              },
+              {
+                "bodyX": 560.2666666666664,
+                "bodyY": 510,
+                "slot": 2,
+                "character": "all-rounder",
+                "clip": "idle",
+                "frameRect": "88,2,83,162",
+                "bodyVisible": true,
+                "markerVisible": true,
+                "bodyFacing": 1,
+                "markerFacing": 1
+              },
+              {
+                "bodyX": 738.4,
+                "bodyY": 510,
+                "slot": 3,
+                "character": "loopy",
+                "clip": "idle",
+                "frameRect": "240,1042,115,212",
+                "bodyVisible": true,
+                "markerVisible": true,
+                "bodyFacing": -1,
+                "markerFacing": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "player_1796326569791_db0x0q",
+          "pendingInputs": 0,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "art": {
+            "ko": [],
+            "packing": "atlas",
+            "players": [
+              {
+                "bodyX": 453.66666666666646,
+                "bodyY": 510,
+                "slot": 0,
+                "character": "zane-corvo",
+                "clip": "idle",
+                "frameRect": "2,2,96,164",
+                "bodyVisible": true,
+                "markerVisible": true,
+                "bodyFacing": 1,
+                "markerFacing": 1
+              },
+              {
+                "bodyX": 413.1100000458447,
+                "bodyY": 510,
+                "slot": 1,
+                "character": "velvet-reply",
+                "clip": "idle",
+                "frameRect": "2,2,91,164",
+                "bodyVisible": true,
+                "markerVisible": true,
+                "bodyFacing": -1,
+                "markerFacing": 1
+              },
+              {
+                "bodyX": 560.2666666666664,
+                "bodyY": 510,
+                "slot": 2,
+                "character": "all-rounder",
+                "clip": "idle",
+                "frameRect": "88,2,83,162",
+                "bodyVisible": true,
+                "markerVisible": true,
+                "bodyFacing": 1,
+                "markerFacing": 1
+              },
+              {
+                "bodyX": 738.4,
+                "bodyY": 510,
+                "slot": 3,
+                "character": "loopy",
+                "clip": "idle",
+                "frameRect": "240,1042,115,212",
+                "bodyVisible": true,
+                "markerVisible": true,
+                "bodyFacing": -1,
+                "markerFacing": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "player_1796326569797_4lvpbo",
+          "pendingInputs": 0,
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "art": {
+            "ko": [],
+            "packing": "atlas",
+            "players": [
+              {
+                "bodyX": 453.66666666666646,
+                "bodyY": 510,
+                "slot": 0,
+                "character": "zane-corvo",
+                "clip": "idle",
+                "frameRect": "2,2,96,164",
+                "bodyVisible": true,
+                "markerVisible": true,
+                "bodyFacing": 1,
+                "markerFacing": 1
+              },
+              {
+                "bodyX": 413.1100000458447,
+                "bodyY": 510,
+                "slot": 1,
+                "character": "velvet-reply",
+                "clip": "idle",
+                "frameRect": "2,2,91,164",
+                "bodyVisible": true,
+                "markerVisible": true,
+                "bodyFacing": -1,
+                "markerFacing": 1
+              },
+              {
+                "bodyX": 560.2666666666664,
+                "bodyY": 510,
+                "slot": 2,
+                "character": "all-rounder",
+                "clip": "idle",
+                "frameRect": "88,2,83,162",
+                "bodyVisible": true,
+                "markerVisible": true,
+                "bodyFacing": 1,
+                "markerFacing": 1
+              },
+              {
+                "bodyX": 738.4,
+                "bodyY": 510,
+                "slot": 3,
+                "character": "loopy",
+                "clip": "idle",
+                "frameRect": "240,1042,115,212",
+                "bodyVisible": true,
+                "markerVisible": true,
+                "bodyFacing": -1,
+                "markerFacing": 1
+              }
+            ]
+          }
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "mainControls": 26,
+  "mainUniqueEdgeCommands": 52,
+  "rawPreCanonicalResponseRangeMs": [
+    334.7999999523163,
+    773.5999999046326
+  ],
+  "maxResponseAfterCanonicalMs": 15.300000190734863,
+  "attempts": [
+    {
+      "path": "test-results-main-negotiation-baseline-2p-2026-12-03/report.json",
+      "result": "Original source:0/8 controls; all failed before wire commands existed."
+    },
+    {
+      "path": "test-results-main-negotiation-fixed-2p-2026-12-03/report.json",
+      "result": "First buffer, probe delay only:8/8; supplementary, before stronger ready-delay check."
+    },
+    {
+      "path": "test-results-main-negotiation-readywait-2p-2026-12-03/report.json",
+      "result": "First buffer, slow readiness:0/9; paused flag still prevented capture. Retained rejected candidate."
+    }
+  ],
+  "firstCanonical": {
+    "rawPath": "test-results-negotiation-qualified-first-canonical-2026-12-03/summary.json",
+    "rawPassed": false,
+    "rawFailed": [
+      {
+        "seat": 1,
+        "character": "abe-lincoln",
+        "action": "Jump",
+        "code": "Space",
+        "firstState": "AIRBORNE",
+        "grounded": false,
+        "clockEstimate": 11,
+        "keyDelayMs": 0.5,
+        "responseMs": null,
+        "functionalPassed": false,
+        "responseOver50ms": true,
+        "lost": [],
+        "lostReceipts": [],
+        "presses": 1,
+        "releases": 1
+      }
+    ],
+    "correctedPath": "test-results-negotiation-qualified-first-canonical-2026-12-03/corrected-summary.json",
+    "correctedPassed": true,
+    "controls": 26,
+    "finalSummaryPath": "test-results-negotiation-releasecheck-first-canonical-2026-12-03/summary.json",
+    "finalPassed": true,
+    "finalControls": 26,
+    "corrections": [
+      {
+        "case": "online-84-2p-0",
+        "seat": 1,
+        "action": "Jump",
+        "sourceFrame": {
+          "time": 4675.599999904633,
+          "state": "JUMPSQUAT",
+          "grounded": true,
+          "hasDoubleJump": true,
+          "vy": 0
+        },
+        "oldResponseMs": null,
+        "responseMs": 19.299999952316284,
+        "reason": "Real grounded jump after airborne checkpoint catch-up; original report retained."
+      }
+    ],
+    "affectedRerun": {
+      "path": "test-results-negotiation-releasecheck-first-canonical-2026-12-03/2p-84-0/report.json",
+      "passed": true,
+      "controls": 2
+    }
+  },
+  "warmRoster": {
+    "path": "test-results-negotiation-releasecheck-roster-2026-12-03/report.json",
+    "passed": true,
+    "cases": 60,
+    "samples": 1360,
+    "matchedCells": 240,
+    "missing": 0,
+    "deliveryReversals": 0,
+    "convergences": 48,
+    "lostMeasuredEdges": 0,
+    "browserErrors": 0,
+    "groups": [
+      {
+        "mode": "local",
+        "action": "Move",
+        "n": 68,
+        "median": 6.700000047683716,
+        "p95": 15.799999952316284,
+        "max": 16.299999952316284
+      },
+      {
+        "mode": "local",
+        "action": "Attack",
+        "n": 68,
+        "median": 5.8999998569488525,
+        "p95": 16.799999952316284,
+        "max": 17.59999990463257
+      },
+      {
+        "mode": "local",
+        "action": "Shield",
+        "n": 68,
+        "median": 10.5,
+        "p95": 15.900000095367432,
+        "max": 25.899999856948853
+      },
+      {
+        "mode": "local",
+        "action": "Jump",
+        "n": 68,
+        "median": 8.200000047683716,
+        "p95": 15.200000047683716,
+        "max": 15.899999856948853
+      },
+      {
+        "mode": "online",
+        "action": "Move",
+        "n": 272,
+        "median": 9.299999952316284,
+        "p95": 16.5,
+        "max": 31.399999856948853
+      },
+      {
+        "mode": "online",
+        "action": "Attack",
+        "n": 272,
+        "median": 9.700000047683716,
+        "p95": 16.600000143051147,
+        "max": 40.299999952316284
+      },
+      {
+        "mode": "online",
+        "action": "Shield",
+        "n": 272,
+        "median": 10.299999952316284,
+        "p95": 17.299999952316284,
+        "max": 35.5
+      },
+      {
+        "mode": "online",
+        "action": "Jump",
+        "n": 272,
+        "median": 9.5,
+        "p95": 16.90000009536743,
+        "max": 27.800000190734863
+      }
+    ],
+    "outliersOver50ms": []
+  },
+  "slowSeat": {
+    "path": "test-results-negotiation-releasecheck-slow-seat-2026-12-03/report.json",
+    "passed": true,
+    "cases": 3,
+    "onlineSamples": 96,
+    "matchedCells": 80,
+    "reusedLocalBaseline": true,
+    "convergences": 3
+  },
+  "validation": {
+    "clientTests": 1717,
+    "clientTestFiles": 107,
+    "clientBuildPassed": true,
+    "newQueueAndIntegrationTests": 14,
+    "neutralReceiptTests": 2,
+    "reportCheckerTests": 5,
+    "retainedTestAssertionCorrection": "An initial focus-loss assertion expected released0; the existing safety release16 is intentional. Corrected assertion; original failed suite log retained locally.",
+    "engineServer": "No implementation changes or new full-suite rerun."
+  },
+  "sourceHashes": {
+    "apps/client/src/network/GameClient.ts": "051ba7713b222ef3a5264cf1b3452d3cfd04f32d5d215a2f848fae89e95ca6c7",
+    "apps/client/src/network/CanonicalClientPilot.ts": "e2fcb7e0e2949f1f2f90751ee9b741546626592ccf7dd9ee9632fa99a342c37c",
+    "apps/client/src/network/NegotiationInputs.ts": "c72ca082b6baf4f379319df56d7f284d55024445f8f5694bf49be8c13e2250de",
+    "apps/client/src/network/NegotiationInputs.test.ts": "e5d6ffdb616e622012acf185e6f4a93decc4042fa911c01c513ffc42fc6f430e",
+    "apps/client/src/network/GameClient.negotiation.test.ts": "30d42fc0ac3b1b9765d029b40435a06fc263c172472cb44c183333bdd4a75416",
+    "apps/client/src/input/InputManager.ts": "da0726efd21b9a90345173975d84c21f0b146b1fb43996dbcad6b31f946e52e7",
+    "apps/client/src/network/CanonicalClientPilot.test.ts": "372d892410bee52bdcad3ee693c4e59b7761da35ca7b809b1c4ca61b5c0c6ee8",
+    "scripts/bench/canonical-negotiation.cjs": "7903adae392c71abbdb59d4af038053c4cffec397d94d48aa05c97f18000d88c",
+    "scripts/bench/startup-response.browser.ts": "a149bcba48a9cab56048dab6e9c7c3774e86364fdc1f4cd389aa58e49a2fb75b",
+    "scripts/bench/startup-response-analysis.cjs": "540c0ee3a9a29d98cb2a8f8594abc4d583a94aaf78f285b0f517053ff2dff3cc",
+    "test-results-negotiation-releasecheck-roster-2026-12-03/bundle/response.js": "c952a65f335f4599b4e72d7302fa96b119374b9a647a587141c0aec8b335a3bf"
+  },
+  "limits": [
+    "350ms probe and350ms last-peer ready delays are artificial negotiation stress, not normal online latency.",
+    "Same-page transport reconnect/rejoin, not a fresh-page reload.",
+    "Loopback2/4p full-main coverage and local ten-fighter fixture; no independent-machine WAN, Linux pilot runtime or deployment.",
+    "Historical227ms Jump outlier remains unexplained."
+  ],
+  "rejectedPacing": {
+    "path": "test-results-negotiation-final-main-2p-2026-12-03/report.json",
+    "result": {
+      "seat": 1,
+      "phase": "reconnect-held-live-Attack",
+      "action": "Attack",
+      "modeAtKey": "canonical",
+      "sentEdges": 1,
+      "lost": [],
+      "responseMs": 192.70000004768372,
+      "responseAfterCanonicalMs": 192.70000004768372,
+      "passed": false
+    },
+    "firstPollWaitMs": 191.89999985694885,
+    "renderedFramesDuringWait": 10
+  },
+  "supersededWarmRuns": [
+    {
+      "path": "test-results-negotiation-qualified-roster-2026-12-03/report.json",
+      "cases": 39,
+      "excludedFromFinalTotals": true
+    },
+    {
+      "path": "test-results-negotiation-final-roster-2026-12-03/report.json",
+      "cases": 5,
+      "excludedFromFinalTotals": true
+    }
+  ]
+}

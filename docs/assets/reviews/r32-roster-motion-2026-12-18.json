@@ -1,0 +1,706 @@
+{
+  "frames": 3866,
+  "samples": 35740,
+  "roster": {
+    "all-rounder": {
+      "clips": 137,
+      "paired": 1385,
+      "right": {
+        "climb": 11.86,
+        "catch": 25.5,
+        "drop": 0.65,
+        "trump": 0,
+        "resultFloor": 0.95,
+        "launchBelow": 0,
+        "idleMarkerGap": 12.31
+      },
+      "left": {
+        "climb": 11.86,
+        "catch": 25.5,
+        "drop": 0.65,
+        "trump": 0,
+        "resultFloor": 0.95,
+        "launchBelow": 0,
+        "idleMarkerGap": 12.31
+      }
+    },
+    "abe-lincoln": {
+      "clips": 137,
+      "paired": 1385,
+      "right": {
+        "climb": 14.57,
+        "catch": 25.5,
+        "drop": 0.68,
+        "trump": 0,
+        "resultFloor": 1.07,
+        "launchBelow": 0,
+        "idleMarkerGap": 21.29
+      },
+      "left": {
+        "climb": 14.57,
+        "catch": 25.5,
+        "drop": 0.68,
+        "trump": 0,
+        "resultFloor": 1.07,
+        "launchBelow": 0,
+        "idleMarkerGap": 21.29
+      }
+    },
+    "swift": {
+      "clips": 137,
+      "paired": 1385,
+      "right": {
+        "climb": 10.13,
+        "catch": 25.5,
+        "drop": 0.62,
+        "trump": 0,
+        "resultFloor": 0.97,
+        "launchBelow": 0,
+        "idleMarkerGap": 15.48
+      },
+      "left": {
+        "climb": 10.13,
+        "catch": 25.5,
+        "drop": 0.62,
+        "trump": 0,
+        "resultFloor": 0.97,
+        "launchBelow": 0,
+        "idleMarkerGap": 15.48
+      }
+    },
+    "moonshine": {
+      "clips": 146,
+      "paired": 1385,
+      "right": {
+        "climb": 7.19,
+        "catch": 18.03,
+        "drop": 0.64,
+        "trump": 0,
+        "resultFloor": 0.85,
+        "launchBelow": 0,
+        "idleMarkerGap": 14.73
+      },
+      "left": {
+        "climb": 7.19,
+        "catch": 18.03,
+        "drop": 0.64,
+        "trump": 0,
+        "resultFloor": 0.85,
+        "launchBelow": 0,
+        "idleMarkerGap": 14.73
+      }
+    },
+    "hulk-hoagie": {
+      "clips": 146,
+      "paired": 1385,
+      "right": {
+        "climb": 8.27,
+        "catch": 18.03,
+        "drop": 0.66,
+        "trump": 0,
+        "resultFloor": 0.74,
+        "launchBelow": 0,
+        "idleMarkerGap": 7.7
+      },
+      "left": {
+        "climb": 8.27,
+        "catch": 18.03,
+        "drop": 0.66,
+        "trump": 0,
+        "resultFloor": 0.74,
+        "launchBelow": 0,
+        "idleMarkerGap": 7.7
+      }
+    },
+    "mr-wrong": {
+      "clips": 139,
+      "paired": 1385,
+      "right": {
+        "climb": 15.15,
+        "catch": 18.03,
+        "drop": 0.65,
+        "trump": 0,
+        "resultFloor": 0.76,
+        "launchBelow": 0,
+        "idleMarkerGap": 13.23
+      },
+      "left": {
+        "climb": 15.15,
+        "catch": 18.03,
+        "drop": 0.65,
+        "trump": 0,
+        "resultFloor": 0.76,
+        "launchBelow": 0,
+        "idleMarkerGap": 13.23
+      }
+    },
+    "loopy": {
+      "clips": 139,
+      "paired": 1385,
+      "right": {
+        "climb": 13.65,
+        "catch": 18.03,
+        "drop": 0.7,
+        "trump": 0,
+        "resultFloor": 0.64,
+        "launchBelow": 0,
+        "idleMarkerGap": 8.36
+      },
+      "left": {
+        "climb": 13.65,
+        "catch": 18.03,
+        "drop": 0.7,
+        "trump": 0,
+        "resultFloor": 0.64,
+        "launchBelow": 0,
+        "idleMarkerGap": 8.36
+      }
+    },
+    "mrs-tasselbottom": {
+      "clips": 139,
+      "paired": 1385,
+      "right": {
+        "climb": 12.32,
+        "catch": 18.03,
+        "drop": 0.74,
+        "trump": 0,
+        "resultFloor": 0.69,
+        "launchBelow": 0,
+        "idleMarkerGap": 19.44
+      },
+      "left": {
+        "climb": 12.32,
+        "catch": 18.03,
+        "drop": 0.74,
+        "trump": 0,
+        "resultFloor": 0.69,
+        "launchBelow": 0,
+        "idleMarkerGap": 19.44
+      }
+    },
+    "zane-corvo": {
+      "clips": 140,
+      "paired": 1385,
+      "right": {
+        "climb": 14.6,
+        "catch": 18.03,
+        "drop": 0.65,
+        "trump": 0,
+        "resultFloor": 0,
+        "launchBelow": 0,
+        "idleMarkerGap": 12
+      },
+      "left": {
+        "climb": 14.6,
+        "catch": 18.03,
+        "drop": 0.65,
+        "trump": 0,
+        "resultFloor": 0,
+        "launchBelow": 0,
+        "idleMarkerGap": 12
+      }
+    },
+    "velvet-reply": {
+      "clips": 140,
+      "paired": 1385,
+      "right": {
+        "climb": 15.04,
+        "catch": 18.03,
+        "drop": 0.65,
+        "trump": 0,
+        "resultFloor": 0,
+        "launchBelow": 0,
+        "idleMarkerGap": 11.5
+      },
+      "left": {
+        "climb": 15.04,
+        "catch": 18.03,
+        "drop": 0.65,
+        "trump": 0,
+        "resultFloor": 0,
+        "launchBelow": 0,
+        "idleMarkerGap": 11.5
+      }
+    }
+  },
+  "single": {
+    "all-rounder": {},
+    "abe-lincoln": {},
+    "swift": {},
+    "moonshine": {
+      "platform_drop": {
+        "type": "hold",
+        "slots": 1,
+        "ticks": [
+          8,
+          8
+        ]
+      },
+      "shield": {
+        "type": "hold",
+        "slots": 1,
+        "ticks": [
+          26,
+          26
+        ]
+      },
+      "ko_launch": {
+        "type": "effect",
+        "slots": 1,
+        "ticks": [
+          24,
+          24
+        ]
+      },
+      "grabbed_hold_preview": {
+        "type": "preview",
+        "slots": 1,
+        "ticks": [
+          0,
+          0
+        ]
+      },
+      "ledge_hang": {
+        "type": "hold",
+        "slots": 1,
+        "ticks": [
+          67,
+          67
+        ]
+      },
+      "helpless_loop": {
+        "type": "hold",
+        "slots": 1,
+        "ticks": [
+          12,
+          12
+        ]
+      },
+      "respawn_wait": {
+        "type": "hold",
+        "slots": 1,
+        "ticks": [
+          120,
+          120
+        ]
+      }
+    },
+    "hulk-hoagie": {
+      "platform_drop": {
+        "type": "hold",
+        "slots": 1,
+        "ticks": [
+          8,
+          8
+        ]
+      },
+      "shield": {
+        "type": "hold",
+        "slots": 1,
+        "ticks": [
+          26,
+          26
+        ]
+      },
+      "ko_launch": {
+        "type": "effect",
+        "slots": 1,
+        "ticks": [
+          24,
+          24
+        ]
+      },
+      "grabbed_hold_preview": {
+        "type": "preview",
+        "slots": 1,
+        "ticks": [
+          0,
+          0
+        ]
+      },
+      "ledge_hang": {
+        "type": "hold",
+        "slots": 1,
+        "ticks": [
+          67,
+          67
+        ]
+      },
+      "helpless_loop": {
+        "type": "hold",
+        "slots": 1,
+        "ticks": [
+          20,
+          20
+        ]
+      },
+      "respawn_wait": {
+        "type": "hold",
+        "slots": 1,
+        "ticks": [
+          120,
+          120
+        ]
+      }
+    },
+    "mr-wrong": {
+      "respawn_wait": {
+        "type": "hold",
+        "slots": 4,
+        "ticks": [
+          120,
+          120
+        ]
+      },
+      "ko_launch": {
+        "type": "effect",
+        "slots": 1,
+        "ticks": [
+          24,
+          24
+        ]
+      },
+      "ko_screen": {
+        "type": "effect",
+        "slots": 1,
+        "ticks": [
+          59,
+          59
+        ]
+      },
+      "ko_star": {
+        "type": "effect",
+        "slots": 1,
+        "ticks": [
+          102,
+          102
+        ]
+      },
+      "defeat": {
+        "type": "hold",
+        "slots": 4,
+        "ticks": [
+          60,
+          60
+        ]
+      },
+      "ledge_hang": {
+        "type": "hold",
+        "slots": 1,
+        "ticks": [
+          67,
+          67
+        ]
+      },
+      "ledge_trump": {
+        "type": "hold",
+        "slots": 4,
+        "ticks": [
+          12,
+          12
+        ]
+      },
+      "helpless_enter": {
+        "type": "hold",
+        "slots": 1,
+        "ticks": [
+          6,
+          6
+        ]
+      },
+      "helpless_loop": {
+        "type": "hold",
+        "slots": 1,
+        "ticks": [
+          28,
+          28
+        ]
+      }
+    },
+    "loopy": {
+      "respawn_wait": {
+        "type": "hold",
+        "slots": 4,
+        "ticks": [
+          121,
+          121
+        ]
+      },
+      "ko_launch": {
+        "type": "effect",
+        "slots": 1,
+        "ticks": [
+          24,
+          24
+        ]
+      },
+      "ko_screen": {
+        "type": "effect",
+        "slots": 1,
+        "ticks": [
+          59,
+          59
+        ]
+      },
+      "ko_star": {
+        "type": "effect",
+        "slots": 1,
+        "ticks": [
+          102,
+          102
+        ]
+      },
+      "defeat": {
+        "type": "hold",
+        "slots": 4,
+        "ticks": [
+          60,
+          60
+        ]
+      },
+      "ledge_hang": {
+        "type": "hold",
+        "slots": 1,
+        "ticks": [
+          67,
+          67
+        ]
+      },
+      "ledge_trump": {
+        "type": "hold",
+        "slots": 4,
+        "ticks": [
+          12,
+          12
+        ]
+      },
+      "helpless_enter": {
+        "type": "hold",
+        "slots": 1,
+        "ticks": [
+          6,
+          6
+        ]
+      },
+      "helpless_loop": {
+        "type": "hold",
+        "slots": 1,
+        "ticks": [
+          24,
+          24
+        ]
+      }
+    },
+    "mrs-tasselbottom": {
+      "respawn_wait": {
+        "type": "hold",
+        "slots": 4,
+        "ticks": [
+          122,
+          122
+        ]
+      },
+      "ko_launch": {
+        "type": "effect",
+        "slots": 1,
+        "ticks": [
+          24,
+          24
+        ]
+      },
+      "ko_screen": {
+        "type": "effect",
+        "slots": 1,
+        "ticks": [
+          59,
+          59
+        ]
+      },
+      "ko_star": {
+        "type": "effect",
+        "slots": 1,
+        "ticks": [
+          102,
+          102
+        ]
+      },
+      "defeat": {
+        "type": "hold",
+        "slots": 4,
+        "ticks": [
+          60,
+          60
+        ]
+      },
+      "ledge_hang": {
+        "type": "hold",
+        "slots": 1,
+        "ticks": [
+          67,
+          67
+        ]
+      },
+      "ledge_trump": {
+        "type": "hold",
+        "slots": 4,
+        "ticks": [
+          12,
+          12
+        ]
+      },
+      "helpless_enter": {
+        "type": "hold",
+        "slots": 1,
+        "ticks": [
+          6,
+          6
+        ]
+      },
+      "helpless_loop": {
+        "type": "hold",
+        "slots": 1,
+        "ticks": [
+          20,
+          20
+        ]
+      }
+    },
+    "zane-corvo": {
+      "reaction": {
+        "type": "preview",
+        "slots": 1,
+        "ticks": [
+          0,
+          0
+        ]
+      },
+      "ledge_hang": {
+        "type": "hold",
+        "slots": 1,
+        "ticks": [
+          67,
+          67
+        ]
+      },
+      "helpless_loop": {
+        "type": "hold",
+        "slots": 1,
+        "ticks": [
+          10,
+          10
+        ]
+      },
+      "respawn_wait": {
+        "type": "hold",
+        "slots": 4,
+        "ticks": [
+          120,
+          120
+        ]
+      },
+      "defeat": {
+        "type": "hold",
+        "slots": 4,
+        "ticks": [
+          60,
+          60
+        ]
+      },
+      "ko_launch": {
+        "type": "effect",
+        "slots": 1,
+        "ticks": [
+          24,
+          24
+        ]
+      },
+      "ko_screen": {
+        "type": "effect",
+        "slots": 1,
+        "ticks": [
+          59,
+          59
+        ]
+      },
+      "ko_star": {
+        "type": "effect",
+        "slots": 1,
+        "ticks": [
+          102,
+          102
+        ]
+      }
+    },
+    "velvet-reply": {
+      "reaction": {
+        "type": "preview",
+        "slots": 1,
+        "ticks": [
+          0,
+          0
+        ]
+      },
+      "ledge_hang": {
+        "type": "hold",
+        "slots": 1,
+        "ticks": [
+          67,
+          67
+        ]
+      },
+      "helpless_loop": {
+        "type": "hold",
+        "slots": 1,
+        "ticks": [
+          10,
+          10
+        ]
+      },
+      "respawn_wait": {
+        "type": "hold",
+        "slots": 4,
+        "ticks": [
+          120,
+          120
+        ]
+      },
+      "defeat": {
+        "type": "hold",
+        "slots": 4,
+        "ticks": [
+          60,
+          60
+        ]
+      },
+      "ko_launch": {
+        "type": "effect",
+        "slots": 1,
+        "ticks": [
+          24,
+          24
+        ]
+      },
+      "ko_screen": {
+        "type": "effect",
+        "slots": 1,
+        "ticks": [
+          59,
+          59
+        ]
+      },
+      "ko_star": {
+        "type": "effect",
+        "slots": 1,
+        "ticks": [
+          102,
+          102
+        ]
+      }
+    }
+  },
+  "totals": {
+    "hold": 36,
+    "effect": 17,
+    "preview": 4
+  }
+}

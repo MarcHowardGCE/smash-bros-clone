@@ -1,3 +1,4 @@
+import {canonicalLaunchAngle} from './canonicalAngle.js';
 import {PHYSICS, getCharacterStats, type PlayerState} from '@smash/shared';
 
 /** Reference launch factors; WORLD_UNITS_PER_REFERENCE_UNIT is project calibration. */
@@ -51,8 +52,8 @@ export function hasLaunch(player:PlayerState):boolean {
 }
 /** Falling speed is capped independently; launch momentum never hits the normal fall cap. */
 export function applyLaunchGravity(player:PlayerState, fraction=1):PlayerState {
- const angle=player.lastHitKnockbackAngle??0;
- const steep=player.isTumbling&&(player.launchVy??0)<=0&&angle>=70*Math.PI/180&&angle<=110*Math.PI/180;
+ const angle=canonicalLaunchAngle(player.lastHitKnockbackAngle??0);
+ const steep=player.isTumbling&&(player.launchVy??0)<=0&&angle>=canonicalLaunchAngle(70*Math.PI/180)&&angle<=canonicalLaunchAngle(110*Math.PI/180);
  // Convert Ultimate's DamageFlyTop values with the existing reference-unit scale.
  const scale=LAUNCH.WORLD_UNITS_PER_REFERENCE_UNIT;
  const gravity=steep?(.0756-.000336*(100-getCharacterStats(player.characterId).fighterWeight))*scale:PHYSICS.GRAVITY;

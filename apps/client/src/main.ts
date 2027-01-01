@@ -1,3 +1,8 @@
+import { markerOffsets, recoveryDirection } from './SeatIdentity';
+import {createCanonicalPresentationLoop} from './renderer/CanonicalPresentationLoop.js';
+import 'pixi.js/prepare';
+import {prepareFighterTextures} from './renderer/fullbody/prepareFighterTextures.js';
+import type {PresentedHitEvent} from './network/ConfirmedEventLedger.js';
 import { getCharacterStats, getStageLayout, isPack04FighterId, isPack03PilotId, PACK_03_PILOT_FIGHTERS, PACK_04_PILOT_FIGHTERS } from '@smash/shared';
 import{PracticeRoutine}from'./practice/PracticeRoutine.js';
 import{PracticeOverlay}from'./practice/PracticeOverlay.js';
@@ -17,8 +22,9 @@ import type {
   PlayerId,
   StateSnapshot,
 } from "@smash/shared";
-import { MoveId, PHYSICS, STAGE } from "@smash/shared";
-import { chooseStageVisual, withStageVisual, STAGES, type StageConfig } from "./stages/stageConfig.js";
+import { playVictory, prepareVictory } from './renderer/fullbody/playVictory.js';
+import { MatchScore, MoveId, PHYSICS, STAGE } from "@smash/shared";
+import { arenaArtwork, chooseStageVisual, withStageVisual, STAGES, type StageConfig } from "./stages/stageConfig.js";
 import { GamepadPoller, GamepadPreferenceStore } from "@smash/gamepad-input";
 import { Application, Container } from "pixi.js";
 import {
@@ -165,51 +171,63 @@ async function main() {
 
   // Register the fallback manifest before loading any Pixi stage or full-body textures.
   let fighterAssets: Awaited<ReturnType<typeof preloadFighterAssets>> = { mode: "polygon" };
-  let fallbackSettled = false;
-  const fallbackReady = preloadFighterAssets().then(assets => { fighterAssets = assets; fallbackSettled = true; });
+  const loadParts = () => preloadFighterAssets().then(assets => { fighterAssets = assets; });
+  let fallbackReady = loadParts();
+  const legacyArtwork = urlParams.get("renderer") === "legacy" || (e2eFixtureEnabled && e2ePolygonForced);
+  if (legacyArtwork) await fallbackReady;
   const roster = urlParams.get("renderer") === "legacy"
     ? AVAILABLE_FIGHTERS : [...AVAILABLE_FIGHTERS, ...NEWCOMER_CHOICES,
       ...[...PACK_03_PILOT_FIGHTERS, ...PACK_04_PILOT_FIGHTERS].map(({ id, name }) => ({ id, displayName: name }))];
-  const artworkLoads = new Map<CharacterId, Promise<FullBodyPilotAssets | undefined>>();
+  const artworkLoads = new Map<CharacterId, Promise<FullBodyPilotAssets>>();
   let fullBodyPilot: FullBodyPilotAssets | undefined;
   let effectsLoad: Promise<FullBodyPilotAssets | undefined> | undefined;
-  const missingFighterIdle = Symbol("missing fighter idle artwork");
-  const prepareFighters = async (ids: readonly CharacterId[], failFast = false): Promise<boolean> => {
+  // Warm exactly once per selection. A failed warm-up is a result, never an
+  // unhandled rejection or permission to silently start with the parts renderer.
+  type LineupArt = FullBodyPilotAssets | undefined | false;
+  const prepareFighters = async (ids: readonly CharacterId[]): Promise<LineupArt> => {
     await fallbackReady;
+    if (legacyArtwork) {
+      if (fighterAssets.mode === 'sprite' || e2ePolygonForced) return undefined;
+      fallbackReady = loadParts();
+      await fallbackReady;
+      return fighterAssets.mode === 'polygon' ? false : undefined;
+    }
     const effectsReady = effectsLoad ??= preloadFullBodyPilot(false, []);
-    const fightersReady = Promise.all([...new Set(ids)].map(async id => {
+    const fighters = [...new Set(ids)].map(id => {
       let pending = artworkLoads.get(id);
       if (!pending) {
-        pending = preloadFullBodyPilot(id === "moonshine" || id === "hulk-hoagie" || isPack03PilotId(id) || isPack04FighterId(id), [id], false, true);
+        const extended = id === 'moonshine' || id === 'hulk-hoagie' || isPack03PilotId(id) || isPack04FighterId(id);
+        pending = preloadFullBodyPilot(extended, [id], false, true).then(assets => {
+          if (!assets?.characters[id]?.idle?.frames.length) throw new Error('Missing fighter artwork: ' + id);
+          return assets;
+        }).catch(error => {
+          if (artworkLoads.get(id) === pending) artworkLoads.delete(id);
+          throw error;
+        });
         artworkLoads.set(id, pending);
       }
-      const assets = await pending;
-      if (!assets?.characters[id]?.idle) {
-        if (artworkLoads.get(id) === pending) artworkLoads.delete(id);
-        if (failFast) throw missingFighterIdle;
-        return;
-      }
-      fullBodyPilot = {
-        packing: fullBodyPilot?.packing ?? assets.packing,
-        characters: { ...fullBodyPilot?.characters, ...assets.characters },
-        effects: fullBodyPilot?.effects,
-      };
-    }));
-    const effectsSettled = effectsReady.then(effects => {
-      if (!effects && effectsLoad === effectsReady) effectsLoad = undefined;
-      return effects;
+      return pending;
     });
     try {
-      const [, effects] = await Promise.all([fightersReady, effectsSettled]);
-      if (effects && fullBodyPilot) fullBodyPilot = { ...fullBodyPilot, effects: effects.effects };
-      return true;
+      const [loaded, effects] = await Promise.all([Promise.all(fighters), effectsReady]);
+      if (!effects && effectsLoad === effectsReady) effectsLoad = undefined;
+      return {
+        packing: loaded[0]?.packing,
+        characters: Object.assign({}, ...loaded.map(assets => assets.characters)),
+        effects: effects?.effects,
+      };
     } catch (error) {
-      if (error === missingFighterIdle) return false;
-      throw error;
+      console.warn('[artwork] Lineup unavailable', error);
+      return false;
     }
   };
   const allFighterIds = roster.map(fighter => fighter.id as CharacterId);
-  if (e2eFixtureEnabled) await prepareFighters(allFighterIds);
+  if (e2eFixtureEnabled) {
+    const assets = await prepareFighters(allFighterIds);
+    if (assets === false) throw new Error('Fixture artwork unavailable');
+    fullBodyPilot = assets;
+    await prepareFighterTextures(app.renderer, fullBodyPilot, allFighterIds);
+  }
   if (e2eFixtureEnabled && !e2ePolygonForced && fighterAssets.mode === "polygon") {
     fighterAssets = await preloadFighterAssets({ locationSearch: "", timeoutMs: 15_000 });
   }
@@ -247,42 +265,70 @@ async function main() {
 
   const stageBackdrop=new StageBackdrop(document.getElementById("background-layer"));
   const koPresenter = new KOPresentation(layers.game, layers.ui, fullBodyPilot, viewport,
-    id => fighterRenderers.get(id)?.getOutgoingTumble());
+    id => fighterRenderers.get(id)?.getOutgoingTumble(), () => stageBackdrop.motionEnabled);
   let stageRenderer: StageRenderer | null = null;
   let renderedStageId = "";
-  let stageReady = Promise.resolve();
-  const stageLoading = document.createElement("div");
-  stageLoading.hidden = true;
-  stageLoading.setAttribute("role", "status");
-  stageLoading.textContent = "Loading arena…";
-  stageLoading.style.cssText = "position:fixed;inset:0;z-index:2;background:#211828;color:#f3eee1;text-align:center;align-content:center;font:600 1rem system-ui;pointer-events:none";
-  document.body.append(stageLoading);
+  let stageReady = Promise.resolve(true);
+  let stageFailed = false;
 
-  function setStageBackground({ id: stageId, backgroundImage }: StageConfig): void {
-    const visualKey=stageId+':'+backgroundImage;
-    if (visualKey === renderedStageId) return;
+  function setStageBackground(stage: StageConfig, retry = false): void {
+    const { id: stageId, backgroundImage } = stage;
+    const visualKey = stageId + ':' + backgroundImage;
+    if (visualKey === renderedStageId && !(retry && stageFailed)) return;
     renderedStageId = visualKey;
-    stageLoading.hidden = false;
+    stageFailed = false;
     stageRenderer?.destroy?.();
     stageRenderer = null;
-    const base = import.meta.env.BASE_URL || "/";
-    const backgroundPath = base + "backgrounds/" + backgroundImage.replace(/\.png$/, ".webp");
+    const backgroundPath = arenaArtwork(stage);
     const image = new Image();
     image.fetchPriority = 'high';
     image.src = backgroundPath;
-    const background = typeof image.decode === "function" ? waitForStageAsset(image.decode()) : Promise.resolve(null);
-    const pending = fallbackReady.then(async () => {
-      if (stageReady !== pending) return;
+    const decoded = waitForStageAsset(typeof image.decode === 'function' ? image.decode() :
+      new Promise<void>((resolve, reject) => {
+        if (image.complete) return image.naturalWidth ? resolve() : reject();
+        image.onload = () => resolve();
+        image.onerror = reject;
+      }));
+    const pending: Promise<boolean> = fallbackReady.then(async () => {
+      if (stageReady !== pending) return false;
       const renderer = new StageRenderer(layers.background, stageId);
       stageRenderer = renderer;
-      const [decoded] = await Promise.all([background, renderer.ready]);
-      if (stageReady !== pending) return;
-      stageBackdrop.setStage(stageId, decoded === null ? "" : backgroundPath);
-      stageLoading.hidden = true;
+      await Promise.all([
+        decoded.then(result => { if (result === null) throw new Error('Arena background unavailable'); }),
+        renderer.ready.then(ok => { if (!ok) throw new Error('Platform artwork unavailable'); }),
+      ]);
+      if (stageReady !== pending) return false;
+      stageBackdrop.setStage(stageId, backgroundPath);
+      return true;
+    }).catch(error => {
+      if (stageReady === pending) stageFailed = true;
+      console.warn('[arena] Artwork unavailable', error);
+      return false;
     });
     stageReady = pending;
   }
 
+  type ArtworkResult = { ok: true; assets: FullBodyPilotAssets | undefined } | { ok: false; message: string };
+  async function prepareMatchArtwork(ids: readonly CharacterId[], lineup = prepareFighters(ids)): Promise<ArtworkResult> {
+    const arena = stageReady;
+    const fighterError = 'Fighter artwork could not load.';
+    const arenaError = 'Arena artwork could not load.';
+    try {
+      // Fail immediately even if a different page is still in transit.
+      const [assets] = await Promise.all([
+        lineup.then(result => {
+          if (result === false) throw new Error(fighterError);
+          return result;
+        }),
+        arena.then(ok => { if (!ok) throw new Error(arenaError); }),
+      ]);
+      await prepareFighterTextures(app.renderer, assets, ids);
+      if (stageReady !== arena) return { ok: false, message: arenaError };
+      return { ok: true, assets };
+    } catch (error) {
+      return { ok: false, message: error instanceof Error && error.message === arenaError ? arenaError : fighterError };
+    }
+  }
   if (e2eFixtureEnabled) setStageBackground(STAGES[0]!);
 
   const fighterRenderers = new Map<PlayerId, FighterRenderer>();
@@ -508,11 +554,26 @@ async function main() {
     return;
   }
 
+  const predictedSparks=new Map<string,ImpactSpark>();
+  const presentPredictedImpacts=(cues:import('./network/PredictedImpacts.js').ImpactCue[]):void=>{
+    const ids=new Set(cues.map(c=>c.id));
+    for(const [id,spark]of predictedSparks)if(!ids.has(id)){layers.game.removeChild(spark.container);spark.destroy();predictedSparks.delete(id);}
+    for (const cue of cues) {
+      let spark = predictedSparks.get(cue.id);
+      if (!spark) {
+        spark = new ImpactSpark(stageBackdrop.motionEnabled);
+        layers.game.addChild(spark.container);
+        predictedSparks.set(cue.id, spark);
+      }
+      const guarded = cue.contact === 'block' || cue.contact === 'parry';
+      spark.present(cue.x, guarded ? cue.y - 8 : cue.y, cue.age, cue.contact);
+    }
+  };
   const activeSparks: ImpactSpark[] = [];
   const pendingThrowSparks: HitEventData[] = [];
-  const spawnImpactSpark = (x: number, y: number): void => {
-    const spark = new ImpactSpark();
-    spark.start(x, y);
+  const spawnImpactSpark = (x: number, y: number, kind: HitEventData['contact']): void => {
+    const spark = new ImpactSpark(stageBackdrop.motionEnabled);
+    spark.start(x, y, kind);
     layers.game.addChild(spark.container);
     activeSparks.push(spark);
   };
@@ -520,11 +581,20 @@ async function main() {
   /** Process hit events: play SFX, flash defender, and spawn an impact spark. */
   const processHitEvents = (events: HitEventData[], players?: RenderState['players']): void => {
     for (const event of events) {
-      sfxManager.playHit(event.knockbackMagnitude);
+      sfxManager.playHit(event.knockbackMagnitude, event.contact);
+      const presentation=(event as PresentedHitEvent).presentation;
+      // Confirmation audio remains once-only; stale contacts must not create new visual impacts.
+      if(presentation&&!presentation.contactVisuals)continue;
+      const guarded = event.contact === 'block' || event.contact === 'parry';
+      if (guarded) {
+        spawnImpactSpark(event.worldX, event.worldY - 8, event.contact);
+        continue;
+      }
+      if (stageBackdrop.motionEnabled) camera?.shake(event.knockbackMagnitude);
       if(event.moveId===MoveId.DOWN_SPECIAL)fighterRenderers.get(event.attackerId)?.startCounterReaction(players?.get(event.attackerId)?.stateFrame);
       const defenderRenderer = fighterRenderers.get(event.defenderId);
       const isThrow = [MoveId.FORWARD_THROW, MoveId.BACK_THROW, MoveId.UP_THROW, MoveId.DOWN_THROW].includes(event.moveId);
-      if (event.moveId === MoveId.PUMMEL || isThrow) {
+      if ((event.moveId === MoveId.PUMMEL || isThrow) && players?.get(event.defenderId)?.poseTimelineTick===undefined) {
         const attacker = fighterRenderers.get(event.attackerId);
         const facing = players?.get(event.attackerId)?.facing ?? (attacker?.container.scale.x === -1 ? -1 : 1);
         if (event.moveId !== MoveId.PUMMEL) attacker?.startThrowRelease(event.moveId);
@@ -534,8 +604,8 @@ async function main() {
         defenderRenderer.startHitFlash();
       }
 
-      if (isThrow) pendingThrowSparks.push(event);
-      else spawnImpactSpark(event.worldX, event.worldY);
+      if (isThrow && !presentation) pendingThrowSparks.push(event);
+      else spawnImpactSpark(event.impactPoint?.x ?? event.worldX, event.impactPoint?.y ?? event.worldY, event.contact);
     }
   };
 
@@ -561,14 +631,29 @@ async function main() {
   document.getElementById('startup-loading')?.remove();
   const uiManager = new UIManager(uiOverlay);
   let pendingKOResult: (() => void) | undefined;
+  let finishAt = 0;
   const showResultAfterKO = (showResult: () => void): void => {
-    if (koPresenter.hasSpecialKO()) pendingKOResult = showResult;
-    else showResult();
+    // Keep the last camera composition while the 24-tick launch plays out.
+    // Longer Screen/Star departures own the viewport until their last frame.
+    finishAt = performance.now() + 400;
+    pendingKOResult = () => {
+      showResult();
+      sfxManager.play('finish');
+      audioManager.playTrack('game-over', 950);
+    };
+  };
+  const winnerPlayback = (fighters: ResultFighter[], id?: PlayerId | null) => {
+    const winner = fighters.find(f => f.playerId === id);
+    if (!winner) return;
+    const character = winner.id as CharacterId;
+    const strip = prepareVictory(character, winner.slotIndex);
+    return (canvas: HTMLCanvasElement) => playVictory(canvas, fullBodyPilot, character,
+      winner.slotIndex, stageBackdrop.motionEnabled, strip);
   };
   app.ticker.add(() => {
     koPresenter.tick();
     uiManager.setScreenKOOverHUD(koPresenter.hasScreenKOOverHUD());
-    if (pendingKOResult && !koPresenter.hasSpecialKO()) {
+    if (pendingKOResult && performance.now() >= finishAt && !koPresenter.hasSpecialKO()) {
       const showResult = pendingKOResult;
       pendingKOResult = undefined;
       showResult();
@@ -581,6 +666,8 @@ async function main() {
   const audioPrefs = loadAudioPreferences(localStorage);
   const audioManager = new AudioManager(audioPrefs);
   const sfxManager = new SfxManager(audioManager);
+  uiManager.onFighterLock = () => sfxManager.play('shield', {gain:0.42, playbackRate:1.35});
+  uiManager.onModeMove = () => sfxManager.play('land', {gain:0.27, playbackRate:1.9});
   const gameplaySfxRouter = new GameplaySfxRouter(sfxManager);
   uiManager.setAudioManager(audioManager, () => {
     sfxManager.syncVolume();
@@ -612,7 +699,9 @@ async function main() {
     }
   };
 
+  let localAttempt = 0;
   const cleanupLocalMode = (): void => {
+    ++localAttempt;
     pendingKOResult = undefined;
     dojoMatch=undefined;
     practicePanel?.destroy();practicePanel=null;practiceOverlay?.destroy();practiceOverlay=null;uiManager.onPracticeReset=null;uiManager.onPracticeMenu=null;uiManager.onPracticeLabActions=null;
@@ -669,9 +758,13 @@ async function main() {
 
   const updateRenderers = (state: RenderState): void => {
     stageBackdrop.setFocus([...state.players.values()].filter(player=>player.stocks>0&&!player.isKnockedOut));
-    koPresenter.update(state.players.values());
-    if(state.matchPhase==='result')camera?.reset();
-    gameplaySfxRouter.processFrame(state);
+    koPresenter.update((state.effectPlayers??state.players).values());
+    const inResults = state.matchPhase === 'result' && uiManager.getPhase() === 'result';
+    if (inResults) camera?.reset();
+    const layout = getStageLayout(selectedStage.id);
+    const deck = state.matchPhase === 'match' ? layout.mainPlatform : undefined;
+    const markers = state.matchPhase === 'result' ? [] : markerOffsets(state.players.values(), deck);
+    gameplaySfxRouter.processFrame(state.effectPlayers?{players:state.effectPlayers}:state);
     for (const [id, playerState] of state.players.entries()) {
       let fighterRenderer = fighterRenderers.get(id);
       if (!fighterRenderer) {
@@ -682,6 +775,8 @@ async function main() {
           playerState.characterId,
           {
             mode: fighterAssets.mode,
+            // Only canonical output supplies the settled effect timeline.
+            keepAtlasResident:state.effectPlayers!==undefined,
             dojoArtId,
             fullBodyPilot,
             textureProvider:
@@ -691,14 +786,14 @@ async function main() {
         fighterRenderers.set(id, fighterRenderer);
       }
       const holder = [...state.players.values()].find(p => p.isGrabbing && p.grabbedPlayerId === id);
-      const throwOwnerId = fighterRenderer.throwOwnerId;
+      const throwOwnerId = playerState.pairedPose?.ownerId ?? fighterRenderer.throwOwnerId;
       const throwOwner = throwOwnerId && playerState.state === 'HITSTUN' ? state.players.get(throwOwnerId) : undefined;
       const grabOwner = holder ?? throwOwner;
  const footstoolPartner=playerState.footstoolPartnerId?state.players.get(playerState.footstoolPartnerId):undefined;
  const footstoolContact=playerState.footstoolRole==='attacker'&&footstoolPartner&&(footstoolPartner.footstoolRole==='ground'||footstoolPartner.footstoolRole==='air')?{artId:newcomerArtId(footstoolPartner.characterId),characterId:footstoolPartner.characterId??'all-rounder',role:footstoolPartner.footstoolRole,frame:footstoolPartner.footstoolFrame??0,dx:footstoolPartner.x-playerState.x,dy:footstoolPartner.y-playerState.y,facing:footstoolPartner.facing}:undefined;
- const edge=playerState.ledgeId?getStageLayout(selectedStage.id).ledges.find(ledge=>ledge.id===playerState.ledgeId):undefined;
+ const edge=playerState.ledgeId?layout.ledges.find(ledge=>ledge.id===playerState.ledgeId):undefined;
  const ledgeContact=edge?{dx:edge.x-playerState.x,dy:edge.y-playerState.y}:undefined;
- fighterRenderer.update({...playerState,ledgeContact,result:state.matchPhase==='result'?(id===state.winnerId?'win':'lose'):undefined,presentationVariant:playerState.slotIndex%3,footstoolContact,grabFacing:grabOwner?.facing,grabOwner:grabOwner?{artId:newcomerArtId(grabOwner.characterId),characterId:grabOwner.characterId??"all-rounder",state:grabOwner.state,frame:grabOwner.stateFrame,move:grabOwner.currentMoveId,dx:(playerState.x-grabOwner.x)*grabOwner.facing,dy:playerState.y-grabOwner.y,facing:grabOwner.facing}:undefined});
+ fighterRenderer.update({...playerState,mainPlatform:deck,markerOffset:markers[playerState.slotIndex],recovery:recoveryDirection(playerState, deck),ledgeContact,result:inResults?(id===state.winnerId?'win':'lose'):undefined,presentationVariant:playerState.slotIndex%3,footstoolContact,grabFacing:grabOwner?.facing,grabOwner:grabOwner?{artId:newcomerArtId(grabOwner.characterId),characterId:grabOwner.characterId??"all-rounder",state:grabOwner.state,frame:grabOwner.stateFrame,move:grabOwner.currentMoveId,dx:(playerState.x-grabOwner.x)*grabOwner.facing,dy:playerState.y-grabOwner.y,facing:grabOwner.facing}:undefined});
     }
 
     for (const [id, fighterRenderer] of fighterRenderers.entries()) {
@@ -710,7 +805,7 @@ async function main() {
 
     for (const event of pendingThrowSparks.splice(0)) {
       const contact = fighterRenderers.get(event.defenderId)?.getThrowImpactPosition(layers.game);
-      spawnImpactSpark(contact?.x ?? event.worldX, contact?.y ?? event.worldY);
+      spawnImpactSpark(contact?.x ?? event.worldX, contact?.y ?? event.worldY, event.contact);
     }
 
     // Tick impact spark particles each render frame
@@ -722,7 +817,10 @@ async function main() {
     const snapshot = isLocalMode
       ? localMatch?.getLatestSnapshot()
       : networkMatchPhase === 'result' ? gameClient.getLatestSnapshot() : null;
-    if (snapshot?.matchPhase === 'result') updateRenderers(snapshotToRenderState(snapshot));
+    if (!restoring && snapshot?.matchPhase === 'result') {
+      if (pendingKOResult) tickSparks();
+      else if (uiManager.getPhase() === 'result') updateRenderers(snapshotToRenderState(snapshot));
+    }
   });
   let networkCountdownInterval: ReturnType<typeof setInterval> | null = null;
   const clearNetworkCountdown = (): void => {
@@ -733,8 +831,14 @@ async function main() {
   };
   let onlineSelectionScreen:string|null=null;
   let onlinePreparationId: number | undefined;
-  let onlineLineup: { key: string; ready: Promise<boolean> } | undefined;
+  let onlineLineup: { key: string; ready: Promise<LineupArt> } | undefined;
+  const enterArenaMusic = () => audioManager.playTrack(selectedStage.musicTrack.replace(".mp3", ""), 600);
   let networkIntroFighters: ResultFighter[] = [];
+  let rematch: { total: number; ready: number; mine: boolean } | undefined;
+  let requestingRematch = false;
+  const refreshRematch = (error?: string) => {
+    if (rematch) uiManager.updateRematch(rematch.total, rematch.ready, rematch.mine, error);
+  };
   const showOnlineFighters=(playerIds:PlayerId[]):void=>{
       onlineSelectionScreen="fighters";
       if (!myPlayerId) return;
@@ -753,8 +857,53 @@ async function main() {
         ()=>gameClient.selectionBack(result=>{if("error"in result)uiManager.showNetworkCharacterSelectConfirmError(result.error);}),
       );
   };
+  let failedPreparationId: number | undefined;
   let rejoinedArtworkPending = false;
+  let restoring: { state: RenderState; player: PlayerId; onReady?: () => void } | undefined;
+  function hasNetworkArtwork(state: RenderState): boolean {
+    if (legacyArtwork) return true;
+    for (const player of state.players.values()) {
+      if (!fullBodyPilot?.characters[player.characterId ?? 'all-rounder']?.idle) return false;
+    }
+    return true;
+  }
+  const presentNetworkFrame = (state: RenderState, player: PlayerId) => {
+    updateRenderers(state);
+    updateCamera(state);
+    uiManager.updateHUD(state, player);
+  };
+  function restoreArtwork(frame: NonNullable<typeof restoring>): void {
+    const back = () => { if (restoring === frame) uiManager.onMainMenu?.(); };
+    uiManager.showArtworkLoading(back, undefined, true);
+    setStageBackground(selectedStage, true);
+    const ids = [...frame.state.players.values()].map(player => player.characterId ?? "all-rounder");
+    void prepareMatchArtwork(ids).then(result => {
+      if (restoring !== frame || isLocalMode) return;
+      if (!result.ok) {
+        uiManager.showArtworkFailure(result.message, () => {
+          if (restoring === frame) restoreArtwork(frame);
+        }, back, 'rejoin');
+        return;
+      }
+      restoring = undefined;
+      fullBodyPilot = result.assets;
+      koPresenter.setAssets(fullBodyPilot);
+      if (fullBodyPilot) {
+        for (const renderer of fighterRenderers.values()) renderer.setFullBodyAssets(fullBodyPilot);
+      }
+      if (frame.onReady) {
+        frame.onReady();
+        return;
+      }
+      uiManager.showMatch();
+      presentNetworkFrame(frame.state, frame.player);
+      if (gameClient.isPaused) uiManager.showPauseOverlay(true);
+      audioManager.playTrack(selectedStage.musicTrack.replace(".mp3", ""));
+    });
+  }
   const gameClient = new GameClient({
+    createCanonicalPresentation:present=>createCanonicalPresentationLoop(app.ticker,present,()=>app.render()),
+    onPredictedImpacts:presentPredictedImpacts,
     serverUrl: SERVER_URL,
     gamepadSource: new GamepadInputSource(poller, -1, () => {
       const assignments = assignmentManager.getAssignments();
@@ -763,6 +912,9 @@ async function main() {
     }),
     onRejoined: () => {
       rejoinedArtworkPending = true;
+      restoring = undefined;
+      onlinePreparationId = failedPreparationId = undefined;
+      onlineLineup = undefined;
       hasShownSplashOnThisPageLoad = true;
       app.canvas.style.visibility = "visible";
     },
@@ -799,32 +951,21 @@ async function main() {
     },
     onRenderState: (state: RenderState, localPlayerId: PlayerId) => {
       if (isLocalMode) return;
-      if (rejoinedArtworkPending && state.players.size > 0) {
-        rejoinedArtworkPending = false;
-        const fighterIds = [...state.players.values()].map(player => player.characterId ?? "all-rounder");
-        void prepareFighters(fighterIds).then(() => {
-          if (isLocalMode || !fullBodyPilot) return;
-          koPresenter.setAssets(fullBodyPilot);
-          for (const renderer of fighterRenderers.values()) {
-            renderer.setFullBodyAssets(fullBodyPilot);
-          }
-        });
-      }
-      if (!fallbackSettled) {
-        void fallbackReady.then(() => {
-          if (!isLocalMode) {
-            updateRenderers(state);
-            updateCamera(state);
-            uiManager.updateHUD(state, localPlayerId);
-          }
-        });
+      // Keep receiving snapshots while loading. Only the newest one may reach Pixi.
+      if (restoring) {
+        if (state.players.size) restoring.state = state;
         return;
       }
-      updateRenderers(state);
-      updateCamera(state);
-      uiManager.updateHUD(state, localPlayerId);
+      if (rejoinedArtworkPending || !hasNetworkArtwork(state)) {
+        if (!state.players.size) return;
+        rejoinedArtworkPending = false;
+        restoring = { state, player: localPlayerId };
+        restoreArtwork(restoring);
+        return;
+      }
+      presentNetworkFrame(state, localPlayerId);
     },
-    onMatchPhaseChange: (phase: string, winnerId?: PlayerId | null) => {
+    onMatchPhaseChange: (phase, winnerId, scores) => {
       if (phase === "countdown") {
         gameplaySfxRouter.reset();
         networkMatchPhase = "countdown";
@@ -832,7 +973,7 @@ async function main() {
         const intro = { stage: selectedStage, fighters: networkIntroFighters };
         let count = 3;
         uiManager.showCountdown(count, intro);
-        audioManager.playTrack(selectedStage.musicTrack.replace(".mp3", ""));
+        enterArenaMusic();
         networkCountdownInterval = setInterval(() => {
           if (networkMatchPhase !== "countdown") { clearNetworkCountdown(); return; }
           count--;
@@ -843,19 +984,43 @@ async function main() {
         clearNetworkCountdown();
         const enteredFromCountdown = networkMatchPhase === "countdown";
         networkMatchPhase = "match";
+        if (rejoinedArtworkPending || restoring) return;
         uiManager.showMatch(enteredFromCountdown);
-        audioManager.playTrack(selectedStage.musicTrack.replace(".mp3", ""));
+        if (!enteredFromCountdown) audioManager.playTrack(selectedStage.musicTrack.replace(".mp3", ""));
       } else if (phase === "result") {
+        if (networkMatchPhase === 'result') return;
         clearNetworkCountdown();
         networkMatchPhase = "result";
-        const finalSnapshot = gameClient.getLatestSnapshot();
-        if (finalSnapshot?.matchPhase === 'result') koPresenter.update(Object.values(finalSnapshot.players));
-        camera?.reset();
-        gameplaySfxRouter.processMatchResult();
-        showResultAfterKO(() => {
-          uiManager.showResult(winnerId ?? null, myPlayerId, { stage: selectedStage, fighters: networkIntroFighters });
-          audioManager.playTrack("game-over");
-        });
+        restoring = undefined;
+        rejoinedArtworkPending = false;
+        rematch = undefined;
+        requestingRematch = false;
+        const final = gameClient.getLatestSnapshot();
+        const players = final?.matchPhase === 'result' ? Object.values(final.players) : [];
+        const state = final?.matchPhase === 'result' ? snapshotToRenderState(final) : undefined;
+        const fighters = players.length ? players.map(player => {
+          const id = player.characterId ?? 'all-rounder';
+          return { playerId: player.id, slotIndex: player.slotIndex, stocks: player.stocks, id,
+            displayName: FIGHTER_PRESENTATION[id]?.name ?? id, score: scores?.[player.id] };
+        }).sort((a, b) => a.slotIndex - b.slotIndex) : networkIntroFighters;
+        const showBoard = () => {
+          const playWinner = winnerPlayback(fighters, winnerId);
+          showResultAfterKO(() => {
+            uiManager.showResult(winnerId ?? null, myPlayerId, {
+              stage: selectedStage, fighters, playWinner,
+            });
+            refreshRematch();
+          });
+        };
+        if (state && myPlayerId && !hasNetworkArtwork(state)) {
+          // A fresh browser can rejoin directly at the score screen.
+          restoring = { state, player: myPlayerId, onReady: showBoard };
+          restoreArtwork(restoring);
+        } else {
+          if (state) updateRenderers(state);
+          gameplaySfxRouter.processMatchResult();
+          showBoard();
+        }
       }
     },
     onRoomJoinError: message => uiManager.showRoomJoinError(message),
@@ -867,14 +1032,13 @@ async function main() {
     },
     onHitEvents: (hitEvents, players) => {
       processHitEvents(hitEvents, players);
-      for (const hitEvent of hitEvents) {
-        camera?.shake(hitEvent.knockbackMagnitude);
-      }
     },
     onPaused: () => {
+      if (restoring || rejoinedArtworkPending) return;
       uiManager.showPauseOverlay(true);
     },
     onResumed: () => {
+      if (restoring || rejoinedArtworkPending) return;
       uiManager.hidePauseOverlay();
     },
     onCharacterSelectStart: showOnlineFighters,
@@ -887,7 +1051,23 @@ async function main() {
     },
     onStageChanged:(id,variant)=>{const stage=STAGES.find(s=>s.id===id);if(stage){selectedStage=withStageVisual(stage,variant);setStageBackground(selectedStage);}},
     onSelectionState:(state)=>{
-      if (!state.preparation) onlinePreparationId = undefined;
+      if (state.phase === 'RESULT') {
+        rematch = { total: state.players.length, ready: state.players.filter(p => p.ready).length,
+          mine: state.players.some(p => p.playerId === myPlayerId && p.ready) };
+        refreshRematch();
+        return;
+      }
+      if (networkMatchPhase === 'result' && state.phase === 'STAGE_SELECT') {
+        networkMatchPhase = 'pre-match';
+        rematch = undefined;
+        onlineLineup = undefined;
+        clearFightVisuals();
+      }
+      if (!state.preparation) onlinePreparationId = failedPreparationId = undefined;
+      if (state.phase === 'STAGE_SELECT' || state.phase === 'CHARACTER_SELECT' || state.phase === 'LOBBY') {
+        restoring = undefined;
+        rejoinedArtworkPending = false;
+      }
       if (state.phase !== 'STAGE_SELECT') onlineLineup = undefined;
       networkIntroFighters = state.players.map(player => ({
         playerId: player.playerId,
@@ -904,29 +1084,35 @@ async function main() {
         const error=(result:{ok:true}|{error:string})=>{if('error'in result){onlineSelectionScreen=null;gameClient.refreshSelectionState();uiManager.showNetworkCharacterSelectConfirmError(result.error);}};
         const lineup = [...new Set(state.players.map(player => player.characterId as CharacterId))].sort();
         const lineupKey = lineup.join(',');
-        if (onlineLineup?.key !== lineupKey) onlineLineup = { key: lineupKey, ready: prepareFighters(lineup, urlParams.get('renderer') !== 'legacy') };
+        if (onlineLineup?.key !== lineupKey) onlineLineup = { key: lineupKey, ready: prepareFighters(lineup) };
         const preparation = state.preparation;
         if (preparation) {
           onlineSelectionScreen = 'preparing';
           const { id, readyPlayerIds } = preparation;
+          if (failedPreparationId === id) return;
           uiManager.showNetworkStageWaiting(stage, () => gameClient.unconfirmCharacter(error),
             `Preparing fighter and arena artwork · ${readyPlayerIds.length} / ${state.players.length} ready`);
           if (!myPlayerId || readyPlayerIds.includes(myPlayerId) || onlinePreparationId === id) return;
           onlinePreparationId = id;
-          const arenaReady = stageReady;
-          void onlineLineup.ready.then(async fightersReady => {
-            if (onlinePreparationId !== id || isLocalMode) return;
-            if (!fightersReady) {
-              uiManager.showNetworkCharacterSelectConfirmError('Fighter artwork could not load. Change fighter to try again.');
+          const attempt = onlineLineup;
+          const current = () => onlinePreparationId === id && onlineLineup === attempt && !isLocalMode;
+          void prepareMatchArtwork(lineup, attempt.ready).then(result => {
+            if (!current()) return;
+            if (!result.ok) {
+              failedPreparationId = id;
+              uiManager.showArtworkFailure(result.message, () => {
+                if (!current()) return;
+                failedPreparationId = onlinePreparationId = undefined;
+                onlineLineup = undefined;
+                setStageBackground(stage, true);
+                gameClient.refreshSelectionState();
+              }, () => { if (current()) gameClient.unconfirmCharacter(error); }, 'online');
               return;
             }
-            await arenaReady;
-            if (onlinePreparationId !== id || isLocalMode) return;
+            fullBodyPilot = result.assets;
             koPresenter.setAssets(fullBodyPilot);
-            gameClient.markStagePrepared(id, result => {
-              if ('error' in result && onlinePreparationId === id) {
-                uiManager.showNetworkCharacterSelectConfirmError(result.error + '. Change fighter to try again.');
-              }
+            gameClient.markStagePrepared(id, response => {
+              if ('error' in response && current()) error(response);
             });
           });
           return;
@@ -934,7 +1120,13 @@ async function main() {
         if(state.hostPlayerId===myPlayerId){
           if(onlineSelectionScreen!=='host-stage'){
             onlineSelectionScreen='host-stage';
-            uiManager.showStageSelect(STAGES,chosen=>gameClient.selectStage(chosen.id,result=>{if('error'in result){error(result);return;}gameClient.confirmStage(error);},chosen.backgroundVariant),()=>gameClient.selectionBack(error),preview=>gameClient.selectStage(preview.id,error,preview.backgroundVariant),state.stageId);
+            // Restore the host's actual preview when re-entering an existing room.
+            const worlds = STAGES.map(world => world.id === stage.id ? stage : world);
+            uiManager.showStageSelect(worlds, chosen => gameClient.selectStage(chosen.id, result => {
+              if ('error' in result) { error(result); return; }
+              gameClient.confirmStage(error);
+            }, chosen.backgroundVariant), () => gameClient.selectionBack(error),
+            preview => gameClient.selectStage(preview.id, error, preview.backgroundVariant), state.stageId);
           }
         }else{onlineSelectionScreen='guest-stage';uiManager.showNetworkStageWaiting(stage,()=>gameClient.unconfirmCharacter(error));}
       }
@@ -971,8 +1163,17 @@ async function main() {
   };
 
   uiManager.onPlayAgain = () => {
-    uiManager.onMainMenu?.();
-    uiManager.showOnlineEntry();
+    if (!rematch || rematch.total < 2) {
+      uiManager.onMainMenu?.();
+      uiManager.showOnlineEntry();
+      return;
+    }
+    if (requestingRematch || rematch.mine) return;
+    requestingRematch = true;
+    gameClient.readyForRematch(result => {
+      requestingRematch = false;
+      if ('error' in result && !rematch?.mine) refreshRematch(result.error);
+    });
   };
 
   const keymapForSlotIndex = (slotIndex: number) => {
@@ -985,6 +1186,9 @@ async function main() {
           : DEFAULT_KEYMAP_P4;
   };
 
+  const localLineup = (count: number, choices: FighterChoice[]) =>
+    Array.from({ length: count }, (_, i) => dojoSimulationProfile(choices[i]?.id ?? 'all-rounder'));
+
   const startLocalMatchWithSeats = async (
     setup: {
       participantCount: 2 | 3 | 4;
@@ -992,8 +1196,31 @@ async function main() {
     },
     choices: FighterChoice[],
     practice?:PracticeConfig,
+    warmed?: Promise<LineupArt>,
   ): Promise<void> => {
     cleanupLocalMode();
+    const attempt = localAttempt;
+    const ids = localLineup(setup.participantCount, choices);
+    const intro = { stage: selectedStage, fighters: choices.map((fighter, slotIndex) => ({ ...fighter, slotIndex })) };
+    const back = () => {
+      if (attempt !== localAttempt) return;
+      cleanupLocalMode();
+      if (practice) uiManager.onPractice?.();
+      else reopenLocalFighters?.();
+    };
+    uiManager.hideRoomCode();
+    uiManager.showArtworkLoading(back, practice ? undefined : intro);
+    setStageBackground(selectedStage, true);
+    const result = await prepareMatchArtwork(ids, warmed);
+    if (attempt !== localAttempt) return;
+    if (!result.ok) {
+      uiManager.showArtworkFailure(result.message, () => {
+        if (attempt === localAttempt) void startLocalMatchWithSeats(setup, choices, practice);
+      }, back);
+      return;
+    }
+    fullBodyPilot = result.assets;
+    koPresenter.setAssets(fullBodyPilot);
     gameplaySfxRouter.reset();
     dojoMatch=practice;
     if (!practice) lastLocalMatch = { setup, choices, stage: selectedStage };
@@ -1066,8 +1293,7 @@ async function main() {
       const controller = controllers[i]!;
       const choice = choices[i];
       if (choice?.id) {
-        characterIds[controller.playerId as PlayerId] =
-          practice?dojoSimulationProfile(choice.id):choice.id as CharacterId;
+        characterIds[controller.playerId as PlayerId] = ids[i]!;
       }
     }
 
@@ -1087,14 +1313,13 @@ async function main() {
       localMatch.onStep=(state,inputs,hits,exits)=>practicePanel?.observe(state,inputs,hits,exits);
       uiManager.onPracticeMenu=()=>uiManager.onPractice?.();uiManager.onPracticeReset=()=>{practicePanel?.reset();uiManager.onResume?.();};
     }
+    const score = new MatchScore();
     localMatch.onSnapshot = (snapshot) => {
       const renderState = snapshotToRenderState(snapshot);
       // Select paired hit reactions before drawing this snapshot.
       if (snapshot.hitEvents && snapshot.hitEvents.length > 0) {
+        if (!practice) score.record(snapshot.hitEvents);
         processHitEvents(snapshot.hitEvents, renderState.players);
-        for (const hitEvent of snapshot.hitEvents) {
-          camera?.shake(hitEvent.knockbackMagnitude);
-        }
       }
 
       updateRenderers(renderState);practiceOverlay?.update(snapshot);
@@ -1108,28 +1333,22 @@ async function main() {
           const id = player.characterId ?? 'all-rounder';
           return {
             playerId: player.id, slotIndex: player.slotIndex, stocks: player.stocks, id,
-            displayName: FIGHTER_PRESENTATION[id]?.name ?? id,
+            displayName: FIGHTER_PRESENTATION[id]?.name ?? id, score: score.totals(player.id),
           };
         }).sort((a, b) => a.slotIndex - b.slotIndex);
+        const playWinner = winnerPlayback(fighters, snapshot.winnerId);
         showResultAfterKO(() => {
-          uiManager.showLocalResult(snapshot.winnerId, { stage: selectedStage, fighters });
-          audioManager.playTrack("game-over");
+          uiManager.showLocalResult(snapshot.winnerId, {
+            stage: selectedStage, fighters, playWinner,
+          });
         });
       }
     };
 
-    uiManager.hideRoomCode();
-    const pendingMatch = localMatch;
-    const intro = { stage: selectedStage, fighters: choices.map((fighter, slotIndex) => ({ ...fighter, slotIndex })) };
-    if (!practice) uiManager.showCountdown(null, intro);
-    setStageBackground(selectedStage);
-    await Promise.all([stageReady, prepareFighters(allPlayerIds.map(id => characterIds[id] ?? "all-rounder"))]);
-    if (localMatch !== pendingMatch) return;
-    koPresenter.setAssets(fullBodyPilot);
     if(practice){uiManager.showMatch();uiManager.hideCombatHUD();audioManager.playTrack(selectedStage.musicTrack.replace('.mp3',''));localMatch.start();return;}
     let count = 3;
     uiManager.showCountdown(count, intro);
-    audioManager.playTrack(selectedStage.musicTrack.replace(".mp3", ""));
+    enterArenaMusic();
     localCountdownInterval = window.setInterval(() => {
       count -= 1;
       if (count > 0) {
@@ -1147,7 +1366,7 @@ async function main() {
     }, 1000);
   };
 
-  const enterLocalPlayFlow = (): void => {
+  const enterLocalPlayFlow = (draft: readonly FighterChoice[] = []): void => {
     uiManager.showLocalPlaySetup(
       { assignmentManager },
       lastLocalSetup,
@@ -1169,18 +1388,14 @@ async function main() {
           roster,
           result.participantCount,
           (choices) => {
-            void prepareFighters(choices.map(choice => choice.id as CharacterId));
+            const warmed = prepareFighters(localLineup(result.participantCount, choices));
             // After character select, show stage select
             uiManager.showStageSelect(
               STAGES,
               (chosenStage) => {
                 selectedStage = chosenStage;
-                // Update CSS background with new stage
-                setStageBackground(chosenStage);
-                // Destroy old stage graphics and recreate
-                // setStageBackground has already selected matching geometry and art.
                 reopenLocalFighters = () => showFighters(choices);
-                startLocalMatchWithSeats(result, choices);
+                void startLocalMatchWithSeats(result, choices, undefined, warmed);
               },
               () => {
                 // Back restores the previous fighters without replaying setup.
@@ -1190,16 +1405,15 @@ async function main() {
             );
           },
           cpuSlotIndices,
-          () => {
-            // Back from character select → return to setup
-            enterLocalPlayFlow();
+          (lineup) => {
+            enterLocalPlayFlow(lineup);
             uiManager.focusMenuControl('#lps-start-btn');
           },
           gamepadSlotByIndex,
           previousChoices,
         );
         };
-        showFighters();
+        showFighters(draft);
       },
       () => {
         // Back from setup → return to lobby
@@ -1220,21 +1434,8 @@ async function main() {
     if(!isLocalMode){isLocalMode=true;gameClient.disconnect();}
     cleanupLocalMode();for(const renderer of fighterRenderers.values())renderer.destroy();fighterRenderers.clear();koPresenter.clear();
     audioManager.playTrack('main-menu');
-    let starting=false;
-    uiManager.showPracticeSetup(async config=>{
-      if(starting)return;
-      starting=true;
-      const status=document.querySelector('#dojo-art-status');
-      if(status)status.textContent='Loading fighter artwork…';
-      const ids=[config.fighter,config.dummy].map(dojoSimulationProfile);
-      await prepareFighters(ids);
-      starting=false;
-      if(!status?.isConnected)return;
-      if(ids.some(id=>newcomerArtId(id)&&!fullBodyPilot?.characters[id]?.idle)){
-        status.textContent='Fighter artwork could not load. Try again or choose a different fighter.';
-        return;
-      }
-      selectedStage=chooseStageVisual(STAGES.find(s=>s.id===config.stageId)??STAGES[0]!);setStageBackground(selectedStage);
+    uiManager.showPracticeSetup(config => {
+      selectedStage = chooseStageVisual(STAGES.find(s => s.id === config.stageId) ?? STAGES[0]!);
       startLocalMatchWithSeats({participantCount:2,seats:[{kind:'cpu',difficulty:'easy'}]},[{id:config.fighter,displayName:config.fighter},{id:config.dummy,displayName:config.dummy}],config);
     },()=>uiManager.onMainMenu?.());
   };
@@ -1247,11 +1448,28 @@ async function main() {
     enterLocalPlayFlow();
   };
 
+  function clearFightVisuals(): void {
+    pendingKOResult = undefined;
+    // Destroy all fighter renderers
+    for (const [, renderer] of fighterRenderers) {
+      renderer.destroy();
+    }
+    fighterRenderers.clear();koPresenter.clear();
+
+    // Clean up active impact sparks
+    for (let i = activeSparks.length - 1; i >= 0; i--) {
+      const spark = activeSparks[i]!;
+      layers.game.removeChild(spark.container);
+      spark.destroy();
+    }
+    activeSparks.length = 0;
+    pendingThrowSparks.length = 0;
+    presentPredictedImpacts([]);
+  }
+
   const clearLocalResult = () => {
     cleanupLocalMode();
-    for (const renderer of fighterRenderers.values()) renderer.destroy();
-    fighterRenderers.clear();
-    koPresenter.clear();
+    clearFightVisuals();
   };
 
   uiManager.onLocalPlayAgain = () => {
@@ -1259,7 +1477,6 @@ async function main() {
     if (!match) return;
     clearLocalResult();
     selectedStage = match.stage;
-    setStageBackground(selectedStage);
     void startLocalMatchWithSeats(match.setup, match.choices);
   };
 
@@ -1298,7 +1515,9 @@ async function main() {
   };
 
   uiManager.onMainMenu = () => {
-    onlinePreparationId = undefined;
+    restoring = undefined;
+    rejoinedArtworkPending = false;
+    onlinePreparationId = failedPreparationId = undefined;
     onlineLineup = undefined;
     clearNetworkCountdown();
     const wasLocalMode = isLocalMode;
@@ -1322,20 +1541,9 @@ async function main() {
       gameClient.connect();
     }
 
-    // Destroy all fighter renderers
-    for (const [, renderer] of fighterRenderers) {
-      renderer.destroy();
-    }
-    fighterRenderers.clear();koPresenter.clear();
-
-    // Clean up active impact sparks
-    for (let i = activeSparks.length - 1; i >= 0; i--) {
-      const spark = activeSparks[i]!;
-      layers.game.removeChild(spark.container);
-      spark.destroy();
-    }
-    activeSparks.length = 0;
-
+    clearFightVisuals();
+    rematch = undefined;
+    networkMatchPhase = "pre-match";
     isLocalMode = false;
     myPlayerId = null;
     gameplaySfxRouter.reset();
@@ -1349,7 +1557,7 @@ async function main() {
   };
 
   window.addEventListener("keydown", (e: KeyboardEvent) => {
-    if (e.key !== "Escape") return;
+    if (e.key !== "Escape" || pendingKOResult) return;
 
     const phase = uiManager.getPhase();
 
@@ -1399,7 +1607,7 @@ async function main() {
           if(localMatch?.paused)practicePanel.step();else practicePanel.toggleFreeze();
         }
         // START button (0x1000) - pause/unpause
-        if (pressed & ULTIMATE_MENU.pause) {
+        if ((pressed & ULTIMATE_MENU.pause) && !pendingKOResult) {
           const phase = uiManager.getPhase();
 
           // If paused, resume
@@ -1479,7 +1687,7 @@ async function main() {
           forcePosition: forceDebugPosition,
           getKOEvents: getDebugKOEvents,
           getCameraState: () => ({ scale: layers.background.scale.x, x: layers.background.x, y: layers.background.y }),
-          getArtState:()=>({ko:koPresenter.getDiagnostics(),packing:fullBodyPilot?.packing,players:[...fighterRenderers.values()].map(f=>f.getArtDiagnostics())}),
+          getArtState:()=>({impacts:activeSparks.map(s => s.container.label),ko:koPresenter.getDiagnostics(),packing:fullBodyPilot?.packing,players:[...fighterRenderers.values()].map(f=>f.getArtDiagnostics())}),
         }
       : {}),
   };
@@ -1495,7 +1703,6 @@ async function main() {
   }
 
   window.addEventListener("beforeunload", () => {
-    stageLoading.remove();
     stageBackdrop.destroy();
     cleanupLocalMode();
     sfxManager.stopAll();

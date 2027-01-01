@@ -115,7 +115,7 @@ describe('LocalPlaySetupScreen', () => {
 
       // Never same non-gamepad label twice in a row
       for (let i = 1; i < labels.length; i++) {
-        if (labels[i] !== '2nd Human (Gamepad)') {
+        if (labels[i] !== 'Human · Gamepad') {
           expect(labels[i]).not.toBe(labels[i - 1]);
         }
       }
@@ -123,7 +123,7 @@ describe('LocalPlaySetupScreen', () => {
   });
 
   describe('gamepad-gated option test', () => {
-    it('without gamepad assigned, cycling never shows "2nd Human (Gamepad)"', () => {
+    it('without gamepad assigned, cycling never shows "Human · Gamepad"', () => {
       renderLocalPlaySetupScreen(
         container,
         { assignmentManager: createMockAssignmentManager(new Map()) },
@@ -138,10 +138,10 @@ describe('LocalPlaySetupScreen', () => {
         labels.push(document.getElementById('lps-cycle-0')!.textContent!);
       }
 
-      expect(labels).not.toContain('2nd Human (Gamepad)');
+      expect(labels).not.toContain('Human · Gamepad');
     });
 
-    it('with gamepad assigned to slot 1, cycling DOES show "2nd Human (Gamepad)"', () => {
+    it('with gamepad assigned to slot 1, cycling DOES show "Human · Gamepad"', () => {
       const assignments = new Map<number, SlotAssignment>();
       assignments.set(1, { gamepadId: 'Xbox Controller', gamepadIndex: 0 });
 
@@ -159,7 +159,7 @@ describe('LocalPlaySetupScreen', () => {
         labels.push(document.getElementById('lps-cycle-0')!.textContent!);
       }
 
-      expect(labels).toContain('2nd Human (Gamepad)');
+      expect(labels).toContain('Human · Gamepad');
     });
 
     it('slot 2 gamepad gating is independent of slot 1', () => {
@@ -184,7 +184,7 @@ describe('LocalPlaySetupScreen', () => {
         document.getElementById('lps-cycle-0')!.click();
         seat1Labels.push(document.getElementById('lps-cycle-0')!.textContent!);
       }
-      expect(seat1Labels).not.toContain('2nd Human (Gamepad)');
+      expect(seat1Labels).not.toContain('Human · Gamepad');
 
       // Seat 2 (slot index 2) SHOULD have gamepad option
       const seat2Labels: string[] = [];
@@ -192,7 +192,7 @@ describe('LocalPlaySetupScreen', () => {
         document.getElementById('lps-cycle-1')!.click();
         seat2Labels.push(document.getElementById('lps-cycle-1')!.textContent!);
       }
-      expect(seat2Labels).toContain('2nd Human (Gamepad)');
+      expect(seat2Labels).toContain('Human · Gamepad');
     });
   });
 
@@ -232,7 +232,7 @@ describe('LocalPlaySetupScreen', () => {
       );
 
       const cycleBtn = document.getElementById('lps-cycle-0')!;
-      expect(cycleBtn.textContent).toBe('2nd Human (Gamepad)');
+      expect(cycleBtn.textContent).toBe('Human · Gamepad');
     });
 
     it('revalidates multiple seats independently', () => {
@@ -258,7 +258,7 @@ describe('LocalPlaySetupScreen', () => {
       // Seat 1 (slot 1) should be downgraded
       expect(document.getElementById('lps-cycle-0')!.textContent).toBe('CPU: Medium');
       // Seat 2 (slot 2) should be preserved
-      expect(document.getElementById('lps-cycle-1')!.textContent).toBe('2nd Human (Gamepad)');
+      expect(document.getElementById('lps-cycle-1')!.textContent).toBe('Human · Gamepad');
     });
   });
 

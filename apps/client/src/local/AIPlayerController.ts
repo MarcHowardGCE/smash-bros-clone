@@ -87,10 +87,8 @@ export class AIPlayerController implements ITickController {
       this.difficultyConfig.reactionDelayFrames
     );
 
-    if (targetId === null) {
-      return null;
-    }
-
+    // A stock loss can leave a live bot offstage without a target. Keep
+    // polling recovery and emit the real button release on return to safety.
     const { bits, memory } = decideBotInput(
       this.latestState,
       this.playerId,

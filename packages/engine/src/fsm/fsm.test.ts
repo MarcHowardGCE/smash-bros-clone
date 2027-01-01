@@ -651,3 +651,11 @@ describe('tracked launch hitstun cancels', () => {
   });
 });
 
+
+for(const state of [PlayerStateEnum.IDLE,PlayerStateEnum.WALK,PlayerStateEnum.DASH,PlayerStateEnum.RUN,PlayerStateEnum.RUN_BRAKE,PlayerStateEnum.RUN_TURN,PlayerStateEnum.CROUCH])it(state+' routes fresh attacks to the aerial state after physics leaves the ground',()=>{
+ for(const bit of [INPUT_BITS.ATTACK,INPUT_BITS.SPECIAL,INPUT_BITS.GRAB]){
+  const controller=new FSMController(state);
+  const result=controller.tick(makePlayer({state,isGrounded:false,y:180}),makeInput(bit,bit));
+  expect(result.state).toBe(PlayerStateEnum.AIR_ATTACK);
+ }
+});

@@ -5,6 +5,7 @@ Start with the [project README](../README.md) to understand the game and run it 
 ## Operating guides
 
 - [Local development](guides/DEVELOPMENT.md) covers setup, an empty environment directory, ports, and asset troubleshooting.
+- [Fighter identity and counterplay](guides/FIGHTER-IDENTITY.md) compares the ten fighters and gives matchup drills and measured ranges.
 - [Testing and verification](guides/TESTING.md) covers workspace checks, browser tests, and recording signoff.
 - [Deployment](guides/DEPLOYMENT.md) covers production, Docker, Fly.io, Render, and hosted verification.
 
@@ -38,6 +39,7 @@ Earlier sprint proposals and dated art and combat audits preserve decisions and 
 
 ## Plans, progress, and evidence
 
+- [Game completion plan](plans/GAME-COMPLETION.md) sets the release order and acceptance criteria. The [December game audit](plans/GAME-AUDIT-2026-12-18.md) includes screenshots, confirmed defects and measurements.
 - [Active work and signoff](plans/ACTIVE-WORK.md) is the entry point for current next actions.
 - [Documentation audit](plans/DOCUMENTATION-AUDIT.md) records stale guidance. The [documentation refresh plan](plans/DOCUMENTATION-REFRESH.md) covers the cleanup, validation, and ongoing review rule.
 - [Current refinement decisions](REFINEMENT.md) summarizes the project baseline and links to the detailed workstream records.

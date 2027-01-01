@@ -652,18 +652,16 @@ for (const fighter of ['zane-corvo', 'velvet-reply']) {
 for (const first of ['zane-corvo', 'velvet-reply']) {
   test(first + ' full local match presentation', async ({ page }) => {
     const lineup = first === 'zane-corvo' ? [first, 'velvet-reply'] : [first, 'zane-corvo'];
-    await page.route('**/src/main.ts', async route => {
-      const response = await route.fetch();
-      const source = await response.text();
-      const injected = source.replace('void prepareFighters(choices.map', 'choices = choices.map((choice, slot) => ({ ...choice, id: ' + JSON.stringify(lineup) + '[slot] })); void prepareFighters(choices.map');
-      expect(injected).not.toBe(source);
-      await route.fulfill({ response, body: injected });
-    });
     await page.goto('/');
-    await page.locator('#splash-screen').click();
-    await page.locator('#local-play-btn').click();
-    await page.locator('#lps-start-btn').click();
-    await page.keyboard.press('Enter');
+    await page.click('#splash-screen');
+    await page.click('#local-play-btn');
+    await page.click('[data-count="' + lineup.length + '"]');
+    await page.click('#lps-start-btn');
+    for (const [seat,id] of lineup.entries()) {
+      await page.click('[data-inspect-seat="' + seat + '"]');
+      await page.click('.fighter-option[data-id="' + id + '"]');
+    }
+    await page.click('[data-ready-slot="0"]');
     await page.locator('[data-stage-idx="0"]').click();
     const arts = () => page.evaluate(() => window.__smashDebug?.getArtState?.().players ?? []);
     await expect.poll(async () => (await arts()).find(p => p.slot === 0), { timeout: 15000, intervals: [16] }).toMatchObject({ character: first, clip: 'entry', bodyVisible: true });
@@ -683,6 +681,7 @@ for (const first of ['zane-corvo', 'velvet-reply']) {
     expect(await loseStock(1)).toBe(true);
     await expect.poll(async () => (await arts()).find(p => p.slot === 0)?.clip).toBe('victory_1');
     await expect.poll(loserClip).toBe('defeat');
+    await expect(page.locator('.result-pose canvas')).toHaveAttribute('data-clip','victory_1');
   });
 }
 
@@ -690,19 +689,16 @@ for (const fighter of ['zane-corvo', 'velvet-reply']) {
   for (const winnerSlot of [1, 2]) {
     test(fighter + ' local alternate victory ' + (winnerSlot + 1), async ({ page }) => {
       const lineup = Array.from({ length: 3 }, (_, slot) => slot === winnerSlot ? fighter : 'all-rounder');
-      await page.route('**/src/main.ts', async route => {
-        const response = await route.fetch();
-        const source = await response.text();
-        const injected = source.replace('void prepareFighters(choices.map', 'choices = choices.map((choice, slot) => ({ ...choice, id: ' + JSON.stringify(lineup) + '[slot] })); void prepareFighters(choices.map');
-        expect(injected).not.toBe(source);
-        await route.fulfill({ response, body: injected });
-      });
       await page.goto('/');
-      await page.locator('#splash-screen').click();
-      await page.locator('#local-play-btn').click();
-      await page.locator('button[data-count="3"]').click();
-      await page.locator('#lps-start-btn').click();
-      await page.keyboard.press('Enter');
+      await page.click('#splash-screen');
+      await page.click('#local-play-btn');
+      await page.click('[data-count="' + lineup.length + '"]');
+      await page.click('#lps-start-btn');
+      for (const [seat,id] of lineup.entries()) {
+        await page.click('[data-inspect-seat="' + seat + '"]');
+        await page.click('.fighter-option[data-id="' + id + '"]');
+      }
+      await page.click('[data-ready-slot="0"]');
       await page.locator('[data-stage-idx="0"]').click();
       await page.waitForFunction(() => window.__smashDebug?.getSnapshot()?.matchPhase === 'match');
       const positioned = await page.evaluate(winnerSlot => {
@@ -725,6 +721,8 @@ for (const fighter of ['zane-corvo', 'velvet-reply']) {
         phase: 'result', winner: winnerSlot,
         art: { character: fighter, clip: 'victory_' + (winnerSlot + 1), bodyVisible: true },
       });
+      await expect(page.locator('.result-pose canvas')).toHaveAttribute('data-clip','victory_' + (winnerSlot + 1));
+      await expect(page.locator('.result-pose canvas')).toHaveAttribute('data-pose','5');
       await page.screenshot({ path: test.info().outputPath('alternate-victory.png') });
     });
   }
@@ -1766,7 +1764,11 @@ for (const fighter of ['zane-corvo', 'velvet-reply']) {
     }
     expect(checkedLastHitstun).toBe(true);
     expect(releaseTrace).toHaveLength(5);
-    expect(Math.abs(releaseTrace[0]!.artOffsetX)).toBeGreaterThan(40);
+    // The launch and the drawing must both leave on the rear side.
+    for (const sample of releaseTrace) {
+      expect(sample.gameplayGap).toBeLessThan(0);
+      expect(sample.gameplayGap + sample.artOffsetX).toBeLessThan(0);
+    }
     expect(Math.abs(releaseTrace[4]!.artOffsetX)).toBeLessThan(10);
     await test.info().attach('release-trace', {
       body: JSON.stringify(releaseTrace, null, 2),
@@ -1778,11 +1780,11 @@ for (const fighter of ['zane-corvo', 'velvet-reply']) {
       const { holder, victim, victimArt } = await pair();
       if (!holder || !victim || victimArt?.clip !== 'idle' || !victimArt.bodyVisible) return null;
       return (victimArt.bodyX - holder.x) * facing;
-    }).toBeGreaterThan(0);
+    }).toBeLessThan(-50);
     const { holder, victim, victimArt } = await pair();
     expect(victimArt!.bodyX).toBeCloseTo(victim!.x);
     await capture('zero-percent-idle');
-    console.log(fighter + ' front gap after return to idle:', Math.abs(victim!.x - holder!.x).toFixed(2));
+    console.log(fighter + ' rear gap after return to idle:', Math.abs(victim!.x - holder!.x).toFixed(2));
   });
 }
 

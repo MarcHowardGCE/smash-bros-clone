@@ -79,6 +79,21 @@ describe('AIPlayerController', () => {
     };
   });
 
+  it.each([1,-1])('recovers without a target at either edge (%i)', face => {
+    const controller = new AIPlayerController({ ...config, difficulty:'hard', seed:18 });
+    const state = createFixtureGameState({ stageId:'stage1' });
+    const self = state.players[config.playerId]!;
+    state.players['opponent-p2']!.respawnTimer = 90;
+    Object.assign(self, { x:640 - face*466, y:505, vy:4, isGrounded:false, state:'AIRBORNE' });
+    controller.observe(state);
+    const bits = (face === 1 ? INPUT_BITS.RIGHT : INPUT_BITS.LEFT) | INPUT_BITS.JUMP;
+    expect(controller.pollInput()?.pressed).toBe(bits);
+    Object.assign(self, { x:640, y:472, vy:0, isGrounded:true, state:'IDLE' });
+    controller.observe(state);
+    expect(controller.pollInput()?.released).toBe(bits);
+    expect(controller.pollInput()).toBeNull();
+  });
+
   describe('constructor', () => {
     it('stores playerId and slotIndex', () => {
       const controller = new AIPlayerController(config);

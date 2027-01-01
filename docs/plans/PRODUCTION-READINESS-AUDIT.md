@@ -1,5 +1,7 @@
 # Production readiness and polish audit
 
+Historical baseline. See the [December audit](GAME-AUDIT-2026-12-18.md) and [current completion plan](GAME-COMPLETION.md) for updated findings and priorities.
+
 November 17, 2026. This review checked current plans, implementation,
 production manifests and deployed revisions. It does not replace a fresh
 full regression run or human playthrough.

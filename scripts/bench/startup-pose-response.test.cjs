@@ -1,0 +1,12 @@
+const assert=require('node:assert/strict'),{findStartupActionFrame:find}=require('./startup-pose-response.cjs');
+const action={action:'Jump',time:100};
+const setup=(initialGrounded,frames)=>({initialGrounded,initialHasDoubleJump:true,frames});
+const ascent={time:150,state:'AIRBORNE',vy:-12,hasDoubleJump:true};
+assert.equal(find(setup(true,[ascent]),action),ascent,'grounded takeoff can skip the three-tick squat visually');
+assert.equal(find(setup(false,[ascent]),action),undefined,'pre-existing upward motion is not another jump');
+const double={...ascent,hasDoubleJump:false};assert.equal(find(setup(false,[double]),action),double);
+assert.equal(find(setup(true,[{...ascent,vy:3}]),action),undefined,'walking off a platform is not a jump');
+assert.equal(find(setup(true,[{...ascent,state:'HITSTUN'}]),action),undefined,'knockback is not takeoff');
+assert.equal(find(setup(true,[{...ascent,time:900}]),action),undefined,'unrelated later motion is outside this trial');
+const squat={time:150,state:'JUMPSQUAT'};assert.equal(find(setup(false,[squat]),action),squat,'an explicit grounded squat after catch-up remains valid');
+console.log('Startup pose response: 7 checks passed');

@@ -14,7 +14,7 @@ it('selects each Zanda background and keeps it stable through preview and confir
   expect(chooseStageVisual(resolved)).toEqual(resolved);
   const root=document.createElement('div');document.body.append(root);const preview=vi.fn(),select=vi.fn();
   const screen=renderStageSelectScreen(root,[STAGES[0]!,stage],select,undefined,null,preview);
-  const tile=root.querySelector<HTMLElement>('[data-stage-idx="1"]')!;tile.dispatchEvent(new MouseEvent('mouseenter'));
+  const tile=root.querySelector<HTMLElement>('[data-stage-idx="1"]')!;tile.dispatchEvent(new MouseEvent('mousemove'));
   const image=root.querySelector<HTMLImageElement>('#stage-preview img')!.src;
   vi.spyOn(Math,'random').mockReturnValue(0.8);tile.focus();tile.click();
   expect(select).toHaveBeenCalledWith(resolved);expect(image).toContain(resolved.backgroundImage);

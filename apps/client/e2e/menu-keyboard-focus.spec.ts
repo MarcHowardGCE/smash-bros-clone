@@ -49,6 +49,20 @@ test('World Select focuses keyboard previews and announces unfocused previews', 
   await expect(status).toHaveText('Preview: The Neighborhood That Ate Itself');
   await expect(status).toHaveAttribute('role', 'status');
 
+  // The panorama spans all three columns. Down again reaches Random.
+  for (const index of [6, 7, 8]) {
+    const origin = page.locator('[data-stage-idx="' + index + '"]');
+    await origin.focus();
+    await page.keyboard.press('ArrowDown');
+    await expect(page.locator('[data-stage-idx="9"]')).toBeFocused();
+    await page.keyboard.press('ArrowDown');
+    await expect(page.locator('.world-random-choice')).toBeFocused();
+    await page.keyboard.press('ArrowUp');
+    await expect(page.locator('[data-stage-idx="9"]')).toBeFocused();
+    await page.keyboard.press('ArrowUp');
+    await expect(origin).toBeFocused();
+  }
+
   await page.keyboard.press('Escape');
   await expect(page.locator('[data-ready-slot="0"]')).toBeFocused();
   await page.keyboard.press('Escape');

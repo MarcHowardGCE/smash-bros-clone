@@ -5,7 +5,9 @@
   "type": "module",
   "main": "./dist/index.js",
   "exports": {
-    ".": "./dist/index.js"
+    ".": "./dist/index.js",
+    "./simulation": "./dist/simulation/GameEngine.js",
+    "./rollback": "./dist/simulation/RollbackMatch.js"
   },
   "scripts": {
     "build": "tsc -p tsconfig.json",

@@ -1,0 +1,166 @@
+{
+  "date": "2026-11-30T17:10:02.455Z",
+  "browser": "158.0.8127.37",
+  "method": "Actual GameClient + native keyboard/rAF in two isolated Chrome contexts against local createApp opt-in pilot; no Pixi/menu rendering and no artificial network delay",
+  "scope": "Delays are applied to client receive listeners for command relay and authority; client-to-server input is not delayed. No Pixi/menu rendering.",
+  "commandDelayMs": 120,
+  "authorityDelayMs": 200,
+  "passed": true,
+  "errors": [],
+  "checks": [
+    {
+      "name": "canonical movement and acknowledgement",
+      "before": {
+        "mode": "canonical",
+        "tick": 60,
+        "seq": 61,
+        "x": 415,
+        "shadow": {
+          "commands": 58,
+          "inputReplays": 474,
+          "authorities": 9,
+          "predictedMatches": 9,
+          "predictedMismatches": 0,
+          "anchorBytes": 58774,
+          "resyncs": 0,
+          "tick": 65,
+          "needsResync": false,
+          "percents": [
+            0,
+            0
+          ]
+        }
+      },
+      "after": {
+        "mode": "canonical",
+        "tick": 90,
+        "seq": 91,
+        "x": 536.0251499999999,
+        "shadow": {
+          "commands": 88,
+          "inputReplays": 714,
+          "authorities": 14,
+          "predictedMatches": 14,
+          "predictedMismatches": 0,
+          "anchorBytes": 91871,
+          "resyncs": 0,
+          "tick": 95,
+          "needsResync": false,
+          "percents": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "name": "confirmed hit reaches shadow replay",
+      "after": {
+        "mode": "canonical",
+        "tick": 192,
+        "seq": 193,
+        "x": 866.7574981896448,
+        "shadow": {
+          "commands": 190,
+          "inputReplays": 1533,
+          "authorities": 31,
+          "predictedMatches": 31,
+          "predictedMismatches": 0,
+          "anchorBytes": 207448,
+          "resyncs": 0,
+          "tick": 197,
+          "needsResync": false,
+          "percents": [
+            0,
+            3.7800000000000002
+          ]
+        }
+      }
+    },
+    {
+      "name": "pause/resume rebased",
+      "after": {
+        "mode": "canonical",
+        "shadow": {
+          "commands": 190,
+          "inputReplays": 1533,
+          "authorities": 31,
+          "predictedMatches": 31,
+          "predictedMismatches": 0,
+          "anchorBytes": 207448,
+          "resyncs": 0,
+          "tick": 196,
+          "needsResync": false,
+          "percents": [
+            0,
+            3.7800000000000002
+          ]
+        }
+      }
+    },
+    {
+      "name": "credentialed reconnect",
+      "after": {
+        "mode": "canonical",
+        "shadow": {
+          "commands": 190,
+          "inputReplays": 1533,
+          "authorities": 31,
+          "predictedMatches": 31,
+          "predictedMismatches": 0,
+          "anchorBytes": 207448,
+          "resyncs": 0,
+          "tick": 198,
+          "needsResync": false,
+          "percents": [
+            0,
+            3.7800000000000002
+          ]
+        }
+      }
+    },
+    {
+      "name": "mixed-capability timeout falls back to legacy",
+      "summaries": [
+        {
+          "mode": "legacy",
+          "tick": 12,
+          "seq": 17,
+          "x": 415,
+          "shadow": {
+            "commands": 0,
+            "inputReplays": 0,
+            "authorities": 0,
+            "predictedMatches": 0,
+            "predictedMismatches": 0,
+            "anchorBytes": 0,
+            "resyncs": 0,
+            "percents": []
+          }
+        },
+        {
+          "mode": "legacy",
+          "tick": 12,
+          "seq": 12,
+          "x": 865
+        }
+      ]
+    }
+  ],
+  "finalVerification": {
+    "date": "2026-11-30T17:21:43.02Z",
+    "passed": true,
+    "checks": 5,
+    "commandDelayMs": 120,
+    "authorityDelayMs": 200,
+    "anchors": 30,
+    "matched": 30,
+    "mismatches": 0,
+    "resyncs": 0,
+    "replayedTicks": 1497,
+    "damage": [
+      0,
+      3.7800000000000002
+    ]
+  }
+}

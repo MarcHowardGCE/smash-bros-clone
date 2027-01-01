@@ -1,0 +1,14 @@
+const assert=require('node:assert/strict');
+(async()=>{const {OrderedDelayQueue}=await import('./ordered-delay-queue.ts');let time=0,id=0;const tasks=new Map(),seen=[];
+const queue=new OrderedDelayQueue((fn,ms)=>{tasks.set(++id,{at:time+ms,fn});return id;},id=>tasks.delete(id));
+const advance=t=>{time=t;for(const [id,x]of [...tasks].sort((a,b)=>a[1].at-b[1].at))if(x.at<=t){tasks.delete(id);x.fn();}};
+queue.send('up',100,()=>seen.push('input'));queue.send('up',10,()=>seen.push('probe'));queue.send('other',10,()=>seen.push('other'));
+advance(10);assert.deepEqual(seen,['other']);advance(100);assert.deepEqual(seen,['other','input','probe']);
+queue.send('down',10,()=>seen.push('cancelled'));queue.clear();advance(200);assert.equal(seen.includes('cancelled'),false);
+const ready=[],delivered=[];
+queue.send('trace',100,()=>{delivered.push(['head',time]);time+=35;},()=>ready.push(['head',time]));
+queue.send('trace',10,()=>delivered.push(['tail',time]),()=>ready.push(['tail',time]));
+advance(210);assert.deepEqual(ready,[['tail',210]]);assert.deepEqual(delivered,[]);
+advance(300);assert.deepEqual(ready,[['tail',210],['head',300]]);assert.deepEqual(delivered,[['head',300],['tail',335]]);
+assert.throws(()=>queue.send('x',-1,()=>{}));assert.throws(()=>queue.send('x',Infinity,()=>{}));console.log('FIFO packet-delay checks passed: no timer overtaking, independent lanes, cancellation and bounds.');
+})().catch(e=>{console.error(e);process.exitCode=1});

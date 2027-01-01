@@ -1,0 +1,2034 @@
+{
+  "date": "2026-12-18",
+  "scope": "Local three-stock matches. Equal-tier duels count for the matchup grid. Seeds and row IDs are defined in scripts/bench/full-stock.cjs. Seat wins use zero-based indices, -1 is a draw.",
+  "verification": {
+    "identicalMatchRows": 3300,
+    "except": "rear and overEdge counters added on the verification run",
+    "contact": 1600,
+    "pursuit": {
+      "probes": 900,
+      "missed": 0,
+      "bySetup": {},
+      "byFighter": {},
+      "byStage": {},
+      "byDifficulty": {},
+      "duels": 270,
+      "quiet": 0,
+      "noDamage": 0,
+      "finished": 0,
+      "extended": 126,
+      "challenges": 1260,
+      "late": 0,
+      "challengeMisses": 0
+    },
+    "mirroredGroundComparisons": 70,
+    "falsePunishCalls": 0,
+    "missedRecoveryTicks": 0,
+    "inside": {
+      "abe-lincoln": {
+        "move": "NEUTRAL_SPECIAL",
+        "groups": 100,
+        "starts": 9100,
+        "missesByResponse": {
+          "stand": 72,
+          "inward": 56,
+          "outward": 0,
+          "crouch": 208,
+          "guard": 0
+        },
+        "after": 0,
+        "additionalContacts": 336
+      },
+      "mr-wrong": {
+        "move": "FORWARD_TILT",
+        "groups": 100,
+        "starts": 9100,
+        "missesByResponse": {
+          "stand": 88,
+          "inward": 0,
+          "outward": 0,
+          "crouch": 166,
+          "guard": 0
+        },
+        "after": 0,
+        "additionalContacts": 254
+      },
+      "velvet-reply": {
+        "move": "JAB",
+        "groups": 100,
+        "starts": 9100,
+        "missesByResponse": {
+          "stand": 52,
+          "inward": 0,
+          "outward": 0,
+          "crouch": 28,
+          "guard": 18
+        },
+        "after": 0,
+        "additionalContacts": 142
+      }
+    },
+    "postReleaseThresholds": {
+      "all-rounder": 210,
+      "abe-lincoln": 210,
+      "swift": 210,
+      "moonshine": 210,
+      "hulk-hoagie": 160,
+      "zane-corvo": 210,
+      "velvet-reply": 220,
+      "mr-wrong": 210,
+      "loopy": 210,
+      "mrs-tasselbottom": 210
+    }
+  },
+  "baseline": {
+    "duels": {
+      "matches": 2700,
+      "complete": 2700,
+      "ticks": 13246578,
+      "seconds": 81.77,
+      "maxQuiet": 410,
+      "quietMatch": 1629,
+      "quietStart": 5386,
+      "stalls": [],
+      "seatWins": {
+        "0": 1326,
+        "1": 1365,
+        "-1": 9
+      },
+      "stockLosses": 12658,
+      "untouched": 811,
+      "boundaries": {
+        "bottom": 12593,
+        "left": 22,
+        "right": 42,
+        "top": 1
+      },
+      "stockSeconds": 28.89,
+      "koPercent": 134.87,
+      "damagePerOpening": 5.23,
+      "recovered": 5766,
+      "failed": 12657,
+      "recoveryPct": 31.3,
+      "moves": {
+        "JAB": 225756,
+        "JAB_2": 135591,
+        "JAB_3": 114027,
+        "GRAB": 48897,
+        "FORWARD_THROW": 40078,
+        "LEDGE_ATTACK": 5545,
+        "NEUTRAL_AIR": 4337,
+        "DOWN_AIR": 10920,
+        "DASH_ATTACK": 24052,
+        "UP_SPECIAL": 11926,
+        "GRAB_DASH": 407,
+        "DOWN_TILT": 94,
+        "FLOOR_ATTACK_UP": 66,
+        "FORWARD_AIR": 3,
+        "BACK_AIR": 3
+      },
+      "connects": {
+        "JAB": 152463,
+        "JAB_2": 129955,
+        "JAB_3": 106562,
+        "FORWARD_THROW": 39978,
+        "LEDGE_ATTACK": 1242,
+        "DASH_ATTACK": 10343,
+        "DOWN_AIR": 421,
+        "NEUTRAL_AIR": 318,
+        "FLOOR_ATTACK_UP": 66,
+        "DOWN_TILT": 72,
+        "UP_SPECIAL": 64,
+        "FORWARD_AIR": 1
+      }
+    },
+    "three": {
+      "matches": 30,
+      "complete": 30,
+      "ticks": 180088,
+      "seconds": 100.05,
+      "maxQuiet": 304,
+      "quietMatch": 2708,
+      "quietStart": 5838,
+      "stalls": [],
+      "seatWins": {
+        "0": 7,
+        "1": 17,
+        "2": 6
+      },
+      "stockLosses": 233,
+      "untouched": 14,
+      "boundaries": {
+        "bottom": 231,
+        "right": 1,
+        "left": 1
+      },
+      "stockSeconds": 32.48,
+      "koPercent": 132.41,
+      "damagePerOpening": 3.52,
+      "recovered": 129,
+      "failed": 233,
+      "recoveryPct": 35.64,
+      "moves": {
+        "JAB": 5290,
+        "JAB_2": 3182,
+        "JAB_3": 2215,
+        "GRAB": 467,
+        "PUMMEL": 33,
+        "DASH_ATTACK": 558,
+        "LEDGE_ATTACK": 68,
+        "DOWN_AIR": 225,
+        "UP_SPECIAL": 260,
+        "GRAB_DASH": 53,
+        "NEUTRAL_AIR": 130,
+        "BACK_THROW": 19,
+        "FORWARD_THROW": 170,
+        "DOWN_TILT": 2,
+        "BACK_AIR": 1
+      },
+      "connects": {
+        "JAB": 4416,
+        "JAB_2": 2835,
+        "JAB_3": 2273,
+        "DASH_ATTACK": 374,
+        "BACK_THROW": 8,
+        "UP_SPECIAL": 10,
+        "FORWARD_THROW": 157,
+        "PUMMEL": 53,
+        "DOWN_AIR": 9,
+        "NEUTRAL_AIR": 28,
+        "LEDGE_ATTACK": 21,
+        "DOWN_TILT": 1
+      }
+    },
+    "four": {
+      "matches": 30,
+      "complete": 30,
+      "ticks": 177988,
+      "seconds": 98.88,
+      "maxQuiet": 303,
+      "quietMatch": 2727,
+      "quietStart": 4935,
+      "stalls": [],
+      "seatWins": {
+        "0": 8,
+        "1": 4,
+        "2": 5,
+        "3": 13
+      },
+      "stockLosses": 322,
+      "untouched": 27,
+      "boundaries": {
+        "bottom": 321,
+        "left": 1
+      },
+      "stockSeconds": 28.64,
+      "koPercent": 120.92,
+      "damagePerOpening": 3.73,
+      "recovered": 200,
+      "failed": 322,
+      "recoveryPct": 38.31,
+      "moves": {
+        "DASH_ATTACK": 532,
+        "GRAB": 721,
+        "JAB": 5578,
+        "JAB_2": 3347,
+        "JAB_3": 2536,
+        "FORWARD_THROW": 465,
+        "NEUTRAL_AIR": 256,
+        "LEDGE_ATTACK": 151,
+        "UP_SPECIAL": 335,
+        "DOWN_AIR": 274,
+        "BACK_THROW": 25,
+        "GRAB_DASH": 39,
+        "PUMMEL": 29,
+        "DOWN_TILT": 6,
+        "FLOOR_ATTACK_UP": 1
+      },
+      "connects": {
+        "DASH_ATTACK": 380,
+        "JAB": 4804,
+        "JAB_2": 3543,
+        "JAB_3": 2846,
+        "FORWARD_THROW": 445,
+        "BACK_THROW": 19,
+        "NEUTRAL_AIR": 42,
+        "PUMMEL": 47,
+        "LEDGE_ATTACK": 83,
+        "DOWN_AIR": 11,
+        "UP_SPECIAL": 11,
+        "FLOOR_ATTACK_UP": 1,
+        "DOWN_TILT": 1
+      }
+    },
+    "fighters": [
+      {
+        "fighter": "all-rounder",
+        "wins": 272,
+        "played": 540,
+        "winPct": 50.37,
+        "stockSeconds": 29.57,
+        "koPercent": 137.72,
+        "damagePerOpening": 5.31,
+        "untouched": 72,
+        "recoveryPct": 31.69,
+        "tierWins": [
+          75,
+          92,
+          105
+        ]
+      },
+      {
+        "fighter": "abe-lincoln",
+        "wins": 240,
+        "played": 540,
+        "winPct": 44.44,
+        "stockSeconds": 28.08,
+        "koPercent": 133.56,
+        "damagePerOpening": 5.28,
+        "untouched": 93,
+        "recoveryPct": 24.25,
+        "tierWins": [
+          89,
+          67,
+          84
+        ]
+      },
+      {
+        "fighter": "swift",
+        "wins": 269,
+        "played": 540,
+        "winPct": 49.81,
+        "stockSeconds": 28.15,
+        "koPercent": 127.32,
+        "damagePerOpening": 4.45,
+        "untouched": 88,
+        "recoveryPct": 38.33,
+        "tierWins": [
+          95,
+          85,
+          89
+        ]
+      },
+      {
+        "fighter": "moonshine",
+        "wins": 281,
+        "played": 540,
+        "winPct": 52.04,
+        "stockSeconds": 28.85,
+        "koPercent": 129.16,
+        "damagePerOpening": 5.27,
+        "untouched": 91,
+        "recoveryPct": 33.39,
+        "tierWins": [
+          95,
+          96,
+          90
+        ]
+      },
+      {
+        "fighter": "hulk-hoagie",
+        "wins": 377,
+        "played": 540,
+        "winPct": 69.81,
+        "stockSeconds": 30.69,
+        "koPercent": 144.52,
+        "damagePerOpening": 5.53,
+        "untouched": 53,
+        "recoveryPct": 36.98,
+        "tierWins": [
+          133,
+          122,
+          122
+        ]
+      },
+      {
+        "fighter": "zane-corvo",
+        "wins": 249,
+        "played": 540,
+        "winPct": 46.11,
+        "stockSeconds": 29.01,
+        "koPercent": 136.16,
+        "damagePerOpening": 5.32,
+        "untouched": 84,
+        "recoveryPct": 32.87,
+        "tierWins": [
+          77,
+          88,
+          84
+        ]
+      },
+      {
+        "fighter": "velvet-reply",
+        "wins": 278,
+        "played": 540,
+        "winPct": 51.48,
+        "stockSeconds": 29.14,
+        "koPercent": 137.96,
+        "damagePerOpening": 5.3,
+        "untouched": 76,
+        "recoveryPct": 32.73,
+        "tierWins": [
+          98,
+          94,
+          86
+        ]
+      },
+      {
+        "fighter": "mr-wrong",
+        "wins": 265,
+        "played": 540,
+        "winPct": 49.07,
+        "stockSeconds": 28.8,
+        "koPercent": 134.45,
+        "damagePerOpening": 5.29,
+        "untouched": 84,
+        "recoveryPct": 32.89,
+        "tierWins": [
+          78,
+          88,
+          99
+        ]
+      },
+      {
+        "fighter": "loopy",
+        "wins": 225,
+        "played": 540,
+        "winPct": 41.67,
+        "stockSeconds": 27.62,
+        "koPercent": 127.6,
+        "damagePerOpening": 5.26,
+        "untouched": 95,
+        "recoveryPct": 30.34,
+        "tierWins": [
+          72,
+          78,
+          75
+        ]
+      },
+      {
+        "fighter": "mrs-tasselbottom",
+        "wins": 235,
+        "played": 540,
+        "winPct": 43.52,
+        "stockSeconds": 29.28,
+        "koPercent": 141.53,
+        "damagePerOpening": 5.36,
+        "untouched": 75,
+        "recoveryPct": 16.7,
+        "tierWins": [
+          84,
+          87,
+          64
+        ]
+      }
+    ]
+  },
+  "after": {
+    "duels": {
+      "matches": 2700,
+      "complete": 2700,
+      "ticks": 18092464,
+      "seconds": 111.68,
+      "maxQuiet": 301,
+      "quietMatch": 1172,
+      "quietStart": 4701,
+      "stalls": [],
+      "rearChecked": 4448,
+      "rearBeyondEdge": 1811,
+      "seatWins": {
+        "0": 1296,
+        "1": 1404
+      },
+      "stockLosses": 13127,
+      "untouched": 0,
+      "boundaries": {
+        "bottom": 12812,
+        "left": 160,
+        "right": 150,
+        "top": 5
+      },
+      "stockSeconds": 38.9,
+      "koPercent": 164.38,
+      "damagePerOpening": 5.38,
+      "recovered": 18491,
+      "failed": 13122,
+      "recoveryPct": 58.49,
+      "moves": {
+        "FORWARD_TILT": 39498,
+        "JAB": 252105,
+        "JAB_2": 150617,
+        "JAB_3": 132154,
+        "GRAB": 47761,
+        "FORWARD_THROW": 33466,
+        "DASH_ATTACK": 22507,
+        "UP_SPECIAL": 27499,
+        "LEDGE_ATTACK": 9649,
+        "BACK_THROW": 4485,
+        "GRAB_DASH": 691,
+        "DOWN_AIR": 14593,
+        "DOWN_TILT": 281,
+        "NEUTRAL_AIR": 2813,
+        "FLOOR_ATTACK_UP": 204,
+        "FORWARD_AIR": 3
+      },
+      "connects": {
+        "FORWARD_TILT": 30447,
+        "JAB": 168688,
+        "JAB_2": 143788,
+        "FORWARD_THROW": 33466,
+        "JAB_3": 121117,
+        "LEDGE_ATTACK": 6982,
+        "BACK_THROW": 4448,
+        "DASH_ATTACK": 8772,
+        "UP_SPECIAL": 35,
+        "DOWN_TILT": 235,
+        "FLOOR_ATTACK_UP": 204,
+        "DOWN_AIR": 683,
+        "NEUTRAL_AIR": 277
+      }
+    },
+    "fighters": [
+      {
+        "fighter": "all-rounder",
+        "wins": 276,
+        "played": 540,
+        "winPct": 51.11,
+        "stockSeconds": 39.66,
+        "koPercent": 166.29,
+        "damagePerOpening": 5.51,
+        "untouched": 0,
+        "recoveryPct": 58.74,
+        "tierWins": [
+          86,
+          96,
+          94
+        ]
+      },
+      {
+        "fighter": "abe-lincoln",
+        "wins": 148,
+        "played": 540,
+        "winPct": 27.41,
+        "stockSeconds": 34.6,
+        "koPercent": 152.47,
+        "damagePerOpening": 5.29,
+        "untouched": 0,
+        "recoveryPct": 48.03,
+        "tierWins": [
+          49,
+          51,
+          48
+        ]
+      },
+      {
+        "fighter": "swift",
+        "wins": 193,
+        "played": 540,
+        "winPct": 35.74,
+        "stockSeconds": 42.04,
+        "koPercent": 174.37,
+        "damagePerOpening": 4.65,
+        "untouched": 0,
+        "recoveryPct": 65.77,
+        "tierWins": [
+          57,
+          65,
+          71
+        ]
+      },
+      {
+        "fighter": "moonshine",
+        "wins": 377,
+        "played": 540,
+        "winPct": 69.81,
+        "stockSeconds": 42.19,
+        "koPercent": 173.24,
+        "damagePerOpening": 5.46,
+        "untouched": 0,
+        "recoveryPct": 63.61,
+        "tierWins": [
+          113,
+          128,
+          136
+        ]
+      },
+      {
+        "fighter": "hulk-hoagie",
+        "wins": 419,
+        "played": 540,
+        "winPct": 77.59,
+        "stockSeconds": 42.79,
+        "koPercent": 184.34,
+        "damagePerOpening": 5.62,
+        "untouched": 0,
+        "recoveryPct": 65.52,
+        "tierWins": [
+          147,
+          139,
+          133
+        ]
+      },
+      {
+        "fighter": "zane-corvo",
+        "wins": 200,
+        "played": 540,
+        "winPct": 37.04,
+        "stockSeconds": 38.88,
+        "koPercent": 166.25,
+        "damagePerOpening": 5.43,
+        "untouched": 0,
+        "recoveryPct": 58.11,
+        "tierWins": [
+          55,
+          73,
+          72
+        ]
+      },
+      {
+        "fighter": "velvet-reply",
+        "wins": 280,
+        "played": 540,
+        "winPct": 51.85,
+        "stockSeconds": 39.86,
+        "koPercent": 168.72,
+        "damagePerOpening": 5.5,
+        "untouched": 0,
+        "recoveryPct": 59.02,
+        "tierWins": [
+          88,
+          92,
+          100
+        ]
+      },
+      {
+        "fighter": "mr-wrong",
+        "wins": 411,
+        "played": 540,
+        "winPct": 76.11,
+        "stockSeconds": 40.73,
+        "koPercent": 167.47,
+        "damagePerOpening": 5.5,
+        "untouched": 0,
+        "recoveryPct": 61.67,
+        "tierWins": [
+          149,
+          130,
+          132
+        ]
+      },
+      {
+        "fighter": "loopy",
+        "wins": 243,
+        "played": 540,
+        "winPct": 45,
+        "stockSeconds": 37.93,
+        "koPercent": 157.65,
+        "damagePerOpening": 5.45,
+        "untouched": 0,
+        "recoveryPct": 58.14,
+        "tierWins": [
+          94,
+          79,
+          70
+        ]
+      },
+      {
+        "fighter": "mrs-tasselbottom",
+        "wins": 153,
+        "played": 540,
+        "winPct": 28.33,
+        "stockSeconds": 32.56,
+        "koPercent": 140.83,
+        "damagePerOpening": 5.51,
+        "untouched": 0,
+        "recoveryPct": 37.56,
+        "tierWins": [
+          62,
+          47,
+          44
+        ]
+      }
+    ],
+    "pairs": [
+      {
+        "a": "all-rounder",
+        "b": "abe-lincoln",
+        "aWins": 38,
+        "bWins": 22,
+        "draws": 0,
+        "meanSeconds": 105.91
+      },
+      {
+        "a": "all-rounder",
+        "b": "swift",
+        "aWins": 38,
+        "bWins": 22,
+        "draws": 0,
+        "meanSeconds": 129.51
+      },
+      {
+        "a": "all-rounder",
+        "b": "moonshine",
+        "aWins": 21,
+        "bWins": 39,
+        "draws": 0,
+        "meanSeconds": 117.66
+      },
+      {
+        "a": "all-rounder",
+        "b": "hulk-hoagie",
+        "aWins": 17,
+        "bWins": 43,
+        "draws": 0,
+        "meanSeconds": 112.49
+      },
+      {
+        "a": "all-rounder",
+        "b": "zane-corvo",
+        "aWins": 36,
+        "bWins": 24,
+        "draws": 0,
+        "meanSeconds": 114.33
+      },
+      {
+        "a": "all-rounder",
+        "b": "velvet-reply",
+        "aWins": 32,
+        "bWins": 28,
+        "draws": 0,
+        "meanSeconds": 116.54
+      },
+      {
+        "a": "all-rounder",
+        "b": "mr-wrong",
+        "aWins": 16,
+        "bWins": 44,
+        "draws": 0,
+        "meanSeconds": 110.9
+      },
+      {
+        "a": "all-rounder",
+        "b": "loopy",
+        "aWins": 36,
+        "bWins": 24,
+        "draws": 0,
+        "meanSeconds": 110.67
+      },
+      {
+        "a": "all-rounder",
+        "b": "mrs-tasselbottom",
+        "aWins": 42,
+        "bWins": 18,
+        "draws": 0,
+        "meanSeconds": 100.51
+      },
+      {
+        "a": "abe-lincoln",
+        "b": "swift",
+        "aWins": 27,
+        "bWins": 33,
+        "draws": 0,
+        "meanSeconds": 117.8
+      },
+      {
+        "a": "abe-lincoln",
+        "b": "moonshine",
+        "aWins": 5,
+        "bWins": 55,
+        "draws": 0,
+        "meanSeconds": 103.62
+      },
+      {
+        "a": "abe-lincoln",
+        "b": "hulk-hoagie",
+        "aWins": 5,
+        "bWins": 55,
+        "draws": 0,
+        "meanSeconds": 99.29
+      },
+      {
+        "a": "abe-lincoln",
+        "b": "zane-corvo",
+        "aWins": 24,
+        "bWins": 36,
+        "draws": 0,
+        "meanSeconds": 111.17
+      },
+      {
+        "a": "abe-lincoln",
+        "b": "velvet-reply",
+        "aWins": 16,
+        "bWins": 44,
+        "draws": 0,
+        "meanSeconds": 104.92
+      },
+      {
+        "a": "abe-lincoln",
+        "b": "mr-wrong",
+        "aWins": 5,
+        "bWins": 55,
+        "draws": 0,
+        "meanSeconds": 99.7
+      },
+      {
+        "a": "abe-lincoln",
+        "b": "loopy",
+        "aWins": 20,
+        "bWins": 40,
+        "draws": 0,
+        "meanSeconds": 103.16
+      },
+      {
+        "a": "abe-lincoln",
+        "b": "mrs-tasselbottom",
+        "aWins": 24,
+        "bWins": 36,
+        "draws": 0,
+        "meanSeconds": 99.95
+      },
+      {
+        "a": "swift",
+        "b": "moonshine",
+        "aWins": 14,
+        "bWins": 46,
+        "draws": 0,
+        "meanSeconds": 134.81
+      },
+      {
+        "a": "swift",
+        "b": "hulk-hoagie",
+        "aWins": 5,
+        "bWins": 55,
+        "draws": 0,
+        "meanSeconds": 117.19
+      },
+      {
+        "a": "swift",
+        "b": "zane-corvo",
+        "aWins": 22,
+        "bWins": 38,
+        "draws": 0,
+        "meanSeconds": 130.19
+      },
+      {
+        "a": "swift",
+        "b": "velvet-reply",
+        "aWins": 21,
+        "bWins": 39,
+        "draws": 0,
+        "meanSeconds": 127.67
+      },
+      {
+        "a": "swift",
+        "b": "mr-wrong",
+        "aWins": 12,
+        "bWins": 48,
+        "draws": 0,
+        "meanSeconds": 123.82
+      },
+      {
+        "a": "swift",
+        "b": "loopy",
+        "aWins": 30,
+        "bWins": 30,
+        "draws": 0,
+        "meanSeconds": 125.94
+      },
+      {
+        "a": "swift",
+        "b": "mrs-tasselbottom",
+        "aWins": 34,
+        "bWins": 26,
+        "draws": 0,
+        "meanSeconds": 106.12
+      },
+      {
+        "a": "moonshine",
+        "b": "hulk-hoagie",
+        "aWins": 29,
+        "bWins": 31,
+        "draws": 0,
+        "meanSeconds": 116.97
+      },
+      {
+        "a": "moonshine",
+        "b": "zane-corvo",
+        "aWins": 47,
+        "bWins": 13,
+        "draws": 0,
+        "meanSeconds": 122.69
+      },
+      {
+        "a": "moonshine",
+        "b": "velvet-reply",
+        "aWins": 41,
+        "bWins": 19,
+        "draws": 0,
+        "meanSeconds": 117.16
+      },
+      {
+        "a": "moonshine",
+        "b": "mr-wrong",
+        "aWins": 26,
+        "bWins": 34,
+        "draws": 0,
+        "meanSeconds": 118.26
+      },
+      {
+        "a": "moonshine",
+        "b": "loopy",
+        "aWins": 42,
+        "bWins": 18,
+        "draws": 0,
+        "meanSeconds": 117.3
+      },
+      {
+        "a": "moonshine",
+        "b": "mrs-tasselbottom",
+        "aWins": 52,
+        "bWins": 8,
+        "draws": 0,
+        "meanSeconds": 100.98
+      },
+      {
+        "a": "hulk-hoagie",
+        "b": "zane-corvo",
+        "aWins": 55,
+        "bWins": 5,
+        "draws": 0,
+        "meanSeconds": 113.44
+      },
+      {
+        "a": "hulk-hoagie",
+        "b": "velvet-reply",
+        "aWins": 51,
+        "bWins": 9,
+        "draws": 0,
+        "meanSeconds": 114.97
+      },
+      {
+        "a": "hulk-hoagie",
+        "b": "mr-wrong",
+        "aWins": 31,
+        "bWins": 29,
+        "draws": 0,
+        "meanSeconds": 108.61
+      },
+      {
+        "a": "hulk-hoagie",
+        "b": "loopy",
+        "aWins": 46,
+        "bWins": 14,
+        "draws": 0,
+        "meanSeconds": 112.36
+      },
+      {
+        "a": "hulk-hoagie",
+        "b": "mrs-tasselbottom",
+        "aWins": 52,
+        "bWins": 8,
+        "draws": 0,
+        "meanSeconds": 95.56
+      },
+      {
+        "a": "zane-corvo",
+        "b": "velvet-reply",
+        "aWins": 19,
+        "bWins": 41,
+        "draws": 0,
+        "meanSeconds": 117.5
+      },
+      {
+        "a": "zane-corvo",
+        "b": "mr-wrong",
+        "aWins": 8,
+        "bWins": 52,
+        "draws": 0,
+        "meanSeconds": 111.57
+      },
+      {
+        "a": "zane-corvo",
+        "b": "loopy",
+        "aWins": 23,
+        "bWins": 37,
+        "draws": 0,
+        "meanSeconds": 119.26
+      },
+      {
+        "a": "zane-corvo",
+        "b": "mrs-tasselbottom",
+        "aWins": 34,
+        "bWins": 26,
+        "draws": 0,
+        "meanSeconds": 99.05
+      },
+      {
+        "a": "velvet-reply",
+        "b": "mr-wrong",
+        "aWins": 17,
+        "bWins": 43,
+        "draws": 0,
+        "meanSeconds": 105.01
+      },
+      {
+        "a": "velvet-reply",
+        "b": "loopy",
+        "aWins": 30,
+        "bWins": 30,
+        "draws": 0,
+        "meanSeconds": 113.35
+      },
+      {
+        "a": "velvet-reply",
+        "b": "mrs-tasselbottom",
+        "aWins": 53,
+        "bWins": 7,
+        "draws": 0,
+        "meanSeconds": 98.02
+      },
+      {
+        "a": "mr-wrong",
+        "b": "loopy",
+        "aWins": 50,
+        "bWins": 10,
+        "draws": 0,
+        "meanSeconds": 106.98
+      },
+      {
+        "a": "mr-wrong",
+        "b": "mrs-tasselbottom",
+        "aWins": 56,
+        "bWins": 4,
+        "draws": 0,
+        "meanSeconds": 93.64
+      },
+      {
+        "a": "loopy",
+        "b": "mrs-tasselbottom",
+        "aWins": 40,
+        "bWins": 20,
+        "draws": 0,
+        "meanSeconds": 99.14
+      }
+    ],
+    "difficulties": {
+      "easy": {
+        "matches": 900,
+        "complete": 900,
+        "ticks": 5339912,
+        "seconds": 98.89,
+        "maxQuiet": 287,
+        "quietMatch": 378,
+        "quietStart": 1808,
+        "stalls": [],
+        "rearChecked": 1830,
+        "rearBeyondEdge": 1062,
+        "seatWins": {
+          "0": 431,
+          "1": 469
+        },
+        "stockLosses": 4333,
+        "untouched": 0,
+        "boundaries": {
+          "bottom": 4287,
+          "left": 21,
+          "right": 25
+        },
+        "stockSeconds": 34.19,
+        "koPercent": 138.7,
+        "damagePerOpening": 5.4,
+        "recovered": 4466,
+        "failed": 4333,
+        "recoveryPct": 50.76,
+        "moves": {
+          "FORWARD_TILT": 21186,
+          "JAB": 55962,
+          "JAB_2": 37408,
+          "JAB_3": 28411,
+          "GRAB": 17703,
+          "FORWARD_THROW": 12541,
+          "DASH_ATTACK": 2403,
+          "UP_SPECIAL": 7682,
+          "LEDGE_ATTACK": 3351,
+          "BACK_THROW": 1846,
+          "GRAB_DASH": 277,
+          "DOWN_AIR": 2739,
+          "DOWN_TILT": 118,
+          "NEUTRAL_AIR": 98,
+          "FLOOR_ATTACK_UP": 85
+        },
+        "connects": {
+          "FORWARD_TILT": 16088,
+          "JAB": 42526,
+          "JAB_2": 34987,
+          "FORWARD_THROW": 12541,
+          "JAB_3": 25439,
+          "LEDGE_ATTACK": 2405,
+          "BACK_THROW": 1830,
+          "DASH_ATTACK": 1014,
+          "UP_SPECIAL": 15,
+          "DOWN_TILT": 104,
+          "FLOOR_ATTACK_UP": 85,
+          "DOWN_AIR": 19,
+          "NEUTRAL_AIR": 9
+        }
+      },
+      "medium": {
+        "matches": 900,
+        "complete": 900,
+        "ticks": 6237505,
+        "seconds": 115.51,
+        "maxQuiet": 301,
+        "quietMatch": 1172,
+        "quietStart": 4701,
+        "stalls": [],
+        "rearChecked": 1404,
+        "rearBeyondEdge": 478,
+        "seatWins": {
+          "0": 427,
+          "1": 473
+        },
+        "stockLosses": 4381,
+        "untouched": 0,
+        "boundaries": {
+          "bottom": 4258,
+          "right": 62,
+          "left": 60,
+          "top": 1
+        },
+        "stockSeconds": 40.27,
+        "koPercent": 172.37,
+        "damagePerOpening": 5.34,
+        "recovered": 6590,
+        "failed": 4380,
+        "recoveryPct": 60.07,
+        "moves": {
+          "DASH_ATTACK": 9214,
+          "GRAB": 15010,
+          "FORWARD_THROW": 10547,
+          "JAB": 93913,
+          "JAB_2": 55031,
+          "JAB_3": 49796,
+          "FORWARD_TILT": 10925,
+          "UP_SPECIAL": 9566,
+          "LEDGE_ATTACK": 3125,
+          "DOWN_AIR": 5342,
+          "FLOOR_ATTACK_UP": 77,
+          "DOWN_TILT": 89,
+          "BACK_THROW": 1419,
+          "GRAB_DASH": 188,
+          "NEUTRAL_AIR": 868,
+          "FORWARD_AIR": 2
+        },
+        "connects": {
+          "FORWARD_THROW": 10547,
+          "JAB": 61081,
+          "JAB_2": 52734,
+          "JAB_3": 45426,
+          "DASH_ATTACK": 3281,
+          "FORWARD_TILT": 8377,
+          "LEDGE_ATTACK": 2261,
+          "FLOOR_ATTACK_UP": 77,
+          "DOWN_TILT": 74,
+          "BACK_THROW": 1404,
+          "NEUTRAL_AIR": 77,
+          "DOWN_AIR": 198,
+          "UP_SPECIAL": 14
+        }
+      },
+      "hard": {
+        "matches": 900,
+        "complete": 900,
+        "ticks": 6515047,
+        "seconds": 120.65,
+        "maxQuiet": 300,
+        "quietMatch": 2379,
+        "quietStart": 3634,
+        "stalls": [],
+        "rearChecked": 1214,
+        "rearBeyondEdge": 271,
+        "seatWins": {
+          "0": 438,
+          "1": 462
+        },
+        "stockLosses": 4413,
+        "untouched": 0,
+        "boundaries": {
+          "bottom": 4267,
+          "left": 79,
+          "right": 63,
+          "top": 4
+        },
+        "stockSeconds": 42.18,
+        "koPercent": 181.67,
+        "damagePerOpening": 5.39,
+        "recovered": 7435,
+        "failed": 4409,
+        "recoveryPct": 62.77,
+        "moves": {
+          "JAB": 102230,
+          "JAB_2": 58178,
+          "JAB_3": 53947,
+          "GRAB": 15048,
+          "FORWARD_THROW": 10378,
+          "DASH_ATTACK": 10890,
+          "FORWARD_TILT": 7387,
+          "LEDGE_ATTACK": 3173,
+          "UP_SPECIAL": 10251,
+          "GRAB_DASH": 226,
+          "NEUTRAL_AIR": 1847,
+          "DOWN_AIR": 6512,
+          "BACK_THROW": 1220,
+          "DOWN_TILT": 74,
+          "FLOOR_ATTACK_UP": 42,
+          "FORWARD_AIR": 1
+        },
+        "connects": {
+          "JAB": 65081,
+          "JAB_2": 56067,
+          "JAB_3": 50252,
+          "FORWARD_THROW": 10378,
+          "DASH_ATTACK": 4477,
+          "FORWARD_TILT": 5982,
+          "LEDGE_ATTACK": 2316,
+          "BACK_THROW": 1214,
+          "DOWN_AIR": 466,
+          "NEUTRAL_AIR": 191,
+          "UP_SPECIAL": 6,
+          "FLOOR_ATTACK_UP": 42,
+          "DOWN_TILT": 57
+        }
+      }
+    },
+    "stages": {
+      "stage1": {
+        "matches": 270,
+        "complete": 270,
+        "ticks": 1821292,
+        "seconds": 112.43,
+        "maxQuiet": 274,
+        "quietMatch": 1838,
+        "quietStart": 3604,
+        "stalls": [],
+        "rearChecked": 429,
+        "rearBeyondEdge": 178,
+        "seatWins": {
+          "0": 135,
+          "1": 135
+        },
+        "stockLosses": 1312,
+        "untouched": 0,
+        "boundaries": {
+          "bottom": 1281,
+          "left": 14,
+          "right": 16,
+          "top": 1
+        },
+        "stockSeconds": 39.31,
+        "koPercent": 164.73,
+        "damagePerOpening": 5.38,
+        "recovered": 1841,
+        "failed": 1311,
+        "recoveryPct": 58.41,
+        "moves": {
+          "FORWARD_TILT": 4076,
+          "JAB": 25323,
+          "JAB_2": 15085,
+          "JAB_3": 13129,
+          "GRAB": 4736,
+          "FORWARD_THROW": 3353,
+          "DASH_ATTACK": 2280,
+          "UP_SPECIAL": 2774,
+          "LEDGE_ATTACK": 964,
+          "BACK_THROW": 430,
+          "GRAB_DASH": 76,
+          "DOWN_AIR": 1489,
+          "DOWN_TILT": 26,
+          "NEUTRAL_AIR": 344,
+          "FLOOR_ATTACK_UP": 22,
+          "FORWARD_AIR": 1
+        },
+        "connects": {
+          "FORWARD_TILT": 3114,
+          "JAB": 16904,
+          "JAB_2": 14390,
+          "FORWARD_THROW": 3353,
+          "JAB_3": 12042,
+          "LEDGE_ATTACK": 713,
+          "BACK_THROW": 429,
+          "DASH_ATTACK": 867,
+          "UP_SPECIAL": 4,
+          "DOWN_TILT": 24,
+          "FLOOR_ATTACK_UP": 22,
+          "DOWN_AIR": 52,
+          "NEUTRAL_AIR": 44
+        }
+      },
+      "stage2": {
+        "matches": 270,
+        "complete": 270,
+        "ticks": 1795644,
+        "seconds": 110.84,
+        "maxQuiet": 263,
+        "quietMatch": 1974,
+        "quietStart": 3901,
+        "stalls": [],
+        "rearChecked": 447,
+        "rearBeyondEdge": 181,
+        "seatWins": {
+          "0": 118,
+          "1": 152
+        },
+        "stockLosses": 1315,
+        "untouched": 0,
+        "boundaries": {
+          "bottom": 1300,
+          "left": 10,
+          "right": 4,
+          "top": 1
+        },
+        "stockSeconds": 38.3,
+        "koPercent": 162.61,
+        "damagePerOpening": 5.36,
+        "recovered": 1912,
+        "failed": 1314,
+        "recoveryPct": 59.27,
+        "moves": {
+          "JAB": 25074,
+          "JAB_2": 14939,
+          "JAB_3": 13220,
+          "GRAB": 4716,
+          "FORWARD_THROW": 3291,
+          "FORWARD_TILT": 3760,
+          "DASH_ATTACK": 2171,
+          "LEDGE_ATTACK": 976,
+          "DOWN_AIR": 1562,
+          "UP_SPECIAL": 2797,
+          "BACK_THROW": 452,
+          "GRAB_DASH": 67,
+          "FLOOR_ATTACK_UP": 24,
+          "DOWN_TILT": 32,
+          "NEUTRAL_AIR": 236
+        },
+        "connects": {
+          "JAB": 16700,
+          "JAB_2": 14257,
+          "JAB_3": 12213,
+          "FORWARD_THROW": 3291,
+          "FORWARD_TILT": 2946,
+          "LEDGE_ATTACK": 725,
+          "BACK_THROW": 447,
+          "DASH_ATTACK": 802,
+          "FLOOR_ATTACK_UP": 24,
+          "DOWN_TILT": 28,
+          "UP_SPECIAL": 2,
+          "NEUTRAL_AIR": 26,
+          "DOWN_AIR": 99
+        }
+      },
+      "stage3": {
+        "matches": 270,
+        "complete": 270,
+        "ticks": 1819235,
+        "seconds": 112.3,
+        "maxQuiet": 274,
+        "quietMatch": 226,
+        "quietStart": 1741,
+        "stalls": [],
+        "rearChecked": 454,
+        "rearBeyondEdge": 185,
+        "seatWins": {
+          "0": 121,
+          "1": 149
+        },
+        "stockLosses": 1313,
+        "untouched": 0,
+        "boundaries": {
+          "bottom": 1256,
+          "left": 29,
+          "right": 28
+        },
+        "stockSeconds": 39.17,
+        "koPercent": 167.34,
+        "damagePerOpening": 5.41,
+        "recovered": 1696,
+        "failed": 1313,
+        "recoveryPct": 56.36,
+        "moves": {
+          "JAB": 25415,
+          "JAB_2": 15150,
+          "JAB_3": 13252,
+          "GRAB": 4970,
+          "FORWARD_THROW": 3483,
+          "GRAB_DASH": 65,
+          "DASH_ATTACK": 2460,
+          "FORWARD_TILT": 4336,
+          "UP_SPECIAL": 2581,
+          "LEDGE_ATTACK": 905,
+          "DOWN_AIR": 1179,
+          "BACK_THROW": 457,
+          "NEUTRAL_AIR": 180,
+          "FLOOR_ATTACK_UP": 30,
+          "DOWN_TILT": 26,
+          "FORWARD_AIR": 1
+        },
+        "connects": {
+          "JAB": 17185,
+          "JAB_2": 14531,
+          "JAB_3": 12100,
+          "FORWARD_THROW": 3483,
+          "FORWARD_TILT": 3357,
+          "DASH_ATTACK": 955,
+          "LEDGE_ATTACK": 624,
+          "BACK_THROW": 454,
+          "FLOOR_ATTACK_UP": 30,
+          "DOWN_TILT": 21,
+          "DOWN_AIR": 22,
+          "UP_SPECIAL": 1
+        }
+      },
+      "stage4": {
+        "matches": 270,
+        "complete": 270,
+        "ticks": 1778584,
+        "seconds": 109.79,
+        "maxQuiet": 301,
+        "quietMatch": 1172,
+        "quietStart": 4701,
+        "stalls": [],
+        "rearChecked": 480,
+        "rearBeyondEdge": 187,
+        "seatWins": {
+          "0": 129,
+          "1": 141
+        },
+        "stockLosses": 1318,
+        "untouched": 0,
+        "boundaries": {
+          "bottom": 1299,
+          "left": 12,
+          "right": 7
+        },
+        "stockSeconds": 38.32,
+        "koPercent": 160.85,
+        "damagePerOpening": 5.34,
+        "recovered": 1937,
+        "failed": 1318,
+        "recoveryPct": 59.51,
+        "moves": {
+          "JAB": 24484,
+          "JAB_2": 14730,
+          "JAB_3": 12926,
+          "GRAB": 4693,
+          "FORWARD_THROW": 3278,
+          "DASH_ATTACK": 2098,
+          "FORWARD_TILT": 3613,
+          "UP_SPECIAL": 2831,
+          "LEDGE_ATTACK": 992,
+          "DOWN_AIR": 1766,
+          "GRAB_DASH": 72,
+          "BACK_THROW": 482,
+          "NEUTRAL_AIR": 260,
+          "DOWN_TILT": 24,
+          "FLOOR_ATTACK_UP": 17
+        },
+        "connects": {
+          "JAB": 16371,
+          "JAB_2": 14048,
+          "JAB_3": 11844,
+          "FORWARD_THROW": 3278,
+          "DASH_ATTACK": 844,
+          "FORWARD_TILT": 2803,
+          "LEDGE_ATTACK": 742,
+          "BACK_THROW": 480,
+          "DOWN_AIR": 87,
+          "NEUTRAL_AIR": 45,
+          "DOWN_TILT": 19,
+          "FLOOR_ATTACK_UP": 17,
+          "UP_SPECIAL": 4
+        }
+      },
+      "stage5": {
+        "matches": 270,
+        "complete": 270,
+        "ticks": 1869310,
+        "seconds": 115.39,
+        "maxQuiet": 287,
+        "quietMatch": 378,
+        "quietStart": 1808,
+        "stalls": [],
+        "rearChecked": 414,
+        "rearBeyondEdge": 168,
+        "seatWins": {
+          "0": 133,
+          "1": 137
+        },
+        "stockLosses": 1313,
+        "untouched": 0,
+        "boundaries": {
+          "bottom": 1258,
+          "right": 32,
+          "left": 23
+        },
+        "stockSeconds": 40.35,
+        "koPercent": 171.12,
+        "damagePerOpening": 5.45,
+        "recovered": 1745,
+        "failed": 1313,
+        "recoveryPct": 57.06,
+        "moves": {
+          "JAB": 26140,
+          "JAB_2": 15644,
+          "JAB_3": 13620,
+          "GRAB": 5001,
+          "FORWARD_THROW": 3524,
+          "FORWARD_TILT": 4312,
+          "LEDGE_ATTACK": 941,
+          "BACK_THROW": 419,
+          "UP_SPECIAL": 2636,
+          "DASH_ATTACK": 2489,
+          "DOWN_AIR": 1326,
+          "NEUTRAL_AIR": 230,
+          "GRAB_DASH": 64,
+          "FLOOR_ATTACK_UP": 27,
+          "DOWN_TILT": 32
+        },
+        "connects": {
+          "JAB": 17601,
+          "JAB_2": 14961,
+          "JAB_3": 12473,
+          "FORWARD_THROW": 3524,
+          "FORWARD_TILT": 3322,
+          "LEDGE_ATTACK": 683,
+          "BACK_THROW": 414,
+          "UP_SPECIAL": 5,
+          "DASH_ATTACK": 955,
+          "NEUTRAL_AIR": 9,
+          "FLOOR_ATTACK_UP": 27,
+          "DOWN_TILT": 28,
+          "DOWN_AIR": 52
+        }
+      },
+      "stage6": {
+        "matches": 270,
+        "complete": 270,
+        "ticks": 1764933,
+        "seconds": 108.95,
+        "maxQuiet": 260,
+        "quietMatch": 453,
+        "quietStart": 2855,
+        "stalls": [],
+        "rearChecked": 491,
+        "rearBeyondEdge": 207,
+        "seatWins": {
+          "0": 135,
+          "1": 135
+        },
+        "stockLosses": 1317,
+        "untouched": 0,
+        "boundaries": {
+          "bottom": 1302,
+          "right": 7,
+          "left": 8
+        },
+        "stockSeconds": 37.88,
+        "koPercent": 159.33,
+        "damagePerOpening": 5.34,
+        "recovered": 1883,
+        "failed": 1317,
+        "recoveryPct": 58.84,
+        "moves": {
+          "GRAB": 4626,
+          "FORWARD_THROW": 3241,
+          "JAB": 24428,
+          "JAB_2": 14647,
+          "JAB_3": 12973,
+          "FORWARD_TILT": 3553,
+          "DASH_ATTACK": 2053,
+          "UP_SPECIAL": 2836,
+          "LEDGE_ATTACK": 997,
+          "BACK_THROW": 497,
+          "FLOOR_ATTACK_UP": 11,
+          "DOWN_AIR": 1638,
+          "GRAB_DASH": 84,
+          "NEUTRAL_AIR": 302,
+          "DOWN_TILT": 32
+        },
+        "connects": {
+          "FORWARD_THROW": 3241,
+          "JAB": 16211,
+          "JAB_2": 13950,
+          "JAB_3": 11897,
+          "FORWARD_TILT": 2724,
+          "LEDGE_ATTACK": 715,
+          "BACK_THROW": 491,
+          "FLOOR_ATTACK_UP": 11,
+          "DASH_ATTACK": 800,
+          "DOWN_AIR": 101,
+          "DOWN_TILT": 27,
+          "UP_SPECIAL": 2,
+          "NEUTRAL_AIR": 37
+        }
+      },
+      "stage7": {
+        "matches": 270,
+        "complete": 270,
+        "ticks": 1765024,
+        "seconds": 108.95,
+        "maxQuiet": 300,
+        "quietMatch": 2379,
+        "quietStart": 3634,
+        "stalls": [],
+        "rearChecked": 478,
+        "rearBeyondEdge": 195,
+        "seatWins": {
+          "0": 137,
+          "1": 133
+        },
+        "stockLosses": 1310,
+        "untouched": 0,
+        "boundaries": {
+          "bottom": 1288,
+          "left": 14,
+          "right": 8
+        },
+        "stockSeconds": 37.94,
+        "koPercent": 159.68,
+        "damagePerOpening": 5.35,
+        "recovered": 1888,
+        "failed": 1310,
+        "recoveryPct": 59.04,
+        "moves": {
+          "JAB": 24352,
+          "JAB_2": 14607,
+          "GRAB": 4693,
+          "FORWARD_THROW": 3234,
+          "JAB_3": 12913,
+          "FORWARD_TILT": 3815,
+          "DASH_ATTACK": 2017,
+          "UP_SPECIAL": 2792,
+          "LEDGE_ATTACK": 1020,
+          "DOWN_AIR": 1696,
+          "BACK_THROW": 479,
+          "FLOOR_ATTACK_UP": 16,
+          "NEUTRAL_AIR": 323,
+          "DOWN_TILT": 34,
+          "GRAB_DASH": 73,
+          "FORWARD_AIR": 1
+        },
+        "connects": {
+          "JAB": 16261,
+          "JAB_2": 13885,
+          "FORWARD_THROW": 3234,
+          "JAB_3": 11800,
+          "FORWARD_TILT": 2924,
+          "DASH_ATTACK": 788,
+          "LEDGE_ATTACK": 731,
+          "BACK_THROW": 478,
+          "FLOOR_ATTACK_UP": 16,
+          "DOWN_TILT": 28,
+          "NEUTRAL_AIR": 41,
+          "UP_SPECIAL": 1,
+          "DOWN_AIR": 81
+        }
+      },
+      "stage8": {
+        "matches": 270,
+        "complete": 270,
+        "ticks": 1852977,
+        "seconds": 114.38,
+        "maxQuiet": 260,
+        "quietMatch": 697,
+        "quietStart": 1068,
+        "stalls": [],
+        "rearChecked": 460,
+        "rearBeyondEdge": 182,
+        "seatWins": {
+          "0": 129,
+          "1": 141
+        },
+        "stockLosses": 1309,
+        "untouched": 0,
+        "boundaries": {
+          "bottom": 1261,
+          "right": 23,
+          "left": 25
+        },
+        "stockSeconds": 39.97,
+        "koPercent": 166.81,
+        "damagePerOpening": 5.37,
+        "recovered": 1932,
+        "failed": 1309,
+        "recoveryPct": 59.61,
+        "moves": {
+          "JAB": 25788,
+          "JAB_2": 15309,
+          "JAB_3": 13332,
+          "GRAB": 4786,
+          "FORWARD_THROW": 3292,
+          "FORWARD_TILT": 4188,
+          "DASH_ATTACK": 2383,
+          "UP_SPECIAL": 2841,
+          "LEDGE_ATTACK": 1020,
+          "GRAB_DASH": 70,
+          "DOWN_AIR": 833,
+          "BACK_THROW": 464,
+          "FLOOR_ATTACK_UP": 22,
+          "NEUTRAL_AIR": 238,
+          "DOWN_TILT": 10
+        },
+        "connects": {
+          "JAB": 17243,
+          "JAB_2": 14592,
+          "JAB_3": 12186,
+          "FORWARD_THROW": 3292,
+          "FORWARD_TILT": 3256,
+          "LEDGE_ATTACK": 719,
+          "DASH_ATTACK": 986,
+          "BACK_THROW": 460,
+          "FLOOR_ATTACK_UP": 22,
+          "UP_SPECIAL": 5,
+          "DOWN_TILT": 5,
+          "DOWN_AIR": 8
+        }
+      },
+      "stage9": {
+        "matches": 270,
+        "complete": 270,
+        "ticks": 1819685,
+        "seconds": 112.33,
+        "maxQuiet": 273,
+        "quietMatch": 791,
+        "quietStart": 3894,
+        "stalls": [],
+        "rearChecked": 376,
+        "rearBeyondEdge": 155,
+        "seatWins": {
+          "0": 130,
+          "1": 140
+        },
+        "stockLosses": 1312,
+        "untouched": 0,
+        "boundaries": {
+          "bottom": 1285,
+          "left": 15,
+          "right": 10,
+          "top": 2
+        },
+        "stockSeconds": 38.93,
+        "koPercent": 166.36,
+        "damagePerOpening": 5.38,
+        "recovered": 1786,
+        "failed": 1310,
+        "recoveryPct": 57.69,
+        "moves": {
+          "GRAB": 4829,
+          "FORWARD_THROW": 3417,
+          "JAB": 25620,
+          "JAB_2": 15306,
+          "JAB_3": 13413,
+          "FORWARD_TILT": 4060,
+          "UP_SPECIAL": 2651,
+          "LEDGE_ATTACK": 897,
+          "BACK_THROW": 382,
+          "DASH_ATTACK": 2319,
+          "DOWN_AIR": 1551,
+          "DOWN_TILT": 31,
+          "GRAB_DASH": 52,
+          "FLOOR_ATTACK_UP": 18,
+          "NEUTRAL_AIR": 399
+        },
+        "connects": {
+          "FORWARD_THROW": 3417,
+          "JAB": 17184,
+          "JAB_2": 14656,
+          "JAB_3": 12279,
+          "FORWARD_TILT": 3138,
+          "LEDGE_ATTACK": 635,
+          "BACK_THROW": 376,
+          "DASH_ATTACK": 922,
+          "DOWN_TILT": 27,
+          "FLOOR_ATTACK_UP": 18,
+          "DOWN_AIR": 88,
+          "UP_SPECIAL": 7,
+          "NEUTRAL_AIR": 38
+        }
+      },
+      "stage10": {
+        "matches": 270,
+        "complete": 270,
+        "ticks": 1805780,
+        "seconds": 111.47,
+        "maxQuiet": 278,
+        "quietMatch": 1715,
+        "quietStart": 6244,
+        "stalls": [],
+        "rearChecked": 419,
+        "rearBeyondEdge": 173,
+        "seatWins": {
+          "0": 129,
+          "1": 141
+        },
+        "stockLosses": 1308,
+        "untouched": 0,
+        "boundaries": {
+          "bottom": 1282,
+          "right": 15,
+          "left": 10,
+          "top": 1
+        },
+        "stockSeconds": 38.85,
+        "koPercent": 165.02,
+        "damagePerOpening": 5.38,
+        "recovered": 1871,
+        "failed": 1307,
+        "recoveryPct": 58.87,
+        "moves": {
+          "JAB": 25481,
+          "GRAB": 4711,
+          "FORWARD_THROW": 3353,
+          "JAB_2": 15200,
+          "JAB_3": 13376,
+          "FORWARD_TILT": 3785,
+          "LEDGE_ATTACK": 937,
+          "BACK_THROW": 423,
+          "DOWN_AIR": 1553,
+          "UP_SPECIAL": 2760,
+          "DASH_ATTACK": 2237,
+          "GRAB_DASH": 68,
+          "DOWN_TILT": 34,
+          "FLOOR_ATTACK_UP": 17,
+          "NEUTRAL_AIR": 301
+        },
+        "connects": {
+          "FORWARD_THROW": 3353,
+          "JAB": 17028,
+          "JAB_2": 14518,
+          "JAB_3": 12283,
+          "FORWARD_TILT": 2863,
+          "LEDGE_ATTACK": 695,
+          "BACK_THROW": 419,
+          "DASH_ATTACK": 853,
+          "UP_SPECIAL": 4,
+          "DOWN_TILT": 28,
+          "FLOOR_ATTACK_UP": 17,
+          "DOWN_AIR": 93,
+          "NEUTRAL_AIR": 37
+        }
+      }
+    },
+    "three": {
+      "matches": 30,
+      "complete": 30,
+      "ticks": 262498,
+      "seconds": 145.83,
+      "maxQuiet": 217,
+      "quietMatch": 2710,
+      "quietStart": 6514,
+      "stalls": [],
+      "rearChecked": 0,
+      "rearBeyondEdge": 0,
+      "seatWins": {
+        "0": 11,
+        "1": 13,
+        "2": 6
+      },
+      "stockLosses": 237,
+      "untouched": 0,
+      "boundaries": {
+        "bottom": 224,
+        "left": 11,
+        "right": 2
+      },
+      "stockSeconds": 46.15,
+      "koPercent": 179.48,
+      "damagePerOpening": 3.89,
+      "recovered": 381,
+      "failed": 237,
+      "recoveryPct": 61.65,
+      "moves": {
+        "FORWARD_TILT": 680,
+        "JAB": 6320,
+        "JAB_2": 3780,
+        "JAB_3": 2632,
+        "DASH_ATTACK": 707,
+        "GRAB": 583,
+        "FORWARD_THROW": 247,
+        "NEUTRAL_AIR": 159,
+        "UP_SPECIAL": 569,
+        "GRAB_DASH": 71,
+        "FLOOR_ATTACK_UP": 5,
+        "BACK_THROW": 79,
+        "DOWN_AIR": 231,
+        "LEDGE_ATTACK": 208,
+        "DOWN_TILT": 4
+      },
+      "connects": {
+        "FORWARD_TILT": 600,
+        "JAB": 5138,
+        "JAB_2": 3441,
+        "JAB_3": 2688,
+        "DASH_ATTACK": 471,
+        "FORWARD_THROW": 221,
+        "NEUTRAL_AIR": 26,
+        "FLOOR_ATTACK_UP": 4,
+        "BACK_THROW": 74,
+        "LEDGE_ATTACK": 200,
+        "UP_SPECIAL": 30,
+        "DOWN_AIR": 5,
+        "DOWN_TILT": 5
+      }
+    },
+    "four": {
+      "matches": 30,
+      "complete": 30,
+      "ticks": 274637,
+      "seconds": 152.58,
+      "maxQuiet": 220,
+      "quietMatch": 2715,
+      "quietStart": 6733,
+      "stalls": [],
+      "rearChecked": 0,
+      "rearBeyondEdge": 0,
+      "seatWins": {
+        "0": 2,
+        "1": 7,
+        "2": 10,
+        "3": 11
+      },
+      "stockLosses": 329,
+      "untouched": 0,
+      "boundaries": {
+        "bottom": 320,
+        "right": 5,
+        "left": 4
+      },
+      "stockSeconds": 45.82,
+      "koPercent": 187.93,
+      "damagePerOpening": 3.9,
+      "recovered": 486,
+      "failed": 329,
+      "recoveryPct": 59.63,
+      "moves": {
+        "DASH_ATTACK": 845,
+        "JAB": 7828,
+        "JAB_2": 4707,
+        "JAB_3": 3404,
+        "GRAB": 904,
+        "FORWARD_THROW": 518,
+        "FORWARD_TILT": 697,
+        "UP_SPECIAL": 759,
+        "DOWN_AIR": 341,
+        "LEDGE_ATTACK": 248,
+        "NEUTRAL_AIR": 250,
+        "BACK_THROW": 106,
+        "GRAB_DASH": 79,
+        "DOWN_TILT": 10,
+        "FLOOR_ATTACK_DOWN": 1,
+        "FLOOR_ATTACK_UP": 4,
+        "FLOOR_ATTACK_TRIP": 1
+      },
+      "connects": {
+        "DASH_ATTACK": 625,
+        "JAB": 7132,
+        "JAB_2": 5034,
+        "FORWARD_THROW": 475,
+        "JAB_3": 3867,
+        "FORWARD_TILT": 631,
+        "DOWN_AIR": 14,
+        "UP_SPECIAL": 55,
+        "LEDGE_ATTACK": 245,
+        "BACK_THROW": 87,
+        "NEUTRAL_AIR": 52,
+        "FLOOR_ATTACK_DOWN": 2,
+        "FLOOR_ATTACK_UP": 6,
+        "FLOOR_ATTACK_TRIP": 1,
+        "DOWN_TILT": 7
+      }
+    },
+    "crossovers": {
+      "easy/medium": {
+        "medium": 163,
+        "easy": 17
+      },
+      "easy/hard": {
+        "hard": 174,
+        "easy": 6
+      },
+      "medium/hard": {
+        "medium": 64,
+        "hard": 116
+      }
+    },
+    "all": {
+      "matches": 3300,
+      "complete": 3300,
+      "ticks": 22003820,
+      "seconds": 111.13,
+      "maxQuiet": 301,
+      "quietMatch": 1172,
+      "quietStart": 4701,
+      "stalls": [],
+      "rearChecked": 5432,
+      "rearBeyondEdge": 2192,
+      "seatWins": {
+        "0": 1580,
+        "1": 1693,
+        "2": 16,
+        "3": 11
+      },
+      "stockLosses": 16187,
+      "untouched": 0,
+      "boundaries": {
+        "bottom": 15807,
+        "left": 201,
+        "right": 173,
+        "top": 6
+      },
+      "stockSeconds": 38.89,
+      "koPercent": 164.08,
+      "damagePerOpening": 5.29,
+      "recovered": 23099,
+      "failed": 16181,
+      "recoveryPct": 58.81,
+      "moves": {
+        "FORWARD_TILT": 46939,
+        "JAB": 311714,
+        "JAB_2": 187279,
+        "JAB_3": 162831,
+        "GRAB": 58363,
+        "FORWARD_THROW": 40532,
+        "DASH_ATTACK": 28349,
+        "UP_SPECIAL": 34306,
+        "LEDGE_ATTACK": 12066,
+        "BACK_THROW": 5658,
+        "GRAB_DASH": 1012,
+        "DOWN_AIR": 17845,
+        "DOWN_TILT": 370,
+        "NEUTRAL_AIR": 3636,
+        "FLOOR_ATTACK_UP": 248,
+        "FORWARD_AIR": 5,
+        "FLOOR_ATTACK_DOWN": 1,
+        "FLOOR_ATTACK_TRIP": 1
+      },
+      "connects": {
+        "FORWARD_TILT": 36297,
+        "JAB": 211974,
+        "JAB_2": 179195,
+        "FORWARD_THROW": 40463,
+        "JAB_3": 150459,
+        "LEDGE_ATTACK": 8889,
+        "BACK_THROW": 5593,
+        "DASH_ATTACK": 11616,
+        "UP_SPECIAL": 125,
+        "DOWN_TILT": 309,
+        "FLOOR_ATTACK_UP": 249,
+        "DOWN_AIR": 790,
+        "NEUTRAL_AIR": 380,
+        "FLOOR_ATTACK_DOWN": 2,
+        "FLOOR_ATTACK_TRIP": 1
+      }
+    }
+  }
+}

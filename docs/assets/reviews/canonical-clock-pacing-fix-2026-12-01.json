@@ -1,0 +1,4495 @@
+{
+  "date": "2026-12-01",
+  "productionChanged": false,
+  "scope": "Local actual main.ts Chrome packet-delay trials, seed83, shared FIFO input/probe/ack lanes; six-tick base, final adaptive cap eight. Not WAN or local display-scanout parity.",
+  "rootCause": "Asymmetric probe half-RTT midpoints rewound the pacing estimate up to seven ticks and blocked unconsumed edges. Separate late arrivals exhausted the fixed six-tick transit margin. The exact historical 140ms sample was not reproduced with new tracing; its freeze signature is consistent with the reproduced mechanism.",
+  "tracedBaseline": {
+    "name": "4p baseline",
+    "passed": true,
+    "combatPassed": true,
+    "convergence": {
+      "passed": true,
+      "tick": 3316,
+      "clients": 4,
+      "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+    },
+    "replay": {
+      "pulses": 3,
+      "exactOneTickPulses": 3,
+      "acceptedEdges": 6,
+      "totalEdges": 6,
+      "finiteResponses": true,
+      "passed": true
+    },
+    "attackResponseMs": [
+      23.200000047683716,
+      1.9000000953674316,
+      14.899999976158142,
+      54.700000047683716,
+      28.5,
+      22.700000047683716,
+      5.600000023841858,
+      5.5,
+      12,
+      15.899999976158142,
+      11.100000023841858,
+      19.299999952316284
+    ],
+    "directionResponseMs": [
+      6.199999928474426,
+      9.5,
+      5.800000071525574
+    ],
+    "unrecoveredActiveEdgeAttempts": 0,
+    "unrecoveredActiveCommands": [],
+    "activePhaseCounts": {
+      "platform": {
+        "samples": 213,
+        "rejected": 0,
+        "heldRejections": 0,
+        "rejectedButtonEdgeAttempts": 0,
+        "unrecoveredButtonEdgeAttempts": 0
+      },
+      "replay": {
+        "samples": 441,
+        "rejected": 0,
+        "heldRejections": 0,
+        "rejectedButtonEdgeAttempts": 0,
+        "unrecoveredButtonEdgeAttempts": 0
+      },
+      "movement": {
+        "samples": 4322,
+        "rejected": 8,
+        "heldRejections": 8,
+        "rejectedButtonEdgeAttempts": 0,
+        "unrecoveredButtonEdgeAttempts": 0
+      },
+      "attack": {
+        "samples": 1811,
+        "rejected": 1,
+        "heldRejections": 1,
+        "rejectedButtonEdgeAttempts": 0,
+        "unrecoveredButtonEdgeAttempts": 0
+      }
+    },
+    "views": [
+      {
+        "seat": 0,
+        "attackResponseMs": [
+          23.200000047683716,
+          1.9000000953674316,
+          14.899999976158142,
+          54.700000047683716,
+          28.5,
+          22.700000047683716
+        ],
+        "confirmed": 12,
+        "played": 12,
+        "artMissing": 0,
+        "platform": {
+          "frames": 63,
+          "remoteCorrectionSamples": 0,
+          "startY": 322,
+          "endY": 472,
+          "maxVerticalStep": 0,
+          "maxHorizontalStep": 0,
+          "verticalStepsOver16": 0
+        },
+        "clock": {
+          "observations": 135,
+          "backsteps": 59,
+          "maximumBackwardTicks": 7,
+          "largestBacksteps": [
+            {
+              "time": 40233.700000047684,
+              "before": 1706,
+              "after": 1699,
+              "delta": -7,
+              "accepted": true,
+              "serverTick": 1693,
+              "rttMs": 231.90000009536743
+            },
+            {
+              "time": 40978.799999952316,
+              "before": 1749,
+              "after": 1743,
+              "delta": -6,
+              "accepted": true,
+              "serverTick": 1738,
+              "rttMs": 193.5
+            },
+            {
+              "time": 42065.89999997616,
+              "before": 1814,
+              "after": 1808,
+              "delta": -6,
+              "accepted": true,
+              "serverTick": 1801,
+              "rttMs": 246.60000002384186
+            }
+          ]
+        },
+        "pacing": {
+          "waitDecisions": 248,
+          "maxCompletedWaitMs": 100
+        },
+        "status": {
+          "resyncs": 0,
+          "hardRecoveries": 2,
+          "needsResync": false,
+          "commandRetry": {
+            "retried": 3,
+            "exhausted": 0,
+            "expired": 56,
+            "untracked": 0,
+            "pending": 0
+          },
+          "pacingWaits": 782
+        }
+      },
+      {
+        "seat": 1,
+        "attackResponseMs": [
+          5.600000023841858,
+          5.5,
+          12,
+          15.899999976158142,
+          11.100000023841858,
+          19.299999952316284
+        ],
+        "confirmed": 12,
+        "played": 12,
+        "artMissing": 0,
+        "platform": {
+          "frames": 63,
+          "remoteCorrectionSamples": 18,
+          "startY": 322,
+          "endY": 472,
+          "maxVerticalStep": 68.25,
+          "maxHorizontalStep": 0,
+          "verticalStepsOver16": 1
+        },
+        "clock": {
+          "observations": 135,
+          "backsteps": 52,
+          "maximumBackwardTicks": 6,
+          "largestBacksteps": [
+            {
+              "time": 40015.39999997616,
+              "before": 1912,
+              "after": 1906,
+              "delta": -6,
+              "accepted": true,
+              "serverTick": 1896,
+              "rttMs": 341.2000000476837
+            },
+            {
+              "time": 42124.199999928474,
+              "before": 2038,
+              "after": 2032,
+              "delta": -6,
+              "accepted": true,
+              "serverTick": 2020,
+              "rttMs": 432.39999997615814
+            },
+            {
+              "time": 52212.799999952316,
+              "before": 2642,
+              "after": 2637,
+              "delta": -5,
+              "accepted": true,
+              "serverTick": 2627,
+              "rttMs": 366.39999997615814
+            }
+          ]
+        },
+        "pacing": {
+          "waitDecisions": 277,
+          "maxCompletedWaitMs": 124.79999995231628
+        },
+        "status": {
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "needsResync": false,
+          "commandRetry": {
+            "retried": 0,
+            "exhausted": 0,
+            "expired": 65,
+            "untracked": 0,
+            "pending": 1
+          },
+          "pacingWaits": 801
+        }
+      },
+      {
+        "seat": 2,
+        "attackResponseMs": [],
+        "confirmed": 12,
+        "played": 12,
+        "artMissing": 0,
+        "platform": {
+          "frames": 63,
+          "remoteCorrectionSamples": 16,
+          "startY": 322,
+          "endY": 472,
+          "maxVerticalStep": 68.25,
+          "maxHorizontalStep": 0,
+          "verticalStepsOver16": 1
+        },
+        "clock": {
+          "observations": 135,
+          "backsteps": 52,
+          "maximumBackwardTicks": 5,
+          "largestBacksteps": [
+            {
+              "time": 52502.39999997616,
+              "before": 2730,
+              "after": 2725,
+              "delta": -5,
+              "accepted": true,
+              "serverTick": 2716,
+              "rttMs": 332.7000000476837
+            },
+            {
+              "time": 59583.89999997616,
+              "before": 3159,
+              "after": 3154,
+              "delta": -5,
+              "accepted": true,
+              "serverTick": 3146,
+              "rttMs": 277.89999997615814
+            },
+            {
+              "time": 28767.599999904633,
+              "before": 1310,
+              "after": 1306,
+              "delta": -4,
+              "accepted": true,
+              "serverTick": 1298,
+              "rttMs": 292.7999999523163
+            }
+          ]
+        },
+        "pacing": {
+          "waitDecisions": 288,
+          "maxCompletedWaitMs": 99.69999992847443
+        },
+        "status": {
+          "resyncs": 0,
+          "hardRecoveries": 1,
+          "needsResync": false,
+          "commandRetry": {
+            "retried": 4,
+            "exhausted": 0,
+            "expired": 61,
+            "untracked": 0,
+            "pending": 0
+          },
+          "pacingWaits": 837
+        }
+      },
+      {
+        "seat": 3,
+        "attackResponseMs": [],
+        "confirmed": 12,
+        "played": 12,
+        "artMissing": 0,
+        "platform": {
+          "frames": 63,
+          "remoteCorrectionSamples": 1,
+          "startY": 322,
+          "endY": 472,
+          "maxVerticalStep": 78,
+          "maxHorizontalStep": 0,
+          "verticalStepsOver16": 1
+        },
+        "clock": {
+          "observations": 135,
+          "backsteps": 58,
+          "maximumBackwardTicks": 6,
+          "largestBacksteps": [
+            {
+              "time": 54501.800000071526,
+              "before": 2928,
+              "after": 2922,
+              "delta": -6,
+              "accepted": true,
+              "serverTick": 2917,
+              "rttMs": 198
+            },
+            {
+              "time": 44524.5,
+              "before": 2330,
+              "after": 2325,
+              "delta": -5,
+              "accepted": true,
+              "serverTick": 2318,
+              "rttMs": 258.6999999284744
+            },
+            {
+              "time": 31700.100000023842,
+              "before": 1559,
+              "after": 1555,
+              "delta": -4,
+              "accepted": true,
+              "serverTick": 1549,
+              "rttMs": 221.5
+            }
+          ]
+        },
+        "pacing": {
+          "waitDecisions": 240,
+          "maxCompletedWaitMs": 99.79999995231628
+        },
+        "status": {
+          "resyncs": 0,
+          "hardRecoveries": 3,
+          "needsResync": false,
+          "commandRetry": {
+            "retried": 0,
+            "exhausted": 0,
+            "expired": 43,
+            "untracked": 0,
+            "pending": 0
+          },
+          "pacingWaits": 770
+        }
+      }
+    ],
+    "network": {
+      "seed": 83,
+      "uplinks": [
+        20,
+        80,
+        20,
+        20
+      ],
+      "packetDelay": true,
+      "replayDirections": true
+    },
+    "method": "Actual main.ts served by private Vite in-memory opt-in transform. Real menu, renderer, camera, HUD and audio wiring. Logical authority stall while socket/event loop remain responsive; not a total process freeze.",
+    "unrecoveredActiveCommandCount": 0
+  },
+  "clockOnly": [
+    {
+      "name": "2p-slow-host",
+      "passed": false,
+      "combatPassed": false,
+      "convergence": {
+        "passed": true,
+        "tick": 2499,
+        "clients": 2,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "replay": {
+        "pulses": 3,
+        "exactOneTickPulses": 3,
+        "acceptedEdges": 2,
+        "totalEdges": 6,
+        "finiteResponses": true,
+        "passed": false
+      },
+      "attackResponseMs": [
+        12.799999952316284,
+        7.800000071525574,
+        10.5,
+        5.200000047683716,
+        15.399999976158142,
+        6.100000023841858,
+        2.200000047683716,
+        11.600000023841858,
+        9.700000047683716,
+        3.600000023841858,
+        9.399999976158142,
+        8.700000047683716
+      ],
+      "directionResponseMs": [
+        10.899999976158142,
+        10.600000023841858,
+        10.599999904632568
+      ],
+      "unrecoveredActiveEdgeAttempts": 5,
+      "unrecoveredActiveCommands": [
+        {
+          "hadAck": true,
+          "time": 20343.6105,
+          "owner": "player_1796160285753_6s15p9",
+          "tick": 508,
+          "seq": 508,
+          "pressed": 2,
+          "released": 0,
+          "receivedDuring": "replay",
+          "serverTick": 521,
+          "ok": false,
+          "result": "too-old",
+          "sample": {
+            "sampledAt": 17478,
+            "sampleWallMs": 1796160297683.6,
+            "serverEstimate": 502,
+            "playerId": "player_1796160285753_6s15p9",
+            "tick": 508,
+            "seq": 508,
+            "phase": "replay",
+            "pressed": 2,
+            "released": 0
+          },
+          "receiptAgeTicks": 13,
+          "sampledPhase": "replay",
+          "recovered": false
+        },
+        {
+          "hadAck": true,
+          "time": 20343.7597,
+          "owner": "player_1796160285753_6s15p9",
+          "tick": 509,
+          "seq": 509,
+          "pressed": 0,
+          "released": 2,
+          "receivedDuring": "replay",
+          "serverTick": 521,
+          "ok": false,
+          "result": "too-old",
+          "sample": {
+            "sampledAt": 17497.5,
+            "sampleWallMs": 1796160297703.1,
+            "serverEstimate": 503,
+            "playerId": "player_1796160285753_6s15p9",
+            "tick": 509,
+            "seq": 509,
+            "phase": "replay",
+            "pressed": 0,
+            "released": 2
+          },
+          "receiptAgeTicks": 12,
+          "sampledPhase": "replay",
+          "recovered": false
+        },
+        {
+          "hadAck": true,
+          "time": 21707.4765,
+          "owner": "player_1796160285753_6s15p9",
+          "tick": 590,
+          "seq": 590,
+          "pressed": 2,
+          "released": 0,
+          "receivedDuring": "replay",
+          "serverTick": 603,
+          "ok": false,
+          "result": "too-old",
+          "sample": {
+            "sampledAt": 18845,
+            "sampleWallMs": 1796160299050.6,
+            "serverEstimate": 584,
+            "playerId": "player_1796160285753_6s15p9",
+            "tick": 590,
+            "seq": 590,
+            "phase": "replay",
+            "pressed": 2,
+            "released": 0
+          },
+          "receiptAgeTicks": 13,
+          "sampledPhase": "replay",
+          "recovered": false
+        },
+        {
+          "hadAck": true,
+          "time": 21707.4857,
+          "owner": "player_1796160285753_6s15p9",
+          "tick": 591,
+          "seq": 591,
+          "pressed": 0,
+          "released": 2,
+          "receivedDuring": "replay",
+          "serverTick": 603,
+          "ok": false,
+          "result": "too-old",
+          "sample": {
+            "sampledAt": 18861.900000095367,
+            "sampleWallMs": 1796160299067.5,
+            "serverEstimate": 585,
+            "playerId": "player_1796160285753_6s15p9",
+            "tick": 591,
+            "seq": 591,
+            "phase": "replay",
+            "pressed": 0,
+            "released": 2
+          },
+          "receiptAgeTicks": 12,
+          "sampledPhase": "replay",
+          "recovered": false
+        },
+        {
+          "hadAck": true,
+          "time": 37454.5088,
+          "owner": "player_1796160285753_6s15p9",
+          "tick": 1535,
+          "seq": 1535,
+          "pressed": 16,
+          "released": 0,
+          "receivedDuring": "attack",
+          "serverTick": 1548,
+          "ok": false,
+          "result": "too-old",
+          "sample": {
+            "sampledAt": 34585.800000071526,
+            "sampleWallMs": 1796160314791.4001,
+            "serverEstimate": 1529,
+            "playerId": "player_1796160285753_6s15p9",
+            "tick": 1535,
+            "seq": 1535,
+            "phase": "attack",
+            "pressed": 16,
+            "released": 0
+          },
+          "receiptAgeTicks": 13,
+          "sampledPhase": "attack",
+          "recovered": false
+        }
+      ],
+      "activePhaseCounts": {
+        "platform": {
+          "samples": 110,
+          "rejected": 3,
+          "heldRejections": 3,
+          "rejectedButtonEdgeAttempts": 0,
+          "unrecoveredButtonEdgeAttempts": 0
+        },
+        "replay": {
+          "samples": 230,
+          "rejected": 5,
+          "heldRejections": 1,
+          "rejectedButtonEdgeAttempts": 4,
+          "unrecoveredButtonEdgeAttempts": 4
+        },
+        "movement": {
+          "samples": 2434,
+          "rejected": 16,
+          "heldRejections": 16,
+          "rejectedButtonEdgeAttempts": 0,
+          "unrecoveredButtonEdgeAttempts": 0
+        },
+        "attack": {
+          "samples": 1013,
+          "rejected": 6,
+          "heldRejections": 5,
+          "rejectedButtonEdgeAttempts": 1,
+          "unrecoveredButtonEdgeAttempts": 1
+        }
+      },
+      "views": [
+        {
+          "seat": 0,
+          "attackResponseMs": [
+            12.799999952316284,
+            7.800000071525574,
+            10.5,
+            5.200000047683716,
+            15.399999976158142,
+            6.100000023841858
+          ],
+          "confirmed": 11,
+          "played": 11,
+          "artMissing": 0,
+          "platform": {
+            "frames": 61,
+            "remoteCorrectionSamples": 0,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 0,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 0
+          },
+          "clock": {
+            "observations": 132,
+            "backsteps": 0,
+            "maximumBackwardTicks": 0,
+            "largestBacksteps": []
+          },
+          "pacing": {
+            "waitDecisions": 16,
+            "maxCompletedWaitMs": 36.60000002384186
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 1,
+            "needsResync": false,
+            "commandRetry": {
+              "retried": 0,
+              "exhausted": 0,
+              "expired": 17,
+              "untracked": 0,
+              "pending": 0
+            },
+            "pacingWaits": 152
+          }
+        },
+        {
+          "seat": 1,
+          "attackResponseMs": [
+            2.200000047683716,
+            11.600000023841858,
+            9.700000047683716,
+            3.600000023841858,
+            9.399999976158142,
+            8.700000047683716
+          ],
+          "confirmed": 11,
+          "played": 11,
+          "artMissing": 0,
+          "platform": {
+            "frames": 61,
+            "remoteCorrectionSamples": 1,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 150,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "clock": {
+            "observations": 132,
+            "backsteps": 2,
+            "maximumBackwardTicks": 8,
+            "largestBacksteps": [
+              {
+                "time": 12877.300000071526,
+                "before": 475,
+                "after": 467,
+                "delta": -8,
+                "accepted": true,
+                "serverTick": 461,
+                "rttMs": 203.40000009536743
+              },
+              {
+                "time": 44179.300000071526,
+                "before": 2352,
+                "after": 2345,
+                "delta": -7,
+                "accepted": true,
+                "serverTick": 2339,
+                "rttMs": 207.5
+              }
+            ]
+          },
+          "pacing": {
+            "waitDecisions": 58,
+            "maxCompletedWaitMs": 166.70000004768372
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 1,
+            "needsResync": false,
+            "commandRetry": {
+              "retried": 3,
+              "exhausted": 0,
+              "expired": 63,
+              "untracked": 0,
+              "pending": 0
+            },
+            "pacingWaits": 148
+          }
+        }
+      ],
+      "network": {
+        "seed": 83,
+        "uplinks": [
+          80,
+          20
+        ],
+        "packetDelay": true,
+        "replayDirections": true
+      },
+      "method": "Actual main.ts served by private Vite in-memory opt-in transform. Real menu, renderer, camera, HUD and audio wiring. Logical authority stall while socket/event loop remain responsive; not a total process freeze.",
+      "unrecoveredActiveCommandCount": 5
+    },
+    {
+      "name": "2p-slow-guest",
+      "passed": true,
+      "combatPassed": true,
+      "convergence": {
+        "passed": true,
+        "tick": 2487,
+        "clients": 2,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "replay": {
+        "pulses": 3,
+        "exactOneTickPulses": 3,
+        "acceptedEdges": 6,
+        "totalEdges": 6,
+        "finiteResponses": true,
+        "passed": true
+      },
+      "attackResponseMs": [
+        1.7999999523162842,
+        9.600000023841858,
+        3.100000023841858,
+        10.5,
+        6.699999928474426,
+        1.6999999284744263,
+        9.600000023841858,
+        14.899999976158142,
+        20.100000023841858,
+        14,
+        14,
+        1.399999976158142
+      ],
+      "directionResponseMs": [
+        11.799999952316284,
+        14.800000071525574,
+        14.899999976158142
+      ],
+      "unrecoveredActiveEdgeAttempts": 0,
+      "unrecoveredActiveCommands": [],
+      "activePhaseCounts": {
+        "platform": {
+          "samples": 117,
+          "rejected": 0,
+          "heldRejections": 0,
+          "rejectedButtonEdgeAttempts": 0,
+          "unrecoveredButtonEdgeAttempts": 0
+        },
+        "replay": {
+          "samples": 245,
+          "rejected": 0,
+          "heldRejections": 0,
+          "rejectedButtonEdgeAttempts": 0,
+          "unrecoveredButtonEdgeAttempts": 0
+        },
+        "movement": {
+          "samples": 2366,
+          "rejected": 4,
+          "heldRejections": 4,
+          "rejectedButtonEdgeAttempts": 0,
+          "unrecoveredButtonEdgeAttempts": 0
+        },
+        "attack": {
+          "samples": 1008,
+          "rejected": 0,
+          "heldRejections": 0,
+          "rejectedButtonEdgeAttempts": 0,
+          "unrecoveredButtonEdgeAttempts": 0
+        }
+      },
+      "views": [
+        {
+          "seat": 0,
+          "attackResponseMs": [
+            1.7999999523162842,
+            9.600000023841858,
+            3.100000023841858,
+            10.5,
+            6.699999928474426,
+            1.6999999284744263
+          ],
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "platform": {
+            "frames": 61,
+            "remoteCorrectionSamples": 0,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 0,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 0
+          },
+          "clock": {
+            "observations": 130,
+            "backsteps": 0,
+            "maximumBackwardTicks": 0,
+            "largestBacksteps": []
+          },
+          "pacing": {
+            "waitDecisions": 35,
+            "maxCompletedWaitMs": 34.699999928474426
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 1,
+            "needsResync": false,
+            "commandRetry": {
+              "retried": 9,
+              "exhausted": 0,
+              "expired": 62,
+              "untracked": 0,
+              "pending": 2
+            },
+            "pacingWaits": 155
+          }
+        },
+        {
+          "seat": 1,
+          "attackResponseMs": [
+            9.600000023841858,
+            14.899999976158142,
+            20.100000023841858,
+            14,
+            14,
+            1.399999976158142
+          ],
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "platform": {
+            "frames": 61,
+            "remoteCorrectionSamples": 1,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 50.69999999999999,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "clock": {
+            "observations": 130,
+            "backsteps": 0,
+            "maximumBackwardTicks": 0,
+            "largestBacksteps": []
+          },
+          "pacing": {
+            "waitDecisions": 50,
+            "maxCompletedWaitMs": 33.39999997615814
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 1,
+            "needsResync": false,
+            "commandRetry": {
+              "retried": 6,
+              "exhausted": 0,
+              "expired": 57,
+              "untracked": 0,
+              "pending": 0
+            },
+            "pacingWaits": 190
+          }
+        }
+      ],
+      "network": {
+        "seed": 83,
+        "uplinks": [
+          20,
+          80
+        ],
+        "packetDelay": true,
+        "replayDirections": true
+      },
+      "method": "Actual main.ts served by private Vite in-memory opt-in transform. Real menu, renderer, camera, HUD and audio wiring. Logical authority stall while socket/event loop remain responsive; not a total process freeze.",
+      "unrecoveredActiveCommandCount": 0
+    },
+    {
+      "name": "4p-slow-host",
+      "passed": true,
+      "combatPassed": true,
+      "convergence": {
+        "passed": true,
+        "tick": 3231,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "replay": {
+        "pulses": 3,
+        "exactOneTickPulses": 3,
+        "acceptedEdges": 6,
+        "totalEdges": 6,
+        "finiteResponses": true,
+        "passed": true
+      },
+      "attackResponseMs": [
+        16.199999928474426,
+        15.799999952316284,
+        15.399999976158142,
+        9.100000023841858,
+        16.100000023841858,
+        4.700000047683716,
+        3.3000000715255737,
+        9.299999952316284,
+        11.5,
+        4.300000071525574,
+        5.700000047683716,
+        37.5
+      ],
+      "directionResponseMs": [
+        14.899999976158142,
+        7.899999976158142,
+        8.899999976158142
+      ],
+      "unrecoveredActiveEdgeAttempts": 0,
+      "unrecoveredActiveCommands": [],
+      "activePhaseCounts": {
+        "platform": {
+          "samples": 247,
+          "rejected": 0,
+          "heldRejections": 0,
+          "rejectedButtonEdgeAttempts": 0,
+          "unrecoveredButtonEdgeAttempts": 0
+        },
+        "replay": {
+          "samples": 484,
+          "rejected": 1,
+          "heldRejections": 1,
+          "rejectedButtonEdgeAttempts": 0,
+          "unrecoveredButtonEdgeAttempts": 0
+        },
+        "movement": {
+          "samples": 4612,
+          "rejected": 1,
+          "heldRejections": 1,
+          "rejectedButtonEdgeAttempts": 0,
+          "unrecoveredButtonEdgeAttempts": 0
+        },
+        "attack": {
+          "samples": 2028,
+          "rejected": 6,
+          "heldRejections": 6,
+          "rejectedButtonEdgeAttempts": 0,
+          "unrecoveredButtonEdgeAttempts": 0
+        }
+      },
+      "views": [
+        {
+          "seat": 0,
+          "attackResponseMs": [
+            16.199999928474426,
+            15.799999952316284,
+            15.399999976158142,
+            9.100000023841858,
+            16.100000023841858,
+            4.700000047683716
+          ],
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "platform": {
+            "frames": 62,
+            "remoteCorrectionSamples": 0,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 0,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 0
+          },
+          "clock": {
+            "observations": 130,
+            "backsteps": 0,
+            "maximumBackwardTicks": 0,
+            "largestBacksteps": []
+          },
+          "pacing": {
+            "waitDecisions": 70,
+            "maxCompletedWaitMs": 40.199999928474426
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 3,
+            "needsResync": false,
+            "commandRetry": {
+              "retried": 8,
+              "exhausted": 0,
+              "expired": 65,
+              "untracked": 0,
+              "pending": 2
+            },
+            "pacingWaits": 474
+          }
+        },
+        {
+          "seat": 1,
+          "attackResponseMs": [
+            3.3000000715255737,
+            9.299999952316284,
+            11.5,
+            4.300000071525574,
+            5.700000047683716,
+            37.5
+          ],
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "platform": {
+            "frames": 62,
+            "remoteCorrectionSamples": 15,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 150,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "clock": {
+            "observations": 130,
+            "backsteps": 0,
+            "maximumBackwardTicks": 0,
+            "largestBacksteps": []
+          },
+          "pacing": {
+            "waitDecisions": 28,
+            "maxCompletedWaitMs": 33.39999997615814
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 3,
+            "needsResync": false,
+            "commandRetry": {
+              "retried": 0,
+              "exhausted": 0,
+              "expired": 39,
+              "untracked": 0,
+              "pending": 0
+            },
+            "pacingWaits": 490
+          }
+        },
+        {
+          "seat": 2,
+          "attackResponseMs": [],
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "platform": {
+            "frames": 62,
+            "remoteCorrectionSamples": 11,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 136.5,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "clock": {
+            "observations": 129,
+            "backsteps": 0,
+            "maximumBackwardTicks": 0,
+            "largestBacksteps": []
+          },
+          "pacing": {
+            "waitDecisions": 58,
+            "maxCompletedWaitMs": 33.60000002384186
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 3,
+            "needsResync": false,
+            "commandRetry": {
+              "retried": 7,
+              "exhausted": 0,
+              "expired": 70,
+              "untracked": 0,
+              "pending": 1
+            },
+            "pacingWaits": 452
+          }
+        },
+        {
+          "seat": 3,
+          "attackResponseMs": [],
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "platform": {
+            "frames": 62,
+            "remoteCorrectionSamples": 1,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 99.44999999999999,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "clock": {
+            "observations": 129,
+            "backsteps": 0,
+            "maximumBackwardTicks": 0,
+            "largestBacksteps": []
+          },
+          "pacing": {
+            "waitDecisions": 60,
+            "maxCompletedWaitMs": 40.60000002384186
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 3,
+            "needsResync": false,
+            "commandRetry": {
+              "retried": 18,
+              "exhausted": 0,
+              "expired": 89,
+              "untracked": 0,
+              "pending": 1
+            },
+            "pacingWaits": 473
+          }
+        }
+      ],
+      "network": {
+        "seed": 83,
+        "uplinks": [
+          80,
+          20,
+          20,
+          20
+        ],
+        "packetDelay": true,
+        "replayDirections": true
+      },
+      "method": "Actual main.ts served by private Vite in-memory opt-in transform. Real menu, renderer, camera, HUD and audio wiring. Logical authority stall while socket/event loop remain responsive; not a total process freeze.",
+      "unrecoveredActiveCommandCount": 0
+    },
+    {
+      "name": "4p-slow-guest",
+      "passed": true,
+      "combatPassed": true,
+      "convergence": {
+        "passed": true,
+        "tick": 3283,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "replay": {
+        "pulses": 3,
+        "exactOneTickPulses": 3,
+        "acceptedEdges": 6,
+        "totalEdges": 6,
+        "finiteResponses": true,
+        "passed": true
+      },
+      "attackResponseMs": [
+        6.700000047683716,
+        3.1999999284744263,
+        8.799999952316284,
+        5.200000047683716,
+        2.700000047683716,
+        12.899999976158142,
+        14.600000023841858,
+        9.300000071525574,
+        15.600000023841858,
+        14.299999952316284,
+        15.200000047683716,
+        14.899999976158142
+      ],
+      "directionResponseMs": [
+        10.699999928474426,
+        5.700000047683716,
+        4.5
+      ],
+      "unrecoveredActiveEdgeAttempts": 2,
+      "unrecoveredActiveCommands": [
+        {
+          "hadAck": true,
+          "time": 57813.0098,
+          "owner": "player_1796160400103_33dbnh",
+          "tick": 2626,
+          "seq": 2627,
+          "pressed": 2,
+          "released": 0,
+          "receivedDuring": "movement",
+          "serverTick": 2638,
+          "ok": false,
+          "result": "too-old",
+          "sample": {
+            "sampledAt": 54971.700000047684,
+            "sampleWallMs": 1796160447903,
+            "serverEstimate": 2620,
+            "playerId": "player_1796160400103_33dbnh",
+            "tick": 2626,
+            "seq": 2627,
+            "phase": "movement",
+            "pressed": 2,
+            "released": 0
+          },
+          "receiptAgeTicks": 12,
+          "sampledPhase": "movement",
+          "recovered": false
+        },
+        {
+          "hadAck": true,
+          "time": 62525.3652,
+          "owner": "player_1796160400103_33dbnh",
+          "tick": 2908,
+          "seq": 2909,
+          "pressed": 0,
+          "released": 2,
+          "receivedDuring": "movement",
+          "serverTick": 2921,
+          "ok": false,
+          "result": "too-old",
+          "sample": {
+            "sampledAt": 59673.800000071526,
+            "sampleWallMs": 1796160452605.1,
+            "serverEstimate": 2902,
+            "playerId": "player_1796160400103_33dbnh",
+            "tick": 2908,
+            "seq": 2909,
+            "phase": "movement",
+            "pressed": 0,
+            "released": 2
+          },
+          "receiptAgeTicks": 13,
+          "sampledPhase": "movement",
+          "recovered": false
+        }
+      ],
+      "activePhaseCounts": {
+        "platform": {
+          "samples": 235,
+          "rejected": 3,
+          "heldRejections": 3,
+          "rejectedButtonEdgeAttempts": 0,
+          "unrecoveredButtonEdgeAttempts": 0
+        },
+        "replay": {
+          "samples": 485,
+          "rejected": 5,
+          "heldRejections": 5,
+          "rejectedButtonEdgeAttempts": 0,
+          "unrecoveredButtonEdgeAttempts": 0
+        },
+        "movement": {
+          "samples": 4752,
+          "rejected": 31,
+          "heldRejections": 29,
+          "rejectedButtonEdgeAttempts": 2,
+          "unrecoveredButtonEdgeAttempts": 2
+        },
+        "attack": {
+          "samples": 2071,
+          "rejected": 10,
+          "heldRejections": 10,
+          "rejectedButtonEdgeAttempts": 0,
+          "unrecoveredButtonEdgeAttempts": 0
+        }
+      },
+      "views": [
+        {
+          "seat": 0,
+          "attackResponseMs": [
+            6.700000047683716,
+            3.1999999284744263,
+            8.799999952316284,
+            5.200000047683716,
+            2.700000047683716,
+            12.899999976158142
+          ],
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "platform": {
+            "frames": 62,
+            "remoteCorrectionSamples": 0,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 0,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 0
+          },
+          "clock": {
+            "observations": 131,
+            "backsteps": 0,
+            "maximumBackwardTicks": 0,
+            "largestBacksteps": []
+          },
+          "pacing": {
+            "waitDecisions": 16,
+            "maxCompletedWaitMs": 33.300000071525574
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 2,
+            "needsResync": false,
+            "commandRetry": {
+              "retried": 10,
+              "exhausted": 0,
+              "expired": 25,
+              "untracked": 0,
+              "pending": 0
+            },
+            "pacingWaits": 495
+          }
+        },
+        {
+          "seat": 1,
+          "attackResponseMs": [
+            14.600000023841858,
+            9.300000071525574,
+            15.600000023841858,
+            14.299999952316284,
+            15.200000047683716,
+            14.899999976158142
+          ],
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "platform": {
+            "frames": 62,
+            "remoteCorrectionSamples": 11,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 150,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "clock": {
+            "observations": 131,
+            "backsteps": 0,
+            "maximumBackwardTicks": 0,
+            "largestBacksteps": []
+          },
+          "pacing": {
+            "waitDecisions": 52,
+            "maxCompletedWaitMs": 34.89999997615814
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "needsResync": false,
+            "commandRetry": {
+              "retried": 0,
+              "exhausted": 0,
+              "expired": 69,
+              "untracked": 0,
+              "pending": 1
+            },
+            "pacingWaits": 463
+          }
+        },
+        {
+          "seat": 2,
+          "attackResponseMs": [],
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "platform": {
+            "frames": 62,
+            "remoteCorrectionSamples": 15,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 123.5,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "clock": {
+            "observations": 131,
+            "backsteps": 0,
+            "maximumBackwardTicks": 0,
+            "largestBacksteps": []
+          },
+          "pacing": {
+            "waitDecisions": 30,
+            "maxCompletedWaitMs": 33.300000071525574
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 0,
+            "needsResync": false,
+            "commandRetry": {
+              "retried": 8,
+              "exhausted": 0,
+              "expired": 38,
+              "untracked": 0,
+              "pending": 0
+            },
+            "pacingWaits": 453
+          }
+        },
+        {
+          "seat": 3,
+          "attackResponseMs": [],
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "platform": {
+            "frames": 61,
+            "remoteCorrectionSamples": 1,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 78,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "clock": {
+            "observations": 130,
+            "backsteps": 0,
+            "maximumBackwardTicks": 0,
+            "largestBacksteps": []
+          },
+          "pacing": {
+            "waitDecisions": 58,
+            "maxCompletedWaitMs": 33.700000047683716
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 2,
+            "needsResync": false,
+            "commandRetry": {
+              "retried": 8,
+              "exhausted": 0,
+              "expired": 60,
+              "untracked": 0,
+              "pending": 0
+            },
+            "pacingWaits": 485
+          }
+        }
+      ],
+      "network": {
+        "seed": 83,
+        "uplinks": [
+          20,
+          80,
+          20,
+          20
+        ],
+        "packetDelay": true,
+        "replayDirections": true
+      },
+      "method": "Actual main.ts served by private Vite in-memory opt-in transform. Real menu, renderer, camera, HUD and audio wiring. Logical authority stall while socket/event loop remain responsive; not a total process freeze.",
+      "unrecoveredActiveCommandCount": 2
+    }
+  ],
+  "rejectedTwelveTickReserve": [
+    {
+      "name": "2p-slow-host",
+      "passed": false,
+      "combatPassed": false,
+      "convergence": {
+        "passed": true,
+        "tick": 2484,
+        "clients": 2,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "replay": {
+        "pulses": 3,
+        "exactOneTickPulses": 3,
+        "acceptedEdges": 1,
+        "totalEdges": 6,
+        "finiteResponses": true,
+        "passed": false
+      },
+      "attackResponseMs": [
+        11.399999976158142,
+        10.300000071525574,
+        9.900000095367432,
+        6.799999952316284,
+        9.699999928474426,
+        8.100000023841858,
+        2.700000047683716,
+        3.299999952316284,
+        5.799999952316284,
+        4.899999976158142,
+        9.900000095367432,
+        12.400000095367432
+      ],
+      "directionResponseMs": [
+        14.399999976158142,
+        13.800000071525574,
+        12.099999904632568
+      ],
+      "unrecoveredActiveEdgeAttempts": 46,
+      "unrecoveredActiveCommands": [
+        {
+          "hadAck": true,
+          "time": 20218.967,
+          "owner": "player_1796160856757_9bpazh",
+          "tick": 478,
+          "seq": 479,
+          "pressed": 0,
+          "released": 8,
+          "receivedDuring": "platform",
+          "serverTick": 497,
+          "ok": false,
+          "result": "too-old",
+          "sample": {
+            "sampledAt": 16382.799999952316,
+            "sampleWallMs": 1796160867813.2,
+            "serverEstimate": 466,
+            "issuedLead": 12,
+            "playerId": "player_1796160856757_9bpazh",
+            "tick": 478,
+            "seq": 479,
+            "phase": "platform",
+            "pressed": 0,
+            "released": 8
+          },
+          "receiptAgeTicks": 19,
+          "sampledPhase": "platform",
+          "recovered": false
+        },
+        {
+          "hadAck": true,
+          "time": 21004.9802,
+          "owner": "player_1796160856757_9bpazh",
+          "tick": 528,
+          "seq": 529,
+          "pressed": 2,
+          "released": 0,
+          "receivedDuring": "replay",
+          "serverTick": 544,
+          "ok": false,
+          "result": "too-old",
+          "sample": {
+            "sampledAt": 17222.700000047684,
+            "sampleWallMs": 1796160868653.0999,
+            "serverEstimate": 516,
+            "issuedLead": 12,
+            "playerId": "player_1796160856757_9bpazh",
+            "tick": 528,
+            "seq": 529,
+            "phase": "replay",
+            "pressed": 2,
+            "released": 0
+          },
+          "receiptAgeTicks": 16,
+          "sampledPhase": "replay",
+          "recovered": false
+        },
+        {
+          "hadAck": true,
+          "time": 21004.9892,
+          "owner": "player_1796160856757_9bpazh",
+          "tick": 529,
+          "seq": 530,
+          "pressed": 0,
+          "released": 2,
+          "receivedDuring": "replay",
+          "serverTick": 544,
+          "ok": false,
+          "result": "too-old",
+          "sample": {
+            "sampledAt": 17233.399999976158,
+            "sampleWallMs": 1796160868663.7998,
+            "serverEstimate": 517,
+            "issuedLead": 12,
+            "playerId": "player_1796160856757_9bpazh",
+            "tick": 529,
+            "seq": 530,
+            "phase": "replay",
+            "pressed": 0,
+            "released": 2
+          },
+          "receiptAgeTicks": 15,
+          "sampledPhase": "replay",
+          "recovered": false
+        },
+        {
+          "hadAck": true,
+          "time": 21656.7109,
+          "owner": "player_1796160856757_9bpazh",
+          "tick": 569,
+          "seq": 570,
+          "pressed": 2,
+          "released": 0,
+          "receivedDuring": "replay",
+          "serverTick": 584,
+          "ok": false,
+          "result": "too-old",
+          "sample": {
+            "sampledAt": 17900.100000023842,
+            "sampleWallMs": 1796160869330.5,
+            "serverEstimate": 557,
+            "issuedLead": 12,
+            "playerId": "player_1796160856757_9bpazh",
+            "tick": 569,
+            "seq": 570,
+            "phase": "replay",
+            "pressed": 2,
+            "released": 0
+          },
+          "receiptAgeTicks": 15,
+          "sampledPhase": "replay",
+          "recovered": false
+        },
+        {
+          "hadAck": true,
+          "time": 22349.8124,
+          "owner": "player_1796160856757_9bpazh",
+          "tick": 610,
+          "seq": 611,
+          "pressed": 2,
+          "released": 0,
+          "receivedDuring": "replay",
+          "serverTick": 625,
+          "ok": false,
+          "result": "too-old",
+          "sample": {
+            "sampledAt": 18583.799999952316,
+            "sampleWallMs": 1796160870014.2,
+            "serverEstimate": 598,
+            "issuedLead": 12,
+            "playerId": "player_1796160856757_9bpazh",
+            "tick": 610,
+            "seq": 611,
+            "phase": "replay",
+            "pressed": 2,
+            "released": 0
+          },
+          "receiptAgeTicks": 15,
+          "sampledPhase": "replay",
+          "recovered": false
+        },
+        {
+          "hadAck": true,
+          "time": 22349.819,
+          "owner": "player_1796160856757_9bpazh",
+          "tick": 611,
+          "seq": 612,
+          "pressed": 0,
+          "released": 2,
+          "receivedDuring": "replay",
+          "serverTick": 625,
+          "ok": false,
+          "result": "too-old",
+          "sample": {
+            "sampledAt": 18600.600000023842,
+            "sampleWallMs": 1796160870031,
+            "serverEstimate": 599,
+            "issuedLead": 12,
+            "playerId": "player_1796160856757_9bpazh",
+            "tick": 611,
+            "seq": 612,
+            "phase": "replay",
+            "pressed": 0,
+            "released": 2
+          },
+          "receiptAgeTicks": 14,
+          "sampledPhase": "replay",
+          "recovered": false
+        }
+      ],
+      "activePhaseCounts": {
+        "platform": {
+          "samples": 185,
+          "rejected": 92,
+          "heldRejections": 90,
+          "rejectedButtonEdgeAttempts": 2,
+          "unrecoveredButtonEdgeAttempts": 2
+        },
+        "replay": {
+          "samples": 381,
+          "rejected": 212,
+          "heldRejections": 202,
+          "rejectedButtonEdgeAttempts": 10,
+          "unrecoveredButtonEdgeAttempts": 10
+        },
+        "movement": {
+          "samples": 3123,
+          "rejected": 1051,
+          "heldRejections": 1005,
+          "rejectedButtonEdgeAttempts": 46,
+          "unrecoveredButtonEdgeAttempts": 26
+        },
+        "attack": {
+          "samples": 1232,
+          "rejected": 281,
+          "heldRejections": 272,
+          "rejectedButtonEdgeAttempts": 9,
+          "unrecoveredButtonEdgeAttempts": 8
+        }
+      },
+      "views": [
+        {
+          "seat": 0,
+          "attackResponseMs": [
+            11.399999976158142,
+            10.300000071525574,
+            9.900000095367432,
+            6.799999952316284,
+            9.699999928474426,
+            8.100000023841858
+          ],
+          "confirmed": 9,
+          "played": 9,
+          "artMissing": 0,
+          "platform": {
+            "frames": 61,
+            "remoteCorrectionSamples": 0,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 0,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 0
+          },
+          "clock": {
+            "observations": 130,
+            "backsteps": 3,
+            "maximumBackwardTicks": 1,
+            "largestBacksteps": [
+              {
+                "time": 19219.299999952316,
+                "before": 636,
+                "after": 635,
+                "delta": -1,
+                "accepted": true,
+                "serverTick": 619,
+                "rttMs": 268.89999997615814
+              },
+              {
+                "time": 23526.200000047684,
+                "before": 893,
+                "after": 892,
+                "delta": -1,
+                "accepted": true,
+                "serverTick": 877,
+                "rttMs": 257.3000000715256
+              },
+              {
+                "time": 28311.299999952316,
+                "before": 1179,
+                "after": 1178,
+                "delta": -1,
+                "accepted": true,
+                "serverTick": 1164,
+                "rttMs": 240.09999990463257
+              }
+            ]
+          },
+          "pacing": {
+            "waitDecisions": 18,
+            "maxCompletedWaitMs": 33.800000071525574
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 2,
+            "needsResync": false,
+            "inputTransit": {
+              "lead": 12,
+              "observations": 2380,
+              "adjustments": 4,
+              "maxLead": 12,
+              "activeLead": 12,
+              "adaptive": true
+            },
+            "commandRetry": {
+              "retried": 569,
+              "exhausted": 0,
+              "expired": 613,
+              "untracked": 0,
+              "pending": 4
+            },
+            "pacingWaits": 124
+          }
+        },
+        {
+          "seat": 1,
+          "attackResponseMs": [
+            2.700000047683716,
+            3.299999952316284,
+            5.799999952316284,
+            4.899999976158142,
+            9.900000095367432,
+            12.400000095367432
+          ],
+          "confirmed": 9,
+          "played": 9,
+          "artMissing": 0,
+          "platform": {
+            "frames": 61,
+            "remoteCorrectionSamples": 1,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 111.14999999999998,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "clock": {
+            "observations": 130,
+            "backsteps": 2,
+            "maximumBackwardTicks": 1,
+            "largestBacksteps": [
+              {
+                "time": 23887.399999976158,
+                "before": 1138,
+                "after": 1137,
+                "delta": -1,
+                "accepted": true,
+                "serverTick": 1122,
+                "rttMs": 257.60000002384186
+              },
+              {
+                "time": 34105.200000047684,
+                "before": 1750,
+                "after": 1749,
+                "delta": -1,
+                "accepted": true,
+                "serverTick": 1740,
+                "rttMs": 154.10000002384186
+              }
+            ]
+          },
+          "pacing": {
+            "waitDecisions": 26,
+            "maxCompletedWaitMs": 33.39999997615814
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 2,
+            "needsResync": false,
+            "inputTransit": {
+              "lead": 12,
+              "observations": 2392,
+              "adjustments": 3,
+              "maxLead": 12,
+              "activeLead": 12,
+              "adaptive": true
+            },
+            "commandRetry": {
+              "retried": 769,
+              "exhausted": 0,
+              "expired": 761,
+              "untracked": 0,
+              "pending": 0
+            },
+            "pacingWaits": 155
+          }
+        }
+      ],
+      "network": {
+        "seed": 83,
+        "uplinks": [
+          80,
+          20
+        ],
+        "packetDelay": true,
+        "replayDirections": true,
+        "adaptiveLead": true
+      },
+      "method": "Actual main.ts served by private Vite in-memory opt-in transform. Real menu, renderer, camera, HUD and audio wiring. Logical authority stall while socket/event loop remain responsive; not a total process freeze.",
+      "unrecoveredActiveCommandCount": 23
+    },
+    {
+      "name": "2p-slow-guest",
+      "passed": false,
+      "combatPassed": false,
+      "convergence": {
+        "passed": true,
+        "tick": 2403,
+        "clients": 2,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "replay": {
+        "pulses": 3,
+        "exactOneTickPulses": 3,
+        "acceptedEdges": 5,
+        "totalEdges": 6,
+        "finiteResponses": true,
+        "passed": false
+      },
+      "attackResponseMs": [
+        4,
+        11.5,
+        5.599999904632568,
+        15.700000047683716,
+        5.600000023841858,
+        15,
+        4.600000023841858,
+        15.100000023841858,
+        5.199999928474426,
+        4.099999904632568,
+        5.899999976158142,
+        7.700000047683716
+      ],
+      "directionResponseMs": [
+        14.5,
+        15.300000071525574,
+        21
+      ],
+      "unrecoveredActiveEdgeAttempts": 24,
+      "unrecoveredActiveCommands": [
+        {
+          "hadAck": true,
+          "time": 18690.6606,
+          "owner": "player_1796160912387_w2wojk",
+          "tick": 463,
+          "seq": 463,
+          "pressed": 8,
+          "released": 0,
+          "receivedDuring": "platform",
+          "serverTick": 477,
+          "ok": false,
+          "result": "too-old",
+          "sample": {
+            "sampledAt": 15590.600000023842,
+            "sampleWallMs": 1796160923238.8,
+            "serverEstimate": 451,
+            "issuedLead": 12,
+            "playerId": "player_1796160912387_w2wojk",
+            "tick": 463,
+            "seq": 463,
+            "phase": "platform",
+            "pressed": 8,
+            "released": 0
+          },
+          "receiptAgeTicks": 14,
+          "sampledPhase": "platform",
+          "recovered": false
+        },
+        {
+          "hadAck": true,
+          "time": 19765.5999,
+          "owner": "player_1796160912392_nobxpk",
+          "tick": 527,
+          "seq": 527,
+          "pressed": 0,
+          "released": 1,
+          "receivedDuring": "replay",
+          "serverTick": 542,
+          "ok": false,
+          "result": "too-old",
+          "sample": {
+            "sampledAt": 12684.100000023842,
+            "sampleWallMs": 1796160924272.6,
+            "serverEstimate": 515,
+            "issuedLead": 12,
+            "playerId": "player_1796160912392_nobxpk",
+            "tick": 527,
+            "seq": 527,
+            "phase": "replay",
+            "pressed": 0,
+            "released": 1
+          },
+          "receiptAgeTicks": 15,
+          "sampledPhase": "replay",
+          "recovered": false
+        },
+        {
+          "hadAck": true,
+          "time": 26719.6709,
+          "owner": "player_1796160912392_nobxpk",
+          "tick": 945,
+          "seq": 945,
+          "pressed": 0,
+          "released": 1,
+          "receivedDuring": "movement",
+          "serverTick": 959,
+          "ok": false,
+          "result": "too-old",
+          "sample": {
+            "sampledAt": 19687.100000023842,
+            "sampleWallMs": 1796160931275.6,
+            "serverEstimate": 933,
+            "issuedLead": 12,
+            "playerId": "player_1796160912392_nobxpk",
+            "tick": 945,
+            "seq": 945,
+            "phase": "movement",
+            "pressed": 0,
+            "released": 1
+          },
+          "receiptAgeTicks": 14,
+          "sampledPhase": "movement",
+          "recovered": false
+        },
+        {
+          "hadAck": true,
+          "time": 27453.0937,
+          "owner": "player_1796160912392_nobxpk",
+          "tick": 986,
+          "seq": 986,
+          "pressed": 0,
+          "released": 1,
+          "receivedDuring": "movement",
+          "serverTick": 1003,
+          "ok": false,
+          "result": "too-old",
+          "sample": {
+            "sampledAt": 20370.799999952316,
+            "sampleWallMs": 1796160931959.3,
+            "serverEstimate": 974,
+            "issuedLead": 12,
+            "playerId": "player_1796160912392_nobxpk",
+            "tick": 986,
+            "seq": 986,
+            "phase": "movement",
+            "pressed": 0,
+            "released": 1
+          },
+          "receiptAgeTicks": 17,
+          "sampledPhase": "movement",
+          "recovered": false
+        },
+        {
+          "hadAck": true,
+          "time": 34623.426,
+          "owner": "player_1796160912392_nobxpk",
+          "tick": 1414,
+          "seq": 1414,
+          "pressed": 1,
+          "released": 0,
+          "receivedDuring": "movement",
+          "serverTick": 1433,
+          "ok": false,
+          "result": "too-old",
+          "sample": {
+            "sampledAt": 27513.799999952316,
+            "sampleWallMs": 1796160939102.3,
+            "serverEstimate": 1402,
+            "issuedLead": 12,
+            "playerId": "player_1796160912392_nobxpk",
+            "tick": 1414,
+            "seq": 1414,
+            "phase": "movement",
+            "pressed": 1,
+            "released": 0
+          },
+          "receiptAgeTicks": 19,
+          "sampledPhase": "movement",
+          "recovered": false
+        },
+        {
+          "hadAck": true,
+          "time": 34623.5068,
+          "owner": "player_1796160912392_nobxpk",
+          "tick": 1415,
+          "seq": 1415,
+          "pressed": 0,
+          "released": 1,
+          "receivedDuring": "movement",
+          "serverTick": 1433,
+          "ok": false,
+          "result": "too-old",
+          "sample": {
+            "sampledAt": 27524.199999928474,
+            "sampleWallMs": 1796160939112.7,
+            "serverEstimate": 1403,
+            "issuedLead": 12,
+            "playerId": "player_1796160912392_nobxpk",
+            "tick": 1415,
+            "seq": 1415,
+            "phase": "movement",
+            "pressed": 0,
+            "released": 1
+          },
+          "receiptAgeTicks": 18,
+          "sampledPhase": "movement",
+          "recovered": false
+        }
+      ],
+      "activePhaseCounts": {
+        "platform": {
+          "samples": 190,
+          "rejected": 103,
+          "heldRejections": 100,
+          "rejectedButtonEdgeAttempts": 3,
+          "unrecoveredButtonEdgeAttempts": 2
+        },
+        "replay": {
+          "samples": 387,
+          "rejected": 209,
+          "heldRejections": 207,
+          "rejectedButtonEdgeAttempts": 2,
+          "unrecoveredButtonEdgeAttempts": 2
+        },
+        "movement": {
+          "samples": 2958,
+          "rejected": 1009,
+          "heldRejections": 977,
+          "rejectedButtonEdgeAttempts": 32,
+          "unrecoveredButtonEdgeAttempts": 12
+        },
+        "attack": {
+          "samples": 1305,
+          "rejected": 412,
+          "heldRejections": 399,
+          "rejectedButtonEdgeAttempts": 13,
+          "unrecoveredButtonEdgeAttempts": 8
+        }
+      },
+      "views": [
+        {
+          "seat": 0,
+          "attackResponseMs": [
+            4,
+            11.5,
+            5.599999904632568,
+            15.700000047683716,
+            5.600000023841858,
+            15
+          ],
+          "confirmed": 10,
+          "played": 10,
+          "artMissing": 0,
+          "platform": {
+            "frames": 61,
+            "remoteCorrectionSamples": 0,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 0,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 0
+          },
+          "clock": {
+            "observations": 126,
+            "backsteps": 3,
+            "maximumBackwardTicks": 2,
+            "largestBacksteps": [
+              {
+                "time": 19568.100000023842,
+                "before": 690,
+                "after": 688,
+                "delta": -2,
+                "accepted": true,
+                "serverTick": 677,
+                "rttMs": 193
+              },
+              {
+                "time": 26681.300000071526,
+                "before": 1115,
+                "after": 1114,
+                "delta": -1,
+                "accepted": true,
+                "serverTick": 1101,
+                "rttMs": 219.60000002384186
+              },
+              {
+                "time": 42003.800000071526,
+                "before": 2033,
+                "after": 2032,
+                "delta": -1,
+                "accepted": true,
+                "serverTick": 2021,
+                "rttMs": 185.10000002384186
+              }
+            ]
+          },
+          "pacing": {
+            "waitDecisions": 11,
+            "maxCompletedWaitMs": 33.299999952316284
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 1,
+            "needsResync": false,
+            "inputTransit": {
+              "lead": 12,
+              "observations": 2332,
+              "adjustments": 2,
+              "maxLead": 12,
+              "activeLead": 12,
+              "adaptive": true
+            },
+            "commandRetry": {
+              "retried": 907,
+              "exhausted": 0,
+              "expired": 915,
+              "untracked": 0,
+              "pending": 10
+            },
+            "pacingWaits": 123
+          }
+        },
+        {
+          "seat": 1,
+          "attackResponseMs": [
+            4.600000023841858,
+            15.100000023841858,
+            5.199999928474426,
+            4.099999904632568,
+            5.899999976158142,
+            7.700000047683716
+          ],
+          "confirmed": 10,
+          "played": 10,
+          "artMissing": 0,
+          "platform": {
+            "frames": 61,
+            "remoteCorrectionSamples": 1,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 111.14999999999998,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "clock": {
+            "observations": 126,
+            "backsteps": 1,
+            "maximumBackwardTicks": 2,
+            "largestBacksteps": [
+              {
+                "time": 15103.100000023842,
+                "before": 660,
+                "after": 658,
+                "delta": -2,
+                "accepted": true,
+                "serverTick": 647,
+                "rttMs": 184.90000009536743
+              }
+            ]
+          },
+          "pacing": {
+            "waitDecisions": 22,
+            "maxCompletedWaitMs": 39.90000009536743
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 2,
+            "needsResync": false,
+            "inputTransit": {
+              "lead": 12,
+              "observations": 2293,
+              "adjustments": 1,
+              "maxLead": 12,
+              "activeLead": 12,
+              "adaptive": true
+            },
+            "commandRetry": {
+              "retried": 484,
+              "exhausted": 0,
+              "expired": 501,
+              "untracked": 0,
+              "pending": 1
+            },
+            "pacingWaits": 139
+          }
+        }
+      ],
+      "network": {
+        "seed": 83,
+        "uplinks": [
+          20,
+          80
+        ],
+        "packetDelay": true,
+        "replayDirections": true,
+        "adaptiveLead": true
+      },
+      "method": "Actual main.ts served by private Vite in-memory opt-in transform. Real menu, renderer, camera, HUD and audio wiring. Logical authority stall while socket/event loop remain responsive; not a total process freeze.",
+      "unrecoveredActiveCommandCount": 12
+    },
+    {
+      "name": "4p-slow-host",
+      "passed": true,
+      "combatPassed": true,
+      "convergence": {
+        "passed": true,
+        "tick": 3365,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "replay": {
+        "pulses": 3,
+        "exactOneTickPulses": 3,
+        "acceptedEdges": 6,
+        "totalEdges": 6,
+        "finiteResponses": true,
+        "passed": true
+      },
+      "attackResponseMs": [
+        29,
+        14.899999976158142,
+        16.200000047683716,
+        2.600000023841858,
+        6.800000071525574,
+        4.5,
+        5.900000095367432,
+        6.099999904632568,
+        15.399999976158142,
+        15.899999976158142,
+        5.100000023841858,
+        11.099999904632568
+      ],
+      "directionResponseMs": [
+        10.299999952316284,
+        3.899999976158142,
+        25.899999976158142
+      ],
+      "unrecoveredActiveEdgeAttempts": 32,
+      "unrecoveredActiveCommands": [
+        {
+          "hadAck": true,
+          "time": 36759.1802,
+          "owner": "player_1796160968964_1ypury",
+          "tick": 1354,
+          "seq": 1354,
+          "pressed": 2,
+          "released": 0,
+          "receivedDuring": "movement",
+          "serverTick": 1369,
+          "ok": false,
+          "result": "too-old",
+          "sample": {
+            "sampledAt": 33558.700000047684,
+            "sampleWallMs": 1796160995271.9,
+            "serverEstimate": 1342,
+            "issuedLead": 12,
+            "playerId": "player_1796160968964_1ypury",
+            "tick": 1354,
+            "seq": 1354,
+            "phase": "movement",
+            "pressed": 2,
+            "released": 0
+          },
+          "receiptAgeTicks": 15,
+          "sampledPhase": "movement",
+          "recovered": false
+        },
+        {
+          "hadAck": true,
+          "time": 37758.6318,
+          "owner": "player_1796160968964_1ypury",
+          "tick": 1414,
+          "seq": 1414,
+          "pressed": 0,
+          "released": 2,
+          "receivedDuring": "movement",
+          "serverTick": 1429,
+          "ok": false,
+          "result": "too-old",
+          "sample": {
+            "sampledAt": 34559.10000002384,
+            "sampleWallMs": 1796160996272.3,
+            "serverEstimate": 1402,
+            "issuedLead": 12,
+            "playerId": "player_1796160968964_1ypury",
+            "tick": 1414,
+            "seq": 1414,
+            "phase": "movement",
+            "pressed": 0,
+            "released": 2
+          },
+          "receiptAgeTicks": 15,
+          "sampledPhase": "movement",
+          "recovered": false
+        },
+        {
+          "hadAck": true,
+          "time": 38824.2816,
+          "owner": "player_1796160968964_1ypury",
+          "tick": 1476,
+          "seq": 1476,
+          "pressed": 1,
+          "released": 0,
+          "receivedDuring": "movement",
+          "serverTick": 1493,
+          "ok": false,
+          "result": "too-old",
+          "sample": {
+            "sampledAt": 35593.10000002384,
+            "sampleWallMs": 1796160997306.3,
+            "serverEstimate": 1464,
+            "issuedLead": 12,
+            "playerId": "player_1796160968964_1ypury",
+            "tick": 1476,
+            "seq": 1476,
+            "phase": "movement",
+            "pressed": 1,
+            "released": 0
+          },
+          "receiptAgeTicks": 17,
+          "sampledPhase": "movement",
+          "recovered": false
+        },
+        {
+          "hadAck": true,
+          "time": 39657.9184,
+          "owner": "player_1796160968964_1ypury",
+          "tick": 1521,
+          "seq": 1521,
+          "pressed": 0,
+          "released": 1,
+          "receivedDuring": "movement",
+          "serverTick": 1543,
+          "ok": false,
+          "result": "too-old",
+          "sample": {
+            "sampledAt": 36343.300000071526,
+            "sampleWallMs": 1796160998056.5,
+            "serverEstimate": 1509,
+            "issuedLead": 12,
+            "playerId": "player_1796160968964_1ypury",
+            "tick": 1521,
+            "seq": 1521,
+            "phase": "movement",
+            "pressed": 0,
+            "released": 1
+          },
+          "receiptAgeTicks": 22,
+          "sampledPhase": "movement",
+          "recovered": false
+        },
+        {
+          "hadAck": true,
+          "time": 41209.8202,
+          "owner": "player_1796160968969_23jmzz",
+          "tick": 1618,
+          "seq": 1618,
+          "pressed": 0,
+          "released": 1,
+          "receivedDuring": "movement",
+          "serverTick": 1636,
+          "ok": false,
+          "result": "too-old",
+          "sample": {
+            "sampledAt": 34052.10000002384,
+            "sampleWallMs": 1796160999707.4001,
+            "serverEstimate": 1606,
+            "issuedLead": 12,
+            "playerId": "player_1796160968969_23jmzz",
+            "tick": 1618,
+            "seq": 1618,
+            "phase": "movement",
+            "pressed": 0,
+            "released": 1
+          },
+          "receiptAgeTicks": 18,
+          "sampledPhase": "movement",
+          "recovered": false
+        },
+        {
+          "hadAck": true,
+          "time": 41426.6128,
+          "owner": "player_1796160968969_23jmzz",
+          "tick": 1636,
+          "seq": 1636,
+          "pressed": 1,
+          "released": 0,
+          "receivedDuring": "movement",
+          "serverTick": 1649,
+          "ok": false,
+          "result": "too-old",
+          "sample": {
+            "sampledAt": 34352.200000047684,
+            "sampleWallMs": 1796161000007.5,
+            "serverEstimate": 1624,
+            "issuedLead": 12,
+            "playerId": "player_1796160968969_23jmzz",
+            "tick": 1636,
+            "seq": 1636,
+            "phase": "movement",
+            "pressed": 1,
+            "released": 0
+          },
+          "receiptAgeTicks": 13,
+          "sampledPhase": "movement",
+          "recovered": false
+        }
+      ],
+      "activePhaseCounts": {
+        "platform": {
+          "samples": 341,
+          "rejected": 129,
+          "heldRejections": 129,
+          "rejectedButtonEdgeAttempts": 0,
+          "unrecoveredButtonEdgeAttempts": 0
+        },
+        "replay": {
+          "samples": 682,
+          "rejected": 272,
+          "heldRejections": 270,
+          "rejectedButtonEdgeAttempts": 2,
+          "unrecoveredButtonEdgeAttempts": 0
+        },
+        "movement": {
+          "samples": 6542,
+          "rejected": 2219,
+          "heldRejections": 2180,
+          "rejectedButtonEdgeAttempts": 39,
+          "unrecoveredButtonEdgeAttempts": 30
+        },
+        "attack": {
+          "samples": 2551,
+          "rejected": 756,
+          "heldRejections": 749,
+          "rejectedButtonEdgeAttempts": 7,
+          "unrecoveredButtonEdgeAttempts": 2
+        }
+      },
+      "views": [
+        {
+          "seat": 0,
+          "attackResponseMs": [
+            29,
+            14.899999976158142,
+            16.200000047683716,
+            2.600000023841858,
+            6.800000071525574,
+            4.5
+          ],
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "platform": {
+            "frames": 61,
+            "remoteCorrectionSamples": 0,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 0,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 0
+          },
+          "clock": {
+            "observations": 137,
+            "backsteps": 0,
+            "maximumBackwardTicks": 0,
+            "largestBacksteps": []
+          },
+          "pacing": {
+            "waitDecisions": 139,
+            "maxCompletedWaitMs": 37.200000047683716
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 4,
+            "needsResync": false,
+            "inputTransit": {
+              "lead": 12,
+              "observations": 2966,
+              "adjustments": 3,
+              "maxLead": 12,
+              "activeLead": 12,
+              "adaptive": true
+            },
+            "commandRetry": {
+              "retried": 680,
+              "exhausted": 0,
+              "expired": 715,
+              "untracked": 0,
+              "pending": 0
+            },
+            "pacingWaits": 617
+          }
+        },
+        {
+          "seat": 1,
+          "attackResponseMs": [
+            5.900000095367432,
+            6.099999904632568,
+            15.399999976158142,
+            15.899999976158142,
+            5.100000023841858,
+            11.099999904632568
+          ],
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "platform": {
+            "frames": 61,
+            "remoteCorrectionSamples": 17,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 123.5,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "clock": {
+            "observations": 137,
+            "backsteps": 1,
+            "maximumBackwardTicks": 1,
+            "largestBacksteps": [
+              {
+                "time": 34840.300000071526,
+                "before": 1653,
+                "after": 1652,
+                "delta": -1,
+                "accepted": true,
+                "serverTick": 1641,
+                "rttMs": 188.30000007152557
+              }
+            ]
+          },
+          "pacing": {
+            "waitDecisions": 63,
+            "maxCompletedWaitMs": 40.199999928474426
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 1,
+            "needsResync": false,
+            "inputTransit": {
+              "lead": 12,
+              "observations": 3107,
+              "adjustments": 2,
+              "maxLead": 12,
+              "activeLead": 12,
+              "adaptive": true
+            },
+            "commandRetry": {
+              "retried": 1002,
+              "exhausted": 0,
+              "expired": 997,
+              "untracked": 0,
+              "pending": 0
+            },
+            "pacingWaits": 510
+          }
+        },
+        {
+          "seat": 2,
+          "attackResponseMs": [],
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "platform": {
+            "frames": 61,
+            "remoteCorrectionSamples": 13,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 136.5,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "clock": {
+            "observations": 137,
+            "backsteps": 1,
+            "maximumBackwardTicks": 1,
+            "largestBacksteps": [
+              {
+                "time": 26836.100000023842,
+                "before": 1200,
+                "after": 1199,
+                "delta": -1,
+                "accepted": true,
+                "serverTick": 1188,
+                "rttMs": 195.89999997615814
+              }
+            ]
+          },
+          "pacing": {
+            "waitDecisions": 66,
+            "maxCompletedWaitMs": 34.199999928474426
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 2,
+            "needsResync": false,
+            "inputTransit": {
+              "lead": 12,
+              "observations": 3017,
+              "adjustments": 2,
+              "maxLead": 12,
+              "activeLead": 12,
+              "adaptive": true
+            },
+            "commandRetry": {
+              "retried": 905,
+              "exhausted": 0,
+              "expired": 910,
+              "untracked": 0,
+              "pending": 0
+            },
+            "pacingWaits": 576
+          }
+        },
+        {
+          "seat": 3,
+          "attackResponseMs": [],
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "platform": {
+            "frames": 61,
+            "remoteCorrectionSamples": 1,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 136.5,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "clock": {
+            "observations": 137,
+            "backsteps": 0,
+            "maximumBackwardTicks": 0,
+            "largestBacksteps": []
+          },
+          "pacing": {
+            "waitDecisions": 88,
+            "maxCompletedWaitMs": 43.60000002384186
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 3,
+            "needsResync": false,
+            "inputTransit": {
+              "lead": 12,
+              "observations": 3063,
+              "adjustments": 2,
+              "maxLead": 12,
+              "activeLead": 12,
+              "adaptive": true
+            },
+            "commandRetry": {
+              "retried": 1401,
+              "exhausted": 0,
+              "expired": 1424,
+              "untracked": 0,
+              "pending": 0
+            },
+            "pacingWaits": 523
+          }
+        }
+      ],
+      "network": {
+        "seed": 83,
+        "uplinks": [
+          80,
+          20,
+          20,
+          20
+        ],
+        "packetDelay": true,
+        "replayDirections": true,
+        "adaptiveLead": true
+      },
+      "method": "Actual main.ts served by private Vite in-memory opt-in transform. Real menu, renderer, camera, HUD and audio wiring. Logical authority stall while socket/event loop remain responsive; not a total process freeze.",
+      "unrecoveredActiveCommandCount": 16
+    },
+    {
+      "name": "4p-slow-guest",
+      "passed": false,
+      "combatPassed": false,
+      "convergence": {
+        "passed": true,
+        "tick": 3211,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "replay": {
+        "pulses": 3,
+        "exactOneTickPulses": 3,
+        "acceptedEdges": 4,
+        "totalEdges": 6,
+        "finiteResponses": true,
+        "passed": false
+      },
+      "attackResponseMs": [
+        13.299999952316284,
+        21.899999976158142,
+        11.100000023841858,
+        17.399999976158142,
+        12.399999976158142,
+        15.5,
+        4.799999952316284,
+        10.600000023841858,
+        6.299999952316284,
+        6.700000047683716,
+        9.399999976158142,
+        4.400000095367432
+      ],
+      "directionResponseMs": [
+        3.6999999284744263,
+        20.5,
+        14.100000023841858
+      ],
+      "unrecoveredActiveEdgeAttempts": 66,
+      "unrecoveredActiveCommands": [
+        {
+          "hadAck": true,
+          "time": 33166.2384,
+          "owner": "player_1796161052414_6krrm9",
+          "tick": 1075,
+          "seq": 1075,
+          "pressed": 0,
+          "released": 8,
+          "receivedDuring": "platform",
+          "serverTick": 1088,
+          "ok": false,
+          "result": "too-old",
+          "sample": {
+            "sampledAt": 29806.199999928474,
+            "sampleWallMs": 1796161074142.2,
+            "serverEstimate": 1063,
+            "issuedLead": 12,
+            "playerId": "player_1796161052414_6krrm9",
+            "tick": 1075,
+            "seq": 1075,
+            "phase": "platform",
+            "pressed": 0,
+            "released": 8
+          },
+          "receiptAgeTicks": 13,
+          "sampledPhase": "platform",
+          "recovered": false
+        },
+        {
+          "hadAck": true,
+          "time": 35539.2316,
+          "owner": "player_1796161052420_77w7ue",
+          "tick": 1213,
+          "seq": 1213,
+          "pressed": 1,
+          "released": 0,
+          "receivedDuring": "replay",
+          "serverTick": 1230,
+          "ok": false,
+          "result": "too-old",
+          "sample": {
+            "sampledAt": 28063.100000023842,
+            "sampleWallMs": 1796161076353.3,
+            "serverEstimate": 1201,
+            "issuedLead": 12,
+            "playerId": "player_1796161052420_77w7ue",
+            "tick": 1213,
+            "seq": 1213,
+            "phase": "replay",
+            "pressed": 1,
+            "released": 0
+          },
+          "receiptAgeTicks": 17,
+          "sampledPhase": "replay",
+          "recovered": false
+        },
+        {
+          "hadAck": true,
+          "time": 35539.2926,
+          "owner": "player_1796161052420_77w7ue",
+          "tick": 1214,
+          "seq": 1214,
+          "pressed": 0,
+          "released": 1,
+          "receivedDuring": "replay",
+          "serverTick": 1230,
+          "ok": false,
+          "result": "too-old",
+          "sample": {
+            "sampledAt": 28069.100000023842,
+            "sampleWallMs": 1796161076359.3,
+            "serverEstimate": 1202,
+            "issuedLead": 12,
+            "playerId": "player_1796161052420_77w7ue",
+            "tick": 1214,
+            "seq": 1214,
+            "phase": "replay",
+            "pressed": 0,
+            "released": 1
+          },
+          "receiptAgeTicks": 16,
+          "sampledPhase": "replay",
+          "recovered": false
+        },
+        {
+          "hadAck": true,
+          "time": 39811.6809,
+          "owner": "player_1796161052420_77w7ue",
+          "tick": 1473,
+          "seq": 1473,
+          "pressed": 0,
+          "released": 1,
+          "receivedDuring": "movement",
+          "serverTick": 1487,
+          "ok": false,
+          "result": "too-old",
+          "sample": {
+            "sampledAt": 32388.100000023842,
+            "sampleWallMs": 1796161080678.3,
+            "serverEstimate": 1461,
+            "issuedLead": 12,
+            "playerId": "player_1796161052420_77w7ue",
+            "tick": 1473,
+            "seq": 1473,
+            "phase": "movement",
+            "pressed": 0,
+            "released": 1
+          },
+          "receiptAgeTicks": 14,
+          "sampledPhase": "movement",
+          "recovered": false
+        },
+        {
+          "hadAck": true,
+          "time": 40295.8698,
+          "owner": "player_1796161052420_77w7ue",
+          "tick": 1500,
+          "seq": 1500,
+          "pressed": 0,
+          "released": 1,
+          "receivedDuring": "movement",
+          "serverTick": 1516,
+          "ok": false,
+          "result": "too-old",
+          "sample": {
+            "sampledAt": 32838.300000071526,
+            "sampleWallMs": 1796161081128.5,
+            "serverEstimate": 1488,
+            "issuedLead": 12,
+            "playerId": "player_1796161052420_77w7ue",
+            "tick": 1500,
+            "seq": 1500,
+            "phase": "movement",
+            "pressed": 0,
+            "released": 1
+          },
+          "receiptAgeTicks": 16,
+          "sampledPhase": "movement",
+          "recovered": false
+        },
+        {
+          "hadAck": true,
+          "time": 40615.8736,
+          "owner": "player_1796161052420_77w7ue",
+          "tick": 1519,
+          "seq": 1519,
+          "pressed": 1,
+          "released": 0,
+          "receivedDuring": "movement",
+          "serverTick": 1535,
+          "ok": false,
+          "result": "too-old",
+          "sample": {
+            "sampledAt": 33154.90000009537,
+            "sampleWallMs": 1796161081445.0999,
+            "serverEstimate": 1507,
+            "issuedLead": 12,
+            "playerId": "player_1796161052420_77w7ue",
+            "tick": 1519,
+            "seq": 1519,
+            "phase": "movement",
+            "pressed": 1,
+            "released": 0
+          },
+          "receiptAgeTicks": 16,
+          "sampledPhase": "movement",
+          "recovered": false
+        }
+      ],
+      "activePhaseCounts": {
+        "platform": {
+          "samples": 347,
+          "rejected": 148,
+          "heldRejections": 146,
+          "rejectedButtonEdgeAttempts": 2,
+          "unrecoveredButtonEdgeAttempts": 2
+        },
+        "replay": {
+          "samples": 656,
+          "rejected": 243,
+          "heldRejections": 239,
+          "rejectedButtonEdgeAttempts": 4,
+          "unrecoveredButtonEdgeAttempts": 4
+        },
+        "movement": {
+          "samples": 6108,
+          "rejected": 2020,
+          "heldRejections": 1963,
+          "rejectedButtonEdgeAttempts": 57,
+          "unrecoveredButtonEdgeAttempts": 50
+        },
+        "attack": {
+          "samples": 2484,
+          "rejected": 721,
+          "heldRejections": 711,
+          "rejectedButtonEdgeAttempts": 10,
+          "unrecoveredButtonEdgeAttempts": 10
+        }
+      },
+      "views": [
+        {
+          "seat": 0,
+          "attackResponseMs": [
+            13.299999952316284,
+            21.899999976158142,
+            11.100000023841858,
+            17.399999976158142,
+            12.399999976158142,
+            15.5
+          ],
+          "confirmed": 9,
+          "played": 9,
+          "artMissing": 0,
+          "platform": {
+            "frames": 63,
+            "remoteCorrectionSamples": 0,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 0,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 0
+          },
+          "clock": {
+            "observations": 133,
+            "backsteps": 0,
+            "maximumBackwardTicks": 0,
+            "largestBacksteps": []
+          },
+          "pacing": {
+            "waitDecisions": 97,
+            "maxCompletedWaitMs": 35.10000002384186
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 5,
+            "needsResync": false,
+            "inputTransit": {
+              "lead": 12,
+              "observations": 2899,
+              "adjustments": 5,
+              "maxLead": 12,
+              "activeLead": 12,
+              "adaptive": true
+            },
+            "commandRetry": {
+              "retried": 514,
+              "exhausted": 0,
+              "expired": 535,
+              "untracked": 0,
+              "pending": 0
+            },
+            "pacingWaits": 559
+          }
+        },
+        {
+          "seat": 1,
+          "attackResponseMs": [
+            4.799999952316284,
+            10.600000023841858,
+            6.299999952316284,
+            6.700000047683716,
+            9.399999976158142,
+            4.400000095367432
+          ],
+          "confirmed": 9,
+          "played": 9,
+          "artMissing": 0,
+          "platform": {
+            "frames": 63,
+            "remoteCorrectionSamples": 14,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 150,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "clock": {
+            "observations": 133,
+            "backsteps": 1,
+            "maximumBackwardTicks": 1,
+            "largestBacksteps": [
+              {
+                "time": 38625.5,
+                "before": 1835,
+                "after": 1834,
+                "delta": -1,
+                "accepted": true,
+                "serverTick": 1818,
+                "rttMs": 268.6999999284744
+              }
+            ]
+          },
+          "pacing": {
+            "waitDecisions": 59,
+            "maxCompletedWaitMs": 32.39999997615814
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 2,
+            "needsResync": false,
+            "inputTransit": {
+              "lead": 12,
+              "observations": 2886,
+              "adjustments": 1,
+              "maxLead": 12,
+              "activeLead": 12,
+              "adaptive": true
+            },
+            "commandRetry": {
+              "retried": 974,
+              "exhausted": 0,
+              "expired": 1028,
+              "untracked": 0,
+              "pending": 0
+            },
+            "pacingWaits": 534
+          }
+        },
+        {
+          "seat": 2,
+          "attackResponseMs": [],
+          "confirmed": 9,
+          "played": 9,
+          "artMissing": 0,
+          "platform": {
+            "frames": 62,
+            "remoteCorrectionSamples": 18,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 88.39999999999998,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "clock": {
+            "observations": 133,
+            "backsteps": 1,
+            "maximumBackwardTicks": 1,
+            "largestBacksteps": [
+              {
+                "time": 55611,
+                "before": 2927,
+                "after": 2926,
+                "delta": -1,
+                "accepted": true,
+                "serverTick": 2917,
+                "rttMs": 156.5
+              }
+            ]
+          },
+          "pacing": {
+            "waitDecisions": 97,
+            "maxCompletedWaitMs": 43.200000047683716
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 3,
+            "needsResync": false,
+            "inputTransit": {
+              "lead": 12,
+              "observations": 2965,
+              "adjustments": 2,
+              "maxLead": 12,
+              "activeLead": 12,
+              "adaptive": true
+            },
+            "commandRetry": {
+              "retried": 1264,
+              "exhausted": 0,
+              "expired": 1272,
+              "untracked": 0,
+              "pending": 0
+            },
+            "pacingWaits": 501
+          }
+        },
+        {
+          "seat": 3,
+          "attackResponseMs": [],
+          "confirmed": 9,
+          "played": 9,
+          "artMissing": 0,
+          "platform": {
+            "frames": 62,
+            "remoteCorrectionSamples": 1,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 111.14999999999998,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "clock": {
+            "observations": 133,
+            "backsteps": 1,
+            "maximumBackwardTicks": 2,
+            "largestBacksteps": [
+              {
+                "time": 44658.89999997616,
+                "before": 2344,
+                "after": 2342,
+                "delta": -2,
+                "accepted": true,
+                "serverTick": 2332,
+                "rttMs": 176.79999995231628
+              }
+            ]
+          },
+          "pacing": {
+            "waitDecisions": 76,
+            "maxCompletedWaitMs": 43.39999997615814
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 5,
+            "needsResync": false,
+            "inputTransit": {
+              "lead": 12,
+              "observations": 2957,
+              "adjustments": 2,
+              "maxLead": 12,
+              "activeLead": 12,
+              "adaptive": true
+            },
+            "commandRetry": {
+              "retried": 701,
+              "exhausted": 0,
+              "expired": 736,
+              "untracked": 0,
+              "pending": 0
+            },
+            "pacingWaits": 487
+          }
+        }
+      ],
+      "network": {
+        "seed": 83,
+        "uplinks": [
+          20,
+          80,
+          20,
+          20
+        ],
+        "packetDelay": true,
+        "replayDirections": true,
+        "adaptiveLead": true
+      },
+      "method": "Actual main.ts served by private Vite in-memory opt-in transform. Real menu, renderer, camera, HUD and audio wiring. Logical authority stall while socket/event loop remain responsive; not a total process freeze.",
+      "unrecoveredActiveCommandCount": 33
+    }
+  ],
+  "final": [
+    {
+      "name": "2p-slow-host",
+      "passed": true,
+      "combatPassed": true,
+      "convergence": {
+        "passed": true,
+        "tick": 2586,
+        "clients": 2,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "replay": {
+        "pulses": 3,
+        "exactOneTickPulses": 3,
+        "acceptedEdges": 6,
+        "totalEdges": 6,
+        "finiteResponses": true,
+        "passed": true
+      },
+      "attackResponseMs": [
+        12,
+        12.200000047683716,
+        9,
+        12.600000023841858,
+        4.300000071525574,
+        9.299999952316284,
+        8.800000071525574,
+        6.699999928474426,
+        7.600000023841858,
+        10.199999928474426,
+        8.300000071525574,
+        7.299999952316284
+      ],
+      "directionResponseMs": [
+        11.600000023841858,
+        13.100000023841858,
+        14.399999976158142
+      ],
+      "unrecoveredActiveEdgeAttempts": 0,
+      "unrecoveredActiveCommands": [],
+      "activePhaseCounts": {
+        "platform": {
+          "samples": 123,
+          "rejected": 2,
+          "heldRejections": 2,
+          "rejectedButtonEdgeAttempts": 0,
+          "unrecoveredButtonEdgeAttempts": 0
+        },
+        "replay": {
+          "samples": 260,
+          "rejected": 17,
+          "heldRejections": 16,
+          "rejectedButtonEdgeAttempts": 1,
+          "unrecoveredButtonEdgeAttempts": 0
+        },
+        "movement": {
+          "samples": 2706,
+          "rejected": 52,
+          "heldRejections": 51,
+          "rejectedButtonEdgeAttempts": 1,
+          "unrecoveredButtonEdgeAttempts": 0
+        },
+        "attack": {
+          "samples": 1055,
+          "rejected": 7,
+          "heldRejections": 7,
+          "rejectedButtonEdgeAttempts": 0,
+          "unrecoveredButtonEdgeAttempts": 0
+        }
+      },
+      "views": [
+        {
+          "seat": 0,
+          "attackResponseMs": [
+            12,
+            12.200000047683716,
+            9,
+            12.600000023841858,
+            4.300000071525574,
+            9.299999952316284
+          ],
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "platform": {
+            "frames": 61,
+            "remoteCorrectionSamples": 0,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 0,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 0
+          },
+          "clock": {
+            "observations": 136,
+            "backsteps": 0,
+            "maximumBackwardTicks": 0,
+            "largestBacksteps": []
+          },
+          "pacing": {
+            "waitDecisions": 37,
+            "maxCompletedWaitMs": 33.39999997615814
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 3,
+            "needsResync": false,
+            "inputTransit": {
+              "lead": 8,
+              "observations": 2469,
+              "adjustments": 2,
+              "maxLead": 8,
+              "activeLead": 8,
+              "adaptive": true
+            },
+            "commandRetry": {
+              "retried": 113,
+              "hedged": 82,
+              "exhausted": 0,
+              "expired": 84,
+              "untracked": 0,
+              "pending": 6
+            },
+            "pacingWaits": 138
+          }
+        },
+        {
+          "seat": 1,
+          "attackResponseMs": [
+            8.800000071525574,
+            6.699999928474426,
+            7.600000023841858,
+            10.199999928474426,
+            8.300000071525574,
+            7.299999952316284
+          ],
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "platform": {
+            "frames": 61,
+            "remoteCorrectionSamples": 1,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 78,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "clock": {
+            "observations": 137,
+            "backsteps": 1,
+            "maximumBackwardTicks": 2,
+            "largestBacksteps": [
+              {
+                "time": 41372.10000002384,
+                "before": 2184,
+                "after": 2182,
+                "delta": -2,
+                "accepted": true,
+                "serverTick": 2165,
+                "rttMs": 291.60000002384186
+              }
+            ]
+          },
+          "pacing": {
+            "waitDecisions": 22,
+            "maxCompletedWaitMs": 33.39999997615814
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 1,
+            "needsResync": false,
+            "inputTransit": {
+              "lead": 8,
+              "observations": 2466,
+              "adjustments": 1,
+              "maxLead": 8,
+              "activeLead": 8,
+              "adaptive": true
+            },
+            "commandRetry": {
+              "retried": 103,
+              "hedged": 58,
+              "exhausted": 0,
+              "expired": 45,
+              "untracked": 0,
+              "pending": 3
+            },
+            "pacingWaits": 165
+          }
+        }
+      ],
+      "network": {
+        "seed": 83,
+        "uplinks": [
+          80,
+          20
+        ],
+        "packetDelay": true,
+        "replayDirections": true,
+        "adaptiveLead": true
+      },
+      "method": "Actual main.ts served by private Vite in-memory opt-in transform. Real menu, renderer, camera, HUD and audio wiring. Logical authority stall while socket/event loop remain responsive; not a total process freeze.",
+      "unrecoveredActiveCommandCount": 0,
+      "packetDelaySummary": [
+        {
+          "outgoing": 2255,
+          "probes": 137,
+          "acks": 2249,
+          "removedAckCallbacks": 1,
+          "ackRttMs": {
+            "min": 198.40000009536743,
+            "max": 515
+          }
+        },
+        {
+          "outgoing": 2279,
+          "probes": 136,
+          "acks": 2276,
+          "removedAckCallbacks": 0,
+          "ackRttMs": {
+            "min": 150.70000004768372,
+            "max": 451.2999999523163
+          }
+        }
+      ]
+    },
+    {
+      "name": "2p-slow-guest",
+      "passed": true,
+      "combatPassed": true,
+      "convergence": {
+        "passed": true,
+        "tick": 2565,
+        "clients": 2,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "replay": {
+        "pulses": 3,
+        "exactOneTickPulses": 3,
+        "acceptedEdges": 6,
+        "totalEdges": 6,
+        "finiteResponses": true,
+        "passed": true
+      },
+      "attackResponseMs": [
+        10.899999976158142,
+        7.700000047683716,
+        10,
+        8.5,
+        12,
+        7.600000023841858,
+        11.900000095367432,
+        8.899999976158142,
+        3.3000000715255737,
+        6.200000047683716,
+        9.300000071525574,
+        17.100000023841858
+      ],
+      "directionResponseMs": [
+        11,
+        17.399999976158142,
+        16.800000071525574
+      ],
+      "unrecoveredActiveEdgeAttempts": 0,
+      "unrecoveredActiveCommands": [],
+      "activePhaseCounts": {
+        "platform": {
+          "samples": 123,
+          "rejected": 0,
+          "heldRejections": 0,
+          "rejectedButtonEdgeAttempts": 0,
+          "unrecoveredButtonEdgeAttempts": 0
+        },
+        "replay": {
+          "samples": 249,
+          "rejected": 0,
+          "heldRejections": 0,
+          "rejectedButtonEdgeAttempts": 0,
+          "unrecoveredButtonEdgeAttempts": 0
+        },
+        "movement": {
+          "samples": 2640,
+          "rejected": 0,
+          "heldRejections": 0,
+          "rejectedButtonEdgeAttempts": 0,
+          "unrecoveredButtonEdgeAttempts": 0
+        },
+        "attack": {
+          "samples": 1049,
+          "rejected": 0,
+          "heldRejections": 0,
+          "rejectedButtonEdgeAttempts": 0,
+          "unrecoveredButtonEdgeAttempts": 0
+        }
+      },
+      "views": [
+        {
+          "seat": 0,
+          "attackResponseMs": [
+            10.899999976158142,
+            7.700000047683716,
+            10,
+            8.5,
+            12,
+            7.600000023841858
+          ],
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "platform": {
+            "frames": 61,
+            "remoteCorrectionSamples": 0,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 0,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 0
+          },
+          "clock": {
+            "observations": 136,
+            "backsteps": 1,
+            "maximumBackwardTicks": 1,
+            "largestBacksteps": [
+              {
+                "time": 17600.800000071526,
+                "before": 569,
+                "after": 568,
+                "delta": -1,
+                "accepted": true,
+                "serverTick": 557,
+                "rttMs": 184.90000009536743
+              }
+            ]
+          },
+          "pacing": {
+            "waitDecisions": 18,
+            "maxCompletedWaitMs": 33.799999952316284
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 1,
+            "needsResync": false,
+            "inputTransit": {
+              "lead": 8,
+              "observations": 2455,
+              "adjustments": 2,
+              "maxLead": 8,
+              "activeLead": 8,
+              "adaptive": true
+            },
+            "commandRetry": {
+              "retried": 93,
+              "hedged": 76,
+              "exhausted": 0,
+              "expired": 49,
+              "untracked": 0,
+              "pending": 0
+            },
+            "pacingWaits": 147
+          }
+        },
+        {
+          "seat": 1,
+          "attackResponseMs": [
+            11.900000095367432,
+            8.899999976158142,
+            3.3000000715255737,
+            6.200000047683716,
+            9.300000071525574,
+            17.100000023841858
+          ],
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "platform": {
+            "frames": 61,
+            "remoteCorrectionSamples": 1,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 150,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "clock": {
+            "observations": 135,
+            "backsteps": 0,
+            "maximumBackwardTicks": 0,
+            "largestBacksteps": []
+          },
+          "pacing": {
+            "waitDecisions": 31,
+            "maxCompletedWaitMs": 33.40000009536743
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 3,
+            "needsResync": false,
+            "inputTransit": {
+              "lead": 8,
+              "observations": 2461,
+              "adjustments": 1,
+              "maxLead": 8,
+              "activeLead": 8,
+              "adaptive": true
+            },
+            "commandRetry": {
+              "retried": 73,
+              "hedged": 62,
+              "exhausted": 0,
+              "expired": 70,
+              "untracked": 0,
+              "pending": 0
+            },
+            "pacingWaits": 123
+          }
+        }
+      ],
+      "network": {
+        "seed": 83,
+        "uplinks": [
+          20,
+          80
+        ],
+        "packetDelay": true,
+        "replayDirections": true,
+        "adaptiveLead": true
+      },
+      "method": "Actual main.ts served by private Vite in-memory opt-in transform. Real menu, renderer, camera, HUD and audio wiring. Logical authority stall while socket/event loop remain responsive; not a total process freeze.",
+      "unrecoveredActiveCommandCount": 0,
+      "packetDelaySummary": [
+        {
+          "outgoing": 2223,
+          "probes": 135,
+          "acks": 2230,
+          "removedAckCallbacks": 0,
+          "ackRttMs": {
+            "min": 149.70000004768372,
+            "max": 451.5
+          }
+        },
+        {
+          "outgoing": 2218,
+          "probes": 136,
+          "acks": 2212,
+          "removedAckCallbacks": 0,
+          "ackRttMs": {
+            "min": 203,
+            "max": 468.2000000476837
+          }
+        }
+      ]
+    },
+    {
+      "name": "4p-slow-host",
+      "passed": true,
+      "combatPassed": true,
+      "convergence": {
+        "passed": true,
+        "tick": 3262,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "replay": {
+        "pulses": 3,
+        "exactOneTickPulses": 3,
+        "acceptedEdges": 6,
+        "totalEdges": 6,
+        "finiteResponses": true,
+        "passed": true
+      },
+      "attackResponseMs": [
+        3,
+        14.200000047683716,
+        15.600000023841858,
+        11,
+        4.800000071525574,
+        12.700000047683716,
+        9.900000095367432,
+        14.800000071525574,
+        11.100000023841858,
+        5.599999904632568,
+        1.2999999523162842,
+        11.100000023841858
+      ],
+      "directionResponseMs": [
+        7,
+        13.5,
+        14.700000047683716
+      ],
+      "unrecoveredActiveEdgeAttempts": 0,
+      "unrecoveredActiveCommands": [],
+      "activePhaseCounts": {
+        "platform": {
+          "samples": 249,
+          "rejected": 6,
+          "heldRejections": 6,
+          "rejectedButtonEdgeAttempts": 0,
+          "unrecoveredButtonEdgeAttempts": 0
+        },
+        "replay": {
+          "samples": 499,
+          "rejected": 2,
+          "heldRejections": 2,
+          "rejectedButtonEdgeAttempts": 0,
+          "unrecoveredButtonEdgeAttempts": 0
+        },
+        "movement": {
+          "samples": 4798,
+          "rejected": 38,
+          "heldRejections": 38,
+          "rejectedButtonEdgeAttempts": 0,
+          "unrecoveredButtonEdgeAttempts": 0
+        },
+        "attack": {
+          "samples": 2018,
+          "rejected": 15,
+          "heldRejections": 15,
+          "rejectedButtonEdgeAttempts": 0,
+          "unrecoveredButtonEdgeAttempts": 0
+        }
+      },
+      "views": [
+        {
+          "seat": 0,
+          "attackResponseMs": [
+            3,
+            14.200000047683716,
+            15.600000023841858,
+            11,
+            4.800000071525574,
+            12.700000047683716
+          ],
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "platform": {
+            "frames": 61,
+            "remoteCorrectionSamples": 0,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 0,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 0
+          },
+          "clock": {
+            "observations": 130,
+            "backsteps": 0,
+            "maximumBackwardTicks": 0,
+            "largestBacksteps": []
+          },
+          "pacing": {
+            "waitDecisions": 73,
+            "maxCompletedWaitMs": 38.89999997615814
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 5,
+            "needsResync": false,
+            "inputTransit": {
+              "lead": 8,
+              "observations": 3017,
+              "adjustments": 1,
+              "maxLead": 8,
+              "activeLead": 8,
+              "adaptive": true
+            },
+            "commandRetry": {
+              "retried": 102,
+              "hedged": 71,
+              "exhausted": 0,
+              "expired": 81,
+              "untracked": 0,
+              "pending": 0
+            },
+            "pacingWaits": 479
+          }
+        },
+        {
+          "seat": 1,
+          "attackResponseMs": [
+            9.900000095367432,
+            14.800000071525574,
+            11.100000023841858,
+            5.599999904632568,
+            1.2999999523162842,
+            11.100000023841858
+          ],
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "platform": {
+            "frames": 61,
+            "remoteCorrectionSamples": 12,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 99.44999999999999,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "clock": {
+            "observations": 131,
+            "backsteps": 1,
+            "maximumBackwardTicks": 1,
+            "largestBacksteps": [
+              {
+                "time": 55917,
+                "before": 2869,
+                "after": 2868,
+                "delta": -1,
+                "accepted": true,
+                "serverTick": 2854,
+                "rttMs": 237.69999992847443
+              }
+            ]
+          },
+          "pacing": {
+            "waitDecisions": 36,
+            "maxCompletedWaitMs": 35.09999990463257
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 4,
+            "needsResync": false,
+            "inputTransit": {
+              "lead": 8,
+              "observations": 3059,
+              "adjustments": 1,
+              "maxLead": 8,
+              "activeLead": 8,
+              "adaptive": true
+            },
+            "commandRetry": {
+              "retried": 108,
+              "hedged": 54,
+              "exhausted": 0,
+              "expired": 94,
+              "untracked": 0,
+              "pending": 0
+            },
+            "pacingWaits": 442
+          }
+        },
+        {
+          "seat": 2,
+          "attackResponseMs": [],
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "platform": {
+            "frames": 61,
+            "remoteCorrectionSamples": 13,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 88.39999999999998,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "clock": {
+            "observations": 129,
+            "backsteps": 1,
+            "maximumBackwardTicks": 1,
+            "largestBacksteps": [
+              {
+                "time": 58538.5,
+                "before": 3100,
+                "after": 3099,
+                "delta": -1,
+                "accepted": true,
+                "serverTick": 3085,
+                "rttMs": 246.39999997615814
+              }
+            ]
+          },
+          "pacing": {
+            "waitDecisions": 76,
+            "maxCompletedWaitMs": 33.60000002384186
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 5,
+            "needsResync": false,
+            "inputTransit": {
+              "lead": 8,
+              "observations": 2979,
+              "adjustments": 1,
+              "maxLead": 8,
+              "activeLead": 8,
+              "adaptive": true
+            },
+            "commandRetry": {
+              "retried": 100,
+              "hedged": 28,
+              "exhausted": 0,
+              "expired": 112,
+              "untracked": 0,
+              "pending": 0
+            },
+            "pacingWaits": 498
+          }
+        },
+        {
+          "seat": 3,
+          "attackResponseMs": [],
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "platform": {
+            "frames": 61,
+            "remoteCorrectionSamples": 1,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 88.39999999999998,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "clock": {
+            "observations": 129,
+            "backsteps": 1,
+            "maximumBackwardTicks": 2,
+            "largestBacksteps": [
+              {
+                "time": 55306.5,
+                "before": 2982,
+                "after": 2980,
+                "delta": -2,
+                "accepted": true,
+                "serverTick": 2969,
+                "rttMs": 199.19999992847443
+              }
+            ]
+          },
+          "pacing": {
+            "waitDecisions": 47,
+            "maxCompletedWaitMs": 33.5
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 4,
+            "needsResync": false,
+            "inputTransit": {
+              "lead": 8,
+              "observations": 3011,
+              "adjustments": 1,
+              "maxLead": 8,
+              "activeLead": 8,
+              "adaptive": true
+            },
+            "commandRetry": {
+              "retried": 67,
+              "hedged": 30,
+              "exhausted": 0,
+              "expired": 78,
+              "untracked": 0,
+              "pending": 6
+            },
+            "pacingWaits": 473
+          }
+        }
+      ],
+      "network": {
+        "seed": 83,
+        "uplinks": [
+          80,
+          20,
+          20,
+          20
+        ],
+        "packetDelay": true,
+        "replayDirections": true,
+        "adaptiveLead": true
+      },
+      "method": "Actual main.ts served by private Vite in-memory opt-in transform. Real menu, renderer, camera, HUD and audio wiring. Logical authority stall while socket/event loop remain responsive; not a total process freeze.",
+      "unrecoveredActiveCommandCount": 0,
+      "packetDelaySummary": [
+        {
+          "outgoing": 2086,
+          "probes": 131,
+          "acks": 2082,
+          "removedAckCallbacks": 0,
+          "ackRttMs": {
+            "min": 210.10000002384186,
+            "max": 506.2999999523163
+          }
+        },
+        {
+          "outgoing": 2152,
+          "probes": 131,
+          "acks": 2149,
+          "removedAckCallbacks": 0,
+          "ackRttMs": {
+            "min": 158.60000002384186,
+            "max": 475.60000002384186
+          }
+        },
+        {
+          "outgoing": 2018,
+          "probes": 130,
+          "acks": 2015,
+          "removedAckCallbacks": 0,
+          "ackRttMs": {
+            "min": 151.79999995231628,
+            "max": 414.7000000476837
+          }
+        },
+        {
+          "outgoing": 2053,
+          "probes": 130,
+          "acks": 2057,
+          "removedAckCallbacks": 0,
+          "ackRttMs": {
+            "min": 151.79999995231628,
+            "max": 417.10000002384186
+          }
+        }
+      ]
+    },
+    {
+      "name": "4p-slow-guest",
+      "passed": true,
+      "combatPassed": true,
+      "convergence": {
+        "passed": true,
+        "tick": 3204,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "replay": {
+        "pulses": 3,
+        "exactOneTickPulses": 3,
+        "acceptedEdges": 6,
+        "totalEdges": 6,
+        "finiteResponses": true,
+        "passed": true
+      },
+      "attackResponseMs": [
+        6.299999952316284,
+        4.299999952316284,
+        12.699999928474426,
+        8.799999952316284,
+        7.5,
+        5.600000023841858,
+        3.600000023841858,
+        11.600000023841858,
+        10.900000095367432,
+        22.399999976158142,
+        11.899999976158142,
+        14.799999952316284
+      ],
+      "directionResponseMs": [
+        16.200000047683716,
+        8.100000023841858,
+        8
+      ],
+      "unrecoveredActiveEdgeAttempts": 0,
+      "unrecoveredActiveCommands": [],
+      "activePhaseCounts": {
+        "platform": {
+          "samples": 235,
+          "rejected": 2,
+          "heldRejections": 2,
+          "rejectedButtonEdgeAttempts": 0,
+          "unrecoveredButtonEdgeAttempts": 0
+        },
+        "replay": {
+          "samples": 505,
+          "rejected": 5,
+          "heldRejections": 5,
+          "rejectedButtonEdgeAttempts": 0,
+          "unrecoveredButtonEdgeAttempts": 0
+        },
+        "movement": {
+          "samples": 4648,
+          "rejected": 19,
+          "heldRejections": 19,
+          "rejectedButtonEdgeAttempts": 0,
+          "unrecoveredButtonEdgeAttempts": 0
+        },
+        "attack": {
+          "samples": 2045,
+          "rejected": 1,
+          "heldRejections": 1,
+          "rejectedButtonEdgeAttempts": 0,
+          "unrecoveredButtonEdgeAttempts": 0
+        }
+      },
+      "views": [
+        {
+          "seat": 0,
+          "attackResponseMs": [
+            6.299999952316284,
+            4.299999952316284,
+            12.699999928474426,
+            8.799999952316284,
+            7.5,
+            5.600000023841858
+          ],
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "platform": {
+            "frames": 61,
+            "remoteCorrectionSamples": 0,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 0,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 0
+          },
+          "clock": {
+            "observations": 128,
+            "backsteps": 1,
+            "maximumBackwardTicks": 2,
+            "largestBacksteps": [
+              {
+                "time": 35764.5,
+                "before": 1477,
+                "after": 1475,
+                "delta": -2,
+                "accepted": true,
+                "serverTick": 1464,
+                "rttMs": 196.10000002384186
+              }
+            ]
+          },
+          "pacing": {
+            "waitDecisions": 25,
+            "maxCompletedWaitMs": 33.39999997615814
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 3,
+            "needsResync": false,
+            "inputTransit": {
+              "lead": 8,
+              "observations": 3013,
+              "adjustments": 2,
+              "maxLead": 8,
+              "activeLead": 8,
+              "adaptive": true
+            },
+            "commandRetry": {
+              "retried": 84,
+              "hedged": 68,
+              "exhausted": 0,
+              "expired": 68,
+              "untracked": 0,
+              "pending": 0
+            },
+            "pacingWaits": 422
+          }
+        },
+        {
+          "seat": 1,
+          "attackResponseMs": [
+            3.600000023841858,
+            11.600000023841858,
+            10.900000095367432,
+            22.399999976158142,
+            11.899999976158142,
+            14.799999952316284
+          ],
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "platform": {
+            "frames": 61,
+            "remoteCorrectionSamples": 20,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 150,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "clock": {
+            "observations": 128,
+            "backsteps": 0,
+            "maximumBackwardTicks": 0,
+            "largestBacksteps": []
+          },
+          "pacing": {
+            "waitDecisions": 42,
+            "maxCompletedWaitMs": 33.5
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 2,
+            "needsResync": false,
+            "inputTransit": {
+              "lead": 8,
+              "observations": 2939,
+              "adjustments": 1,
+              "maxLead": 8,
+              "activeLead": 8,
+              "adaptive": true
+            },
+            "commandRetry": {
+              "retried": 87,
+              "hedged": 56,
+              "exhausted": 0,
+              "expired": 90,
+              "untracked": 0,
+              "pending": 0
+            },
+            "pacingWaits": 494
+          }
+        },
+        {
+          "seat": 2,
+          "attackResponseMs": [],
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "platform": {
+            "frames": 61,
+            "remoteCorrectionSamples": 20,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 136.5,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "clock": {
+            "observations": 128,
+            "backsteps": 0,
+            "maximumBackwardTicks": 0,
+            "largestBacksteps": []
+          },
+          "pacing": {
+            "waitDecisions": 69,
+            "maxCompletedWaitMs": 39.09999990463257
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 5,
+            "needsResync": false,
+            "inputTransit": {
+              "lead": 8,
+              "observations": 2964,
+              "adjustments": 2,
+              "maxLead": 8,
+              "activeLead": 8,
+              "adaptive": true
+            },
+            "commandRetry": {
+              "retried": 90,
+              "hedged": 30,
+              "exhausted": 0,
+              "expired": 100,
+              "untracked": 0,
+              "pending": 0
+            },
+            "pacingWaits": 478
+          }
+        },
+        {
+          "seat": 3,
+          "attackResponseMs": [],
+          "confirmed": 12,
+          "played": 12,
+          "artMissing": 0,
+          "platform": {
+            "frames": 61,
+            "remoteCorrectionSamples": 1,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 111.14999999999998,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "clock": {
+            "observations": 127,
+            "backsteps": 0,
+            "maximumBackwardTicks": 0,
+            "largestBacksteps": []
+          },
+          "pacing": {
+            "waitDecisions": 49,
+            "maxCompletedWaitMs": 38.40000009536743
+          },
+          "status": {
+            "resyncs": 0,
+            "hardRecoveries": 4,
+            "needsResync": false,
+            "inputTransit": {
+              "lead": 8,
+              "observations": 2967,
+              "adjustments": 1,
+              "maxLead": 8,
+              "activeLead": 8,
+              "adaptive": true
+            },
+            "commandRetry": {
+              "retried": 95,
+              "hedged": 26,
+              "exhausted": 0,
+              "expired": 102,
+              "untracked": 0,
+              "pending": 0
+            },
+            "pacingWaits": 477
+          }
+        }
+      ],
+      "network": {
+        "seed": 83,
+        "uplinks": [
+          20,
+          80,
+          20,
+          20
+        ],
+        "packetDelay": true,
+        "replayDirections": true,
+        "adaptiveLead": true
+      },
+      "method": "Actual main.ts served by private Vite in-memory opt-in transform. Real menu, renderer, camera, HUD and audio wiring. Logical authority stall while socket/event loop remain responsive; not a total process freeze.",
+      "unrecoveredActiveCommandCount": 0,
+      "packetDelaySummary": [
+        {
+          "outgoing": 2097,
+          "probes": 128,
+          "acks": 2099,
+          "removedAckCallbacks": 0,
+          "ackRttMs": {
+            "min": 154,
+            "max": 429.8000000715256
+          }
+        },
+        {
+          "outgoing": 2088,
+          "probes": 127,
+          "acks": 2089,
+          "removedAckCallbacks": 2,
+          "ackRttMs": {
+            "min": 221.39999997615814,
+            "max": 528.6999999284744
+          }
+        },
+        {
+          "outgoing": 1990,
+          "probes": 128,
+          "acks": 1994,
+          "removedAckCallbacks": 0,
+          "ackRttMs": {
+            "min": 163.40000009536743,
+            "max": 409.3000000715256
+          }
+        },
+        {
+          "outgoing": 2010,
+          "probes": 127,
+          "acks": 2014,
+          "removedAckCallbacks": 0,
+          "ackRttMs": {
+            "min": 129.10000002384186,
+            "max": 456.5
+          }
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "One completed run per profile, not statistical signoff.",
+    "Platform vertical corrections and late observer contacts remain open.",
+    "Final command lifetime500ms, max3attempts, one50ms identical edge hedge; no held-only hedge or sequence re-dating.",
+    "Server late12/future8 bounds unchanged.",
+    "Initial logical-stall and settle/outside-workload edges are excluded from active-loss totals; raw reports retained locally."
+  ],
+  "validation": {
+    "workspace": {
+      "passed": 3926,
+      "skipped": 17,
+      "buildPassed": true,
+      "productionDefaultGateIncluded": true
+    },
+    "delayedLifecycle": {
+      "passed": true,
+      "checks": [
+        "canonical movement and acknowledgement",
+        "confirmed hit reaches shadow replay",
+        "pause/resume rebased",
+        "credentialed reconnect",
+        "settled result survives disposal",
+        "paused forfeit retains raw final fallback",
+        "mixed-capability timeout falls back to legacy"
+      ],
+      "errors": []
+    },
+    "paired": {
+      "passed": true,
+      "pairedPoseFixPassed": true,
+      "presentationSignoffPassed": false,
+      "cases": [
+        {
+          "seats": 2,
+          "views": [
+            {
+              "played": 26,
+              "uniquePacketHits": 26,
+              "poseRestartsAfterMove": 0,
+              "idleReactionFrames": 0,
+              "hitlagFrames": 66
+            },
+            {
+              "played": 26,
+              "uniquePacketHits": 26,
+              "poseRestartsAfterMove": 0,
+              "idleReactionFrames": 0,
+              "hitlagFrames": 71
+            }
+          ]
+        },
+        {
+          "seats": 4,
+          "views": [
+            {
+              "played": 26,
+              "uniquePacketHits": 26,
+              "poseRestartsAfterMove": 0,
+              "idleReactionFrames": 0,
+              "hitlagFrames": 73
+            },
+            {
+              "played": 26,
+              "uniquePacketHits": 26,
+              "poseRestartsAfterMove": 0,
+              "idleReactionFrames": 0,
+              "hitlagFrames": 72
+            },
+            {
+              "played": 26,
+              "uniquePacketHits": 26,
+              "poseRestartsAfterMove": 0,
+              "idleReactionFrames": 0,
+              "hitlagFrames": 0
+            },
+            {
+              "played": 26,
+              "uniquePacketHits": 26,
+              "poseRestartsAfterMove": 0,
+              "idleReactionFrames": 0,
+              "hitlagFrames": 0
+            }
+          ]
+        }
+      ]
+    },
+    "forcedStall": {
+      "passed": true,
+      "quietWindowMs": 450,
+      "skipped": 9,
+      "recoveredAttackCommands": [
+        {
+          "tick": 355,
+          "seq": 355,
+          "acceptedUnchanged": true
+        },
+        {
+          "tick": 355,
+          "seq": 355,
+          "acceptedUnchanged": true
+        }
+      ]
+    },
+    "analyzersPassed": [
+      "FIFO delay",
+      "phase/axis/replay receipts",
+      "hitlag evidence",
+      "displayed/paired combat analysis"
+    ],
+    "docsCheck": {
+      "links": 1561,
+      "files": 73,
+      "broken": 0
+    }
+  }
+}

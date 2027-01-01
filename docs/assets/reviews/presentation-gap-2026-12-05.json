@@ -1,0 +1,4286 @@
+{
+  "date": "2026-12-05",
+  "productionChanged": false,
+  "method": "Serial opt-in loopback qualification, separate model microbenchmark and separate profiled exact-offset replay. Not WAN, GPU duration or physical input/scanout.",
+  "originalOutlier": {
+    "case": "online-86-4p-8",
+    "seat": 0,
+    "action": {
+      "action": "Shield",
+      "facing": 1,
+      "code": "ShiftLeft",
+      "time": 19041.60000014305,
+      "baseX": 312.8750665637668,
+      "responseMs": 1.7999999523162842,
+      "state": "SHIELD",
+      "art": true
+    },
+    "draws": [
+      {
+        "kind": "present",
+        "time": 19025.400000095367,
+        "ms": 0.2999999523162842,
+        "contact": false,
+        "synchronous": false
+      },
+      {
+        "kind": "render",
+        "time": 19025.700000047684,
+        "ms": 0.10000014305114746,
+        "contact": false,
+        "synchronous": false
+      },
+      {
+        "kind": "present",
+        "time": 19042.60000014305,
+        "ms": 0.20000004768371582,
+        "contact": false,
+        "synchronous": false
+      },
+      {
+        "kind": "render",
+        "time": 19043.10000014305,
+        "ms": 0.2999999523162842,
+        "contact": false,
+        "synchronous": false
+      },
+      {
+        "kind": "present",
+        "time": 19059.900000095367,
+        "ms": 1,
+        "contact": false,
+        "synchronous": false
+      },
+      {
+        "kind": "render",
+        "time": 19061,
+        "ms": 1.4000000953674316,
+        "contact": false,
+        "synchronous": false
+      },
+      {
+        "kind": "present",
+        "time": 19075.300000190735,
+        "ms": 0.5,
+        "contact": false,
+        "synchronous": false
+      },
+      {
+        "kind": "render",
+        "time": 19075.800000190735,
+        "ms": 0.2999999523162842,
+        "contact": false,
+        "synchronous": false
+      },
+      {
+        "kind": "present",
+        "time": 19092.300000190735,
+        "ms": 4.799999952316284,
+        "contact": false,
+        "synchronous": false
+      },
+      {
+        "kind": "render",
+        "time": 19097.200000047684,
+        "ms": 0.20000004768371582,
+        "contact": false,
+        "synchronous": false
+      },
+      {
+        "kind": "present",
+        "time": 19136,
+        "ms": 0.3000001907348633,
+        "contact": false,
+        "synchronous": false
+      },
+      {
+        "kind": "render",
+        "time": 19136.400000095367,
+        "ms": 0.2999999523162842,
+        "contact": false,
+        "synchronous": false
+      },
+      {
+        "kind": "present",
+        "time": 19154.60000014305,
+        "ms": 5.8999998569488525,
+        "contact": false,
+        "synchronous": false
+      },
+      {
+        "kind": "render",
+        "time": 19160.700000047684,
+        "ms": 0.20000004768371582,
+        "contact": false,
+        "synchronous": false
+      },
+      {
+        "kind": "present",
+        "time": 19161.200000047684,
+        "ms": 9.299999952316284,
+        "contact": false,
+        "synchronous": false
+      },
+      {
+        "kind": "render",
+        "time": 19170.700000047684,
+        "ms": 0.40000009536743164,
+        "contact": false,
+        "synchronous": false
+      },
+      {
+        "kind": "present",
+        "time": 19175.300000190735,
+        "ms": 8.099999904632568,
+        "contact": false,
+        "synchronous": false
+      },
+      {
+        "kind": "render",
+        "time": 19183.900000095367,
+        "ms": 0.5,
+        "contact": false,
+        "synchronous": false
+      },
+      {
+        "kind": "present",
+        "time": 19192,
+        "ms": 0.3000001907348633,
+        "contact": false,
+        "synchronous": false
+      },
+      {
+        "kind": "render",
+        "time": 19192.5,
+        "ms": 0.10000014305114746,
+        "contact": false,
+        "synchronous": false
+      },
+      {
+        "kind": "present",
+        "time": 19208.700000047684,
+        "ms": 0.2999999523162842,
+        "contact": false,
+        "synchronous": false
+      },
+      {
+        "kind": "render",
+        "time": 19209,
+        "ms": 0.3000001907348633,
+        "contact": false,
+        "synchronous": false
+      },
+      {
+        "kind": "present",
+        "time": 19225.300000190735,
+        "ms": 0.2999999523162842,
+        "contact": false,
+        "synchronous": false
+      },
+      {
+        "kind": "render",
+        "time": 19225.800000190735,
+        "ms": 0.09999990463256836,
+        "contact": false,
+        "synchronous": false
+      },
+      {
+        "kind": "present",
+        "time": 19242,
+        "ms": 0.8000001907348633,
+        "contact": false,
+        "synchronous": false
+      },
+      {
+        "kind": "render",
+        "time": 19243.10000014305,
+        "ms": 0.09999990463256836,
+        "contact": false,
+        "synchronous": false
+      },
+      {
+        "kind": "present",
+        "time": 19258.700000047684,
+        "ms": 0.2999999523162842,
+        "contact": false,
+        "synchronous": false
+      },
+      {
+        "kind": "render",
+        "time": 19259.200000047684,
+        "ms": 0.10000014305114746,
+        "contact": false,
+        "synchronous": false
+      }
+    ],
+    "method": "Retained observed draw timestamps/costs only. No CPU-task profile in this run; cause is not attributed."
+  },
+  "baselineDiagnostic": {
+    "profiled": true,
+    "passed": true,
+    "windows": [
+      {
+        "seat": 1,
+        "action": "Jump",
+        "facing": -1,
+        "gap": 27.40000009536743,
+        "before": {
+          "kind": "present",
+          "time": 22280.5,
+          "ms": 0.20000004768371582,
+          "contact": false,
+          "synchronous": false
+        },
+        "after": {
+          "kind": "present",
+          "time": 22307.900000095367,
+          "ms": 0.20000004768371582,
+          "contact": false,
+          "synchronous": false
+        },
+        "absoluteUs": {
+          "lo": 1330795828579,
+          "hi": 1330795855979
+        },
+        "hot": [
+          {
+            "frame": {
+              "functionName": "(program)",
+              "scriptId": "0",
+              "url": "",
+              "lineNumber": -1,
+              "columnNumber": -1
+            },
+            "ms": 8.519999999999992
+          },
+          {
+            "frame": {
+              "functionName": "(idle)",
+              "scriptId": "0",
+              "url": "",
+              "lineNumber": -1,
+              "columnNumber": -1
+            },
+            "ms": 5.896000000000001
+          },
+          {
+            "frame": {
+              "functionName": "createCheckpoint",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:57787/roster-response.browser-ClhonRsM.mjs",
+              "lineNumber": 28753,
+              "columnNumber": 18
+            },
+            "ms": 4.724
+          },
+          {
+            "frame": {
+              "functionName": "Ds",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:57787/roster-response.browser-ClhonRsM.mjs",
+              "lineNumber": 30905,
+              "columnNumber": 11
+            },
+            "ms": 2.729
+          },
+          {
+            "frame": {
+              "functionName": "createCheckpoint",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:57787/roster-response.browser-ClhonRsM.mjs",
+              "lineNumber": 31216,
+              "columnNumber": 18
+            },
+            "ms": 1.555
+          },
+          {
+            "frame": {
+              "functionName": "save",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:57787/roster-response.browser-ClhonRsM.mjs",
+              "lineNumber": 33290,
+              "columnNumber": 6
+            },
+            "ms": 1.406
+          },
+          {
+            "frame": {
+              "functionName": "r",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:57787/roster-response.browser-ClhonRsM.mjs",
+              "lineNumber": 28071,
+              "columnNumber": 12
+            },
+            "ms": 1.304
+          },
+          {
+            "frame": {
+              "functionName": "checkpoint",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:57787/roster-response.browser-ClhonRsM.mjs",
+              "lineNumber": 33188,
+              "columnNumber": 12
+            },
+            "ms": 1.202
+          },
+          {
+            "frame": {
+              "functionName": "structuredClone",
+              "scriptId": "0",
+              "url": "",
+              "lineNumber": -1,
+              "columnNumber": -1
+            },
+            "ms": 0.056
+          },
+          {
+            "frame": {
+              "functionName": "m.renderTick",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:57787/roster-response.browser-ClhonRsM.mjs",
+              "lineNumber": 40076,
+              "columnNumber": 19
+            },
+            "ms": 0.024
+          }
+        ],
+        "timing": [
+          {
+            "kind": "render-tick",
+            "time": 22280.700000047684,
+            "begin": 22280.5,
+            "cost": 0.20000004768371582,
+            "accumulator": 15.9333332379659,
+            "nextBefore": 861,
+            "serverAtBegin": 853,
+            "waitingBefore": false,
+            "after": 15.9333332379659,
+            "head": 860
+          },
+          {
+            "kind": "pacing",
+            "time": 22289.800000190735,
+            "pendingIntent": false,
+            "ok": true,
+            "before": 861,
+            "after": 861,
+            "server": 854,
+            "head": 860,
+            "committed": 831,
+            "anchorAgeMs": 50.200000047683716,
+            "clockFresh": true,
+            "lead": 7
+          },
+          {
+            "kind": "poll",
+            "time": 22289.800000190735,
+            "pressed": 0,
+            "released": 0,
+            "held": 4
+          },
+          {
+            "kind": "input-tick",
+            "time": 22290,
+            "begin": 22289.800000190735,
+            "cost": 0.19999980926513672,
+            "urgent": false,
+            "waiting": false,
+            "queued": 0
+          },
+          {
+            "kind": "prepare",
+            "time": 22294.10000014305,
+            "begin": 22289.800000190735,
+            "cost": 4.299999952316284,
+            "before": 860,
+            "head": 861,
+            "tick": 861,
+            "pressed": 0,
+            "released": 0,
+            "phases": {
+              "submitMs": 0,
+              "submitCalls": 1,
+              "engineCheckpointMs": 1.3000004291534424,
+              "engineCheckpointCalls": 16,
+              "checkpointMs": 1.6000006198883057,
+              "checkpointCalls": 16,
+              "reconcileMs": 3.700000047683716,
+              "reconcileCalls": 1,
+              "replayedTicks": 14,
+              "advanceMs": 0.2999999523162842,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "authority",
+            "time": 22301.5,
+            "begin": 22294.400000095367,
+            "cost": 7.099999904632568,
+            "head": 861
+          },
+          {
+            "kind": "pacing",
+            "time": 22301.700000047684,
+            "pendingIntent": true,
+            "ok": true,
+            "before": 862,
+            "after": 862,
+            "server": 855,
+            "head": 861,
+            "committed": 841,
+            "anchorAgeMs": 62.09999990463257,
+            "clockFresh": true,
+            "lead": 7
+          },
+          {
+            "kind": "pacing",
+            "time": 22301.700000047684,
+            "pendingIntent": true,
+            "ok": true,
+            "before": 862,
+            "after": 862,
+            "server": 855,
+            "head": 861,
+            "committed": 841,
+            "anchorAgeMs": 62.09999990463257,
+            "clockFresh": true,
+            "lead": 7
+          },
+          {
+            "kind": "poll",
+            "time": 22301.700000047684,
+            "pressed": 0,
+            "released": 4,
+            "held": 0
+          },
+          {
+            "kind": "input-tick",
+            "time": 22301.900000095367,
+            "begin": 22301.700000047684,
+            "cost": 0.20000004768371582,
+            "urgent": true,
+            "waiting": false,
+            "queued": 0
+          },
+          {
+            "kind": "prepare",
+            "time": 22307.700000047684,
+            "begin": 22301.700000047684,
+            "cost": 6,
+            "before": 861,
+            "head": 862,
+            "tick": 862,
+            "pressed": 0,
+            "released": 4,
+            "phases": {
+              "submitMs": 0,
+              "submitCalls": 1,
+              "engineCheckpointMs": 2.100001096725464,
+              "engineCheckpointCalls": 21,
+              "checkpointMs": 2.400000810623169,
+              "checkpointCalls": 21,
+              "reconcileMs": 5.400000095367432,
+              "reconcileCalls": 1,
+              "replayedTicks": 19,
+              "advanceMs": 0.39999985694885254,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "render-tick",
+            "time": 22308.10000014305,
+            "begin": 22307.900000095367,
+            "cost": 0.20000004768371582,
+            "accumulator": 11.599999904632561,
+            "nextBefore": 863,
+            "serverAtBegin": 855,
+            "waitingBefore": false,
+            "after": 11.599999904632561,
+            "head": 862
+          },
+          {
+            "kind": "pacing",
+            "time": 22309,
+            "pendingIntent": false,
+            "ok": false,
+            "before": 863,
+            "after": 863,
+            "server": 855,
+            "head": 862,
+            "committed": 841,
+            "anchorAgeMs": 69.39999985694885,
+            "clockFresh": true,
+            "lead": 7
+          },
+          {
+            "kind": "input-tick",
+            "time": 22309,
+            "begin": 22309,
+            "cost": 0,
+            "urgent": false,
+            "waiting": true,
+            "queued": 0
+          }
+        ]
+      },
+      {
+        "seat": 1,
+        "action": "Move",
+        "facing": -1,
+        "gap": 24.899999856948853,
+        "before": {
+          "kind": "present",
+          "time": 20146.10000014305,
+          "ms": 4.799999952316284,
+          "contact": false,
+          "synchronous": false
+        },
+        "after": {
+          "kind": "present",
+          "time": 20171,
+          "ms": 0.20000004768371582,
+          "contact": false,
+          "synchronous": false
+        },
+        "absoluteUs": {
+          "lo": 1330793694179.0002,
+          "hi": 1330793719079
+        },
+        "hot": [
+          {
+            "frame": {
+              "functionName": "(idle)",
+              "scriptId": "0",
+              "url": "",
+              "lineNumber": -1,
+              "columnNumber": -1
+            },
+            "ms": 9.723
+          },
+          {
+            "frame": {
+              "functionName": "createCheckpoint",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:57787/roster-response.browser-ClhonRsM.mjs",
+              "lineNumber": 31216,
+              "columnNumber": 18
+            },
+            "ms": 7.497999999999999
+          },
+          {
+            "frame": {
+              "functionName": "(program)",
+              "scriptId": "0",
+              "url": "",
+              "lineNumber": -1,
+              "columnNumber": -1
+            },
+            "ms": 3.195999999999999
+          },
+          {
+            "frame": {
+              "functionName": "createCheckpoint",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:57787/roster-response.browser-ClhonRsM.mjs",
+              "lineNumber": 28753,
+              "columnNumber": 18
+            },
+            "ms": 1.504
+          },
+          {
+            "frame": {
+              "functionName": "Sr",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:57787/roster-response.browser-ClhonRsM.mjs",
+              "lineNumber": 30603,
+              "columnNumber": 11
+            },
+            "ms": 1.494
+          },
+          {
+            "frame": {
+              "functionName": "Ns",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:57787/roster-response.browser-ClhonRsM.mjs",
+              "lineNumber": 30201,
+              "columnNumber": 11
+            },
+            "ms": 1.198
+          },
+          {
+            "frame": {
+              "functionName": "",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:57787/roster-response.browser-ClhonRsM.mjs",
+              "lineNumber": 25685,
+              "columnNumber": 19
+            },
+            "ms": 0.392
+          }
+        ],
+        "timing": [
+          {
+            "kind": "input-tick",
+            "time": 20144.5,
+            "begin": 20144.400000095367,
+            "cost": 0.09999990463256836,
+            "urgent": false,
+            "waiting": false,
+            "queued": 0
+          },
+          {
+            "kind": "render-tick",
+            "time": 20150.900000095367,
+            "begin": 20146.10000014305,
+            "cost": 4.799999952316284,
+            "accumulator": 16,
+            "nextBefore": 732,
+            "serverAtBegin": 725,
+            "waitingBefore": false,
+            "after": 16,
+            "head": 731
+          },
+          {
+            "kind": "pacing",
+            "time": 20161.10000014305,
+            "pendingIntent": false,
+            "ok": true,
+            "before": 732,
+            "after": 733,
+            "server": 726,
+            "head": 731,
+            "committed": 702,
+            "anchorAgeMs": 58.59999990463257,
+            "clockFresh": true,
+            "lead": 7
+          },
+          {
+            "kind": "poll",
+            "time": 20161.10000014305,
+            "pressed": 0,
+            "released": 0,
+            "held": 0
+          },
+          {
+            "kind": "input-tick",
+            "time": 20161.400000095367,
+            "begin": 20161,
+            "cost": 0.40000009536743164,
+            "urgent": false,
+            "waiting": false,
+            "queued": 0
+          },
+          {
+            "kind": "prepare",
+            "time": 20162.10000014305,
+            "begin": 20161.10000014305,
+            "cost": 1,
+            "before": 731,
+            "head": 733,
+            "tick": 733,
+            "pressed": 0,
+            "released": 0,
+            "phases": {
+              "submitMs": 0.09999990463256836,
+              "submitCalls": 1,
+              "reconcileMs": 0,
+              "reconcileCalls": 1,
+              "replayedTicks": 0,
+              "engineCheckpointMs": 0.10000014305114746,
+              "engineCheckpointCalls": 2,
+              "checkpointMs": 0.10000014305114746,
+              "checkpointCalls": 2,
+              "advanceMs": 0.6000001430511475,
+              "advanceCalls": 2
+            }
+          },
+          {
+            "kind": "authority",
+            "time": 20170.800000190735,
+            "begin": 20162.400000095367,
+            "cost": 8.400000095367432,
+            "head": 733
+          },
+          {
+            "kind": "render-tick",
+            "time": 20171.200000047684,
+            "begin": 20171,
+            "cost": 0.20000004768371582,
+            "accumulator": 15.9333332379659,
+            "nextBefore": 734,
+            "serverAtBegin": 727,
+            "waitingBefore": false,
+            "after": 15.9333332379659,
+            "head": 733
+          }
+        ]
+      },
+      {
+        "seat": 1,
+        "action": "Attack",
+        "facing": -1,
+        "gap": 23.799999952316284,
+        "before": {
+          "kind": "present",
+          "time": 20646.400000095367,
+          "ms": 0.2999999523162842,
+          "contact": false,
+          "synchronous": false
+        },
+        "after": {
+          "kind": "present",
+          "time": 20670.200000047684,
+          "ms": 0.20000004768371582,
+          "contact": false,
+          "synchronous": false
+        },
+        "absoluteUs": {
+          "lo": 1330794194479,
+          "hi": 1330794218279
+        },
+        "hot": [
+          {
+            "frame": {
+              "functionName": "(idle)",
+              "scriptId": "0",
+              "url": "",
+              "lineNumber": -1,
+              "columnNumber": -1
+            },
+            "ms": 9.770999999999999
+          },
+          {
+            "frame": {
+              "functionName": "(program)",
+              "scriptId": "0",
+              "url": "",
+              "lineNumber": -1,
+              "columnNumber": -1
+            },
+            "ms": 4.359
+          },
+          {
+            "frame": {
+              "functionName": "applyPhysicsToPlayer",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:57787/roster-response.browser-ClhonRsM.mjs",
+              "lineNumber": 31803,
+              "columnNumber": 22
+            },
+            "ms": 1.715
+          },
+          {
+            "frame": {
+              "functionName": "Ds",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:57787/roster-response.browser-ClhonRsM.mjs",
+              "lineNumber": 30905,
+              "columnNumber": 11
+            },
+            "ms": 1.565
+          },
+          {
+            "frame": {
+              "functionName": "createCheckpoint",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:57787/roster-response.browser-ClhonRsM.mjs",
+              "lineNumber": 28753,
+              "columnNumber": 18
+            },
+            "ms": 1.492
+          },
+          {
+            "frame": {
+              "functionName": "(garbage collector)",
+              "scriptId": "0",
+              "url": "",
+              "lineNumber": -1,
+              "columnNumber": -1
+            },
+            "ms": 1.461
+          },
+          {
+            "frame": {
+              "functionName": "structuredClone",
+              "scriptId": "0",
+              "url": "",
+              "lineNumber": -1,
+              "columnNumber": -1
+            },
+            "ms": 1.449
+          },
+          {
+            "frame": {
+              "functionName": "restoreCheckpoint",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:57787/roster-response.browser-ClhonRsM.mjs",
+              "lineNumber": 28759,
+              "columnNumber": 19
+            },
+            "ms": 1.114
+          },
+          {
+            "frame": {
+              "functionName": "r",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:57787/roster-response.browser-ClhonRsM.mjs",
+              "lineNumber": 28071,
+              "columnNumber": 12
+            },
+            "ms": 0.617
+          },
+          {
+            "frame": {
+              "functionName": "Sr",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:57787/roster-response.browser-ClhonRsM.mjs",
+              "lineNumber": 30603,
+              "columnNumber": 11
+            },
+            "ms": 0.38
+          },
+          {
+            "frame": {
+              "functionName": "tick",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:57787/roster-response.browser-ClhonRsM.mjs",
+              "lineNumber": 28792,
+              "columnNumber": 6
+            },
+            "ms": 0.043
+          }
+        ],
+        "timing": [
+          {
+            "kind": "render-tick",
+            "time": 20646.700000047684,
+            "begin": 20646.400000095367,
+            "cost": 0.2999999523162842,
+            "accumulator": 15.700000047683716,
+            "nextBefore": 763,
+            "serverAtBegin": 755,
+            "waitingBefore": false,
+            "after": 15.700000047683716,
+            "head": 762
+          },
+          {
+            "kind": "pacing",
+            "time": 20657.10000014305,
+            "pendingIntent": false,
+            "ok": true,
+            "before": 763,
+            "after": 763,
+            "server": 756,
+            "head": 762,
+            "committed": 724,
+            "anchorAgeMs": 111.60000014305115,
+            "clockFresh": true,
+            "lead": 7
+          },
+          {
+            "kind": "poll",
+            "time": 20657.10000014305,
+            "pressed": 0,
+            "released": 0,
+            "held": 16
+          },
+          {
+            "kind": "prepare",
+            "time": 20657.900000095367,
+            "begin": 20657.10000014305,
+            "cost": 0.7999999523162842,
+            "before": 762,
+            "head": 763,
+            "tick": 763,
+            "pressed": 0,
+            "released": 0,
+            "phases": {
+              "submitMs": 0,
+              "submitCalls": 1,
+              "reconcileMs": 0,
+              "reconcileCalls": 1,
+              "replayedTicks": 0,
+              "engineCheckpointMs": 0.10000014305114746,
+              "engineCheckpointCalls": 1,
+              "checkpointMs": 0.10000014305114746,
+              "checkpointCalls": 1,
+              "advanceMs": 0.5,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "input-tick",
+            "time": 20657.900000095367,
+            "begin": 20657.10000014305,
+            "cost": 0.7999999523162842,
+            "urgent": false,
+            "waiting": false,
+            "queued": 0
+          },
+          {
+            "kind": "authority",
+            "time": 20659.900000095367,
+            "begin": 20658.10000014305,
+            "cost": 1.7999999523162842,
+            "head": 763
+          },
+          {
+            "kind": "authority",
+            "time": 20669.900000095367,
+            "begin": 20660.400000095367,
+            "cost": 9.5,
+            "head": 763
+          },
+          {
+            "kind": "render-tick",
+            "time": 20670.400000095367,
+            "begin": 20670.200000047684,
+            "cost": 0.20000004768371582,
+            "accumulator": 14.833333333333332,
+            "nextBefore": 764,
+            "serverAtBegin": 757,
+            "waitingBefore": false,
+            "after": 14.833333333333332,
+            "head": 763
+          },
+          {
+            "kind": "pacing",
+            "time": 20672.200000047684,
+            "pendingIntent": false,
+            "ok": true,
+            "before": 764,
+            "after": 764,
+            "server": 757,
+            "head": 763,
+            "committed": 746,
+            "anchorAgeMs": 11.799999952316284,
+            "clockFresh": true,
+            "lead": 7
+          },
+          {
+            "kind": "poll",
+            "time": 20672.300000190735,
+            "pressed": 0,
+            "released": 0,
+            "held": 16
+          },
+          {
+            "kind": "prepare",
+            "time": 20673,
+            "begin": 20672.300000190735,
+            "cost": 0.6999998092651367,
+            "before": 763,
+            "head": 764,
+            "tick": 764,
+            "pressed": 0,
+            "released": 0,
+            "phases": {
+              "submitMs": 0,
+              "submitCalls": 1,
+              "reconcileMs": 0,
+              "reconcileCalls": 1,
+              "replayedTicks": 0,
+              "engineCheckpointMs": 0.10000014305114746,
+              "engineCheckpointCalls": 1,
+              "checkpointMs": 0.20000004768371582,
+              "checkpointCalls": 1,
+              "advanceMs": 0.40000009536743164,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "input-tick",
+            "time": 20673,
+            "begin": 20672.10000014305,
+            "cost": 0.8999998569488525,
+            "urgent": false,
+            "waiting": false,
+            "queued": 0
+          }
+        ]
+      }
+    ],
+    "worstPreparation": {
+      "seat": 0,
+      "kind": "prepare",
+      "time": 24027.200000047684,
+      "begin": 24020.200000047684,
+      "cost": 7,
+      "before": 862,
+      "head": 863,
+      "tick": 863,
+      "pressed": 0,
+      "released": 0,
+      "phases": {
+        "submitMs": 0.10000014305114746,
+        "submitCalls": 1,
+        "engineCheckpointMs": 2.5999999046325684,
+        "engineCheckpointCalls": 23,
+        "checkpointMs": 2.799999952316284,
+        "checkpointCalls": 23,
+        "reconcileMs": 5.8999998569488525,
+        "reconcileCalls": 1,
+        "replayedTicks": 21,
+        "advanceMs": 0.20000004768371582,
+        "advanceCalls": 1
+      }
+    },
+    "rawAnalysis": "test-results-presentation-gap-2026-12-05/profile-analysis.json"
+  },
+  "microbenchmark": {
+    "baseline": {
+      "productionChanged": false,
+      "method": "Node microbenchmark of unchanged 24-tick delayed-input replay; clocks/server admission not exercised. All 25 retained checkpoints, outputs and original inputs hashed per fighter/facing. Timings exclude fingerprint work.",
+      "platform": "win32",
+      "node": "v24.13.0",
+      "checkpoint": {
+        "n": 20,
+        "median": 0.09894520000000011,
+        "p95": 0.18290359999999964,
+        "max": 0.18290359999999964
+      },
+      "query": {
+        "n": 20,
+        "median": 0.021790799999999763,
+        "p95": 0.07669720000000006,
+        "max": 0.07669720000000006
+      },
+      "replay": {
+        "n": 100,
+        "median": 6.300299999999879,
+        "p95": 13.641599999999926,
+        "max": 18.88469999999984
+      },
+      "proof": [
+        {
+          "fighter": "all-rounder",
+          "facing": -1,
+          "hash": "e7d455aec6079327c5ed46c3cc6229c434c73b567df9a995fea8f7ec079524c0"
+        },
+        {
+          "fighter": "all-rounder",
+          "facing": 1,
+          "hash": "b6605cb65e52b3380ccb480fcc5791643ab29604c5d1f789a4dc0b82a17c9be0"
+        },
+        {
+          "fighter": "abe-lincoln",
+          "facing": -1,
+          "hash": "3ef601416f7de75f443790395cdda9e38059225375d045f6725f070fef357dd0"
+        },
+        {
+          "fighter": "abe-lincoln",
+          "facing": 1,
+          "hash": "2caafb6326cf4ee613f26c5f67745b571bd3f249d6f147806f6123a1bfccb082"
+        },
+        {
+          "fighter": "swift",
+          "facing": -1,
+          "hash": "c7a109187f99bad954db1c0d4d20c06234129106d71a9f855cbf15fb38fbc313"
+        },
+        {
+          "fighter": "swift",
+          "facing": 1,
+          "hash": "e2adbfc90650bd3edce71f0fcaba623b0a785d925a54e5ec38f4e747fc77e38f"
+        },
+        {
+          "fighter": "moonshine",
+          "facing": -1,
+          "hash": "f14b7e6badaf6b1f07c47f6a984cc13a1dc45120594b10aabe1b3ae5f9b2622b"
+        },
+        {
+          "fighter": "moonshine",
+          "facing": 1,
+          "hash": "b5aa3a3846c804d861017930a06d7e5b1872681df8bfe7fd584fdd1a732805b3"
+        },
+        {
+          "fighter": "hulk-hoagie",
+          "facing": -1,
+          "hash": "8755812fdde2c5e86e8562bfeb91b1278f22fe342ea4c76ccda3d4c304b5a96d"
+        },
+        {
+          "fighter": "hulk-hoagie",
+          "facing": 1,
+          "hash": "be20bced06dc406c87fec77d9a57ebc779217dbc963e53f345082a7d44843213"
+        },
+        {
+          "fighter": "mr-wrong",
+          "facing": -1,
+          "hash": "a0d13b7a2c4405be9ee588952b591ee498d5dfd9658491ef7c29a1e92b3d7307"
+        },
+        {
+          "fighter": "mr-wrong",
+          "facing": 1,
+          "hash": "efe165cf3e7ce11900d0fd4a6e9d8ceb8e094caefd10ea0372f63bddc72cd20a"
+        },
+        {
+          "fighter": "loopy",
+          "facing": -1,
+          "hash": "9a35ed260784d4692f2d516a410178573507b13158369ec09c650ec958a647e1"
+        },
+        {
+          "fighter": "loopy",
+          "facing": 1,
+          "hash": "a2f0f99a649a09ad834475c716f8f3cd52339d05333df36159451dd6b4458e43"
+        },
+        {
+          "fighter": "mrs-tasselbottom",
+          "facing": -1,
+          "hash": "45871b25b1d769546831bcce32be733fd15fe5840795da026353a6cd88b1e770"
+        },
+        {
+          "fighter": "mrs-tasselbottom",
+          "facing": 1,
+          "hash": "a72f7987dfc4a11cf76574baf0c520f1f6427f5d12cc776eedbf6014295fe5d8"
+        },
+        {
+          "fighter": "zane-corvo",
+          "facing": -1,
+          "hash": "04706b48c20a5a6e69341f12292a90950e5eaa672e6016533a1fcfade53e14ac"
+        },
+        {
+          "fighter": "zane-corvo",
+          "facing": 1,
+          "hash": "2aa39bb2917c252683e1a1e5b06975c9345e0c1320f0b00dae0b33fe69046df6"
+        },
+        {
+          "fighter": "velvet-reply",
+          "facing": -1,
+          "hash": "f459a471426b7a25a751f9227d8a80d1ee4743a611d12dd7e1e6c38cae40813f"
+        },
+        {
+          "fighter": "velvet-reply",
+          "facing": 1,
+          "hash": "d3572c7da7b8f81c14f3d043e354b42fb8c01d0b1e74ba21dd774b44352dbcfd"
+        }
+      ],
+      "sourceHashes": {
+        "packages/engine/src/simulation/GameEngine.ts": "aafd7f5b59c950b66899f7ab99e90d2297dc9ab7d8421e5f6e64a50de916a569",
+        "packages/engine/src/simulation/RollbackMatch.ts": "e29e47967385c345c208f6f538aa6a37b1f74a0ff26e66ef3f744c307b354e37",
+        "apps/client/src/network/CanonicalClientPilot.ts": "e2aca7d704e1bb52de8f70dab63b32e758de08463a21722eb52f446f5562143d"
+      }
+    },
+    "candidate": {
+      "productionChanged": false,
+      "method": "Node microbenchmark of unchanged 24-tick delayed-input replay; clocks/server admission not exercised. All 25 retained checkpoints, outputs and original inputs hashed per fighter/facing. Timings exclude fingerprint work.",
+      "platform": "win32",
+      "node": "v24.13.0",
+      "checkpoint": {
+        "n": 20,
+        "median": 0.038514799999999925,
+        "p95": 0.048213999999999944,
+        "max": 0.048213999999999944
+      },
+      "query": {
+        "n": 20,
+        "median": 0.01584720000000016,
+        "p95": 0.02318280000000004,
+        "max": 0.02318280000000004
+      },
+      "replay": {
+        "n": 100,
+        "median": 4.261700000000019,
+        "p95": 5.911999999999921,
+        "max": 7.837400000000002
+      },
+      "proof": [
+        {
+          "fighter": "all-rounder",
+          "facing": -1,
+          "hash": "e7d455aec6079327c5ed46c3cc6229c434c73b567df9a995fea8f7ec079524c0"
+        },
+        {
+          "fighter": "all-rounder",
+          "facing": 1,
+          "hash": "b6605cb65e52b3380ccb480fcc5791643ab29604c5d1f789a4dc0b82a17c9be0"
+        },
+        {
+          "fighter": "abe-lincoln",
+          "facing": -1,
+          "hash": "3ef601416f7de75f443790395cdda9e38059225375d045f6725f070fef357dd0"
+        },
+        {
+          "fighter": "abe-lincoln",
+          "facing": 1,
+          "hash": "2caafb6326cf4ee613f26c5f67745b571bd3f249d6f147806f6123a1bfccb082"
+        },
+        {
+          "fighter": "swift",
+          "facing": -1,
+          "hash": "c7a109187f99bad954db1c0d4d20c06234129106d71a9f855cbf15fb38fbc313"
+        },
+        {
+          "fighter": "swift",
+          "facing": 1,
+          "hash": "e2adbfc90650bd3edce71f0fcaba623b0a785d925a54e5ec38f4e747fc77e38f"
+        },
+        {
+          "fighter": "moonshine",
+          "facing": -1,
+          "hash": "f14b7e6badaf6b1f07c47f6a984cc13a1dc45120594b10aabe1b3ae5f9b2622b"
+        },
+        {
+          "fighter": "moonshine",
+          "facing": 1,
+          "hash": "b5aa3a3846c804d861017930a06d7e5b1872681df8bfe7fd584fdd1a732805b3"
+        },
+        {
+          "fighter": "hulk-hoagie",
+          "facing": -1,
+          "hash": "8755812fdde2c5e86e8562bfeb91b1278f22fe342ea4c76ccda3d4c304b5a96d"
+        },
+        {
+          "fighter": "hulk-hoagie",
+          "facing": 1,
+          "hash": "be20bced06dc406c87fec77d9a57ebc779217dbc963e53f345082a7d44843213"
+        },
+        {
+          "fighter": "mr-wrong",
+          "facing": -1,
+          "hash": "a0d13b7a2c4405be9ee588952b591ee498d5dfd9658491ef7c29a1e92b3d7307"
+        },
+        {
+          "fighter": "mr-wrong",
+          "facing": 1,
+          "hash": "efe165cf3e7ce11900d0fd4a6e9d8ceb8e094caefd10ea0372f63bddc72cd20a"
+        },
+        {
+          "fighter": "loopy",
+          "facing": -1,
+          "hash": "9a35ed260784d4692f2d516a410178573507b13158369ec09c650ec958a647e1"
+        },
+        {
+          "fighter": "loopy",
+          "facing": 1,
+          "hash": "a2f0f99a649a09ad834475c716f8f3cd52339d05333df36159451dd6b4458e43"
+        },
+        {
+          "fighter": "mrs-tasselbottom",
+          "facing": -1,
+          "hash": "45871b25b1d769546831bcce32be733fd15fe5840795da026353a6cd88b1e770"
+        },
+        {
+          "fighter": "mrs-tasselbottom",
+          "facing": 1,
+          "hash": "a72f7987dfc4a11cf76574baf0c520f1f6427f5d12cc776eedbf6014295fe5d8"
+        },
+        {
+          "fighter": "zane-corvo",
+          "facing": -1,
+          "hash": "04706b48c20a5a6e69341f12292a90950e5eaa672e6016533a1fcfade53e14ac"
+        },
+        {
+          "fighter": "zane-corvo",
+          "facing": 1,
+          "hash": "2aa39bb2917c252683e1a1e5b06975c9345e0c1320f0b00dae0b33fe69046df6"
+        },
+        {
+          "fighter": "velvet-reply",
+          "facing": -1,
+          "hash": "f459a471426b7a25a751f9227d8a80d1ee4743a611d12dd7e1e6c38cae40813f"
+        },
+        {
+          "fighter": "velvet-reply",
+          "facing": 1,
+          "hash": "d3572c7da7b8f81c14f3d043e354b42fb8c01d0b1e74ba21dd774b44352dbcfd"
+        }
+      ],
+      "sourceHashes": {
+        "packages/engine/src/simulation/GameEngine.ts": "aafd7f5b59c950b66899f7ab99e90d2297dc9ab7d8421e5f6e64a50de916a569",
+        "packages/engine/src/simulation/RollbackMatch.ts": "e29e47967385c345c208f6f538aa6a37b1f74a0ff26e66ef3f744c307b354e37",
+        "apps/client/src/network/CanonicalClientPilot.ts": "e2aca7d704e1bb52de8f70dab63b32e758de08463a21722eb52f446f5562143d"
+      }
+    },
+    "source": {
+      "method": "Benchmark measured workload unchanged. Earlier reports omit FSM from their original metadata; exact before/current FSM source hashes supplement them here. Future benchmark reports include FSM.",
+      "exactProofs": true,
+      "beforeFSM": "ea38a6a0ecfaf77a6af17f005b5868f891cce77825872387fdf619ce49dc850b",
+      "candidateFSM": "2e9e0f4e73a0bf2c5ade2b10a3fb18e3825e0dff511b759fadb41c93747b2f06"
+    },
+    "exactProofs": true
+  },
+  "native": {
+    "qualification": {
+      "productionChanged": false,
+      "beforeMismatches": [],
+      "jobs": [
+        {
+          "name": "build",
+          "status": 0,
+          "ms": 49086
+        },
+        {
+          "name": "focused-client-tests",
+          "status": 0,
+          "ms": 25359
+        },
+        {
+          "name": "engine-tests",
+          "status": 0,
+          "ms": 11643
+        },
+        {
+          "name": "observer-tests",
+          "status": 0,
+          "ms": 150
+        },
+        {
+          "name": "boundary-tests",
+          "status": 0,
+          "ms": 212
+        },
+        {
+          "name": "response-4p",
+          "status": 0,
+          "ms": 157722
+        },
+        {
+          "name": "response-pair",
+          "status": 0,
+          "ms": 71002
+        },
+        {
+          "name": "combat-4p-86",
+          "status": 0,
+          "ms": 374717
+        },
+        {
+          "name": "main-response",
+          "status": 0,
+          "ms": 44877
+        }
+      ],
+      "residency": [
+        {
+          "seat": 0,
+          "pages": [
+            {
+              "uid": 13,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 9,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 17,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 10,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 14,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 19,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 20,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 12,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 18,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 16,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 15,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 8,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            }
+          ],
+          "repeatFighterUploads": [],
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "pages": [
+            {
+              "uid": 17,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 10,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 13,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 9,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 14,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 19,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 20,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 12,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 15,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 18,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 16,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 8,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            }
+          ],
+          "repeatFighterUploads": [],
+          "passed": true
+        },
+        {
+          "seat": 2,
+          "pages": [
+            {
+              "uid": 19,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 12,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 20,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 11,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 15,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 14,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 18,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 10,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 17,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 16,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 13,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 8,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            }
+          ],
+          "repeatFighterUploads": [],
+          "passed": true
+        },
+        {
+          "seat": 3,
+          "pages": [
+            {
+              "uid": 20,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 12,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 19,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 11,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 13,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 14,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 18,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 10,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 15,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 16,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 17,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 8,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            }
+          ],
+          "repeatFighterUploads": [],
+          "passed": true
+        }
+      ],
+      "afterMismatches": [],
+      "passed": true,
+      "profilePassed": false
+    },
+    "rooms": 9,
+    "responses": 240,
+    "checkedEdges": 688,
+    "unaccepted": [],
+    "summary": {
+      "groups": [
+        {
+          "mode": "local",
+          "action": "Move",
+          "response": {
+            "n": 28,
+            "median": 2.299999952316284,
+            "p95": 7.5,
+            "max": 7.599999904632568
+          },
+          "perActionPresentationMax": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "perActionSubmissionMax": {
+            "n": 28,
+            "median": 16.90000009536743,
+            "p95": 17.5,
+            "max": 33.40000009536743
+          }
+        },
+        {
+          "mode": "local",
+          "action": "Attack",
+          "response": {
+            "n": 28,
+            "median": 5.299999952316284,
+            "p95": 15.300000190734863,
+            "max": 15.400000095367432
+          },
+          "perActionPresentationMax": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "perActionSubmissionMax": {
+            "n": 28,
+            "median": 17.199999809265137,
+            "p95": 17.700000047683716,
+            "max": 17.700000047683716
+          }
+        },
+        {
+          "mode": "local",
+          "action": "Shield",
+          "response": {
+            "n": 28,
+            "median": 9.900000095367432,
+            "p95": 15.400000095367432,
+            "max": 15.5
+          },
+          "perActionPresentationMax": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "perActionSubmissionMax": {
+            "n": 28,
+            "median": 17.299999952316284,
+            "p95": 17.800000190734863,
+            "max": 18
+          }
+        },
+        {
+          "mode": "local",
+          "action": "Jump",
+          "response": {
+            "n": 28,
+            "median": 9,
+            "p95": 15,
+            "max": 15
+          },
+          "perActionPresentationMax": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "perActionSubmissionMax": {
+            "n": 28,
+            "median": 16.90000009536743,
+            "p95": 17.100000143051147,
+            "max": 17.100000143051147
+          }
+        },
+        {
+          "mode": "online",
+          "action": "Move",
+          "response": {
+            "n": 32,
+            "median": 5.8999998569488525,
+            "p95": 15,
+            "max": 15
+          },
+          "perActionPresentationMax": {
+            "n": 32,
+            "median": 18.100000143051147,
+            "p95": 21.90000009536743,
+            "max": 24.90000009536743
+          },
+          "perActionSubmissionMax": {
+            "n": 32,
+            "median": 19.799999952316284,
+            "p95": 24.600000143051147,
+            "max": 25.90000009536743
+          }
+        },
+        {
+          "mode": "online",
+          "action": "Attack",
+          "response": {
+            "n": 32,
+            "median": 13.299999952316284,
+            "p95": 16.699999809265137,
+            "max": 16.799999952316284
+          },
+          "perActionPresentationMax": {
+            "n": 32,
+            "median": 17.200000047683716,
+            "p95": 21.399999856948853,
+            "max": 21.5
+          },
+          "perActionSubmissionMax": {
+            "n": 32,
+            "median": 20.100000143051147,
+            "p95": 22.800000190734863,
+            "max": 24.90000009536743
+          }
+        },
+        {
+          "mode": "online",
+          "action": "Shield",
+          "response": {
+            "n": 32,
+            "median": 5.900000095367432,
+            "p95": 16.90000009536743,
+            "max": 17
+          },
+          "perActionPresentationMax": {
+            "n": 32,
+            "median": 18.200000047683716,
+            "p95": 24.299999952316284,
+            "max": 24.299999952316284
+          },
+          "perActionSubmissionMax": {
+            "n": 32,
+            "median": 20.700000047683716,
+            "p95": 25.800000190734863,
+            "max": 27.700000047683716
+          }
+        },
+        {
+          "mode": "online",
+          "action": "Jump",
+          "response": {
+            "n": 32,
+            "median": 7,
+            "p95": 15.899999856948853,
+            "max": 15.899999856948853
+          },
+          "perActionPresentationMax": {
+            "n": 32,
+            "median": 18.5,
+            "p95": 22.5,
+            "max": 25.40000009536743
+          },
+          "perActionSubmissionMax": {
+            "n": 32,
+            "median": 21.199999809265137,
+            "p95": 25.199999809265137,
+            "max": 25.399999856948853
+          }
+        }
+      ],
+      "onlineResponse": {
+        "n": 128,
+        "median": 6.299999952316284,
+        "p95": 15.900000095367432,
+        "max": 17
+      },
+      "onlinePresentationMax": {
+        "n": 128,
+        "median": 17.90000009536743,
+        "p95": 22.5,
+        "max": 25.40000009536743
+      },
+      "onlineSubmissionMax": {
+        "n": 128,
+        "median": 20.600000143051147,
+        "p95": 24.600000143051147,
+        "max": 27.700000047683716
+      },
+      "onlineMinusLocal": {
+        "n": 128,
+        "median": -0.20000004768371582,
+        "p95": 10.599999904632568,
+        "max": 11.700000047683716
+      },
+      "over50": [],
+      "missingArt": []
+    },
+    "combat": {
+      "source": "test-results-presentation-gap-2026-12-05/native/combat-4p-86",
+      "passed": true,
+      "checks": 36,
+      "controls": {
+        "passed": true,
+        "total": 811,
+        "unaccepted": []
+      },
+      "terminal": {
+        "passed": true,
+        "expected": 8,
+        "completed": 8,
+        "failed": []
+      },
+      "visual": true,
+      "payloadVisual": true,
+      "convergence": {
+        "passed": true,
+        "tick": 19412,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "costs": [
+        {
+          "seat": 0,
+          "textureInitCallbacks": 0,
+          "observedFighterInitializations": 0,
+          "dropped": 0,
+          "contactRender": {
+            "n": 16,
+            "median": 0.20000004768371582,
+            "p95": 1,
+            "max": 1
+          },
+          "otherRender": {
+            "n": 12111,
+            "median": 0.09999990463256836,
+            "p95": 0.20000004768371582,
+            "max": 0.7000000476837158
+          },
+          "contactPresent": {
+            "n": 16,
+            "median": 1.0999999046325684,
+            "p95": 2.0999999046325684,
+            "max": 2.0999999046325684
+          },
+          "overBudget": []
+        },
+        {
+          "seat": 1,
+          "textureInitCallbacks": 0,
+          "observedFighterInitializations": 0,
+          "dropped": 0,
+          "contactRender": {
+            "n": 14,
+            "median": 0.20000004768371582,
+            "p95": 0.2999999523162842,
+            "max": 0.2999999523162842
+          },
+          "otherRender": {
+            "n": 12094,
+            "median": 0.09999990463256836,
+            "p95": 0.20000004768371582,
+            "max": 0.7000000476837158
+          },
+          "contactPresent": {
+            "n": 14,
+            "median": 1,
+            "p95": 1.5,
+            "max": 1.5
+          },
+          "overBudget": []
+        },
+        {
+          "seat": 2,
+          "textureInitCallbacks": 0,
+          "observedFighterInitializations": 0,
+          "dropped": 0,
+          "contactRender": {
+            "n": 17,
+            "median": 0.20000004768371582,
+            "p95": 1,
+            "max": 1
+          },
+          "otherRender": {
+            "n": 12095,
+            "median": 0.09999990463256836,
+            "p95": 0.20000004768371582,
+            "max": 0.6000001430511475
+          },
+          "contactPresent": {
+            "n": 17,
+            "median": 1.2000000476837158,
+            "p95": 2.5999999046325684,
+            "max": 2.5999999046325684
+          },
+          "overBudget": []
+        },
+        {
+          "seat": 3,
+          "textureInitCallbacks": 0,
+          "observedFighterInitializations": 0,
+          "dropped": 0,
+          "contactRender": {
+            "n": 15,
+            "median": 0.20000004768371582,
+            "p95": 0.3000001907348633,
+            "max": 0.3000001907348633
+          },
+          "otherRender": {
+            "n": 12102,
+            "median": 0.09999990463256836,
+            "p95": 0.20000004768371582,
+            "max": 0.7999999523162842
+          },
+          "contactPresent": {
+            "n": 15,
+            "median": 1.1999998092651367,
+            "p95": 1.5999999046325684,
+            "max": 1.5999999046325684
+          },
+          "overBudget": []
+        }
+      ],
+      "profiles": []
+    },
+    "terminal": [
+      {
+        "id": "r1-s0-heavy0-actor0",
+        "phase": "r1-s0-heavy0",
+        "seat": 0,
+        "entry": [
+          3,
+          2,
+          1
+        ],
+        "passed": true,
+        "missedStart": false
+      },
+      {
+        "id": "r1-s1-heavy0-actor1",
+        "phase": "r1-s1-heavy0",
+        "seat": 0,
+        "entry": [
+          3,
+          2,
+          1
+        ],
+        "passed": true,
+        "missedStart": false
+      },
+      {
+        "id": "r1-s0-heavy0-actor1",
+        "phase": "r1-s0-heavy0",
+        "seat": 1,
+        "entry": [
+          3,
+          2,
+          1
+        ],
+        "passed": true,
+        "missedStart": false
+      },
+      {
+        "id": "r1-s1-heavy0-actor0",
+        "phase": "r1-s1-heavy0",
+        "seat": 1,
+        "entry": [
+          3,
+          2,
+          1
+        ],
+        "passed": true,
+        "missedStart": false
+      },
+      {
+        "id": "r0-s2-heavy0-actor0",
+        "phase": "r0-s2-heavy0",
+        "seat": 2,
+        "entry": [
+          3,
+          2,
+          1
+        ],
+        "passed": true,
+        "missedStart": false
+      },
+      {
+        "id": "r0-s3-heavy0-actor1",
+        "phase": "r0-s3-heavy0",
+        "seat": 2,
+        "entry": [
+          3,
+          2,
+          1
+        ],
+        "passed": true,
+        "missedStart": false
+      },
+      {
+        "id": "r0-s2-heavy0-actor1",
+        "phase": "r0-s2-heavy0",
+        "seat": 3,
+        "entry": [
+          3,
+          2,
+          1
+        ],
+        "passed": true,
+        "missedStart": false
+      },
+      {
+        "id": "r0-s3-heavy0-actor0",
+        "phase": "r0-s3-heavy0",
+        "seat": 3,
+        "entry": [
+          3,
+          2,
+          1
+        ],
+        "passed": true,
+        "missedStart": false
+      }
+    ],
+    "startup": {
+      "passed": true,
+      "checks": 15,
+      "failed": [],
+      "convergence": {
+        "passed": true,
+        "tick": 983
+      }
+    }
+  },
+  "priorResponse": {
+    "groups": [
+      {
+        "mode": "local",
+        "action": "Move",
+        "response": {
+          "n": 28,
+          "median": 11.100000143051147,
+          "p95": 14.299999952316284,
+          "max": 14.800000190734863
+        },
+        "perActionPresentationMax": {
+          "n": 0,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "perActionSubmissionMax": {
+          "n": 28,
+          "median": 17,
+          "p95": 17.200000047683716,
+          "max": 17.299999952316284
+        }
+      },
+      {
+        "mode": "local",
+        "action": "Attack",
+        "response": {
+          "n": 28,
+          "median": 7.400000095367432,
+          "p95": 12.200000047683716,
+          "max": 16.5
+        },
+        "perActionPresentationMax": {
+          "n": 0,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "perActionSubmissionMax": {
+          "n": 28,
+          "median": 17.300000190734863,
+          "p95": 17.600000143051147,
+          "max": 17.799999952316284
+        }
+      },
+      {
+        "mode": "local",
+        "action": "Shield",
+        "response": {
+          "n": 28,
+          "median": 12.700000047683716,
+          "p95": 17,
+          "max": 17.700000047683716
+        },
+        "perActionPresentationMax": {
+          "n": 0,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "perActionSubmissionMax": {
+          "n": 28,
+          "median": 17.300000190734863,
+          "p95": 18.299999952316284,
+          "max": 18.5
+        }
+      },
+      {
+        "mode": "local",
+        "action": "Jump",
+        "response": {
+          "n": 28,
+          "median": 8.700000047683716,
+          "p95": 16.200000047683716,
+          "max": 16.40000009536743
+        },
+        "perActionPresentationMax": {
+          "n": 0,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "perActionSubmissionMax": {
+          "n": 28,
+          "median": 17,
+          "p95": 17.40000009536743,
+          "max": 17.5
+        }
+      },
+      {
+        "mode": "online",
+        "action": "Move",
+        "response": {
+          "n": 32,
+          "median": 9.5,
+          "p95": 16.5,
+          "max": 16.59999990463257
+        },
+        "perActionPresentationMax": {
+          "n": 32,
+          "median": 19.100000143051147,
+          "p95": 25.40000009536743,
+          "max": 25.899999856948853
+        },
+        "perActionSubmissionMax": {
+          "n": 32,
+          "median": 22.09999990463257,
+          "p95": 30.40000009536743,
+          "max": 32.10000014305115
+        }
+      },
+      {
+        "mode": "online",
+        "action": "Attack",
+        "response": {
+          "n": 32,
+          "median": 5.599999904632568,
+          "p95": 14.200000047683716,
+          "max": 14.200000047683716
+        },
+        "perActionPresentationMax": {
+          "n": 32,
+          "median": 19.59999990463257,
+          "p95": 27.09999990463257,
+          "max": 28.90000009536743
+        },
+        "perActionSubmissionMax": {
+          "n": 32,
+          "median": 22,
+          "p95": 30.5,
+          "max": 34.60000014305115
+        }
+      },
+      {
+        "mode": "online",
+        "action": "Shield",
+        "response": {
+          "n": 32,
+          "median": 9.5,
+          "p95": 17.09999990463257,
+          "max": 17.59999990463257
+        },
+        "perActionPresentationMax": {
+          "n": 32,
+          "median": 18.700000047683716,
+          "p95": 32.59999990463257,
+          "max": 43.69999980926514
+        },
+        "perActionSubmissionMax": {
+          "n": 32,
+          "median": 22.09999990463257,
+          "p95": 32.799999952316284,
+          "max": 39.299999952316284
+        }
+      },
+      {
+        "mode": "online",
+        "action": "Jump",
+        "response": {
+          "n": 32,
+          "median": 9.900000095367432,
+          "p95": 16.200000047683716,
+          "max": 16.299999952316284
+        },
+        "perActionPresentationMax": {
+          "n": 32,
+          "median": 18.100000143051147,
+          "p95": 25.40000009536743,
+          "max": 25.5
+        },
+        "perActionSubmissionMax": {
+          "n": 32,
+          "median": 22.100000143051147,
+          "p95": 29.799999952316284,
+          "max": 30
+        }
+      }
+    ],
+    "onlineResponse": {
+      "n": 128,
+      "median": 8.599999904632568,
+      "p95": 16.5,
+      "max": 17.59999990463257
+    },
+    "onlinePresentationMax": {
+      "n": 128,
+      "median": 18.899999856948853,
+      "p95": 25.40000009536743,
+      "max": 43.69999980926514
+    },
+    "onlineSubmissionMax": {
+      "n": 128,
+      "median": 22.09999990463257,
+      "p95": 30.5,
+      "max": 39.299999952316284
+    },
+    "onlineMinusLocal": {
+      "n": 128,
+      "median": -0.5,
+      "p95": 11.899999856948853,
+      "max": 14.199999809265137
+    },
+    "over50": [],
+    "missingArt": []
+  },
+  "matchedOriginal": [
+    {
+      "case": "online-86-4p-8",
+      "mode": "online",
+      "seed": 86,
+      "seats": 4,
+      "offset": 8,
+      "seat": 0,
+      "character": "zane-corvo",
+      "facing": 1,
+      "action": "Shield",
+      "responseMs": 6.099999904632568,
+      "art": true,
+      "presentationGaps": {
+        "n": 12,
+        "median": 16.699999809265137,
+        "p95": 19.40000009536743,
+        "max": 19.40000009536743
+      },
+      "submissionGaps": {
+        "n": 12,
+        "median": 16.700000047683716,
+        "p95": 19,
+        "max": 19
+      }
+    }
+  ],
+  "cadenceOutliers": [],
+  "linux": {
+    "qualification": {
+      "productionChanged": false,
+      "beforeMismatches": [],
+      "jobs": [
+        {
+          "name": "build",
+          "status": 0,
+          "ms": 36943
+        },
+        {
+          "name": "client-tests",
+          "status": 0,
+          "ms": 18628
+        },
+        {
+          "name": "engine-tests",
+          "status": 0,
+          "ms": 2826
+        },
+        {
+          "name": "observer-tests",
+          "status": 0,
+          "ms": 63
+        },
+        {
+          "name": "boundary-tests",
+          "status": 0,
+          "ms": 73
+        },
+        {
+          "name": "combat-4p-86",
+          "status": 0,
+          "ms": 298654
+        },
+        {
+          "name": "combat-4p-86-repeat",
+          "status": 0,
+          "ms": 296538
+        },
+        {
+          "name": "main-response",
+          "status": 0,
+          "ms": 37421
+        },
+        {
+          "name": "graphics",
+          "status": 0,
+          "ms": 401
+        }
+      ],
+      "residency": [
+        {
+          "seat": 0,
+          "pages": [
+            {
+              "uid": 11,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 9,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 12,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 8,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 18,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 19,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 20,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 15,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 13,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 16,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 17,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 10,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            }
+          ],
+          "repeatFighterUploads": [],
+          "passed": true
+        },
+        {
+          "seat": 1,
+          "pages": [
+            {
+              "uid": 11,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 9,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 12,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 8,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 18,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 19,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 20,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 15,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 13,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 16,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 17,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 10,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            }
+          ],
+          "repeatFighterUploads": [],
+          "passed": true
+        },
+        {
+          "seat": 2,
+          "pages": [
+            {
+              "uid": 11,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 9,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 12,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 8,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 18,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 19,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 20,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 16,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 13,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 15,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 17,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 10,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            }
+          ],
+          "repeatFighterUploads": [],
+          "passed": true
+        },
+        {
+          "seat": 3,
+          "pages": [
+            {
+              "uid": 11,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 9,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 12,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 8,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 18,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 19,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 20,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 15,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 13,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 16,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 17,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            },
+            {
+              "uid": 10,
+              "width": 2048,
+              "height": 2048,
+              "autoGarbageCollect": false,
+              "gpuResident": true
+            }
+          ],
+          "repeatFighterUploads": [],
+          "passed": true
+        }
+      ],
+      "afterMismatches": [],
+      "passed": true,
+      "profilePassed": false
+    },
+    "host": {
+      "status": 0,
+      "productionChanged": false,
+      "image": "eth-linux-startup-fix:2026-12-03",
+      "network": "none"
+    },
+    "combat": {
+      "source": "test-results-presentation-gap-2026-12-05/linux/combat-4p-86",
+      "passed": true,
+      "checks": 36,
+      "controls": {
+        "passed": true,
+        "total": 815,
+        "unaccepted": []
+      },
+      "terminal": {
+        "passed": true,
+        "expected": 8,
+        "completed": 8,
+        "failed": []
+      },
+      "visual": true,
+      "payloadVisual": true,
+      "convergence": {
+        "passed": true,
+        "tick": 16497,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "costs": [
+        {
+          "seat": 0,
+          "textureInitCallbacks": 0,
+          "observedFighterInitializations": 0,
+          "dropped": 0,
+          "contactRender": {
+            "n": 16,
+            "median": 0.29999999998835847,
+            "p95": 1.0999999999912689,
+            "max": 1.0999999999912689
+          },
+          "otherRender": {
+            "n": 2316,
+            "median": 0.1000000000349246,
+            "p95": 0.29999999998835847,
+            "max": 1.2000000000116415
+          },
+          "contactPresent": {
+            "n": 16,
+            "median": 1.3000000000029104,
+            "p95": 6,
+            "max": 6
+          },
+          "overBudget": []
+        },
+        {
+          "seat": 1,
+          "textureInitCallbacks": 0,
+          "observedFighterInitializations": 0,
+          "dropped": 0,
+          "contactRender": {
+            "n": 12,
+            "median": 0.29999999998835847,
+            "p95": 0.40000000000873115,
+            "max": 0.40000000000873115
+          },
+          "otherRender": {
+            "n": 2240,
+            "median": 0.10000000000582077,
+            "p95": 0.20000000001164153,
+            "max": 2.6000000000058208
+          },
+          "contactPresent": {
+            "n": 12,
+            "median": 1.2000000000116415,
+            "p95": 1.400000000023283,
+            "max": 1.400000000023283
+          },
+          "overBudget": []
+        },
+        {
+          "seat": 2,
+          "textureInitCallbacks": 0,
+          "observedFighterInitializations": 0,
+          "dropped": 0,
+          "contactRender": {
+            "n": 16,
+            "median": 0.3000000000029104,
+            "p95": 1.3000000000029104,
+            "max": 1.3000000000029104
+          },
+          "otherRender": {
+            "n": 2282,
+            "median": 0.10000000000582077,
+            "p95": 0.20000000001164153,
+            "max": 2
+          },
+          "contactPresent": {
+            "n": 16,
+            "median": 1.2000000000116415,
+            "p95": 2.2999999999883585,
+            "max": 2.2999999999883585
+          },
+          "overBudget": []
+        },
+        {
+          "seat": 3,
+          "textureInitCallbacks": 0,
+          "observedFighterInitializations": 0,
+          "dropped": 0,
+          "contactRender": {
+            "n": 13,
+            "median": 0.29999999998835847,
+            "p95": 1,
+            "max": 1
+          },
+          "otherRender": {
+            "n": 2251,
+            "median": 0.19999999995343387,
+            "p95": 0.29999999998835847,
+            "max": 1.1999999999825377
+          },
+          "contactPresent": {
+            "n": 13,
+            "median": 1.400000000023283,
+            "p95": 2.5,
+            "max": 2.5
+          },
+          "overBudget": []
+        }
+      ],
+      "profiles": []
+    },
+    "repeat": {
+      "source": "test-results-presentation-gap-2026-12-05/linux/combat-4p-86-repeat",
+      "passed": true,
+      "checks": 36,
+      "controls": {
+        "passed": true,
+        "total": 812,
+        "unaccepted": []
+      },
+      "terminal": {
+        "passed": true,
+        "expected": 8,
+        "completed": 8,
+        "failed": []
+      },
+      "visual": true,
+      "payloadVisual": true,
+      "convergence": {
+        "passed": true,
+        "tick": 16416,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "costs": [
+        {
+          "seat": 0,
+          "textureInitCallbacks": 0,
+          "observedFighterInitializations": 0,
+          "dropped": 0,
+          "contactRender": {
+            "n": 16,
+            "median": 0.30000000004656613,
+            "p95": 0.9000000000232831,
+            "max": 0.9000000000232831
+          },
+          "otherRender": {
+            "n": 2299,
+            "median": 0.1000000000349246,
+            "p95": 0.2999999999301508,
+            "max": 2.1000000000931323
+          },
+          "contactPresent": {
+            "n": 16,
+            "median": 1.5,
+            "p95": 2,
+            "max": 2
+          },
+          "overBudget": []
+        },
+        {
+          "seat": 1,
+          "textureInitCallbacks": 0,
+          "observedFighterInitializations": 0,
+          "dropped": 0,
+          "contactRender": {
+            "n": 14,
+            "median": 0.2999999999301508,
+            "p95": 0.5,
+            "max": 0.5
+          },
+          "otherRender": {
+            "n": 2234,
+            "median": 0.10000000009313226,
+            "p95": 0.29999999998835847,
+            "max": 1.3999999999650754
+          },
+          "contactPresent": {
+            "n": 14,
+            "median": 1.2999999999301508,
+            "p95": 1.400000000023283,
+            "max": 1.400000000023283
+          },
+          "overBudget": []
+        },
+        {
+          "seat": 2,
+          "textureInitCallbacks": 0,
+          "observedFighterInitializations": 0,
+          "dropped": 0,
+          "contactRender": {
+            "n": 16,
+            "median": 0.29999999998835847,
+            "p95": 1.099999999976717,
+            "max": 1.099999999976717
+          },
+          "otherRender": {
+            "n": 2246,
+            "median": 0.1000000000349246,
+            "p95": 0.2999999999301508,
+            "max": 2.5
+          },
+          "contactPresent": {
+            "n": 16,
+            "median": 1.400000000023283,
+            "p95": 1.900000000023283,
+            "max": 1.900000000023283
+          },
+          "overBudget": []
+        },
+        {
+          "seat": 3,
+          "textureInitCallbacks": 0,
+          "observedFighterInitializations": 0,
+          "dropped": 0,
+          "contactRender": {
+            "n": 14,
+            "median": 0.29999999998835847,
+            "p95": 0.5,
+            "max": 0.5
+          },
+          "otherRender": {
+            "n": 2216,
+            "median": 0.1000000000349246,
+            "p95": 0.29999999998835847,
+            "max": 1.6000000000349246
+          },
+          "contactPresent": {
+            "n": 14,
+            "median": 1.2999999999883585,
+            "p95": 1.8000000000465661,
+            "max": 1.8000000000465661
+          },
+          "overBudget": []
+        }
+      ],
+      "profiles": []
+    },
+    "terminal": [
+      {
+        "id": "r1-s0-heavy0-actor0",
+        "phase": "r1-s0-heavy0",
+        "seat": 0,
+        "entry": [
+          3,
+          2,
+          1
+        ],
+        "passed": true,
+        "missedStart": false
+      },
+      {
+        "id": "r1-s1-heavy0-actor1",
+        "phase": "r1-s1-heavy0",
+        "seat": 0,
+        "entry": [
+          3,
+          2,
+          1
+        ],
+        "passed": true,
+        "missedStart": false
+      },
+      {
+        "id": "r1-s0-heavy0-actor1",
+        "phase": "r1-s0-heavy0",
+        "seat": 1,
+        "entry": [
+          3,
+          2,
+          1
+        ],
+        "passed": true,
+        "missedStart": false
+      },
+      {
+        "id": "r1-s1-heavy0-actor0",
+        "phase": "r1-s1-heavy0",
+        "seat": 1,
+        "entry": [
+          3,
+          2,
+          1
+        ],
+        "passed": true,
+        "missedStart": false
+      },
+      {
+        "id": "r0-s2-heavy0-actor0",
+        "phase": "r0-s2-heavy0",
+        "seat": 2,
+        "entry": [
+          3,
+          2,
+          1
+        ],
+        "passed": true,
+        "missedStart": false
+      },
+      {
+        "id": "r0-s3-heavy0-actor1",
+        "phase": "r0-s3-heavy0",
+        "seat": 2,
+        "entry": [
+          3,
+          2,
+          1
+        ],
+        "passed": true,
+        "missedStart": false
+      },
+      {
+        "id": "r0-s2-heavy0-actor1",
+        "phase": "r0-s2-heavy0",
+        "seat": 3,
+        "entry": [
+          3,
+          2,
+          1
+        ],
+        "passed": true,
+        "missedStart": false
+      },
+      {
+        "id": "r0-s3-heavy0-actor0",
+        "phase": "r0-s3-heavy0",
+        "seat": 3,
+        "entry": [
+          3,
+          2,
+          1
+        ],
+        "passed": true,
+        "missedStart": false
+      },
+      {
+        "id": "r1-s0-heavy0-actor0",
+        "phase": "r1-s0-heavy0",
+        "seat": 0,
+        "entry": [
+          3,
+          2,
+          1
+        ],
+        "passed": true,
+        "missedStart": false
+      },
+      {
+        "id": "r1-s1-heavy0-actor1",
+        "phase": "r1-s1-heavy0",
+        "seat": 0,
+        "entry": [
+          3,
+          2,
+          1
+        ],
+        "passed": true,
+        "missedStart": false
+      },
+      {
+        "id": "r1-s0-heavy0-actor1",
+        "phase": "r1-s0-heavy0",
+        "seat": 1,
+        "entry": [
+          3,
+          2,
+          1
+        ],
+        "passed": true,
+        "missedStart": false
+      },
+      {
+        "id": "r1-s1-heavy0-actor0",
+        "phase": "r1-s1-heavy0",
+        "seat": 1,
+        "entry": [
+          3,
+          2,
+          1
+        ],
+        "passed": true,
+        "missedStart": false
+      },
+      {
+        "id": "r0-s2-heavy0-actor0",
+        "phase": "r0-s2-heavy0",
+        "seat": 2,
+        "entry": [
+          3,
+          2,
+          1
+        ],
+        "passed": true,
+        "missedStart": false
+      },
+      {
+        "id": "r0-s3-heavy0-actor1",
+        "phase": "r0-s3-heavy0",
+        "seat": 2,
+        "entry": [
+          3,
+          2,
+          1
+        ],
+        "passed": true,
+        "missedStart": false
+      },
+      {
+        "id": "r0-s2-heavy0-actor1",
+        "phase": "r0-s2-heavy0",
+        "seat": 3,
+        "entry": [
+          3,
+          2,
+          1
+        ],
+        "passed": true,
+        "missedStart": false
+      },
+      {
+        "id": "r0-s3-heavy0-actor0",
+        "phase": "r0-s3-heavy0",
+        "seat": 3,
+        "entry": [
+          3,
+          2,
+          1
+        ],
+        "passed": true,
+        "missedStart": false
+      }
+    ],
+    "startup": {
+      "passed": true,
+      "checks": 15,
+      "failed": [],
+      "convergence": {
+        "passed": true,
+        "tick": 1005
+      }
+    },
+    "graphics": {
+      "platform": "linux",
+      "node": "v24.22.2",
+      "kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "arch": "x64",
+      "cpuCount": 8,
+      "totalMemory": 16611385344,
+      "method": "Linux container, local headless Chrome; no WAN or display scanout",
+      "browser": "158.0.8127.107",
+      "graphics": {
+        "webgl2": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "maxTextureSize": 8192
+      },
+      "passed": true
+    },
+    "microbenchmark": {
+      "productionChanged": false,
+      "method": "Node microbenchmark of unchanged 24-tick delayed-input replay; clocks/server admission not exercised. All 25 retained checkpoints, outputs and original inputs hashed per fighter/facing. Timings exclude fingerprint work.",
+      "platform": "linux",
+      "node": "v24.22.2",
+      "checkpoint": {
+        "n": 20,
+        "median": 0.03475029600000016,
+        "p95": 0.04466223600000001,
+        "max": 0.04466223600000001
+      },
+      "query": {
+        "n": 20,
+        "median": 0.013583435999999892,
+        "p95": 0.01601803199999995,
+        "max": 0.01601803199999995
+      },
+      "replay": {
+        "n": 100,
+        "median": 4.175600999999972,
+        "p95": 6.994447000000008,
+        "max": 11.10587000000001
+      },
+      "proof": [
+        {
+          "fighter": "all-rounder",
+          "facing": -1,
+          "hash": "e7d455aec6079327c5ed46c3cc6229c434c73b567df9a995fea8f7ec079524c0"
+        },
+        {
+          "fighter": "all-rounder",
+          "facing": 1,
+          "hash": "b6605cb65e52b3380ccb480fcc5791643ab29604c5d1f789a4dc0b82a17c9be0"
+        },
+        {
+          "fighter": "abe-lincoln",
+          "facing": -1,
+          "hash": "3ef601416f7de75f443790395cdda9e38059225375d045f6725f070fef357dd0"
+        },
+        {
+          "fighter": "abe-lincoln",
+          "facing": 1,
+          "hash": "2caafb6326cf4ee613f26c5f67745b571bd3f249d6f147806f6123a1bfccb082"
+        },
+        {
+          "fighter": "swift",
+          "facing": -1,
+          "hash": "c7a109187f99bad954db1c0d4d20c06234129106d71a9f855cbf15fb38fbc313"
+        },
+        {
+          "fighter": "swift",
+          "facing": 1,
+          "hash": "e2adbfc90650bd3edce71f0fcaba623b0a785d925a54e5ec38f4e747fc77e38f"
+        },
+        {
+          "fighter": "moonshine",
+          "facing": -1,
+          "hash": "f14b7e6badaf6b1f07c47f6a984cc13a1dc45120594b10aabe1b3ae5f9b2622b"
+        },
+        {
+          "fighter": "moonshine",
+          "facing": 1,
+          "hash": "b5aa3a3846c804d861017930a06d7e5b1872681df8bfe7fd584fdd1a732805b3"
+        },
+        {
+          "fighter": "hulk-hoagie",
+          "facing": -1,
+          "hash": "8755812fdde2c5e86e8562bfeb91b1278f22fe342ea4c76ccda3d4c304b5a96d"
+        },
+        {
+          "fighter": "hulk-hoagie",
+          "facing": 1,
+          "hash": "be20bced06dc406c87fec77d9a57ebc779217dbc963e53f345082a7d44843213"
+        },
+        {
+          "fighter": "mr-wrong",
+          "facing": -1,
+          "hash": "a0d13b7a2c4405be9ee588952b591ee498d5dfd9658491ef7c29a1e92b3d7307"
+        },
+        {
+          "fighter": "mr-wrong",
+          "facing": 1,
+          "hash": "efe165cf3e7ce11900d0fd4a6e9d8ceb8e094caefd10ea0372f63bddc72cd20a"
+        },
+        {
+          "fighter": "loopy",
+          "facing": -1,
+          "hash": "9a35ed260784d4692f2d516a410178573507b13158369ec09c650ec958a647e1"
+        },
+        {
+          "fighter": "loopy",
+          "facing": 1,
+          "hash": "a2f0f99a649a09ad834475c716f8f3cd52339d05333df36159451dd6b4458e43"
+        },
+        {
+          "fighter": "mrs-tasselbottom",
+          "facing": -1,
+          "hash": "45871b25b1d769546831bcce32be733fd15fe5840795da026353a6cd88b1e770"
+        },
+        {
+          "fighter": "mrs-tasselbottom",
+          "facing": 1,
+          "hash": "a72f7987dfc4a11cf76574baf0c520f1f6427f5d12cc776eedbf6014295fe5d8"
+        },
+        {
+          "fighter": "zane-corvo",
+          "facing": -1,
+          "hash": "04706b48c20a5a6e69341f12292a90950e5eaa672e6016533a1fcfade53e14ac"
+        },
+        {
+          "fighter": "zane-corvo",
+          "facing": 1,
+          "hash": "2aa39bb2917c252683e1a1e5b06975c9345e0c1320f0b00dae0b33fe69046df6"
+        },
+        {
+          "fighter": "velvet-reply",
+          "facing": -1,
+          "hash": "f459a471426b7a25a751f9227d8a80d1ee4743a611d12dd7e1e6c38cae40813f"
+        },
+        {
+          "fighter": "velvet-reply",
+          "facing": 1,
+          "hash": "d3572c7da7b8f81c14f3d043e354b42fb8c01d0b1e74ba21dd774b44352dbcfd"
+        }
+      ],
+      "sourceHashes": {
+        "packages/engine/src/fsm/FSMController.ts": "2e9e0f4e73a0bf2c5ade2b10a3fb18e3825e0dff511b759fadb41c93747b2f06",
+        "packages/engine/src/simulation/GameEngine.ts": "aafd7f5b59c950b66899f7ab99e90d2297dc9ab7d8421e5f6e64a50de916a569",
+        "packages/engine/src/simulation/RollbackMatch.ts": "e29e47967385c345c208f6f538aa6a37b1f74a0ff26e66ef3f744c307b354e37",
+        "apps/client/src/network/CanonicalClientPilot.ts": "e2aca7d704e1bb52de8f70dab63b32e758de08463a21722eb52f446f5562143d"
+      }
+    },
+    "exactProofs": true
+  },
+  "candidateDiagnostic": {
+    "profiled": true,
+    "passed": true,
+    "windows": [
+      {
+        "seat": 0,
+        "action": "Jump",
+        "facing": 1,
+        "gap": 25.40000009536743,
+        "before": {
+          "kind": "present",
+          "time": 19213.89999985695,
+          "ms": 0.20000004768371582,
+          "contact": false,
+          "synchronous": false
+        },
+        "after": {
+          "kind": "present",
+          "time": 19239.299999952316,
+          "ms": 4.700000047683716,
+          "contact": false,
+          "synchronous": false
+        },
+        "absoluteUs": {
+          "lo": 1331834493044,
+          "hi": 1331834518444
+        },
+        "hot": [
+          {
+            "frame": {
+              "functionName": "(idle)",
+              "scriptId": "0",
+              "url": "",
+              "lineNumber": -1,
+              "columnNumber": -1
+            },
+            "ms": 11.781
+          },
+          {
+            "frame": {
+              "functionName": "(program)",
+              "scriptId": "0",
+              "url": "",
+              "lineNumber": -1,
+              "columnNumber": -1
+            },
+            "ms": 3.939999999999999
+          },
+          {
+            "frame": {
+              "functionName": "createCheckpoint",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:51100/roster-response.browser-Dy6XZGZS.mjs",
+              "lineNumber": 31217,
+              "columnNumber": 18
+            },
+            "ms": 3.018
+          },
+          {
+            "frame": {
+              "functionName": "Ds",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:51100/roster-response.browser-Dy6XZGZS.mjs",
+              "lineNumber": 30906,
+              "columnNumber": 11
+            },
+            "ms": 1.56
+          },
+          {
+            "frame": {
+              "functionName": "",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:51100/roster-response.browser-Dy6XZGZS.mjs",
+              "lineNumber": 33479,
+              "columnNumber": 113
+            },
+            "ms": 1.554
+          },
+          {
+            "frame": {
+              "functionName": "r",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:51100/roster-response.browser-Dy6XZGZS.mjs",
+              "lineNumber": 28071,
+              "columnNumber": 12
+            },
+            "ms": 1.516
+          },
+          {
+            "frame": {
+              "functionName": "withHitboxState",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:51100/roster-response.browser-Dy6XZGZS.mjs",
+              "lineNumber": 32189,
+              "columnNumber": 17
+            },
+            "ms": 1.05
+          },
+          {
+            "frame": {
+              "functionName": "tickGame",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:51100/roster-response.browser-Dy6XZGZS.mjs",
+              "lineNumber": 31103,
+              "columnNumber": 10
+            },
+            "ms": 0.482
+          },
+          {
+            "frame": {
+              "functionName": "",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:51100/roster-response.browser-Dy6XZGZS.mjs",
+              "lineNumber": 33455,
+              "columnNumber": 58
+            },
+            "ms": 0.462
+          }
+        ],
+        "timing": [
+          {
+            "kind": "render-tick",
+            "time": 19214.099999904633,
+            "begin": 19213.89999985695,
+            "cost": 0.20000004768371582,
+            "accumulator": 4.233333190282163,
+            "nextBefore": 582,
+            "serverAtBegin": 574,
+            "waitingBefore": false,
+            "after": 4.233333190282163,
+            "head": 581
+          },
+          {
+            "kind": "pacing",
+            "time": 19223.5,
+            "pendingIntent": false,
+            "ok": true,
+            "before": 582,
+            "after": 582,
+            "server": 575,
+            "head": 581,
+            "committed": 548,
+            "anchorAgeMs": 132.40000009536743,
+            "clockFresh": true,
+            "lead": 7
+          },
+          {
+            "kind": "poll",
+            "time": 19223.599999904633,
+            "pressed": 0,
+            "released": 0,
+            "held": 0
+          },
+          {
+            "kind": "prepare",
+            "time": 19224.200000047684,
+            "begin": 19223.599999904633,
+            "cost": 0.6000001430511475,
+            "before": 581,
+            "head": 582,
+            "tick": 582,
+            "pressed": 0,
+            "released": 0,
+            "phases": {
+              "submitMs": 0.09999990463256836,
+              "submitCalls": 1,
+              "reconcileMs": 0,
+              "reconcileCalls": 1,
+              "replayedTicks": 0,
+              "engineCheckpointMs": 0.09999990463256836,
+              "engineCheckpointCalls": 1,
+              "checkpointMs": 0.09999990463256836,
+              "checkpointCalls": 1,
+              "advanceMs": 0.2999999523162842,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "input-tick",
+            "time": 19224.200000047684,
+            "begin": 19223.5,
+            "cost": 0.7000000476837158,
+            "urgent": false,
+            "waiting": false,
+            "queued": 0
+          },
+          {
+            "kind": "authority",
+            "time": 19238.599999904633,
+            "begin": 19230.299999952316,
+            "cost": 8.299999952316284,
+            "head": 582
+          },
+          {
+            "kind": "render-tick",
+            "time": 19244,
+            "begin": 19239.299999952316,
+            "cost": 4.700000047683716,
+            "accumulator": 2.666666666666643,
+            "nextBefore": 583,
+            "serverAtBegin": 576,
+            "waitingBefore": false,
+            "after": 2.666666666666643,
+            "head": 582
+          }
+        ]
+      },
+      {
+        "seat": 0,
+        "action": "Attack",
+        "facing": 1,
+        "gap": 24.200000047683716,
+        "before": {
+          "kind": "present",
+          "time": 17546.5,
+          "ms": 0.5999999046325684,
+          "contact": false,
+          "synchronous": false
+        },
+        "after": {
+          "kind": "present",
+          "time": 17570.700000047684,
+          "ms": 3.0999999046325684,
+          "contact": false,
+          "synchronous": false
+        },
+        "absoluteUs": {
+          "lo": 1331832825644,
+          "hi": 1331832849844
+        },
+        "hot": [
+          {
+            "frame": {
+              "functionName": "(idle)",
+              "scriptId": "0",
+              "url": "",
+              "lineNumber": -1,
+              "columnNumber": -1
+            },
+            "ms": 11.218
+          },
+          {
+            "frame": {
+              "functionName": "structuredClone",
+              "scriptId": "0",
+              "url": "",
+              "lineNumber": -1,
+              "columnNumber": -1
+            },
+            "ms": 3.0389999999999997
+          },
+          {
+            "frame": {
+              "functionName": "(program)",
+              "scriptId": "0",
+              "url": "",
+              "lineNumber": -1,
+              "columnNumber": -1
+            },
+            "ms": 3.0119999999999987
+          },
+          {
+            "frame": {
+              "functionName": "Ds",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:51100/roster-response.browser-Dy6XZGZS.mjs",
+              "lineNumber": 30906,
+              "columnNumber": 11
+            },
+            "ms": 2.996
+          },
+          {
+            "frame": {
+              "functionName": "(garbage collector)",
+              "scriptId": "0",
+              "url": "",
+              "lineNumber": -1,
+              "columnNumber": -1
+            },
+            "ms": 1.535
+          },
+          {
+            "frame": {
+              "functionName": "Sr",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:51100/roster-response.browser-Dy6XZGZS.mjs",
+              "lineNumber": 30604,
+              "columnNumber": 11
+            },
+            "ms": 1.101
+          },
+          {
+            "frame": {
+              "functionName": "Kn",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:51100/roster-response.browser-Dy6XZGZS.mjs",
+              "lineNumber": 37483,
+              "columnNumber": 11
+            },
+            "ms": 0.975
+          },
+          {
+            "frame": {
+              "functionName": "",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:51100/roster-response.browser-Dy6XZGZS.mjs",
+              "lineNumber": 25685,
+              "columnNumber": 19
+            },
+            "ms": 0.335
+          }
+        ],
+        "timing": [
+          {
+            "kind": "pacing",
+            "time": 17542.39999985695,
+            "pendingIntent": true,
+            "ok": true,
+            "before": 481,
+            "after": 481,
+            "server": 474,
+            "head": 480,
+            "committed": 453,
+            "anchorAgeMs": 99.69999980926514,
+            "clockFresh": true,
+            "lead": 7
+          },
+          {
+            "kind": "pacing",
+            "time": 17542.39999985695,
+            "pendingIntent": true,
+            "ok": true,
+            "before": 481,
+            "after": 481,
+            "server": 474,
+            "head": 480,
+            "committed": 453,
+            "anchorAgeMs": 99.69999980926514,
+            "clockFresh": true,
+            "lead": 7
+          },
+          {
+            "kind": "poll",
+            "time": 17542.39999985695,
+            "pressed": 0,
+            "released": 16,
+            "held": 0
+          },
+          {
+            "kind": "prepare",
+            "time": 17543,
+            "begin": 17542.39999985695,
+            "cost": 0.6000001430511475,
+            "before": 480,
+            "head": 481,
+            "tick": 481,
+            "pressed": 0,
+            "released": 16,
+            "phases": {
+              "submitMs": 0,
+              "submitCalls": 1,
+              "reconcileMs": 0,
+              "reconcileCalls": 1,
+              "replayedTicks": 0,
+              "engineCheckpointMs": 0.09999990463256836,
+              "engineCheckpointCalls": 1,
+              "checkpointMs": 0.09999990463256836,
+              "checkpointCalls": 1,
+              "advanceMs": 0.20000004768371582,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "input-tick",
+            "time": 17543.099999904633,
+            "begin": 17542.39999985695,
+            "cost": 0.7000000476837158,
+            "urgent": true,
+            "waiting": false,
+            "queued": 0
+          },
+          {
+            "kind": "render-tick",
+            "time": 17547.099999904633,
+            "begin": 17546.5,
+            "cost": 0.5999999046325684,
+            "accumulator": 3.3333333333333144,
+            "nextBefore": 482,
+            "serverAtBegin": 474,
+            "waitingBefore": false,
+            "after": 3.3333333333333144,
+            "head": 481
+          },
+          {
+            "kind": "input-tick",
+            "time": 17548.099999904633,
+            "begin": 17548.099999904633,
+            "cost": 0,
+            "urgent": false,
+            "waiting": false,
+            "queued": 0
+          },
+          {
+            "kind": "pacing",
+            "time": 17559.700000047684,
+            "pendingIntent": false,
+            "ok": true,
+            "before": 482,
+            "after": 482,
+            "server": 475,
+            "head": 481,
+            "committed": 453,
+            "anchorAgeMs": 116.89999985694885,
+            "clockFresh": true,
+            "lead": 7
+          },
+          {
+            "kind": "poll",
+            "time": 17559.700000047684,
+            "pressed": 0,
+            "released": 0,
+            "held": 0
+          },
+          {
+            "kind": "input-tick",
+            "time": 17559.89999985695,
+            "begin": 17559.599999904633,
+            "cost": 0.2999999523162842,
+            "urgent": false,
+            "waiting": false,
+            "queued": 0
+          },
+          {
+            "kind": "prepare",
+            "time": 17563.39999985695,
+            "begin": 17559.700000047684,
+            "cost": 3.6999998092651367,
+            "before": 481,
+            "head": 482,
+            "tick": 482,
+            "pressed": 0,
+            "released": 0,
+            "phases": {
+              "submitMs": 0.10000014305114746,
+              "submitCalls": 1,
+              "engineCheckpointMs": 1.1999998092651367,
+              "engineCheckpointCalls": 23,
+              "checkpointMs": 1.5,
+              "checkpointCalls": 23,
+              "reconcileMs": 3.299999952316284,
+              "reconcileCalls": 1,
+              "replayedTicks": 21,
+              "advanceMs": 0.09999990463256836,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "authority",
+            "time": 17570.39999985695,
+            "begin": 17564,
+            "cost": 6.3999998569488525,
+            "head": 482
+          },
+          {
+            "kind": "render-tick",
+            "time": 17573.799999952316,
+            "begin": 17570.700000047684,
+            "cost": 3.0999999046325684,
+            "accumulator": 3.8666667143503624,
+            "nextBefore": 483,
+            "serverAtBegin": 475,
+            "waitingBefore": false,
+            "after": 3.8666667143503624,
+            "head": 482
+          }
+        ]
+      },
+      {
+        "seat": 2,
+        "action": "Attack",
+        "facing": 1,
+        "gap": 23.5,
+        "before": {
+          "kind": "present",
+          "time": 14309,
+          "ms": 0.2999999523162842,
+          "contact": false,
+          "synchronous": false
+        },
+        "after": {
+          "kind": "present",
+          "time": 14332.5,
+          "ms": 3.299999952316284,
+          "contact": false,
+          "synchronous": false
+        },
+        "absoluteUs": {
+          "lo": 1331832825728,
+          "hi": 1331832849228
+        },
+        "hot": [
+          {
+            "frame": {
+              "functionName": "(idle)",
+              "scriptId": "0",
+              "url": "",
+              "lineNumber": -1,
+              "columnNumber": -1
+            },
+            "ms": 11.911
+          },
+          {
+            "frame": {
+              "functionName": "(program)",
+              "scriptId": "0",
+              "url": "",
+              "lineNumber": -1,
+              "columnNumber": -1
+            },
+            "ms": 4.265
+          },
+          {
+            "frame": {
+              "functionName": "",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:51100/roster-response.browser-Dy6XZGZS.mjs",
+              "lineNumber": 28104,
+              "columnNumber": 173
+            },
+            "ms": 1.525
+          },
+          {
+            "frame": {
+              "functionName": "createCheckpoint",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:51100/roster-response.browser-Dy6XZGZS.mjs",
+              "lineNumber": 31217,
+              "columnNumber": 18
+            },
+            "ms": 1.521
+          },
+          {
+            "frame": {
+              "functionName": "(garbage collector)",
+              "scriptId": "0",
+              "url": "",
+              "lineNumber": -1,
+              "columnNumber": -1
+            },
+            "ms": 1.521
+          },
+          {
+            "frame": {
+              "functionName": "createCheckpoint",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:51100/roster-response.browser-Dy6XZGZS.mjs",
+              "lineNumber": 28753,
+              "columnNumber": 18
+            },
+            "ms": 1.503
+          },
+          {
+            "frame": {
+              "functionName": "structuredClone",
+              "scriptId": "0",
+              "url": "",
+              "lineNumber": -1,
+              "columnNumber": -1
+            },
+            "ms": 1.085
+          },
+          {
+            "frame": {
+              "functionName": "yx",
+              "scriptId": "5",
+              "url": "http://127.0.0.1:51100/roster-response.browser-Dy6XZGZS.mjs",
+              "lineNumber": 23746,
+              "columnNumber": 11
+            },
+            "ms": 0.222
+          }
+        ],
+        "timing": [
+          {
+            "kind": "pacing",
+            "time": 14304.899999856949,
+            "pendingIntent": true,
+            "ok": true,
+            "before": 484,
+            "after": 484,
+            "server": 477,
+            "head": 483,
+            "committed": 453,
+            "anchorAgeMs": 71.29999995231628,
+            "clockFresh": true,
+            "lead": 7
+          },
+          {
+            "kind": "pacing",
+            "time": 14304.899999856949,
+            "pendingIntent": true,
+            "ok": true,
+            "before": 484,
+            "after": 484,
+            "server": 477,
+            "head": 483,
+            "committed": 453,
+            "anchorAgeMs": 71.29999995231628,
+            "clockFresh": true,
+            "lead": 7
+          },
+          {
+            "kind": "poll",
+            "time": 14304.899999856949,
+            "pressed": 0,
+            "released": 16,
+            "held": 0
+          },
+          {
+            "kind": "prepare",
+            "time": 14305.5,
+            "begin": 14304.899999856949,
+            "cost": 0.6000001430511475,
+            "before": 483,
+            "head": 484,
+            "tick": 484,
+            "pressed": 0,
+            "released": 16,
+            "phases": {
+              "submitMs": 0,
+              "submitCalls": 1,
+              "reconcileMs": 0,
+              "reconcileCalls": 1,
+              "replayedTicks": 0,
+              "engineCheckpointMs": 0.09999990463256836,
+              "engineCheckpointCalls": 1,
+              "checkpointMs": 0.09999990463256836,
+              "checkpointCalls": 1,
+              "advanceMs": 0.2999999523162842,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "input-tick",
+            "time": 14305.5,
+            "begin": 14304.899999856949,
+            "cost": 0.6000001430511475,
+            "urgent": true,
+            "waiting": false,
+            "queued": 0
+          },
+          {
+            "kind": "render-tick",
+            "time": 14309.299999952316,
+            "begin": 14309,
+            "cost": 0.2999999523162842,
+            "accumulator": 5.099999904632554,
+            "nextBefore": 485,
+            "serverAtBegin": 477,
+            "waitingBefore": false,
+            "after": 5.099999904632554,
+            "head": 484
+          },
+          {
+            "kind": "input-tick",
+            "time": 14309.899999856949,
+            "begin": 14309.799999952316,
+            "cost": 0.09999990463256836,
+            "urgent": false,
+            "waiting": false,
+            "queued": 0
+          },
+          {
+            "kind": "pacing",
+            "time": 14322.200000047684,
+            "pendingIntent": false,
+            "ok": true,
+            "before": 485,
+            "after": 485,
+            "server": 478,
+            "head": 484,
+            "committed": 453,
+            "anchorAgeMs": 88.60000014305115,
+            "clockFresh": true,
+            "lead": 7
+          },
+          {
+            "kind": "poll",
+            "time": 14322.200000047684,
+            "pressed": 0,
+            "released": 0,
+            "held": 0
+          },
+          {
+            "kind": "input-tick",
+            "time": 14322.399999856949,
+            "begin": 14322.200000047684,
+            "cost": 0.19999980926513672,
+            "urgent": false,
+            "waiting": false,
+            "queued": 0
+          },
+          {
+            "kind": "prepare",
+            "time": 14326.200000047684,
+            "begin": 14322.200000047684,
+            "cost": 4,
+            "before": 484,
+            "head": 485,
+            "tick": 485,
+            "pressed": 0,
+            "released": 0,
+            "phases": {
+              "submitMs": 0,
+              "submitCalls": 1,
+              "engineCheckpointMs": 1,
+              "engineCheckpointCalls": 29,
+              "checkpointMs": 1.1000001430511475,
+              "checkpointCalls": 29,
+              "reconcileMs": 3.5999999046325684,
+              "reconcileCalls": 1,
+              "replayedTicks": 27,
+              "advanceMs": 0.10000014305114746,
+              "advanceCalls": 1
+            }
+          },
+          {
+            "kind": "authority",
+            "time": 14331.899999856949,
+            "begin": 14326.5,
+            "cost": 5.3999998569488525,
+            "head": 485
+          },
+          {
+            "kind": "render-tick",
+            "time": 14335.799999952316,
+            "begin": 14332.5,
+            "cost": 3.299999952316284,
+            "accumulator": 5.73333342870075,
+            "nextBefore": 486,
+            "serverAtBegin": 478,
+            "waitingBefore": false,
+            "after": 5.73333342870075,
+            "head": 485
+          }
+        ]
+      }
+    ],
+    "worstPreparation": {
+      "seat": 0,
+      "kind": "prepare",
+      "time": 23854.200000047684,
+      "begin": 23848,
+      "cost": 6.200000047683716,
+      "before": 858,
+      "head": 859,
+      "tick": 859,
+      "pressed": 0,
+      "released": 0,
+      "phases": {
+        "submitMs": 0,
+        "submitCalls": 1,
+        "engineCheckpointMs": 1.0999999046325684,
+        "engineCheckpointCalls": 24,
+        "checkpointMs": 1.299999713897705,
+        "checkpointCalls": 24,
+        "reconcileMs": 5.599999904632568,
+        "reconcileCalls": 1,
+        "replayedTicks": 22,
+        "advanceMs": 0.3000001907348633,
+        "advanceCalls": 1
+      }
+    },
+    "rawAnalysis": "test-results-presentation-gap-2026-12-05/after-profile-analysis.json"
+  },
+  "sourceAudit": {
+    "baselineFSMMatchesPriorQualification": true,
+    "restoreUnchanged": true,
+    "unexpectedChangedFSMMethods": [],
+    "changedQualifiedPaths": [
+      "packages/engine/src/fsm/FSMController.ts",
+      "packages/engine/src/fsm/FSMController.checkpoint.test.ts",
+      "scripts/bench/checkpoint-cost.cjs"
+    ],
+    "benchmarkMetadataOnly": true,
+    "baselineFSM": "ea38a6a0ecfaf77a6af17f005b5868f891cce77825872387fdf619ce49dc850b",
+    "candidateFSM": "2e9e0f4e73a0bf2c5ade2b10a3fb18e3825e0dff511b759fadb41c93747b2f06"
+  },
+  "phaseComparison": {
+    "profiled": true,
+    "method": "Existing nested phase timers; per-checkpoint averages for preparation blocks with at least ten checkpoint calls. Timing windows/replay lengths differ; not an unprofiled latency gate.",
+    "before": {
+      "maxPreparation": 7,
+      "checkpointMsPerCall": {
+        "n": 68,
+        "median": 0.08571428912026542,
+        "p95": 0.11428575288681757,
+        "max": 0.12105262906927812
+      },
+      "worstGap": 27.40000009536743
+    },
+    "candidate": {
+      "maxPreparation": 6.200000047683716,
+      "checkpointMsPerCall": {
+        "n": 81,
+        "median": 0.038888878292507596,
+        "p95": 0.06363636797124689,
+        "max": 0.07499998807907104
+      },
+      "worstGap": 25.40000009536743
+    }
+  },
+  "changedQualifiedPaths": [
+    "packages/engine/src/fsm/FSMController.ts",
+    "packages/engine/src/fsm/FSMController.checkpoint.test.ts",
+    "scripts/bench/checkpoint-cost.cjs"
+  ],
+  "strictTerminalCoverage": true,
+  "source": {
+    "nativeManifestSha256": "646d94a6dc4a530558828cf303f6ae5803dc793216a0c40997fd2ed240c0808b",
+    "linuxManifestSha256": "646d94a6dc4a530558828cf303f6ae5803dc793216a0c40997fd2ed240c0808b"
+  },
+  "limits": [
+    "The original 43.7 ms window lacks CPU/task profiling. The diagnostic replay did not reproduce that exact duration; its consecutive replay work is a confirmed headroom target, not unique retroactive attribution.",
+    "Profiling adds overhead; timing phases overlap and replay lengths vary. Keep diagnostic and uninstrumented qualification separate.",
+    "Single before/after model benchmark pair; compare exact history proofs before timing.",
+    "Native response coverage is nine rooms, not the full ten-fighter 2/3/4-player broader-seed matrix.",
+    "Long browser/OS stalls remain possible; no identity, deadline, history, hitlag, contact or strict gate was changed.",
+    "Production unchanged; no commit, push or deployment."
+  ],
+  "validation": {
+    "docs": {
+      "links": 1696,
+      "markdownFiles": 74,
+      "broken": 0
+    },
+    "runtimeSourceMismatches": [],
+    "newUtf8AndWhitespaceIssues": [],
+    "existingWhitespace": [
+      {
+        "path": "packages/engine/src/fsm/FSMController.ts",
+        "lines": [
+          235
+        ],
+        "unchangedFromBaseline": true
+      }
+    ],
+    "strictTerminalSequences": 24,
+    "checkedSustainedControls": 2438,
+    "allEngineHistoryProofsMatched": true
+  }
+}

@@ -13,12 +13,14 @@ describe('main renderer bootstrap', () => {
   });
 
   afterEach(() => {
+    window.history.replaceState(null, '', '/');
     vi.restoreAllMocks();
     document.body.innerHTML = '';
   });
 
   it('passes sprite mode and provider from preload into FighterRenderer constructor', async () => {
     vi.resetModules();
+    window.history.replaceState(null, '', '/?renderer=legacy');
 
     const textureProvider = {
       getTexture: vi.fn(),

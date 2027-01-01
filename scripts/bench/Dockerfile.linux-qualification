@@ -1,0 +1,16 @@
+ARG QUALIFICATION_BASE=node:24-slim
+FROM ${QUALIFICATION_BASE}
+RUN npm install -g pnpm@11.20.0
+ENV NODE_ENV=development SMASH_BACKEND_ONLY=0 SMASH_ENV_DIR=/qualification/empty-env SKIP_ASSETPACK=1
+WORKDIR /qualification
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
+COPY packages/shared/package.json ./packages/shared/
+COPY packages/engine/package.json ./packages/engine/
+COPY packages/gamepad-input/package.json ./packages/gamepad-input/
+COPY apps/client/package.json ./apps/client/
+COPY apps/server/package.json ./apps/server/
+RUN pnpm install --frozen-lockfile
+RUN pnpm exec playwright install --with-deps chrome chromium
+COPY . .
+RUN mkdir -p /qualification/empty-env
+CMD ["sleep", "infinity"]

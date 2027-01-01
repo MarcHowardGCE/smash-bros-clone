@@ -449,3 +449,60 @@ describe('LocalMatch ITickController.observe() wiring', () => {
     match.cleanup();
   });
 });
+
+it('publishes the final local score only once even with several ticks of accumulated time', () => {
+  const players = ['local-p1','local-p2'].map((playerId,slotIndex) => ({
+    playerId, slotIndex, setTick: vi.fn(), pollInput: () => null, destroy: vi.fn(),
+  }));
+  const match = new LocalMatch(players);
+  const final = vi.fn();
+  match.onSnapshot = snapshot => { if (snapshot.matchPhase === 'result') final(); };
+  match['engine'].forfeitPlayer('local-p2');
+  match['lastTime'] = 100;
+  match['loop'](200);
+  expect(final).toHaveBeenCalledOnce();
+  match.cleanup();
+});
+
+describe('local display cadence', () => {
+  function display() {
+    const match = new LocalMatch(['local-p1','local-p2'].map((playerId,slotIndex) => ({
+      playerId, slotIndex, setTick: vi.fn(), pollInput: () => null, destroy: vi.fn(),
+    })));
+    // Drive the same rAF callback without scheduling a second clock in jsdom.
+    vi.stubGlobal('requestAnimationFrame', () => 0);
+    return match;
+  }
+  afterEach(() => { vi.unstubAllGlobals(); });
+
+  it.each([0, 16.65])('does not alternate skipped and doubled updates near %f ms of carry', carry => {
+    const match = display();
+    match['accumulator'] = carry;
+    for (let frame = 1; frame <= 60; frame++) {
+      match['loop'](Math.round(frame * 1000 / 60 * 10) / 10);
+      expect(match.practiceTick).toBe(frame);
+    }
+    expect(match['accumulator']).toBeCloseTo(carry, 6);
+    match.cleanup();
+  });
+
+  it.each([0.25, 0.5])('respects Dojo playback at %fx', speed => {
+    const match = display();
+    match['playbackSpeed'] = speed;
+    for (let i = 1; i <= 60; i++) match['loop'](i * 16.7);
+    expect(match.practiceTick).toBe(60 * speed);
+    match.cleanup();
+  });
+
+  it('keeps real drift and catches up after a slow frame without speeding up 120 Hz', () => {
+    const match = display();
+    for (let i = 1; i <= 100; i++) match['loop'](i * 16.8);
+    expect(match.practiceTick).toBe(100);
+    match['loop'](1740);
+    expect(match.practiceTick).toBe(104);
+    for (let i = 1; i <= 120; i++) match['loop'](1740 + i * 1000 / 120);
+    expect(match.practiceTick).toBe(164);
+    expect(match['accumulator']).toBeCloseTo(2740 - 164 * 1000 / 60, 6);
+    match.cleanup();
+  });
+});

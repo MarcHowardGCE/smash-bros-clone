@@ -1,0 +1,1194 @@
+{
+  "date": "2026-12-03",
+  "productionChanged": false,
+  "serverLateTicks": 12,
+  "runtimeChange": "CanonicalClientPilot remains negotiating until a locally correlated ready-room probe establishes the clock. No issued command is changed. No keyboard, engine, transport-policy or production-default change.",
+  "clientTests": {
+    "passed": 1701,
+    "files": 105,
+    "newStartupTests": 4,
+    "buildPassed": true,
+    "committedArtwork": true
+  },
+  "fullMatrix": {
+    "path": "test-results-barrier-full-roster-2026-12-03/report.json",
+    "passed": true,
+    "cases": 60,
+    "samples": 1360,
+    "matchedCells": 240,
+    "missingCells": 0,
+    "browserErrors": 0,
+    "orderingViolations": 0,
+    "unrecoveredMeasuredEdges": 0,
+    "convergences": 48,
+    "groups": [
+      {
+        "mode": "local",
+        "action": "Move",
+        "n": 68,
+        "median": 7.099999904632568,
+        "p95": 13.599999904632568,
+        "max": 14.5
+      },
+      {
+        "mode": "local",
+        "action": "Attack",
+        "n": 68,
+        "median": 8.5,
+        "p95": 16.600000143051147,
+        "max": 16.700000047683716
+      },
+      {
+        "mode": "local",
+        "action": "Shield",
+        "n": 68,
+        "median": 9.400000095367432,
+        "p95": 17.09999990463257,
+        "max": 17.40000009536743
+      },
+      {
+        "mode": "local",
+        "action": "Jump",
+        "n": 68,
+        "median": 9.400000095367432,
+        "p95": 16.700000047683716,
+        "max": 26.59999990463257
+      },
+      {
+        "mode": "online",
+        "action": "Move",
+        "n": 272,
+        "median": 8.399999856948853,
+        "p95": 16.5,
+        "max": 28.5
+      },
+      {
+        "mode": "online",
+        "action": "Attack",
+        "n": 272,
+        "median": 10,
+        "p95": 16,
+        "max": 28.799999952316284
+      },
+      {
+        "mode": "online",
+        "action": "Shield",
+        "n": 272,
+        "median": 8.700000047683716,
+        "p95": 16.399999856948853,
+        "max": 27
+      },
+      {
+        "mode": "online",
+        "action": "Jump",
+        "n": 272,
+        "median": 8.400000095367432,
+        "p95": 16.90000009536743,
+        "max": 29.59999990463257
+      }
+    ],
+    "outliersOver50ms": []
+  },
+  "slowSeat": {
+    "path": "test-results-barrier-slow-seat-2026-12-03/report.json",
+    "passed": true,
+    "cases": 3,
+    "onlineSamples": 96,
+    "matchedCells": 80,
+    "convergences": 3,
+    "reusedLocalBaseline": true
+  },
+  "startup": {
+    "passed": true,
+    "cases": [
+      {
+        "name": "online-84-2p-0",
+        "roomPassed": true,
+        "convergence": {
+          "passed": true,
+          "tick": 178
+        },
+        "views": [
+          {
+            "seat": 0,
+            "character": "all-rounder",
+            "action": "Move",
+            "code": "ArrowRight",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "clockEstimate": 23,
+            "keyDelayMs": 0.5,
+            "responseMs": 21.300000190734863,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 1,
+            "character": "abe-lincoln",
+            "action": "Jump",
+            "code": "Space",
+            "firstState": "IDLE",
+            "grounded": true,
+            "clockEstimate": 11,
+            "keyDelayMs": 0.2999999523162842,
+            "responseMs": 14.599999904632568,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "online-86-2p-8",
+        "roomPassed": true,
+        "convergence": {
+          "passed": true,
+          "tick": 168
+        },
+        "views": [
+          {
+            "seat": 0,
+            "character": "zane-corvo",
+            "action": "Attack",
+            "code": "KeyZ",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "clockEstimate": 13,
+            "keyDelayMs": 0.40000009536743164,
+            "responseMs": 20,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 1,
+            "character": "velvet-reply",
+            "action": "Shield",
+            "code": "ShiftLeft",
+            "firstState": "IDLE",
+            "grounded": true,
+            "clockEstimate": 11,
+            "keyDelayMs": 0.39999985694885254,
+            "responseMs": 14.5,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "online-84-3p-3",
+        "roomPassed": true,
+        "convergence": {
+          "passed": true,
+          "tick": 175
+        },
+        "views": [
+          {
+            "seat": 0,
+            "character": "moonshine",
+            "action": "Shield",
+            "code": "ShiftLeft",
+            "firstState": "IDLE",
+            "grounded": true,
+            "clockEstimate": 23,
+            "keyDelayMs": 0.5,
+            "responseMs": 12.599999904632568,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 1,
+            "character": "hulk-hoagie",
+            "action": "Jump",
+            "code": "Space",
+            "firstState": "IDLE",
+            "grounded": true,
+            "clockEstimate": 11,
+            "keyDelayMs": 0.40000009536743164,
+            "responseMs": 30.700000047683716,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 2,
+            "character": "mr-wrong",
+            "action": "Move",
+            "code": "ArrowLeft",
+            "firstState": "IDLE",
+            "grounded": true,
+            "clockEstimate": 18,
+            "keyDelayMs": 0.40000009536743164,
+            "responseMs": 13.099999904632568,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "online-86-3p-6",
+        "roomPassed": true,
+        "convergence": {
+          "passed": true,
+          "tick": 171
+        },
+        "views": [
+          {
+            "seat": 0,
+            "character": "loopy",
+            "action": "Attack",
+            "code": "KeyZ",
+            "firstState": "IDLE",
+            "grounded": true,
+            "clockEstimate": 11,
+            "keyDelayMs": 0.5,
+            "responseMs": 31.300000190734863,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 1,
+            "character": "mrs-tasselbottom",
+            "action": "Move",
+            "code": "ArrowLeft",
+            "firstState": "IDLE",
+            "grounded": true,
+            "clockEstimate": 9,
+            "keyDelayMs": 0.5,
+            "responseMs": 12.5,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 2,
+            "character": "zane-corvo",
+            "action": "Shield",
+            "code": "ShiftLeft",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "clockEstimate": 14,
+            "keyDelayMs": 0.40000009536743164,
+            "responseMs": 21.399999856948853,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "online-84-4p-0",
+        "roomPassed": true,
+        "convergence": {
+          "passed": true,
+          "tick": 181
+        },
+        "views": [
+          {
+            "seat": 0,
+            "character": "all-rounder",
+            "action": "Jump",
+            "code": "Space",
+            "firstState": "IDLE",
+            "grounded": true,
+            "clockEstimate": 26,
+            "keyDelayMs": 0.5,
+            "responseMs": 27.09999990463257,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 1,
+            "character": "abe-lincoln",
+            "action": "Move",
+            "code": "ArrowLeft",
+            "firstState": "IDLE",
+            "grounded": true,
+            "clockEstimate": 10,
+            "keyDelayMs": 0.5,
+            "responseMs": 12.299999952316284,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 2,
+            "character": "swift",
+            "action": "Attack",
+            "code": "KeyZ",
+            "firstState": "AIRBORNE",
+            "grounded": true,
+            "clockEstimate": 19,
+            "keyDelayMs": 0.40000009536743164,
+            "responseMs": 11.5,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 3,
+            "character": "moonshine",
+            "action": "Shield",
+            "code": "ShiftLeft",
+            "firstState": "IDLE",
+            "grounded": true,
+            "clockEstimate": 11,
+            "keyDelayMs": 0.40000009536743164,
+            "responseMs": 27.799999952316284,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "online-86-4p-4",
+        "roomPassed": true,
+        "convergence": {
+          "passed": true,
+          "tick": 171
+        },
+        "views": [
+          {
+            "seat": 0,
+            "character": "hulk-hoagie",
+            "action": "Shield",
+            "code": "ShiftLeft",
+            "firstState": "IDLE",
+            "grounded": true,
+            "clockEstimate": 11,
+            "keyDelayMs": 0.5,
+            "responseMs": 12.400000095367432,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 1,
+            "character": "mr-wrong",
+            "action": "Jump",
+            "code": "Space",
+            "firstState": "IDLE",
+            "grounded": true,
+            "clockEstimate": 11,
+            "keyDelayMs": 0.5,
+            "responseMs": 11.899999856948853,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 2,
+            "character": "loopy",
+            "action": "Move",
+            "code": "ArrowLeft",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "clockEstimate": 14,
+            "keyDelayMs": 0.5,
+            "responseMs": 12.599999904632568,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 3,
+            "character": "mrs-tasselbottom",
+            "action": "Attack",
+            "code": "KeyZ",
+            "firstState": "IDLE",
+            "grounded": true,
+            "clockEstimate": 8,
+            "keyDelayMs": 0.39999985694885254,
+            "responseMs": 12.700000047683716,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "online-17-4p-8",
+        "roomPassed": true,
+        "convergence": {
+          "passed": true,
+          "tick": 169
+        },
+        "views": [
+          {
+            "seat": 0,
+            "character": "zane-corvo",
+            "action": "Move",
+            "code": "ArrowRight",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "clockEstimate": 8,
+            "keyDelayMs": 0.5,
+            "responseMs": 13.099999904632568,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 1,
+            "character": "velvet-reply",
+            "action": "Attack",
+            "code": "KeyZ",
+            "firstState": "IDLE",
+            "grounded": true,
+            "clockEstimate": 14,
+            "keyDelayMs": 0.5,
+            "responseMs": 17.59999990463257,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 2,
+            "character": "all-rounder",
+            "action": "Shield",
+            "code": "ShiftLeft",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "clockEstimate": 10,
+            "keyDelayMs": 0.5,
+            "responseMs": 10.099999904632568,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 3,
+            "character": "abe-lincoln",
+            "action": "Jump",
+            "code": "Space",
+            "firstState": "IDLE",
+            "grounded": true,
+            "clockEstimate": 9,
+            "keyDelayMs": 0.39999985694885254,
+            "responseMs": 11,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "online-83-4p-0",
+        "roomPassed": true,
+        "convergence": {
+          "passed": true,
+          "tick": 173
+        },
+        "views": [
+          {
+            "seat": 0,
+            "character": "all-rounder",
+            "action": "Attack",
+            "code": "KeyZ",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "clockEstimate": 9,
+            "keyDelayMs": 0.5,
+            "responseMs": 21,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 1,
+            "character": "abe-lincoln",
+            "action": "Shield",
+            "code": "ShiftLeft",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "clockEstimate": 11,
+            "keyDelayMs": 0.7000000476837158,
+            "responseMs": 21,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 2,
+            "character": "swift",
+            "action": "Jump",
+            "code": "Space",
+            "firstState": "AIRBORNE",
+            "grounded": false,
+            "clockEstimate": 13,
+            "keyDelayMs": 0.5,
+            "responseMs": 6.299999952316284,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          },
+          {
+            "seat": 3,
+            "character": "moonshine",
+            "action": "Move",
+            "code": "ArrowLeft",
+            "firstState": "IDLE",
+            "grounded": true,
+            "clockEstimate": 20,
+            "keyDelayMs": 0.40000009536743164,
+            "responseMs": 11.900000095367432,
+            "functionalPassed": true,
+            "responseOver50ms": false,
+            "lost": [],
+            "lostReceipts": [],
+            "presses": 1,
+            "releases": 1
+          }
+        ],
+        "passed": true
+      }
+    ],
+    "controls": 26,
+    "failed": [],
+    "latencyFlags": [],
+    "expectedCases": 8,
+    "errors": [],
+    "rawReports": [
+      "test-results-startup-barrier-2026-12-03/2p-84-0/report.json",
+      "test-results-startup-barrier-2026-12-03/2p-86-8/report.json",
+      "test-results-startup-barrier-2026-12-03/3p-84-3/report.json",
+      "test-results-startup-barrier-2026-12-03/3p-86-6/report.json",
+      "test-results-startup-barrier-2026-12-03/4p-17-8/report.json",
+      "test-results-startup-barrier-2026-12-03/4p-83-0/report.json",
+      "test-results-startup-barrier-2026-12-03/4p-84-0/report.json",
+      "test-results-startup-barrier-2026-12-03/4p-86-4/report.json"
+    ],
+    "timing": [
+      {
+        "seat": 0,
+        "characters": [
+          "all-rounder",
+          "abe-lincoln"
+        ],
+        "action": "Move",
+        "initialState": "AIRBORNE",
+        "keyToPollMs": 15.89990234375,
+        "probeQueueToFirstCanonicalFrameMs": 323
+      },
+      {
+        "seat": 1,
+        "characters": [
+          "all-rounder",
+          "abe-lincoln"
+        ],
+        "action": "Jump",
+        "initialState": "IDLE",
+        "keyToPollMs": 13.300048828125,
+        "probeQueueToFirstCanonicalFrameMs": 257.699951171875
+      },
+      {
+        "seat": 0,
+        "characters": [
+          "zane-corvo",
+          "velvet-reply"
+        ],
+        "action": "Attack",
+        "initialState": "AIRBORNE",
+        "keyToPollMs": 16,
+        "probeQueueToFirstCanonicalFrameMs": 210.10009765625
+      },
+      {
+        "seat": 1,
+        "characters": [
+          "zane-corvo",
+          "velvet-reply"
+        ],
+        "action": "Shield",
+        "initialState": "IDLE",
+        "keyToPollMs": 13,
+        "probeQueueToFirstCanonicalFrameMs": 206.800048828125
+      },
+      {
+        "seat": 0,
+        "characters": [
+          "moonshine",
+          "hulk-hoagie",
+          "mr-wrong"
+        ],
+        "action": "Shield",
+        "initialState": "IDLE",
+        "keyToPollMs": 11,
+        "probeQueueToFirstCanonicalFrameMs": 293
+      },
+      {
+        "seat": 1,
+        "characters": [
+          "moonshine",
+          "hulk-hoagie",
+          "mr-wrong"
+        ],
+        "action": "Jump",
+        "initialState": "IDLE",
+        "keyToPollMs": 29,
+        "probeQueueToFirstCanonicalFrameMs": 275.199951171875
+      },
+      {
+        "seat": 2,
+        "characters": [
+          "moonshine",
+          "hulk-hoagie",
+          "mr-wrong"
+        ],
+        "action": "Move",
+        "initialState": "IDLE",
+        "keyToPollMs": 11.5,
+        "probeQueueToFirstCanonicalFrameMs": 273.60009765625
+      },
+      {
+        "seat": 0,
+        "characters": [
+          "loopy",
+          "mrs-tasselbottom",
+          "zane-corvo"
+        ],
+        "action": "Attack",
+        "initialState": "IDLE",
+        "keyToPollMs": 28.60009765625,
+        "probeQueueToFirstCanonicalFrameMs": 238.800048828125
+      },
+      {
+        "seat": 1,
+        "characters": [
+          "loopy",
+          "mrs-tasselbottom",
+          "zane-corvo"
+        ],
+        "action": "Move",
+        "initialState": "IDLE",
+        "keyToPollMs": 11.400146484375,
+        "probeQueueToFirstCanonicalFrameMs": 189.89990234375
+      },
+      {
+        "seat": 2,
+        "characters": [
+          "loopy",
+          "mrs-tasselbottom",
+          "zane-corvo"
+        ],
+        "action": "Shield",
+        "initialState": "AIRBORNE",
+        "keyToPollMs": 15.89990234375,
+        "probeQueueToFirstCanonicalFrameMs": 173.099853515625
+      },
+      {
+        "seat": 0,
+        "characters": [
+          "zane-corvo",
+          "velvet-reply",
+          "all-rounder",
+          "abe-lincoln"
+        ],
+        "action": "Move",
+        "initialState": "AIRBORNE",
+        "keyToPollMs": 11.5,
+        "probeQueueToFirstCanonicalFrameMs": 190.60009765625
+      },
+      {
+        "seat": 1,
+        "characters": [
+          "zane-corvo",
+          "velvet-reply",
+          "all-rounder",
+          "abe-lincoln"
+        ],
+        "action": "Attack",
+        "initialState": "IDLE",
+        "keyToPollMs": 14.60009765625,
+        "probeQueueToFirstCanonicalFrameMs": 186.60009765625
+      },
+      {
+        "seat": 2,
+        "characters": [
+          "zane-corvo",
+          "velvet-reply",
+          "all-rounder",
+          "abe-lincoln"
+        ],
+        "action": "Shield",
+        "initialState": "AIRBORNE",
+        "keyToPollMs": 8.199951171875,
+        "probeQueueToFirstCanonicalFrameMs": 176.599853515625
+      },
+      {
+        "seat": 3,
+        "characters": [
+          "zane-corvo",
+          "velvet-reply",
+          "all-rounder",
+          "abe-lincoln"
+        ],
+        "action": "Jump",
+        "initialState": "IDLE",
+        "keyToPollMs": 9.400146484375,
+        "probeQueueToFirstCanonicalFrameMs": 175.60009765625
+      },
+      {
+        "seat": 0,
+        "characters": [
+          "all-rounder",
+          "abe-lincoln",
+          "swift",
+          "moonshine"
+        ],
+        "action": "Attack",
+        "initialState": "AIRBORNE",
+        "keyToPollMs": 15.800048828125,
+        "probeQueueToFirstCanonicalFrameMs": 253.5
+      },
+      {
+        "seat": 1,
+        "characters": [
+          "all-rounder",
+          "abe-lincoln",
+          "swift",
+          "moonshine"
+        ],
+        "action": "Shield",
+        "initialState": "AIRBORNE",
+        "keyToPollMs": 15.300048828125,
+        "probeQueueToFirstCanonicalFrameMs": 222.800048828125
+      },
+      {
+        "seat": 2,
+        "characters": [
+          "all-rounder",
+          "abe-lincoln",
+          "swift",
+          "moonshine"
+        ],
+        "action": "Jump",
+        "initialState": "AIRBORNE",
+        "keyToPollMs": 4.7001953125,
+        "probeQueueToFirstCanonicalFrameMs": 220.2998046875
+      },
+      {
+        "seat": 3,
+        "characters": [
+          "all-rounder",
+          "abe-lincoln",
+          "swift",
+          "moonshine"
+        ],
+        "action": "Move",
+        "initialState": "IDLE",
+        "keyToPollMs": 10.300048828125,
+        "probeQueueToFirstCanonicalFrameMs": 276.10009765625
+      },
+      {
+        "seat": 0,
+        "characters": [
+          "all-rounder",
+          "abe-lincoln",
+          "swift",
+          "moonshine"
+        ],
+        "action": "Jump",
+        "initialState": "IDLE",
+        "keyToPollMs": 25.10009765625,
+        "probeQueueToFirstCanonicalFrameMs": 378.60009765625
+      },
+      {
+        "seat": 1,
+        "characters": [
+          "all-rounder",
+          "abe-lincoln",
+          "swift",
+          "moonshine"
+        ],
+        "action": "Move",
+        "initialState": "IDLE",
+        "keyToPollMs": 10.7998046875,
+        "probeQueueToFirstCanonicalFrameMs": 259.2001953125
+      },
+      {
+        "seat": 2,
+        "characters": [
+          "all-rounder",
+          "abe-lincoln",
+          "swift",
+          "moonshine"
+        ],
+        "action": "Attack",
+        "initialState": "AIRBORNE",
+        "keyToPollMs": 10,
+        "probeQueueToFirstCanonicalFrameMs": 260.60009765625
+      },
+      {
+        "seat": 3,
+        "characters": [
+          "all-rounder",
+          "abe-lincoln",
+          "swift",
+          "moonshine"
+        ],
+        "action": "Shield",
+        "initialState": "IDLE",
+        "keyToPollMs": 26.099853515625,
+        "probeQueueToFirstCanonicalFrameMs": 208.599853515625
+      },
+      {
+        "seat": 0,
+        "characters": [
+          "hulk-hoagie",
+          "mr-wrong",
+          "loopy",
+          "mrs-tasselbottom"
+        ],
+        "action": "Shield",
+        "initialState": "IDLE",
+        "keyToPollMs": 10.39990234375,
+        "probeQueueToFirstCanonicalFrameMs": 205.39990234375
+      },
+      {
+        "seat": 1,
+        "characters": [
+          "hulk-hoagie",
+          "mr-wrong",
+          "loopy",
+          "mrs-tasselbottom"
+        ],
+        "action": "Jump",
+        "initialState": "IDLE",
+        "keyToPollMs": 10.10009765625,
+        "probeQueueToFirstCanonicalFrameMs": 209.699951171875
+      },
+      {
+        "seat": 2,
+        "characters": [
+          "hulk-hoagie",
+          "mr-wrong",
+          "loopy",
+          "mrs-tasselbottom"
+        ],
+        "action": "Move",
+        "initialState": "AIRBORNE",
+        "keyToPollMs": 11.199951171875,
+        "probeQueueToFirstCanonicalFrameMs": 245.400146484375
+      },
+      {
+        "seat": 3,
+        "characters": [
+          "hulk-hoagie",
+          "mr-wrong",
+          "loopy",
+          "mrs-tasselbottom"
+        ],
+        "action": "Attack",
+        "initialState": "IDLE",
+        "keyToPollMs": 10.900146484375,
+        "probeQueueToFirstCanonicalFrameMs": 210.10009765625
+      }
+    ],
+    "maxResponseMs": 31.300000190734863,
+    "scope": "First calibrated canonical frame, not a keypress during negotiation or a full-main Go/entry test.26 controls across8 fresh rooms represent all ten fighters; not every fighter/action/facing combination.",
+    "missingArt": 0,
+    "resyncs": 0,
+    "hardRecoveries": 0
+  },
+  "traces": [
+    {
+      "path": "test-results-startup-barrier-jump-trace-a-2026-12-03/report.json",
+      "passed": true,
+      "browserErrors": 0,
+      "cases": [
+        {
+          "name": "online-211-4p-0",
+          "passed": true,
+          "convergence": {
+            "passed": true,
+            "tick": 944
+          },
+          "unrecoveredEdges": [],
+          "jumps": [
+            {
+              "seat": 0,
+              "facing": 1,
+              "responseMs": 11.799999952316284,
+              "takeoffMs": 61.89999985694885,
+              "firstControlMs": 11.799999952316284,
+              "renderMs": 0.2999999523162842,
+              "frameGap": 17.5,
+              "longTasks": []
+            },
+            {
+              "seat": 0,
+              "facing": -1,
+              "responseMs": 7.800000190734863,
+              "takeoffMs": 57.700000047683716,
+              "firstControlMs": 7.800000190734863,
+              "renderMs": 0.3000001907348633,
+              "frameGap": 22,
+              "longTasks": []
+            },
+            {
+              "seat": 1,
+              "facing": 1,
+              "responseMs": 11.900000095367432,
+              "takeoffMs": 67,
+              "firstControlMs": 11.900000095367432,
+              "renderMs": 0.2999999523162842,
+              "frameGap": 17.700000047683716,
+              "longTasks": []
+            },
+            {
+              "seat": 1,
+              "facing": -1,
+              "responseMs": 6.5,
+              "takeoffMs": 52.60000014305115,
+              "firstControlMs": 6.5,
+              "renderMs": 0.2999999523162842,
+              "frameGap": 16.59999990463257,
+              "longTasks": []
+            },
+            {
+              "seat": 2,
+              "facing": 1,
+              "responseMs": 11.399999856948853,
+              "takeoffMs": 66.09999990463257,
+              "firstControlMs": 11.399999856948853,
+              "renderMs": 0.2999999523162842,
+              "frameGap": 17.299999952316284,
+              "longTasks": []
+            },
+            {
+              "seat": 2,
+              "facing": -1,
+              "responseMs": 2.5,
+              "takeoffMs": 59.799999952316284,
+              "firstControlMs": 2.5,
+              "renderMs": 0.2999999523162842,
+              "frameGap": 17,
+              "longTasks": []
+            },
+            {
+              "seat": 3,
+              "facing": 1,
+              "responseMs": 11.299999952316284,
+              "takeoffMs": 66.29999995231628,
+              "firstControlMs": 11.299999952316284,
+              "renderMs": 0.2999999523162842,
+              "frameGap": 16.699999809265137,
+              "longTasks": []
+            },
+            {
+              "seat": 3,
+              "facing": -1,
+              "responseMs": 8.399999856948853,
+              "takeoffMs": 56.89999985694885,
+              "firstControlMs": 8.399999856948853,
+              "renderMs": 0.19999980926513672,
+              "frameGap": 22.799999952316284,
+              "longTasks": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "test-results-barrier-jump-trace-b-2026-12-03/report.json",
+      "passed": true,
+      "browserErrors": 0,
+      "cases": [
+        {
+          "name": "online-211-4p-0",
+          "passed": true,
+          "convergence": {
+            "passed": true,
+            "tick": 938
+          },
+          "unrecoveredEdges": [],
+          "jumps": [
+            {
+              "seat": 0,
+              "facing": 1,
+              "responseMs": 14.5,
+              "takeoffMs": 65.19999980926514,
+              "firstControlMs": 14.5,
+              "renderMs": 0.3000001907348633,
+              "frameGap": 17.100000143051147,
+              "longTasks": []
+            },
+            {
+              "seat": 0,
+              "facing": -1,
+              "responseMs": 14.200000047683716,
+              "takeoffMs": 69.39999985694885,
+              "firstControlMs": 14.200000047683716,
+              "renderMs": 0.40000009536743164,
+              "frameGap": 14.300000190734863,
+              "longTasks": []
+            },
+            {
+              "seat": 1,
+              "facing": 1,
+              "responseMs": 10.5,
+              "takeoffMs": 64.90000009536743,
+              "firstControlMs": 10.5,
+              "renderMs": 0.2999999523162842,
+              "frameGap": 16.899999856948853,
+              "longTasks": []
+            },
+            {
+              "seat": 1,
+              "facing": -1,
+              "responseMs": 13.700000047683716,
+              "takeoffMs": 63.200000047683716,
+              "firstControlMs": 13.700000047683716,
+              "renderMs": 0.6000001430511475,
+              "frameGap": 13.900000095367432,
+              "longTasks": []
+            },
+            {
+              "seat": 2,
+              "facing": 1,
+              "responseMs": 11,
+              "takeoffMs": 65.39999985694885,
+              "firstControlMs": 11,
+              "renderMs": 0.40000009536743164,
+              "frameGap": 17.600000143051147,
+              "longTasks": []
+            },
+            {
+              "seat": 2,
+              "facing": -1,
+              "responseMs": 12.200000047683716,
+              "takeoffMs": 62.40000009536743,
+              "firstControlMs": 12.200000047683716,
+              "renderMs": 0.20000004768371582,
+              "frameGap": 12.299999952316284,
+              "longTasks": []
+            },
+            {
+              "seat": 3,
+              "facing": 1,
+              "responseMs": 14.599999904632568,
+              "takeoffMs": 65.39999985694885,
+              "firstControlMs": 14.599999904632568,
+              "renderMs": 0.20000004768371582,
+              "frameGap": 17.200000047683716,
+              "longTasks": []
+            },
+            {
+              "seat": 3,
+              "facing": -1,
+              "responseMs": 14.299999952316284,
+              "takeoffMs": 68.59999990463257,
+              "firstControlMs": 14.299999952316284,
+              "renderMs": 0.20000004768371582,
+              "frameGap": 16.59999990463257,
+              "longTasks": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sourceHashes": {
+    "apps/client/src/network/CanonicalClientPilot.ts": "1b9ab5be3976af1d9cbac216740b5d21ae72a3dd83342d784cf871b5a814d71f",
+    "apps/client/src/network/CanonicalClientPilot.test.ts": "b17048075b7f3281902698471e87580e621f2d92ee22d7496268100398a60154",
+    "apps/client/src/network/CanonicalProbeTracker.ts": "d3765641797e2e823647d8614ea1f623d7a83e49b4321ed9cb112a15efba38e3",
+    "apps/client/src/input/InputManager.ts": "8f986e2e6809dc6b651bbb6600ec046245b6c2b80638f0777f6ae1c4e05770f0",
+    "packages/engine/src/CanonicalInputClock.ts": "1eb8831e88ab117ef6b37efbb008321bfb8b0fb0a67e7d4454335a076dd09d8c",
+    "test-results-barrier-full-roster-2026-12-03/bundle/response.js": "749e4627bcf635af52ba9b2dfe9fef9aa920142175ae51cbd0324ae56fe270ba"
+  },
+  "previous": "docs/assets/reviews/roster-startup-2026-12-03.json",
+  "limits": [
+    "The old226–227ms warm Jump stall is not explained by two non-reproducing traces.",
+    "A probe round trip is now in negotiation; no claim is made about taps before the gate opens or full-main startup latency.",
+    "Linux, independent-machine WAN and controlled staging remain open."
+  ]
+}

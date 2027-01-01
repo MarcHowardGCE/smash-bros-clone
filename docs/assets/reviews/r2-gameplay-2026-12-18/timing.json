@@ -1,0 +1,354 @@
+{
+  "review": "Local R2 scripted gameplay on 2026-12-18",
+  "reports": [
+    {
+      "name": "Neighborhood-720p60",
+      "sourceStart": 30.5,
+      "observedStart": 3.866,
+      "observedEnd": 27.259,
+      "sampledTicks": 1402,
+      "lastTick": 1402,
+      "sampleCount": 1404,
+      "maxRafMs": 17.4,
+      "sourcePackets": 1403,
+      "maxDelta": 18,
+      "observedFps": 59.9735,
+      "gapsOver25ms": [],
+      "changes": [
+        [
+          149,
+          6.366,
+          [
+            [
+              "block",
+              "local-p1",
+              "local-p2",
+              "JAB",
+              3
+            ]
+          ]
+        ],
+        [
+          205,
+          7.3,
+          [
+            [
+              "parry",
+              "local-p1",
+              "local-p2",
+              "JAB",
+              0
+            ]
+          ]
+        ],
+        [
+          256,
+          8.151,
+          [
+            [
+              "light",
+              "local-p1",
+              "local-p2",
+              "JAB",
+              3
+            ]
+          ]
+        ],
+        [
+          325,
+          9.301,
+          [
+            [
+              "light",
+              "local-p1",
+              "local-p2",
+              "FORWARD_THROW",
+              10
+            ]
+          ]
+        ],
+        [
+          430,
+          11.052,
+          [
+            [
+              "heavy",
+              "local-p1",
+              "local-p2",
+              "FORWARD_SMASH",
+              27
+            ]
+          ]
+        ],
+        [
+          991,
+          20.407,
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          1197,
+          23.841,
+          [
+            3,
+            1
+          ]
+        ]
+      ],
+      "skippedAfter": [
+        75
+      ],
+      "repeatedAfterStart": [],
+      "packetGapsMs": {
+        "16": 459,
+        "17": 941,
+        "18": 2
+      },
+      "note": "Packet timings refer to the original browser stream. Event rows give engine tick, elapsed seconds from the selected countdown, then hit data or remaining stocks. The final KO ends the match and is followed by the scoreboard.",
+      "finishCues": 1,
+      "sourceFrames": 2114,
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "60/1",
+        "avg_frame_rate": "60/1",
+        "duration": "35.233333",
+        "nb_read_frames": "2114"
+      },
+      "peakDBFS": -4
+    },
+    {
+      "name": "Zanda-1080p60",
+      "sourceStart": 31.35,
+      "observedStart": 3.879,
+      "observedEnd": 28.09,
+      "sampledTicks": 1452,
+      "lastTick": 1452,
+      "sampleCount": 1453,
+      "maxRafMs": 18.2,
+      "sourcePackets": 1452,
+      "maxDelta": 18,
+      "observedFps": 59.9735,
+      "gapsOver25ms": [
+        [
+          28535,
+          33
+        ]
+      ],
+      "changes": [
+        [
+          149,
+          6.364,
+          [
+            [
+              "block",
+              "local-p1",
+              "local-p2",
+              "JAB",
+              3
+            ]
+          ]
+        ],
+        [
+          205,
+          7.297,
+          [
+            [
+              "parry",
+              "local-p1",
+              "local-p2",
+              "JAB",
+              0
+            ]
+          ]
+        ],
+        [
+          256,
+          8.148,
+          [
+            [
+              "light",
+              "local-p1",
+              "local-p2",
+              "JAB",
+              3
+            ]
+          ]
+        ],
+        [
+          263,
+          8.265,
+          [
+            [
+              "light",
+              "local-p1",
+              "local-p4",
+              "JAB",
+              3
+            ]
+          ]
+        ],
+        [
+          325,
+          9.298,
+          [
+            [
+              "light",
+              "local-p1",
+              "local-p2",
+              "FORWARD_THROW",
+              8
+            ],
+            [
+              "light",
+              "local-p1",
+              "local-p4",
+              "FORWARD_THROW",
+              7
+            ]
+          ]
+        ],
+        [
+          363,
+          9.932,
+          [
+            [
+              "heavy",
+              "local-p3",
+              "local-p1",
+              "FORWARD_SMASH",
+              19
+            ]
+          ]
+        ],
+        [
+          521,
+          12.566,
+          [
+            [
+              "heavy",
+              "local-p2",
+              "local-p3",
+              "FORWARD_SMASH",
+              19
+            ]
+          ]
+        ],
+        [
+          766,
+          16.652,
+          [
+            2,
+            3,
+            3,
+            3
+          ]
+        ],
+        [
+          772,
+          16.752,
+          [
+            2,
+            3,
+            2,
+            3
+          ]
+        ],
+        [
+          786,
+          16.986,
+          [
+            2,
+            3,
+            2,
+            2
+          ]
+        ],
+        [
+          897,
+          18.836,
+          [
+            2,
+            2,
+            2,
+            2
+          ]
+        ],
+        [
+          1061,
+          21.571,
+          [
+            2,
+            2,
+            1,
+            2
+          ]
+        ],
+        [
+          1075,
+          21.804,
+          [
+            2,
+            2,
+            1,
+            1
+          ]
+        ],
+        [
+          1175,
+          23.472,
+          [
+            2,
+            1,
+            1,
+            1
+          ]
+        ],
+        [
+          1350,
+          26.39,
+          [
+            2,
+            1,
+            0,
+            1
+          ]
+        ],
+        [
+          1364,
+          26.623,
+          [
+            2,
+            1,
+            0,
+            0
+          ]
+        ]
+      ],
+      "skippedAfter": [
+        84
+      ],
+      "repeatedAfterStart": [],
+      "packetGapsMs": {
+        "15": 1,
+        "16": 484,
+        "17": 953,
+        "18": 13
+      },
+      "note": "Packet timings refer to the original browser stream. Event rows give engine tick, elapsed seconds from the selected countdown, then hit data or remaining stocks. The final KO ends the match and is followed by the scoreboard.",
+      "finishCues": 0,
+      "sourceFrames": 2162,
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "60/1",
+        "avg_frame_rate": "60/1",
+        "duration": "36.033333",
+        "nb_read_frames": "2162"
+      },
+      "peakDBFS": -91
+    }
+  ]
+}

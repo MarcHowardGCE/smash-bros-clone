@@ -1,0 +1,1476 @@
+{
+  "date": "2026-12-02",
+  "productionChanged": false,
+  "scope": "Targeted close-proximity safety and expired local feedback review. Opt-in pilot remains local only.",
+  "changes": [
+    "Clear all residual remote correction offsets when the shared historical presentation cursor aborts to the live timeline.",
+    "Use matching per-actor initial contact hitlag to suppress newly started expired local sparks and confirmed contact visuals. Existing sparks finish their original lifetime; settled callbacks/audio are retained.",
+    "Unknown and zero-hitlag timing retain the existing age-budget policy. No new hitlag timer, frozen local input, physics or server changes."
+  ],
+  "tests": {
+    "focusedPassed": 51,
+    "clientPassed": 1657,
+    "clientBuild": true,
+    "additionalAdapterOffsetAndRenderAssertionsPassed": 32,
+    "initialBuildFailure": "TypeScript could not narrow a tuple index through index<0. Fixed with index===-1; build then passed."
+  },
+  "trials": [
+    {
+      "name": "2p-retry",
+      "video": true,
+      "network": {
+        "seed": 83,
+        "uplinks": [
+          80,
+          20
+        ],
+        "packetDelay": true,
+        "replayDirections": true,
+        "adaptiveLead": true
+      },
+      "passed": true,
+      "convergence": {
+        "passed": true,
+        "tick": 2602,
+        "clients": 2,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "replay": {
+        "pulses": 3,
+        "exactOneTickPulses": 3,
+        "acceptedEdges": 6,
+        "totalEdges": 6,
+        "finiteResponses": true,
+        "passed": true
+      },
+      "activeLostEdges": [],
+      "feedback": {
+        "name": "2p-retry",
+        "passed": true,
+        "views": [
+          {
+            "seat": 0,
+            "knownFirstCues": [
+              {
+                "tick": 1116,
+                "ordinal": 0,
+                "initial": 8,
+                "age": 0,
+                "time": 28035.400000095367
+              },
+              {
+                "tick": 1245,
+                "ordinal": 0,
+                "initial": 7,
+                "age": 0,
+                "time": 30185.299999952316
+              },
+              {
+                "tick": 1335,
+                "ordinal": 0,
+                "initial": 7,
+                "age": 0,
+                "time": 31691.60000014305
+              },
+              {
+                "tick": 1465,
+                "ordinal": 0,
+                "initial": 7,
+                "age": 0,
+                "time": 33853.299999952316
+              },
+              {
+                "tick": 1595,
+                "ordinal": 0,
+                "initial": 7,
+                "age": 0,
+                "time": 36023.40000009537
+              },
+              {
+                "tick": 1705,
+                "ordinal": 0,
+                "initial": 7,
+                "age": 0,
+                "time": 37855.299999952316
+              }
+            ],
+            "newExpiredCues": [],
+            "lateConfirmed": [
+              {
+                "tick": 1116,
+                "initial": 8,
+                "age": 25,
+                "contactVisuals": false,
+                "time": 28455.799999952316,
+                "attacker": true
+              },
+              {
+                "tick": 1245,
+                "initial": 7,
+                "age": 23,
+                "contactVisuals": false,
+                "time": 30568.299999952316,
+                "attacker": true
+              },
+              {
+                "tick": 1335,
+                "initial": 7,
+                "age": 28,
+                "contactVisuals": false,
+                "time": 32157,
+                "attacker": true
+              },
+              {
+                "tick": 1465,
+                "initial": 7,
+                "age": 35,
+                "contactVisuals": false,
+                "time": 34440.799999952316,
+                "attacker": true
+              },
+              {
+                "tick": 1595,
+                "initial": 7,
+                "age": 23,
+                "contactVisuals": false,
+                "time": 36404.5,
+                "attacker": true
+              },
+              {
+                "tick": 1705,
+                "initial": 7,
+                "age": 25,
+                "contactVisuals": false,
+                "time": 38277,
+                "attacker": true
+              },
+              {
+                "tick": 1829,
+                "initial": 8,
+                "age": 21,
+                "contactVisuals": false,
+                "time": 40272.5,
+                "attacker": false
+              },
+              {
+                "tick": 1939,
+                "initial": 7,
+                "age": 24,
+                "contactVisuals": false,
+                "time": 42163,
+                "attacker": false
+              },
+              {
+                "tick": 2029,
+                "initial": 7,
+                "age": 25,
+                "contactVisuals": false,
+                "time": 43680.700000047684,
+                "attacker": false
+              },
+              {
+                "tick": 2140,
+                "initial": 7,
+                "age": 25,
+                "contactVisuals": false,
+                "time": 45529.40000009537,
+                "attacker": false
+              },
+              {
+                "tick": 2270,
+                "initial": 7,
+                "age": 28,
+                "contactVisuals": false,
+                "time": 47744.700000047684,
+                "attacker": false
+              },
+              {
+                "tick": 2403,
+                "initial": 7,
+                "age": 33,
+                "contactVisuals": false,
+                "time": 50048.60000014305,
+                "attacker": false
+              }
+            ],
+            "invalidLateContactVisuals": [],
+            "confirmed": 12,
+            "played": 12
+          },
+          {
+            "seat": 1,
+            "knownFirstCues": [
+              {
+                "tick": 1829,
+                "ordinal": 0,
+                "initial": 8,
+                "age": 0,
+                "time": 35405.299999952316
+              },
+              {
+                "tick": 1939,
+                "ordinal": 0,
+                "initial": 7,
+                "age": 0,
+                "time": 37239.5
+              },
+              {
+                "tick": 2029,
+                "ordinal": 0,
+                "initial": 7,
+                "age": 0,
+                "time": 38739.89999985695
+              },
+              {
+                "tick": 2140,
+                "ordinal": 0,
+                "initial": 7,
+                "age": 0,
+                "time": 40590.59999990463
+              },
+              {
+                "tick": 2270,
+                "ordinal": 0,
+                "initial": 7,
+                "age": 0,
+                "time": 42763.09999990463
+              },
+              {
+                "tick": 2403,
+                "ordinal": 0,
+                "initial": 7,
+                "age": 0,
+                "time": 44981.699999809265
+              }
+            ],
+            "newExpiredCues": [],
+            "lateConfirmed": [
+              {
+                "tick": 1116,
+                "initial": 8,
+                "age": 18,
+                "contactVisuals": false,
+                "time": 23804.299999952316,
+                "attacker": false
+              },
+              {
+                "tick": 1245,
+                "initial": 7,
+                "age": 23,
+                "contactVisuals": false,
+                "time": 26033.799999952316,
+                "attacker": false
+              },
+              {
+                "tick": 1335,
+                "initial": 7,
+                "age": 21,
+                "contactVisuals": false,
+                "time": 27501.099999904633,
+                "attacker": false
+              },
+              {
+                "tick": 1465,
+                "initial": 7,
+                "age": 25,
+                "contactVisuals": false,
+                "time": 29755.099999904633,
+                "attacker": false
+              },
+              {
+                "tick": 1595,
+                "initial": 7,
+                "age": 17,
+                "contactVisuals": false,
+                "time": 31789.199999809265,
+                "attacker": false
+              },
+              {
+                "tick": 1705,
+                "initial": 7,
+                "age": 18,
+                "contactVisuals": false,
+                "time": 33640.799999952316,
+                "attacker": false
+              },
+              {
+                "tick": 1829,
+                "initial": 8,
+                "age": 15,
+                "contactVisuals": false,
+                "time": 35658.799999952316,
+                "attacker": true
+              },
+              {
+                "tick": 1939,
+                "initial": 7,
+                "age": 19,
+                "contactVisuals": false,
+                "time": 37560.59999990463,
+                "attacker": true
+              },
+              {
+                "tick": 2029,
+                "initial": 7,
+                "age": 20,
+                "contactVisuals": false,
+                "time": 39077.5,
+                "attacker": true
+              },
+              {
+                "tick": 2140,
+                "initial": 7,
+                "age": 18,
+                "contactVisuals": false,
+                "time": 40890.5,
+                "attacker": true
+              },
+              {
+                "tick": 2270,
+                "initial": 7,
+                "age": 25,
+                "contactVisuals": false,
+                "time": 43178.799999952316,
+                "attacker": true
+              },
+              {
+                "tick": 2403,
+                "initial": 7,
+                "age": 34,
+                "contactVisuals": false,
+                "time": 45546.39999985695,
+                "attacker": true
+              }
+            ],
+            "invalidLateContactVisuals": [],
+            "confirmed": 12,
+            "played": 12
+          }
+        ]
+      },
+      "views": [
+        {
+          "actionsMs": [
+            14.900000095367432,
+            13.5,
+            1.9000000953674316,
+            10.900000095367432,
+            5.099999904632568,
+            14.099999904632568
+          ],
+          "hitlag": {
+            "recovery-shown": 0,
+            "available-shown": 6,
+            "available-missed": 0,
+            "expired-before-discovery": 6,
+            "no-hitlag": 0,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "confirmed": 12,
+          "played": 12,
+          "contactVisuals": 0,
+          "platform": {
+            "maxRenderedVerticalStep": 13.5,
+            "frames": 61,
+            "remoteCorrectionSamples": 0,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 0,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 0
+          },
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "recovery": {
+            "drops": 0,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 0,
+            "historicalProximityAborts": 0,
+            "tick": 2508
+          }
+        },
+        {
+          "actionsMs": [
+            1.9000000953674316,
+            5.099999904632568,
+            4.3999998569488525,
+            6,
+            13,
+            14.299999952316284
+          ],
+          "hitlag": {
+            "recovery-shown": 0,
+            "available-shown": 6,
+            "available-missed": 0,
+            "expired-before-discovery": 6,
+            "no-hitlag": 0,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "confirmed": 12,
+          "played": 12,
+          "contactVisuals": 0,
+          "platform": {
+            "maxRenderedVerticalStep": 18.850000000000023,
+            "frames": 61,
+            "remoteCorrectionSamples": 1,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 42.89999999999998,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "recovery": {
+            "drops": 1,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 12,
+            "historicalProximityAborts": 0,
+            "tick": 2503
+          }
+        }
+      ]
+    },
+    {
+      "name": "4p",
+      "video": false,
+      "network": {
+        "seed": 83,
+        "uplinks": [
+          20,
+          80,
+          20,
+          20
+        ],
+        "packetDelay": true,
+        "replayDirections": true,
+        "adaptiveLead": true
+      },
+      "passed": true,
+      "convergence": {
+        "passed": true,
+        "tick": 3389,
+        "clients": 4,
+        "method": "Exact complete checkpoint fingerprint at a test-only settled publication barrier; model head prediction is not compared to a different server tick."
+      },
+      "replay": {
+        "pulses": 3,
+        "exactOneTickPulses": 3,
+        "acceptedEdges": 6,
+        "totalEdges": 6,
+        "finiteResponses": true,
+        "passed": true
+      },
+      "activeLostEdges": [],
+      "feedback": {
+        "name": "4p",
+        "passed": true,
+        "views": [
+          {
+            "seat": 0,
+            "knownFirstCues": [
+              {
+                "tick": 1800,
+                "ordinal": 0,
+                "initial": 7,
+                "age": 0,
+                "time": 43273.799999952316
+              },
+              {
+                "tick": 1892,
+                "ordinal": 0,
+                "initial": 7,
+                "age": 0,
+                "time": 44799.200000047684
+              },
+              {
+                "tick": 2002,
+                "ordinal": 0,
+                "initial": 7,
+                "age": 0,
+                "time": 46639.200000047684
+              },
+              {
+                "tick": 2117,
+                "ordinal": 0,
+                "initial": 7,
+                "age": 0,
+                "time": 48556.700000047684
+              },
+              {
+                "tick": 2269,
+                "ordinal": 0,
+                "initial": 7,
+                "age": 1,
+                "time": 51102.10000014305
+              },
+              {
+                "tick": 2423,
+                "ordinal": 0,
+                "initial": 7,
+                "age": 0,
+                "time": 53655.700000047684
+              }
+            ],
+            "newExpiredCues": [],
+            "lateConfirmed": [
+              {
+                "tick": 1800,
+                "initial": 7,
+                "age": 21,
+                "contactVisuals": false,
+                "time": 43618.200000047684,
+                "attacker": true
+              },
+              {
+                "tick": 1892,
+                "initial": 7,
+                "age": 20,
+                "contactVisuals": false,
+                "time": 45137.799999952316,
+                "attacker": true
+              },
+              {
+                "tick": 2002,
+                "initial": 7,
+                "age": 25,
+                "contactVisuals": false,
+                "time": 47055.700000047684,
+                "attacker": true
+              },
+              {
+                "tick": 2117,
+                "initial": 7,
+                "age": 26,
+                "contactVisuals": false,
+                "time": 48990,
+                "attacker": true
+              },
+              {
+                "tick": 2269,
+                "initial": 7,
+                "age": 31,
+                "contactVisuals": false,
+                "time": 51610.10000014305,
+                "attacker": true
+              },
+              {
+                "tick": 2423,
+                "initial": 7,
+                "age": 28,
+                "contactVisuals": false,
+                "time": 54128.200000047684,
+                "attacker": true
+              },
+              {
+                "tick": 2560,
+                "initial": 7,
+                "age": 31,
+                "contactVisuals": false,
+                "time": 56445.5,
+                "attacker": false
+              },
+              {
+                "tick": 2673,
+                "initial": 7,
+                "age": 25,
+                "contactVisuals": false,
+                "time": 58230,
+                "attacker": false
+              },
+              {
+                "tick": 2785,
+                "initial": 7,
+                "age": 33,
+                "contactVisuals": false,
+                "time": 60231.700000047684,
+                "attacker": false
+              },
+              {
+                "tick": 2896,
+                "initial": 7,
+                "age": 30,
+                "contactVisuals": false,
+                "time": 62032.700000047684,
+                "attacker": false
+              },
+              {
+                "tick": 3009,
+                "initial": 7,
+                "age": 25,
+                "contactVisuals": false,
+                "time": 63831.299999952316,
+                "attacker": false
+              },
+              {
+                "tick": 3102,
+                "initial": 7,
+                "age": 22,
+                "contactVisuals": false,
+                "time": 65333.90000009537,
+                "attacker": false
+              }
+            ],
+            "invalidLateContactVisuals": [],
+            "confirmed": 12,
+            "played": 12
+          },
+          {
+            "seat": 1,
+            "knownFirstCues": [
+              {
+                "tick": 2560,
+                "ordinal": 0,
+                "initial": 7,
+                "age": 0,
+                "time": 51088.09999990463
+              },
+              {
+                "tick": 2673,
+                "ordinal": 0,
+                "initial": 7,
+                "age": 0,
+                "time": 52955.40000009537
+              },
+              {
+                "tick": 2785,
+                "ordinal": 0,
+                "initial": 7,
+                "age": 0,
+                "time": 54823.40000009537
+              },
+              {
+                "tick": 2896,
+                "ordinal": 0,
+                "initial": 7,
+                "age": 0,
+                "time": 56682.299999952316
+              },
+              {
+                "tick": 3009,
+                "ordinal": 0,
+                "initial": 7,
+                "age": 0,
+                "time": 58558.200000047684
+              },
+              {
+                "tick": 3102,
+                "ordinal": 0,
+                "initial": 7,
+                "age": 0,
+                "time": 60116.40000009537
+              }
+            ],
+            "newExpiredCues": [],
+            "lateConfirmed": [
+              {
+                "tick": 1800,
+                "initial": 7,
+                "age": 20,
+                "contactVisuals": false,
+                "time": 38757.09999990463,
+                "attacker": false
+              },
+              {
+                "tick": 1892,
+                "initial": 7,
+                "age": 26,
+                "contactVisuals": false,
+                "time": 40392.799999952316,
+                "attacker": false
+              },
+              {
+                "tick": 2002,
+                "initial": 7,
+                "age": 30,
+                "contactVisuals": false,
+                "time": 42290.59999990463,
+                "attacker": false
+              },
+              {
+                "tick": 2117,
+                "initial": 7,
+                "age": 29,
+                "contactVisuals": false,
+                "time": 44192.90000009537,
+                "attacker": false
+              },
+              {
+                "tick": 2269,
+                "initial": 7,
+                "age": 35,
+                "contactVisuals": false,
+                "time": 46818.799999952316,
+                "attacker": false
+              },
+              {
+                "tick": 2423,
+                "initial": 7,
+                "age": 36,
+                "contactVisuals": false,
+                "time": 49414.09999990463,
+                "attacker": false
+              },
+              {
+                "tick": 2560,
+                "initial": 7,
+                "age": 37,
+                "contactVisuals": false,
+                "time": 51699.09999990463,
+                "attacker": true
+              },
+              {
+                "tick": 2673,
+                "initial": 7,
+                "age": 29,
+                "contactVisuals": false,
+                "time": 53448.299999952316,
+                "attacker": true
+              },
+              {
+                "tick": 2785,
+                "initial": 7,
+                "age": 35,
+                "contactVisuals": false,
+                "time": 55416.5,
+                "attacker": true
+              },
+              {
+                "tick": 2896,
+                "initial": 7,
+                "age": 30,
+                "contactVisuals": false,
+                "time": 57184.09999990463,
+                "attacker": true
+              },
+              {
+                "tick": 3009,
+                "initial": 7,
+                "age": 27,
+                "contactVisuals": false,
+                "time": 59021.700000047684,
+                "attacker": true
+              },
+              {
+                "tick": 3102,
+                "initial": 7,
+                "age": 25,
+                "contactVisuals": false,
+                "time": 60525.200000047684,
+                "attacker": true
+              }
+            ],
+            "invalidLateContactVisuals": [],
+            "confirmed": 12,
+            "played": 12
+          },
+          {
+            "seat": 2,
+            "knownFirstCues": [],
+            "newExpiredCues": [],
+            "lateConfirmed": [],
+            "invalidLateContactVisuals": [],
+            "confirmed": 12,
+            "played": 12
+          },
+          {
+            "seat": 3,
+            "knownFirstCues": [],
+            "newExpiredCues": [],
+            "lateConfirmed": [],
+            "invalidLateContactVisuals": [],
+            "confirmed": 12,
+            "played": 12
+          }
+        ]
+      },
+      "views": [
+        {
+          "actionsMs": [
+            14.200000047683716,
+            11.5,
+            4.400000095367432,
+            32.09999990463257,
+            13.899999856948853,
+            9.100000143051147
+          ],
+          "hitlag": {
+            "recovery-shown": 0,
+            "available-shown": 6,
+            "available-missed": 0,
+            "expired-before-discovery": 6,
+            "no-hitlag": 0,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "confirmed": 12,
+          "played": 12,
+          "contactVisuals": 0,
+          "platform": {
+            "maxRenderedVerticalStep": 13.5,
+            "frames": 62,
+            "remoteCorrectionSamples": 0,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 0,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 0
+          },
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "recovery": {
+            "drops": 0,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 0,
+            "historicalProximityAborts": 0,
+            "tick": 3198
+          }
+        },
+        {
+          "actionsMs": [
+            22.09999990463257,
+            6,
+            13.199999809265137,
+            6.800000190734863,
+            11.700000047683716,
+            13.900000095367432
+          ],
+          "hitlag": {
+            "recovery-shown": 0,
+            "available-shown": 6,
+            "available-missed": 0,
+            "expired-before-discovery": 6,
+            "no-hitlag": 0,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "confirmed": 12,
+          "played": 12,
+          "contactVisuals": 0,
+          "platform": {
+            "maxRenderedVerticalStep": 18.850000000000023,
+            "frames": 62,
+            "remoteCorrectionSamples": 15,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 150,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "recovery": {
+            "drops": 1,
+            "contacts": 0,
+            "aborts": 0,
+            "maxLag": 23,
+            "historicalProximityAborts": 0,
+            "tick": 3202
+          }
+        },
+        {
+          "actionsMs": [],
+          "hitlag": {
+            "recovery-shown": 12,
+            "available-shown": 0,
+            "available-missed": 0,
+            "expired-before-discovery": 0,
+            "no-hitlag": 0,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "confirmed": 12,
+          "played": 12,
+          "contactVisuals": 0,
+          "platform": {
+            "maxRenderedVerticalStep": 18.850000000000023,
+            "frames": 62,
+            "remoteCorrectionSamples": 17,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 99.44999999999999,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "recovery": {
+            "drops": 1,
+            "contacts": 12,
+            "aborts": 0,
+            "maxLag": 20,
+            "historicalProximityAborts": 0,
+            "tick": 3197
+          }
+        },
+        {
+          "actionsMs": [],
+          "hitlag": {
+            "recovery-shown": 11,
+            "available-shown": 0,
+            "available-missed": 0,
+            "expired-before-discovery": 1,
+            "no-hitlag": 0,
+            "unmeasured": 0,
+            "revised-payload-unmeasured": 0,
+            "unobserved": 0
+          },
+          "confirmed": 12,
+          "played": 12,
+          "contactVisuals": 0,
+          "platform": {
+            "maxRenderedVerticalStep": 18.850000000000023,
+            "frames": 62,
+            "remoteCorrectionSamples": 1,
+            "startY": 322,
+            "endY": 472,
+            "maxVerticalStep": 111.14999999999998,
+            "maxHorizontalStep": 0,
+            "verticalStepsOver16": 1
+          },
+          "resyncs": 0,
+          "hardRecoveries": 0,
+          "recovery": {
+            "drops": 1,
+            "contacts": 11,
+            "aborts": 0,
+            "maxLag": 19,
+            "historicalProximityAborts": 0,
+            "tick": 3198
+          }
+        }
+      ]
+    }
+  ],
+  "paired": {
+    "passed": true,
+    "cases": [
+      {
+        "seats": 2,
+        "views": [
+          {
+            "confirmed": 26,
+            "played": 26,
+            "unmatched": 0,
+            "restarts": 0,
+            "idleLeakage": 0,
+            "freezeViolations": 0,
+            "incoherentPairs": 0,
+            "resyncs": 0
+          },
+          {
+            "confirmed": 26,
+            "played": 26,
+            "unmatched": 0,
+            "restarts": 0,
+            "idleLeakage": 0,
+            "freezeViolations": 0,
+            "incoherentPairs": 0,
+            "resyncs": 0
+          }
+        ]
+      },
+      {
+        "seats": 4,
+        "views": [
+          {
+            "confirmed": 26,
+            "played": 26,
+            "unmatched": 0,
+            "restarts": 0,
+            "idleLeakage": 0,
+            "freezeViolations": 0,
+            "incoherentPairs": 0,
+            "resyncs": 0
+          },
+          {
+            "confirmed": 26,
+            "played": 26,
+            "unmatched": 0,
+            "restarts": 0,
+            "idleLeakage": 0,
+            "freezeViolations": 0,
+            "incoherentPairs": 0,
+            "resyncs": 0
+          },
+          {
+            "confirmed": 26,
+            "played": 26,
+            "unmatched": 0,
+            "restarts": 0,
+            "idleLeakage": 0,
+            "freezeViolations": 0,
+            "incoherentPairs": 0,
+            "resyncs": 0
+          },
+          {
+            "confirmed": 26,
+            "played": 26,
+            "unmatched": 0,
+            "restarts": 0,
+            "idleLeakage": 0,
+            "freezeViolations": 0,
+            "incoherentPairs": 0,
+            "resyncs": 0
+          }
+        ]
+      }
+    ]
+  },
+  "closeApproach": {
+    "method": "Offline deterministic GameEngine drop history, shipped Pixi artwork, fixed framing; 2x discrete reference vs candidate; frame cadence encoded at60Hz, not network/latency measurement.",
+    "cases": [
+      {
+        "mode": "far",
+        "maxStep": [
+          25.350000000000023,
+          18.850000000000023
+        ],
+        "metrics": {
+          "drops": 1,
+          "contacts": 0,
+          "aborts": 0,
+          "maxLag": 15,
+          "historicalProximityAborts": 0
+        },
+        "rows": [
+          {
+            "n": 0,
+            "head": 25,
+            "localX": 230,
+            "localUnchanged": true,
+            "left": {
+              "tick": 10,
+              "y": 322,
+              "drawnY": 322
+            },
+            "right": {
+              "tick": 10,
+              "fraction": 0,
+              "y": 322,
+              "drawnY": 322
+            },
+            "metrics": {
+              "drops": 1,
+              "contacts": 0,
+              "aborts": 0,
+              "maxLag": 15,
+              "historicalProximityAborts": 0
+            }
+          },
+          {
+            "n": 1,
+            "head": 26,
+            "localX": 230,
+            "localUnchanged": true,
+            "left": {
+              "tick": 12,
+              "y": 323.95,
+              "drawnY": 323.95
+            },
+            "right": {
+              "tick": 11,
+              "fraction": 0.5,
+              "y": 323.29999999999995,
+              "drawnY": 323.29999999999995
+            },
+            "metrics": {
+              "drops": 1,
+              "contacts": 0,
+              "aborts": 0,
+              "maxLag": 15,
+              "historicalProximityAborts": 0
+            }
+          },
+          {
+            "n": 2,
+            "head": 27,
+            "localX": 230,
+            "localUnchanged": true,
+            "left": {
+              "tick": 14,
+              "y": 328.5,
+              "drawnY": 328.5
+            },
+            "right": {
+              "tick": 13,
+              "fraction": 0,
+              "y": 325.9,
+              "drawnY": 325.9
+            },
+            "metrics": {
+              "drops": 1,
+              "contacts": 0,
+              "aborts": 0,
+              "maxLag": 15,
+              "historicalProximityAborts": 0
+            }
+          },
+          {
+            "n": 3,
+            "head": 28,
+            "localX": 230,
+            "localUnchanged": true,
+            "left": {
+              "tick": 16,
+              "y": 335.65,
+              "drawnY": 335.65
+            },
+            "right": {
+              "tick": 14,
+              "fraction": 0.5,
+              "y": 330.125,
+              "drawnY": 330.125
+            },
+            "metrics": {
+              "drops": 1,
+              "contacts": 0,
+              "aborts": 0,
+              "maxLag": 15,
+              "historicalProximityAborts": 0
+            }
+          },
+          {
+            "n": 4,
+            "head": 29,
+            "localX": 230,
+            "localUnchanged": true,
+            "left": {
+              "tick": 18,
+              "y": 345.4,
+              "drawnY": 345.4
+            },
+            "right": {
+              "tick": 16,
+              "fraction": 0,
+              "y": 335.65,
+              "drawnY": 335.65
+            },
+            "metrics": {
+              "drops": 1,
+              "contacts": 0,
+              "aborts": 0,
+              "maxLag": 15,
+              "historicalProximityAborts": 0
+            }
+          },
+          {
+            "n": 5,
+            "head": 30,
+            "localX": 230,
+            "localUnchanged": true,
+            "left": {
+              "tick": 20,
+              "y": 357.75,
+              "drawnY": 357.75
+            },
+            "right": {
+              "tick": 17,
+              "fraction": 0.5,
+              "y": 342.79999999999995,
+              "drawnY": 342.79999999999995
+            },
+            "metrics": {
+              "drops": 1,
+              "contacts": 0,
+              "aborts": 0,
+              "maxLag": 15,
+              "historicalProximityAborts": 0
+            }
+          },
+          {
+            "n": 6,
+            "head": 31,
+            "localX": 230,
+            "localUnchanged": true,
+            "left": {
+              "tick": 22,
+              "y": 372.7,
+              "drawnY": 372.7
+            },
+            "right": {
+              "tick": 19,
+              "fraction": 0,
+              "y": 351.25,
+              "drawnY": 351.25
+            },
+            "metrics": {
+              "drops": 1,
+              "contacts": 0,
+              "aborts": 0,
+              "maxLag": 15,
+              "historicalProximityAborts": 0
+            }
+          },
+          {
+            "n": 7,
+            "head": 32,
+            "localX": 230,
+            "localUnchanged": true,
+            "left": {
+              "tick": 24,
+              "y": 390.25,
+              "drawnY": 390.25
+            },
+            "right": {
+              "tick": 20,
+              "fraction": 0.5,
+              "y": 361.325,
+              "drawnY": 361.325
+            },
+            "metrics": {
+              "drops": 1,
+              "contacts": 0,
+              "aborts": 0,
+              "maxLag": 15,
+              "historicalProximityAborts": 0
+            }
+          }
+        ]
+      },
+      {
+        "mode": "approach",
+        "maxStep": [
+          97.5,
+          98.15000000000003
+        ],
+        "metrics": {
+          "drops": 1,
+          "contacts": 0,
+          "aborts": 1,
+          "maxLag": 15,
+          "historicalProximityAborts": 0
+        },
+        "rows": [
+          {
+            "n": 0,
+            "head": 25,
+            "localX": 230,
+            "localUnchanged": true,
+            "left": {
+              "tick": 10,
+              "y": 322,
+              "drawnY": 322
+            },
+            "right": {
+              "tick": 10,
+              "fraction": 0,
+              "y": 322,
+              "drawnY": 322
+            },
+            "metrics": {
+              "drops": 1,
+              "contacts": 0,
+              "aborts": 0,
+              "maxLag": 15,
+              "historicalProximityAborts": 0
+            }
+          },
+          {
+            "n": 1,
+            "head": 26,
+            "localX": 230,
+            "localUnchanged": true,
+            "left": {
+              "tick": 12,
+              "y": 323.95,
+              "drawnY": 323.95
+            },
+            "right": {
+              "tick": 11,
+              "fraction": 0.5,
+              "y": 323.29999999999995,
+              "drawnY": 323.29999999999995
+            },
+            "metrics": {
+              "drops": 1,
+              "contacts": 0,
+              "aborts": 0,
+              "maxLag": 15,
+              "historicalProximityAborts": 0
+            }
+          },
+          {
+            "n": 2,
+            "head": 27,
+            "localX": 245,
+            "localUnchanged": true,
+            "left": {
+              "tick": 27,
+              "y": 421.45,
+              "drawnY": 421.45
+            },
+            "right": {
+              "tick": 27,
+              "fraction": 0,
+              "y": 421.45,
+              "drawnY": 421.45
+            },
+            "metrics": {
+              "drops": 1,
+              "contacts": 0,
+              "aborts": 1,
+              "maxLag": 15,
+              "historicalProximityAborts": 0
+            }
+          },
+          {
+            "n": 3,
+            "head": 28,
+            "localX": 260,
+            "localUnchanged": true,
+            "left": {
+              "tick": 28,
+              "y": 433.15,
+              "drawnY": 433.15
+            },
+            "right": {
+              "tick": 28,
+              "fraction": 0,
+              "y": 433.15,
+              "drawnY": 433.15
+            },
+            "metrics": {
+              "drops": 1,
+              "contacts": 0,
+              "aborts": 1,
+              "maxLag": 15,
+              "historicalProximityAborts": 0
+            }
+          },
+          {
+            "n": 4,
+            "head": 29,
+            "localX": 275,
+            "localUnchanged": true,
+            "left": {
+              "tick": 29,
+              "y": 445.5,
+              "drawnY": 445.5
+            },
+            "right": {
+              "tick": 29,
+              "fraction": 0,
+              "y": 445.5,
+              "drawnY": 445.5
+            },
+            "metrics": {
+              "drops": 1,
+              "contacts": 0,
+              "aborts": 1,
+              "maxLag": 15,
+              "historicalProximityAborts": 0
+            }
+          },
+          {
+            "n": 5,
+            "head": 30,
+            "localX": 290,
+            "localUnchanged": true,
+            "left": {
+              "tick": 30,
+              "y": 458.5,
+              "drawnY": 458.5
+            },
+            "right": {
+              "tick": 30,
+              "fraction": 0,
+              "y": 458.5,
+              "drawnY": 458.5
+            },
+            "metrics": {
+              "drops": 1,
+              "contacts": 0,
+              "aborts": 1,
+              "maxLag": 15,
+              "historicalProximityAborts": 0
+            }
+          },
+          {
+            "n": 6,
+            "head": 31,
+            "localX": 305,
+            "localUnchanged": true,
+            "left": {
+              "tick": 31,
+              "y": 472,
+              "drawnY": 472
+            },
+            "right": {
+              "tick": 31,
+              "fraction": 0,
+              "y": 472,
+              "drawnY": 472
+            },
+            "metrics": {
+              "drops": 1,
+              "contacts": 0,
+              "aborts": 1,
+              "maxLag": 15,
+              "historicalProximityAborts": 0
+            }
+          },
+          {
+            "n": 7,
+            "head": 32,
+            "localX": 320,
+            "localUnchanged": true,
+            "left": {
+              "tick": 32,
+              "y": 472,
+              "drawnY": 472
+            },
+            "right": {
+              "tick": 32,
+              "fraction": 0,
+              "y": 472,
+              "drawnY": 472
+            },
+            "metrics": {
+              "drops": 1,
+              "contacts": 0,
+              "aborts": 1,
+              "maxLag": 15,
+              "historicalProximityAborts": 0
+            }
+          }
+        ]
+      }
+    ],
+    "requiredSafetySnapRetained": 98.15
+  },
+  "visualReview": {
+    "closeStrip": "close-proximity-strip-2026-12-02.webp",
+    "gameplayStrip": "expired-local-feedback-strip-2026-12-02.webp",
+    "video": "local recording (path omitted)",
+    "videoFPS": 25,
+    "videoFramesReviewedSeconds": [
+      40.7,
+      41.3
+    ],
+    "observation": "Close approach returns to the live airborne position immediately, then follows live fall with no residual correction. Actual match frame sequence stays idle while settled damage updates0 to3 percent: no invented late flash/restarted reaction. This is an honest remaining feedback gap, not local-play parity. Video navigation time is not synchronized to simulation tick; trace is timing authority."
+  },
+  "excludedAttempts": [
+    {
+      "name": "2p initial",
+      "reason": "Pre-combat Vite stage1.mp3 EPERM, original log/zero-byte recording retained; single retry after readable file succeeded."
+    }
+  ],
+  "limits": [
+    "Required proximity snap remains visible (98.15 world units in the isolated approach); no unsafe interpolation was added.",
+    "Four-client observer3 has11 recovery-shown contacts and1 expired; all identities are measured, no old stun restarted.",
+    "Only seed83 asymmetric2/4-client local packet-delay fixtures and2 active fighters; no WAN/full-roster/3p claim.",
+    "Two-client trial recorded video, so it is not an uninstrumented performance baseline.",
+    "Actual recording is25fps and cannot establish individual60Hz tick visibility. Trace and deterministic regressions supply timing checks."
+  ]
+}

@@ -11,6 +11,7 @@
  * `LocalPredictor` (client-side prediction), which applies inputs immediately
  * without waiting for a server snapshot.
  */
+import type {PairedPoseFields} from './PairedPoseTimeline.js';
 import { lerp } from "@smash/shared";
 import type {
   StateSnapshot,
@@ -21,7 +22,7 @@ import type {
   CharacterId,
 } from "@smash/shared";
 
-export interface RenderPlayerState {
+export interface RenderPlayerState extends PairedPoseFields {
   id: PlayerId;
   slotIndex: number;
   x: number;
@@ -45,6 +46,8 @@ export interface RenderPlayerState {
 }
 
 export interface RenderState {
+  /** Optional settled timeline for one-shot audio and KO presentation in rollback pilots. */
+  effectPlayers?: Map<PlayerId, RenderPlayerState>;
   players: Map<PlayerId, RenderPlayerState>;
   matchPhase: string;
   winnerId: PlayerId | null;

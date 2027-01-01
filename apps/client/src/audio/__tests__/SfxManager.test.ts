@@ -46,7 +46,7 @@ function setup(
   const audioBySrc = new Map<string, FakeAudio[]>();
   const manager = new SfxManager(
     {
-      getVolume: () => state.volume,
+      getEffectsVolume: () => state.volume,
       isMuted: () => state.muted,
     },
     {
@@ -73,7 +73,7 @@ describe("SfxManager", () => {
     expect(audioBySrc.get("/audio/sfx/ko.wav")).toHaveLength(3);
   });
 
-  it("plays an effect with master volume and bounded options", () => {
+  it("plays an effect with effects volume and bounded options", () => {
     const { manager, audioBySrc } = setup({ volume: 0.4 });
     const audio = audioBySrc.get("/audio/sfx/jump.wav")![0]!;
 

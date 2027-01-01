@@ -1,15 +1,20 @@
+import type { HitEventData } from "@smash/shared";
 import type { AudioManager } from "./AudioManager.js";
 
-export const SFX_IDS = ["hit", "jump", "land", "shield", "ko"] as const;
+export const SFX_IDS = ["hit", "heavy", "block", "parry", "jump", "land", "shield", "ko", "finish"] as const;
 
 export type SfxId = (typeof SFX_IDS)[number];
 
 const SFX_VARIANTS: Record<SfxId, readonly string[]> = {
   hit: ["hit-1", "hit-2"],
+  heavy: ["heavy"],
+  block: ["block"],
+  parry: ["parry"],
   jump: ["jump"],
   land: ["land"],
   shield: ["shield"],
   ko: ["ko"],
+  finish: ["finish"],
 };
 
 export interface SfxPlaybackOptions {
@@ -50,15 +55,15 @@ export function getHitPlaybackRate(knockbackMagnitude: number): number {
   return 0.9 + (magnitude / MAX_HIT_KNOCKBACK) * 0.3;
 }
 
-/** Plays short, overlapping sound effects while sharing music mute and volume settings. */
+/** Plays short, overlapping sound effects while respecting the global mute and effects level. */
 export class SfxManager {
   private readonly pools = new Map<SfxId, SfxVoice[]>();
   private readonly nextVoiceIndex = new Map<SfxId, number>();
   private readonly disabled = new Set<SfxId>();
-  private readonly audioManager: Pick<AudioManager, "getVolume" | "isMuted">;
+  private readonly audioManager: Pick<AudioManager, "getEffectsVolume" | "isMuted">;
 
   constructor(
-    audioManager: Pick<AudioManager, "getVolume" | "isMuted">,
+    audioManager: Pick<AudioManager, "getEffectsVolume" | "isMuted">,
     options: SfxManagerOptions = {},
   ) {
     this.audioManager = audioManager;
@@ -135,11 +140,15 @@ export class SfxManager {
     }
   }
 
-  playHit(knockbackMagnitude: number): void {
+  playHit(knockbackMagnitude: number, kind: HitEventData['contact'] = 'light'): void {
+    if (kind === 'heavy' || kind === 'block' || kind === 'parry') {
+      this.play(kind);
+      return;
+    }
     this.play("hit", { playbackRate: getHitPlaybackRate(knockbackMagnitude) });
   }
 
-  /** Apply current master settings to effects that are already playing. */
+  /** Apply current effects settings to effects that are already playing. */
   syncVolume(): void {
     for (const voices of this.pools.values()) {
       for (const voice of voices) {
@@ -169,7 +178,7 @@ export class SfxManager {
     if (this.audioManager.isMuted()) {
       return 0;
     }
-    const masterVolume = clampFinite(this.audioManager.getVolume(), 0, 1, 0.3);
-    return masterVolume * gain;
+    const effectsVolume = clampFinite(this.audioManager.getEffectsVolume(), 0, 1, 0.3);
+    return effectsVolume * gain;
   }
 }

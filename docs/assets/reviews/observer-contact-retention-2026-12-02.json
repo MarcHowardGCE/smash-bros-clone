@@ -1,0 +1,5792 @@
+{
+  "date": "2026-12-02",
+  "productionChanged": false,
+  "scope": "Seven contacts previously labelled missing history, plus fresh two/four-player paired jitter retest.",
+  "baseline": {
+    "source": "test-results-remote-recovery/final-paired.json and retained final 2p/4p per-seat traces before rerun",
+    "seven": [
+      {
+        "seat": 2,
+        "tick": 1811,
+        "move": "FORWARD_THROW",
+        "confirmed": {
+          "attackerId": "player_1796216496619_oq09nk",
+          "defenderId": "player_1796216496622_atn2vh",
+          "moveId": "FORWARD_THROW",
+          "damage": 8.4,
+          "knockbackMagnitude": 25.4999961394,
+          "worldX": 679.4031190114799,
+          "worldY": 472
+        },
+        "originalSample": {
+          "time": 36136.300000071526,
+          "tick": 1811,
+          "ordinal": 0,
+          "seenAtHead": 1817,
+          "contactHitlag": [
+            0,
+            0
+          ],
+          "discoveryHitlag": [
+            0,
+            0
+          ],
+          "attackerId": "player_1796216496619_oq09nk",
+          "defenderId": "player_1796216496622_atn2vh",
+          "moveId": "FORWARD_THROW",
+          "damage": 8.4,
+          "knockbackMagnitude": 25.4999961394,
+          "worldX": 702.57065508148,
+          "worldY": 472
+        },
+        "corrected": {
+          "tick": 1811,
+          "move": "FORWARD_THROW",
+          "ageTicks": 6,
+          "initial": 0,
+          "remaining": 0,
+          "shown": false,
+          "recoveryShown": false,
+          "geometryChanged": true,
+          "geometryDelta": {
+            "x": -23.167536070000097,
+            "y": 0
+          },
+          "candidateVersions": 1,
+          "classification": "no-hitlag"
+        }
+      },
+      {
+        "seat": 2,
+        "tick": 2138,
+        "move": "BACK_THROW",
+        "confirmed": {
+          "attackerId": "player_1796216496619_oq09nk",
+          "defenderId": "player_1796216496622_atn2vh",
+          "moveId": "BACK_THROW",
+          "damage": 9.450000000000001,
+          "knockbackMagnitude": 38.04088039125,
+          "worldX": 665.5344612301061,
+          "worldY": 472
+        },
+        "originalSample": {
+          "time": 41557.5,
+          "tick": 2138,
+          "ordinal": 0,
+          "seenAtHead": 2143,
+          "contactHitlag": [
+            0,
+            0
+          ],
+          "discoveryHitlag": [
+            0,
+            0
+          ],
+          "attackerId": "player_1796216496619_oq09nk",
+          "defenderId": "player_1796216496622_atn2vh",
+          "moveId": "BACK_THROW",
+          "damage": 9.450000000000001,
+          "knockbackMagnitude": 38.04088039125,
+          "worldX": 645.3249955558063,
+          "worldY": 472
+        },
+        "corrected": {
+          "tick": 2138,
+          "move": "BACK_THROW",
+          "ageTicks": 5,
+          "initial": 0,
+          "remaining": 0,
+          "shown": false,
+          "recoveryShown": false,
+          "geometryChanged": true,
+          "geometryDelta": {
+            "x": 20.20946567429985,
+            "y": 0
+          },
+          "candidateVersions": 1,
+          "classification": "no-hitlag"
+        }
+      },
+      {
+        "seat": 2,
+        "tick": 3559,
+        "move": "FORWARD_THROW",
+        "confirmed": {
+          "attackerId": "player_1796216496622_atn2vh",
+          "defenderId": "player_1796216496619_oq09nk",
+          "moveId": "FORWARD_THROW",
+          "damage": 8.4,
+          "knockbackMagnitude": 28.705112565264102,
+          "worldX": 614.9268199207025,
+          "worldY": 472
+        },
+        "originalSample": {
+          "time": 65231.800000071526,
+          "tick": 3559,
+          "ordinal": 0,
+          "seenAtHead": 3563,
+          "contactHitlag": [
+            0,
+            0
+          ],
+          "discoveryHitlag": [
+            0,
+            0
+          ],
+          "attackerId": "player_1796216496622_atn2vh",
+          "defenderId": "player_1796216496619_oq09nk",
+          "moveId": "FORWARD_THROW",
+          "damage": 8.4,
+          "knockbackMagnitude": 28.705112565264102,
+          "worldX": 596.5115838507026,
+          "worldY": 472
+        },
+        "corrected": {
+          "tick": 3559,
+          "move": "FORWARD_THROW",
+          "ageTicks": 4,
+          "initial": 0,
+          "remaining": 0,
+          "shown": false,
+          "recoveryShown": false,
+          "geometryChanged": true,
+          "geometryDelta": {
+            "x": 18.41523606999999,
+            "y": 0
+          },
+          "candidateVersions": 1,
+          "classification": "no-hitlag"
+        }
+      },
+      {
+        "seat": 2,
+        "tick": 3890,
+        "move": "BACK_THROW",
+        "confirmed": {
+          "attackerId": "player_1796216496622_atn2vh",
+          "defenderId": "player_1796216496619_oq09nk",
+          "moveId": "BACK_THROW",
+          "damage": 9.450000000000001,
+          "knockbackMagnitude": 38.47483256128884,
+          "worldX": 616.6588936051725,
+          "worldY": 472
+        },
+        "originalSample": {
+          "time": 70750.80000007153,
+          "tick": 3890,
+          "ordinal": 0,
+          "seenAtHead": 3894,
+          "contactHitlag": [
+            0,
+            0
+          ],
+          "discoveryHitlag": [
+            0,
+            0
+          ],
+          "attackerId": "player_1796216496622_atn2vh",
+          "defenderId": "player_1796216496619_oq09nk",
+          "moveId": "BACK_THROW",
+          "damage": 9.450000000000001,
+          "knockbackMagnitude": 38.47483256128884,
+          "worldX": 642.8859862794725,
+          "worldY": 472
+        },
+        "corrected": {
+          "tick": 3890,
+          "move": "BACK_THROW",
+          "ageTicks": 4,
+          "initial": 0,
+          "remaining": 0,
+          "shown": false,
+          "recoveryShown": false,
+          "geometryChanged": true,
+          "geometryDelta": {
+            "x": -26.227092674300025,
+            "y": 0
+          },
+          "candidateVersions": 1,
+          "classification": "no-hitlag"
+        }
+      },
+      {
+        "seat": 3,
+        "tick": 1811,
+        "move": "FORWARD_THROW",
+        "confirmed": {
+          "attackerId": "player_1796216496619_oq09nk",
+          "defenderId": "player_1796216496622_atn2vh",
+          "moveId": "FORWARD_THROW",
+          "damage": 8.4,
+          "knockbackMagnitude": 25.4999961394,
+          "worldX": 679.4031190114799,
+          "worldY": 472
+        },
+        "originalSample": {
+          "time": 34651.40000009537,
+          "tick": 1811,
+          "ordinal": 0,
+          "seenAtHead": 1817,
+          "contactHitlag": [
+            0,
+            0
+          ],
+          "discoveryHitlag": [
+            0,
+            0
+          ],
+          "attackerId": "player_1796216496619_oq09nk",
+          "defenderId": "player_1796216496622_atn2vh",
+          "moveId": "FORWARD_THROW",
+          "damage": 8.4,
+          "knockbackMagnitude": 25.4999961394,
+          "worldX": 702.57065508148,
+          "worldY": 472
+        },
+        "corrected": {
+          "tick": 1811,
+          "move": "FORWARD_THROW",
+          "ageTicks": 6,
+          "initial": 0,
+          "remaining": 0,
+          "shown": false,
+          "recoveryShown": false,
+          "geometryChanged": true,
+          "geometryDelta": {
+            "x": -23.167536070000097,
+            "y": 0
+          },
+          "candidateVersions": 1,
+          "classification": "no-hitlag"
+        }
+      },
+      {
+        "seat": 3,
+        "tick": 2138,
+        "move": "BACK_THROW",
+        "confirmed": {
+          "attackerId": "player_1796216496619_oq09nk",
+          "defenderId": "player_1796216496622_atn2vh",
+          "moveId": "BACK_THROW",
+          "damage": 9.450000000000001,
+          "knockbackMagnitude": 38.04088039125,
+          "worldX": 665.5344612301061,
+          "worldY": 472
+        },
+        "originalSample": {
+          "time": 40063.40000009537,
+          "tick": 2138,
+          "ordinal": 0,
+          "seenAtHead": 2142,
+          "contactHitlag": [
+            0,
+            0
+          ],
+          "discoveryHitlag": [
+            0,
+            0
+          ],
+          "attackerId": "player_1796216496619_oq09nk",
+          "defenderId": "player_1796216496622_atn2vh",
+          "moveId": "BACK_THROW",
+          "damage": 9.450000000000001,
+          "knockbackMagnitude": 38.04088039125,
+          "worldX": 645.3249955558063,
+          "worldY": 472
+        },
+        "corrected": {
+          "tick": 2138,
+          "move": "BACK_THROW",
+          "ageTicks": 4,
+          "initial": 0,
+          "remaining": 0,
+          "shown": false,
+          "recoveryShown": false,
+          "geometryChanged": true,
+          "geometryDelta": {
+            "x": 20.20946567429985,
+            "y": 0
+          },
+          "candidateVersions": 1,
+          "classification": "no-hitlag"
+        }
+      },
+      {
+        "seat": 3,
+        "tick": 3890,
+        "move": "BACK_THROW",
+        "confirmed": {
+          "attackerId": "player_1796216496622_atn2vh",
+          "defenderId": "player_1796216496619_oq09nk",
+          "moveId": "BACK_THROW",
+          "damage": 9.450000000000001,
+          "knockbackMagnitude": 38.47483256128884,
+          "worldX": 616.6588936051725,
+          "worldY": 472
+        },
+        "originalSample": {
+          "time": 69284.5,
+          "tick": 3890,
+          "ordinal": 0,
+          "seenAtHead": 3895,
+          "contactHitlag": [
+            0,
+            0
+          ],
+          "discoveryHitlag": [
+            0,
+            0
+          ],
+          "attackerId": "player_1796216496622_atn2vh",
+          "defenderId": "player_1796216496619_oq09nk",
+          "moveId": "BACK_THROW",
+          "damage": 9.450000000000001,
+          "knockbackMagnitude": 38.47483256128884,
+          "worldX": 642.8859862794725,
+          "worldY": 472
+        },
+        "corrected": {
+          "tick": 3890,
+          "move": "BACK_THROW",
+          "ageTicks": 5,
+          "initial": 0,
+          "remaining": 0,
+          "shown": false,
+          "recoveryShown": false,
+          "geometryChanged": true,
+          "geometryDelta": {
+            "x": -26.227092674300025,
+            "y": 0
+          },
+          "candidateVersions": 1,
+          "classification": "no-hitlag"
+        }
+      }
+    ],
+    "reanalysis": [
+      {
+        "seats": 2,
+        "seat": 0,
+        "previous": {
+          "recovery-shown": 0,
+          "available-shown": 7,
+          "available-missed": 0,
+          "expired-before-discovery": 9,
+          "no-hitlag": 6,
+          "unmeasured": 0,
+          "unobserved": 4
+        },
+        "corrected": {
+          "recovery-shown": 0,
+          "available-shown": 7,
+          "available-missed": 0,
+          "expired-before-discovery": 9,
+          "no-hitlag": 8,
+          "unmeasured": 0,
+          "revised-payload-unmeasured": 2,
+          "unobserved": 0
+        }
+      },
+      {
+        "seats": 2,
+        "seat": 1,
+        "previous": {
+          "recovery-shown": 0,
+          "available-shown": 7,
+          "available-missed": 0,
+          "expired-before-discovery": 9,
+          "no-hitlag": 6,
+          "unmeasured": 0,
+          "unobserved": 4
+        },
+        "corrected": {
+          "recovery-shown": 0,
+          "available-shown": 7,
+          "available-missed": 0,
+          "expired-before-discovery": 9,
+          "no-hitlag": 8,
+          "unmeasured": 0,
+          "revised-payload-unmeasured": 2,
+          "unobserved": 0
+        }
+      },
+      {
+        "seats": 4,
+        "seat": 0,
+        "previous": {
+          "recovery-shown": 0,
+          "available-shown": 9,
+          "available-missed": 0,
+          "expired-before-discovery": 9,
+          "no-hitlag": 7,
+          "unmeasured": 0,
+          "unobserved": 1
+        },
+        "corrected": {
+          "recovery-shown": 0,
+          "available-shown": 9,
+          "available-missed": 0,
+          "expired-before-discovery": 9,
+          "no-hitlag": 8,
+          "unmeasured": 0,
+          "revised-payload-unmeasured": 0,
+          "unobserved": 0
+        }
+      },
+      {
+        "seats": 4,
+        "seat": 1,
+        "previous": {
+          "recovery-shown": 0,
+          "available-shown": 9,
+          "available-missed": 0,
+          "expired-before-discovery": 9,
+          "no-hitlag": 6,
+          "unmeasured": 0,
+          "unobserved": 2
+        },
+        "corrected": {
+          "recovery-shown": 0,
+          "available-shown": 9,
+          "available-missed": 0,
+          "expired-before-discovery": 9,
+          "no-hitlag": 8,
+          "unmeasured": 0,
+          "revised-payload-unmeasured": 0,
+          "unobserved": 0
+        }
+      },
+      {
+        "seats": 4,
+        "seat": 2,
+        "previous": {
+          "recovery-shown": 17,
+          "available-shown": 1,
+          "available-missed": 0,
+          "expired-before-discovery": 0,
+          "no-hitlag": 4,
+          "unmeasured": 0,
+          "unobserved": 4
+        },
+        "corrected": {
+          "recovery-shown": 17,
+          "available-shown": 1,
+          "available-missed": 0,
+          "expired-before-discovery": 0,
+          "no-hitlag": 8,
+          "unmeasured": 0,
+          "revised-payload-unmeasured": 0,
+          "unobserved": 0
+        }
+      },
+      {
+        "seats": 4,
+        "seat": 3,
+        "previous": {
+          "recovery-shown": 17,
+          "available-shown": 1,
+          "available-missed": 0,
+          "expired-before-discovery": 0,
+          "no-hitlag": 5,
+          "unmeasured": 0,
+          "unobserved": 3
+        },
+        "corrected": {
+          "recovery-shown": 17,
+          "available-shown": 1,
+          "available-missed": 0,
+          "expired-before-discovery": 0,
+          "no-hitlag": 8,
+          "unmeasured": 0,
+          "revised-payload-unmeasured": 0,
+          "unobserved": 0
+        }
+      }
+    ]
+  },
+  "changes": "Bench evidence identity and retention tracing only. No engine, client gameplay, server, history limits or production defaults changed.",
+  "retest": {
+    "date": "2026-12-02T13:21:50.968Z",
+    "passed": true,
+    "jitter": true,
+    "method": "Actual GameClient/Pixi with native-keyboard Zane/Velvet combat and paired renderer/reaction wiring; ordered packet jitter in 2/4-client rooms. Two active fighters; extras observe. Excludes main camera/audio/HUD integration.",
+    "pairedPoseFixPassed": true,
+    "presentationSignoffPassed": true,
+    "cases": [
+      {
+        "seats": 2,
+        "views": [
+          {
+            "seat": 0,
+            "dispatched": 26,
+            "uniqueConfirmed": 26,
+            "unmatched": 0,
+            "hitlag": {
+              "contacts": [
+                {
+                  "tick": 538,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 8,
+                  "remaining": 8,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 680,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 821,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 981,
+                  "move": "JAB",
+                  "ageTicks": 10,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 3,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1020,
+                  "move": "JAB",
+                  "ageTicks": 9,
+                  "initial": 15,
+                  "remaining": 6,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 3,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 1162,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 1193,
+                  "move": "FORWARD_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 1451,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 1484,
+                  "move": "BACK_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 1739,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 1772,
+                  "move": "UP_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 1984,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 2019,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2277,
+                  "move": "JAB",
+                  "ageTicks": 12,
+                  "initial": 8,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 2437,
+                  "move": "JAB",
+                  "ageTicks": 11,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 2597,
+                  "move": "JAB",
+                  "ageTicks": 11,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 2757,
+                  "move": "JAB",
+                  "ageTicks": 13,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 2796,
+                  "move": "JAB",
+                  "ageTicks": 12,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 2938,
+                  "move": "PUMMEL",
+                  "ageTicks": 16,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 2969,
+                  "move": "FORWARD_THROW",
+                  "ageTicks": 12,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 3294,
+                  "move": "PUMMEL",
+                  "ageTicks": 14,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3327,
+                  "move": "BACK_THROW",
+                  "ageTicks": 9,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 2,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 3578,
+                  "move": "PUMMEL",
+                  "ageTicks": 16,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3611,
+                  "move": "UP_THROW",
+                  "ageTicks": 7,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 3859,
+                  "move": "PUMMEL",
+                  "ageTicks": 12,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3894,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 5,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                }
+              ],
+              "counts": {
+                "recovery-shown": 0,
+                "available-shown": 8,
+                "available-missed": 0,
+                "expired-before-discovery": 10,
+                "no-hitlag": 8,
+                "unmeasured": 0,
+                "revised-payload-unmeasured": 0,
+                "unobserved": 0
+              }
+            },
+            "retention": {
+              "contacts": [
+                {
+                  "tick": 538,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    8,
+                    8
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 680,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 821,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 981,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 5,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1020,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 6,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1162,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1193,
+                  "ordinal": 0,
+                  "move": "FORWARD_THROW",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1451,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1484,
+                  "ordinal": 0,
+                  "move": "BACK_THROW",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1739,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1772,
+                  "ordinal": 0,
+                  "move": "UP_THROW",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1984,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2019,
+                  "ordinal": 0,
+                  "move": "DOWN_THROW",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2277,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    8,
+                    8
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2437,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "authority:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2597,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2757,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "authority:after",
+                  "firstHitlag": [
+                    4,
+                    4
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2796,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    4,
+                    4
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": false,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2938,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2969,
+                  "ordinal": 0,
+                  "move": "FORWARD_THROW",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": false,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3294,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "authority:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3327,
+                  "ordinal": 0,
+                  "move": "BACK_THROW",
+                  "records": 4,
+                  "firstPhase": "authority:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3578,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3611,
+                  "ordinal": 0,
+                  "move": "UP_THROW",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3859,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3894,
+                  "ordinal": 0,
+                  "move": "DOWN_THROW",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                }
+              ],
+              "rows": 84,
+              "captured": 26,
+              "pruned": 26,
+              "outputRemoved": 0,
+              "missing": 0
+            },
+            "poseRestarts": 0,
+            "idleReactionFrames": 0,
+            "freezeViolations": 0,
+            "missingArtFrames": 0,
+            "resyncs": 0
+          },
+          {
+            "seat": 1,
+            "dispatched": 26,
+            "uniqueConfirmed": 26,
+            "unmatched": 0,
+            "hitlag": {
+              "contacts": [
+                {
+                  "tick": 538,
+                  "move": "JAB",
+                  "ageTicks": 12,
+                  "initial": 8,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 680,
+                  "move": "JAB",
+                  "ageTicks": 10,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 821,
+                  "move": "JAB",
+                  "ageTicks": 16,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 981,
+                  "move": "JAB",
+                  "classification": "unobserved",
+                  "candidateVersions": 0
+                },
+                {
+                  "tick": 1020,
+                  "move": "JAB",
+                  "ageTicks": 14,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1162,
+                  "move": "PUMMEL",
+                  "ageTicks": 12,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1193,
+                  "move": "FORWARD_THROW",
+                  "ageTicks": 7,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 2,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 1451,
+                  "move": "PUMMEL",
+                  "ageTicks": 15,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1484,
+                  "move": "BACK_THROW",
+                  "ageTicks": 5,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": true,
+                  "geometryDelta": {
+                    "x": 32.25563267429993,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 1739,
+                  "move": "PUMMEL",
+                  "ageTicks": 19,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1772,
+                  "move": "UP_THROW",
+                  "ageTicks": 4,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 1984,
+                  "move": "PUMMEL",
+                  "ageTicks": 14,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 2019,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 5,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2277,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 8,
+                  "remaining": 8,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 2437,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 2597,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 2757,
+                  "move": "JAB",
+                  "ageTicks": 8,
+                  "initial": 15,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 3,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 2796,
+                  "move": "JAB",
+                  "ageTicks": 8,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 3,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 2938,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 2969,
+                  "move": "FORWARD_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 3294,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3327,
+                  "move": "BACK_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 3578,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3611,
+                  "move": "UP_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 3859,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3894,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                }
+              ],
+              "counts": {
+                "recovery-shown": 0,
+                "available-shown": 8,
+                "available-missed": 0,
+                "expired-before-discovery": 9,
+                "no-hitlag": 8,
+                "unmeasured": 0,
+                "revised-payload-unmeasured": 0,
+                "unobserved": 1
+              }
+            },
+            "retention": {
+              "contacts": [
+                {
+                  "tick": 538,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    8,
+                    8
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 680,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "authority:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": false,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 821,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 981,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 2,
+                  "checkpointCaptured": false,
+                  "checkpointLaterPruned": false,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1020,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    4,
+                    4
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1162,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1193,
+                  "ordinal": 0,
+                  "move": "FORWARD_THROW",
+                  "records": 4,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1451,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1484,
+                  "ordinal": 0,
+                  "move": "BACK_THROW",
+                  "records": 4,
+                  "firstPhase": "authority:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1739,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1772,
+                  "ordinal": 0,
+                  "move": "UP_THROW",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1984,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2019,
+                  "ordinal": 0,
+                  "move": "DOWN_THROW",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2277,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    8,
+                    8
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2437,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": false,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2597,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2757,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 6,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2796,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 5,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2938,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2969,
+                  "ordinal": 0,
+                  "move": "FORWARD_THROW",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3294,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3327,
+                  "ordinal": 0,
+                  "move": "BACK_THROW",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3578,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3611,
+                  "ordinal": 0,
+                  "move": "UP_THROW",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3859,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3894,
+                  "ordinal": 0,
+                  "move": "DOWN_THROW",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                }
+              ],
+              "rows": 84,
+              "captured": 25,
+              "pruned": 25,
+              "outputRemoved": 0,
+              "missing": 1
+            },
+            "poseRestarts": 0,
+            "idleReactionFrames": 0,
+            "freezeViolations": 0,
+            "missingArtFrames": 0,
+            "resyncs": 0
+          }
+        ]
+      },
+      {
+        "seats": 4,
+        "views": [
+          {
+            "seat": 0,
+            "dispatched": 26,
+            "uniqueConfirmed": 26,
+            "unmatched": 0,
+            "hitlag": {
+              "contacts": [
+                {
+                  "tick": 1091,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 1234,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 1360,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 1522,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 2,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 1562,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 2,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 1703,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 1734,
+                  "move": "FORWARD_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2000,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 2033,
+                  "move": "BACK_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2282,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 6,
+                  "remaining": 6,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 2314,
+                  "move": "UP_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2527,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 6,
+                  "remaining": 6,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 2561,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2798,
+                  "move": "JAB",
+                  "ageTicks": 15,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 2977,
+                  "move": "JAB",
+                  "ageTicks": 16,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3119,
+                  "move": "JAB",
+                  "ageTicks": 15,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3299,
+                  "move": "JAB",
+                  "ageTicks": 19,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3339,
+                  "move": "JAB",
+                  "ageTicks": 16,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3482,
+                  "move": "PUMMEL",
+                  "ageTicks": 15,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3513,
+                  "move": "FORWARD_THROW",
+                  "ageTicks": 13,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 2,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 3780,
+                  "move": "PUMMEL",
+                  "ageTicks": 14,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 3814,
+                  "move": "BACK_THROW",
+                  "ageTicks": 8,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 2,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 4073,
+                  "move": "PUMMEL",
+                  "ageTicks": 17,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 4105,
+                  "move": "UP_THROW",
+                  "ageTicks": 8,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 4328,
+                  "move": "PUMMEL",
+                  "ageTicks": 15,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 4362,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 8,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                }
+              ],
+              "counts": {
+                "recovery-shown": 0,
+                "available-shown": 9,
+                "available-missed": 0,
+                "expired-before-discovery": 9,
+                "no-hitlag": 8,
+                "unmeasured": 0,
+                "revised-payload-unmeasured": 0,
+                "unobserved": 0
+              }
+            },
+            "retention": {
+              "contacts": [
+                {
+                  "tick": 1091,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1234,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1360,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1522,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 5,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1562,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 6,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1703,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1734,
+                  "ordinal": 0,
+                  "move": "FORWARD_THROW",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2000,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2033,
+                  "ordinal": 0,
+                  "move": "BACK_THROW",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2282,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    6,
+                    6
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2314,
+                  "ordinal": 0,
+                  "move": "UP_THROW",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2527,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    6,
+                    6
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2561,
+                  "ordinal": 0,
+                  "move": "DOWN_THROW",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2798,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2977,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3119,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3299,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "authority:after",
+                  "firstHitlag": [
+                    4,
+                    4
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3339,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    4,
+                    4
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3482,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3513,
+                  "ordinal": 0,
+                  "move": "FORWARD_THROW",
+                  "records": 4,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3780,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "authority:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": false,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3814,
+                  "ordinal": 0,
+                  "move": "BACK_THROW",
+                  "records": 4,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 4073,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    6,
+                    6
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 4105,
+                  "ordinal": 0,
+                  "move": "UP_THROW",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 4328,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    6,
+                    6
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 4362,
+                  "ordinal": 0,
+                  "move": "DOWN_THROW",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                }
+              ],
+              "rows": 85,
+              "captured": 26,
+              "pruned": 26,
+              "outputRemoved": 0,
+              "missing": 0
+            },
+            "poseRestarts": 0,
+            "idleReactionFrames": 0,
+            "freezeViolations": 0,
+            "missingArtFrames": 0,
+            "resyncs": 0
+          },
+          {
+            "seat": 1,
+            "dispatched": 26,
+            "uniqueConfirmed": 26,
+            "unmatched": 0,
+            "hitlag": {
+              "contacts": [
+                {
+                  "tick": 1091,
+                  "move": "JAB",
+                  "ageTicks": 16,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1234,
+                  "move": "JAB",
+                  "ageTicks": 13,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1360,
+                  "move": "JAB",
+                  "ageTicks": 11,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1522,
+                  "move": "JAB",
+                  "ageTicks": 15,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1562,
+                  "move": "JAB",
+                  "ageTicks": 20,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1703,
+                  "move": "PUMMEL",
+                  "ageTicks": 13,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 1734,
+                  "move": "FORWARD_THROW",
+                  "ageTicks": 13,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2000,
+                  "move": "PUMMEL",
+                  "ageTicks": 13,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 2033,
+                  "move": "BACK_THROW",
+                  "ageTicks": 4,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2282,
+                  "move": "PUMMEL",
+                  "ageTicks": 18,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 2314,
+                  "move": "UP_THROW",
+                  "ageTicks": 5,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2527,
+                  "move": "PUMMEL",
+                  "ageTicks": 13,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "expired-before-discovery"
+                },
+                {
+                  "tick": 2561,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 3,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2798,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 2977,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3119,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3299,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 2,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3339,
+                  "move": "JAB",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 2,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3482,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3513,
+                  "move": "FORWARD_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 3780,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 7,
+                  "remaining": 7,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 3814,
+                  "move": "BACK_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 4073,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 6,
+                  "remaining": 6,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 4105,
+                  "move": "UP_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 4328,
+                  "move": "PUMMEL",
+                  "ageTicks": 0,
+                  "initial": 6,
+                  "remaining": 6,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "available-shown"
+                },
+                {
+                  "tick": 4362,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 0,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                }
+              ],
+              "counts": {
+                "recovery-shown": 0,
+                "available-shown": 9,
+                "available-missed": 0,
+                "expired-before-discovery": 9,
+                "no-hitlag": 8,
+                "unmeasured": 0,
+                "revised-payload-unmeasured": 0,
+                "unobserved": 0
+              }
+            },
+            "retention": {
+              "contacts": [
+                {
+                  "tick": 1091,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "authority:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1234,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1360,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1522,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    4,
+                    4
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1562,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "authority:after",
+                  "firstHitlag": [
+                    4,
+                    4
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1703,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1734,
+                  "ordinal": 0,
+                  "move": "FORWARD_THROW",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2000,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2033,
+                  "ordinal": 0,
+                  "move": "BACK_THROW",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2282,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    6,
+                    6
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2314,
+                  "ordinal": 0,
+                  "move": "UP_THROW",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2527,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    6,
+                    6
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2561,
+                  "ordinal": 0,
+                  "move": "DOWN_THROW",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2798,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2977,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3119,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3299,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 5,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3339,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 5,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3482,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3513,
+                  "ordinal": 0,
+                  "move": "FORWARD_THROW",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3780,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3814,
+                  "ordinal": 0,
+                  "move": "BACK_THROW",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 4073,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    6,
+                    6
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 4105,
+                  "ordinal": 0,
+                  "move": "UP_THROW",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 4328,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    6,
+                    6
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 4362,
+                  "ordinal": 0,
+                  "move": "DOWN_THROW",
+                  "records": 3,
+                  "firstPhase": "render",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                }
+              ],
+              "rows": 82,
+              "captured": 26,
+              "pruned": 26,
+              "outputRemoved": 0,
+              "missing": 0
+            },
+            "poseRestarts": 0,
+            "idleReactionFrames": 0,
+            "freezeViolations": 0,
+            "missingArtFrames": 0,
+            "resyncs": 0
+          },
+          {
+            "seat": 2,
+            "dispatched": 26,
+            "uniqueConfirmed": 26,
+            "unmatched": 0,
+            "hitlag": {
+              "contacts": [
+                {
+                  "tick": 1091,
+                  "move": "JAB",
+                  "ageTicks": 12,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1234,
+                  "move": "JAB",
+                  "ageTicks": 14,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1360,
+                  "move": "JAB",
+                  "ageTicks": 12,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1522,
+                  "move": "JAB",
+                  "ageTicks": 15,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1562,
+                  "move": "JAB",
+                  "ageTicks": 21,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1703,
+                  "move": "PUMMEL",
+                  "ageTicks": 15,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1734,
+                  "move": "FORWARD_THROW",
+                  "ageTicks": 15,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2000,
+                  "move": "PUMMEL",
+                  "ageTicks": 13,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 2033,
+                  "move": "BACK_THROW",
+                  "ageTicks": 4,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2282,
+                  "move": "PUMMEL",
+                  "ageTicks": 17,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 2314,
+                  "move": "UP_THROW",
+                  "ageTicks": 4,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2527,
+                  "move": "PUMMEL",
+                  "ageTicks": 13,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 2561,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 3,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2798,
+                  "move": "JAB",
+                  "ageTicks": 16,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 2977,
+                  "move": "JAB",
+                  "ageTicks": 19,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3119,
+                  "move": "JAB",
+                  "ageTicks": 12,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3299,
+                  "move": "JAB",
+                  "ageTicks": 16,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3339,
+                  "move": "JAB",
+                  "ageTicks": 15,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3482,
+                  "move": "PUMMEL",
+                  "ageTicks": 14,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3513,
+                  "move": "FORWARD_THROW",
+                  "ageTicks": 11,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 2,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 3780,
+                  "move": "PUMMEL",
+                  "ageTicks": 12,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3814,
+                  "move": "BACK_THROW",
+                  "ageTicks": 7,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 2,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 4073,
+                  "move": "PUMMEL",
+                  "ageTicks": 15,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 4105,
+                  "move": "UP_THROW",
+                  "ageTicks": 7,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 4328,
+                  "move": "PUMMEL",
+                  "ageTicks": 16,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 4362,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 10,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                }
+              ],
+              "counts": {
+                "recovery-shown": 18,
+                "available-shown": 0,
+                "available-missed": 0,
+                "expired-before-discovery": 0,
+                "no-hitlag": 8,
+                "unmeasured": 0,
+                "revised-payload-unmeasured": 0,
+                "unobserved": 0
+              }
+            },
+            "retention": {
+              "contacts": [
+                {
+                  "tick": 1091,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1234,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "authority:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1360,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1522,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    4,
+                    4
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1562,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "authority:after",
+                  "firstHitlag": [
+                    4,
+                    4
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1703,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "authority:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1734,
+                  "ordinal": 0,
+                  "move": "FORWARD_THROW",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2000,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2033,
+                  "ordinal": 0,
+                  "move": "BACK_THROW",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2282,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    6,
+                    6
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2314,
+                  "ordinal": 0,
+                  "move": "UP_THROW",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2527,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    6,
+                    6
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2561,
+                  "ordinal": 0,
+                  "move": "DOWN_THROW",
+                  "records": 3,
+                  "firstPhase": "authority:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2798,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "authority:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2977,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3119,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "authority:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3299,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    4,
+                    4
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3339,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    4,
+                    4
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": false,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3482,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3513,
+                  "ordinal": 0,
+                  "move": "FORWARD_THROW",
+                  "records": 4,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3780,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3814,
+                  "ordinal": 0,
+                  "move": "BACK_THROW",
+                  "records": 4,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 4073,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    6,
+                    6
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 4105,
+                  "ordinal": 0,
+                  "move": "UP_THROW",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 4328,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    6,
+                    6
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 4362,
+                  "ordinal": 0,
+                  "move": "DOWN_THROW",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                }
+              ],
+              "rows": 80,
+              "captured": 26,
+              "pruned": 26,
+              "outputRemoved": 0,
+              "missing": 0
+            },
+            "poseRestarts": 0,
+            "idleReactionFrames": 0,
+            "freezeViolations": 0,
+            "missingArtFrames": 0,
+            "resyncs": 0
+          },
+          {
+            "seat": 3,
+            "dispatched": 26,
+            "uniqueConfirmed": 26,
+            "unmatched": 0,
+            "hitlag": {
+              "contacts": [
+                {
+                  "tick": 1091,
+                  "move": "JAB",
+                  "ageTicks": 12,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1234,
+                  "move": "JAB",
+                  "ageTicks": 11,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1360,
+                  "move": "JAB",
+                  "ageTicks": 14,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1522,
+                  "move": "JAB",
+                  "ageTicks": 15,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1562,
+                  "move": "JAB",
+                  "ageTicks": 20,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1703,
+                  "move": "PUMMEL",
+                  "ageTicks": 13,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 1734,
+                  "move": "FORWARD_THROW",
+                  "ageTicks": 12,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 2,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2000,
+                  "move": "PUMMEL",
+                  "ageTicks": 13,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 2033,
+                  "move": "BACK_THROW",
+                  "ageTicks": 6,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 2,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2282,
+                  "move": "PUMMEL",
+                  "ageTicks": 18,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 2314,
+                  "move": "UP_THROW",
+                  "ageTicks": 4,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2527,
+                  "move": "PUMMEL",
+                  "ageTicks": 14,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 2561,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 3,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 2798,
+                  "move": "JAB",
+                  "ageTicks": 16,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 2977,
+                  "move": "JAB",
+                  "ageTicks": 14,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3119,
+                  "move": "JAB",
+                  "ageTicks": 12,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3299,
+                  "move": "JAB",
+                  "ageTicks": 15,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3339,
+                  "move": "JAB",
+                  "ageTicks": 14,
+                  "initial": 4,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3482,
+                  "move": "PUMMEL",
+                  "ageTicks": 13,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3513,
+                  "move": "FORWARD_THROW",
+                  "ageTicks": 9,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 2,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 3780,
+                  "move": "PUMMEL",
+                  "ageTicks": 15,
+                  "initial": 7,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 3814,
+                  "move": "BACK_THROW",
+                  "ageTicks": 7,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 4073,
+                  "move": "PUMMEL",
+                  "ageTicks": 16,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 4105,
+                  "move": "UP_THROW",
+                  "ageTicks": 4,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                },
+                {
+                  "tick": 4328,
+                  "move": "PUMMEL",
+                  "ageTicks": 15,
+                  "initial": 6,
+                  "remaining": 0,
+                  "shown": true,
+                  "recoveryShown": true,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "recovery-shown"
+                },
+                {
+                  "tick": 4362,
+                  "move": "DOWN_THROW",
+                  "ageTicks": 6,
+                  "initial": 0,
+                  "remaining": 0,
+                  "shown": false,
+                  "recoveryShown": false,
+                  "geometryChanged": false,
+                  "geometryDelta": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "candidateVersions": 1,
+                  "classification": "no-hitlag"
+                }
+              ],
+              "counts": {
+                "recovery-shown": 18,
+                "available-shown": 0,
+                "available-missed": 0,
+                "expired-before-discovery": 0,
+                "no-hitlag": 8,
+                "unmeasured": 0,
+                "revised-payload-unmeasured": 0,
+                "unobserved": 0
+              }
+            },
+            "retention": {
+              "contacts": [
+                {
+                  "tick": 1091,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1234,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "authority:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1360,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1522,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    4,
+                    4
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1562,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "authority:after",
+                  "firstHitlag": [
+                    4,
+                    4
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1703,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 1734,
+                  "ordinal": 0,
+                  "move": "FORWARD_THROW",
+                  "records": 4,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2000,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2033,
+                  "ordinal": 0,
+                  "move": "BACK_THROW",
+                  "records": 4,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2282,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    6,
+                    6
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2314,
+                  "ordinal": 0,
+                  "move": "UP_THROW",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2527,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    6,
+                    6
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2561,
+                  "ordinal": 0,
+                  "move": "DOWN_THROW",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2798,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "authority:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 2977,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3119,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3299,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    4,
+                    4
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3339,
+                  "ordinal": 0,
+                  "move": "JAB",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    4,
+                    4
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": false,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3482,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3513,
+                  "ordinal": 0,
+                  "move": "FORWARD_THROW",
+                  "records": 4,
+                  "firstPhase": "authority:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3780,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    7,
+                    7
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 3814,
+                  "ordinal": 0,
+                  "move": "BACK_THROW",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 4073,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    6,
+                    6
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 4105,
+                  "ordinal": 0,
+                  "move": "UP_THROW",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 4328,
+                  "ordinal": 0,
+                  "move": "PUMMEL",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    6,
+                    6
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": false,
+                  "confirmationOutput": true
+                },
+                {
+                  "tick": 4362,
+                  "ordinal": 0,
+                  "move": "DOWN_THROW",
+                  "records": 3,
+                  "firstPhase": "batched-commands:after",
+                  "firstHitlag": [
+                    0,
+                    0
+                  ],
+                  "checkpointCaptured": true,
+                  "checkpointLaterPruned": true,
+                  "outputLaterRemoved": false,
+                  "confirmationCheckpoint": true,
+                  "confirmationOutput": true
+                }
+              ],
+              "rows": 81,
+              "captured": 26,
+              "pruned": 26,
+              "outputRemoved": 0,
+              "missing": 0
+            },
+            "poseRestarts": 0,
+            "idleReactionFrames": 0,
+            "freezeViolations": 0,
+            "missingArtFrames": 0,
+            "resyncs": 0
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "localUnobserved": [
+    {
+      "seats": 2,
+      "seat": 1,
+      "contact": {
+        "tick": 981,
+        "move": "JAB",
+        "classification": "unobserved",
+        "candidateVersions": 0
+      },
+      "confirmed": {
+        "time": 20809.200000047684,
+        "tick": 981,
+        "hits": [
+          {
+            "attackerId": "player_1796217713581_qbbt18",
+            "defenderId": "player_1796217713585_k12um2",
+            "moveId": "JAB",
+            "damage": 2.2446,
+            "knockbackMagnitude": 8.6298545788004,
+            "worldX": 658.6239102087667,
+            "worldY": 472
+          }
+        ],
+        "epoch": "53a158ca-6ac2-4ff3-9f4a-aa33500e47ff"
+      },
+      "retention": [
+        {
+          "key": "[\"53a158ca-6ac2-4ff3-9f4a-aa33500e47ff\",981,0,\"player_1796217713581_qbbt18\",\"player_1796217713585_k12um2\",\"JAB\"]",
+          "epoch": "53a158ca-6ac2-4ff3-9f4a-aa33500e47ff",
+          "tick": 981,
+          "ordinal": 0,
+          "attackerId": "player_1796217713581_qbbt18",
+          "defenderId": "player_1796217713585_k12um2",
+          "moveId": "JAB",
+          "time": 20809.200000047684,
+          "phase": "confirmation",
+          "confirmedContact": true,
+          "head": 1000,
+          "confirmedTick": 976,
+          "checkpoint": true,
+          "output": true,
+          "event": false,
+          "contactHitlag": [
+            0,
+            0
+          ]
+        },
+        {
+          "key": "[\"53a158ca-6ac2-4ff3-9f4a-aa33500e47ff\",981,0,\"player_1796217713581_qbbt18\",\"player_1796217713585_k12um2\",\"JAB\"]",
+          "epoch": "53a158ca-6ac2-4ff3-9f4a-aa33500e47ff",
+          "tick": 981,
+          "ordinal": 0,
+          "attackerId": "player_1796217713581_qbbt18",
+          "defenderId": "player_1796217713585_k12um2",
+          "moveId": "JAB",
+          "time": 20814,
+          "phase": "authority:after",
+          "confirmedContact": false,
+          "head": 1000,
+          "confirmedTick": 983,
+          "checkpoint": false,
+          "output": true,
+          "event": false,
+          "contactHitlag": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "hitlagEvidenceChecks": 17,
+    "retentionProbeChecks": "before/after eviction, immutable samples, confirmation identity, duplicate suppression, foreign slots and bounded tracking passed",
+    "retentionAnalyzerChecks": "captured versus pruned versus missing; foreign epochs passed",
+    "combatAnalyzerChecksPassed": true,
+    "recordedSlotIdentityMismatches": 0,
+    "productRegression": "Product source unchanged; previous effective3933-check regression/build gate retained, not rerun.",
+    "productionChanged": false
+  },
+  "decision": "The seven reported observer gaps were geometry-dependent matching errors, not missing history. Corrected observation identity/version retention and added bounded pruning telemetry. No gameplay history window or server protocol change was justified. One new local-victim contact lacked a matching simulated output at confirmation; preserve it as unobserved rather than inferring zero initial hitlag."
+}

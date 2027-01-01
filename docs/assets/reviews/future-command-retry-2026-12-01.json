@@ -1,0 +1,352 @@
+{
+  "date": "2026-12-01",
+  "productionChanged": false,
+  "policy": {
+    "retryOnly": "explicit ok:false/result:too-future",
+    "maxAttempts": 3,
+    "retryDelayMs": 50,
+    "lifetimeMs": 500,
+    "maxTrackedCommands": 32,
+    "socketAckTimeoutMs": 500,
+    "overflow": "send original without retry tracking",
+    "cancelOn": [
+      "pause",
+      "disconnect",
+      "epoch",
+      "checkpoint adoption",
+      "fallback",
+      "reset"
+    ]
+  },
+  "tests": {
+    "client": 1614,
+    "serverAuthority": 25,
+    "clientTypecheck": "passed",
+    "delayedBrowserLifecycle": 5
+  },
+  "combatPassed": true,
+  "cases": [
+    {
+      "seats": 2,
+      "checks": [
+        {
+          "kind": "hit",
+          "holder": 0,
+          "facing": 1,
+          "connected": true
+        },
+        {
+          "kind": "hit",
+          "holder": 0,
+          "facing": 1,
+          "connected": true
+        },
+        {
+          "kind": "hit",
+          "holder": 0,
+          "facing": 1,
+          "connected": true
+        },
+        {
+          "kind": "shield",
+          "holder": 0,
+          "damageBefore": 10.02438,
+          "damageAfter": 10.02438
+        },
+        {
+          "kind": "throw",
+          "holder": 0,
+          "direction": "forward",
+          "facing": 1
+        },
+        {
+          "kind": "throw",
+          "holder": 0,
+          "direction": "back",
+          "facing": 1
+        },
+        {
+          "kind": "throw",
+          "holder": 0,
+          "direction": "up",
+          "facing": 1
+        },
+        {
+          "kind": "throw",
+          "holder": 0,
+          "direction": "down",
+          "facing": 1
+        },
+        {
+          "kind": "hit",
+          "holder": 1,
+          "facing": -1,
+          "connected": true
+        },
+        {
+          "kind": "hit",
+          "holder": 1,
+          "facing": -1,
+          "connected": true
+        },
+        {
+          "kind": "hit",
+          "holder": 1,
+          "facing": -1,
+          "connected": true
+        },
+        {
+          "kind": "shield",
+          "holder": 1,
+          "damageBefore": 10.02438,
+          "damageAfter": 10.02438
+        },
+        {
+          "kind": "throw",
+          "holder": 1,
+          "direction": "forward",
+          "facing": -1
+        },
+        {
+          "kind": "throw",
+          "holder": 1,
+          "direction": "back",
+          "facing": -1
+        },
+        {
+          "kind": "throw",
+          "holder": 1,
+          "direction": "up",
+          "facing": -1
+        },
+        {
+          "kind": "throw",
+          "holder": 1,
+          "direction": "down",
+          "facing": -1
+        }
+      ],
+      "views": [
+        {
+          "seat": 0,
+          "commands": 3646,
+          "missingAckResults": 0,
+          "rejected": [],
+          "retry": {
+            "retried": 0,
+            "exhausted": 0,
+            "expired": 0,
+            "untracked": 0,
+            "pending": 9
+          },
+          "contacts": 26,
+          "uniqueContacts": 26,
+          "unmatchedCallbacks": 0,
+          "expiredPoseRestarts": 0,
+          "resyncs": 0
+        },
+        {
+          "seat": 1,
+          "commands": 3651,
+          "missingAckResults": 0,
+          "rejected": [],
+          "retry": {
+            "retried": 0,
+            "exhausted": 0,
+            "expired": 0,
+            "untracked": 0,
+            "pending": 7
+          },
+          "contacts": 26,
+          "uniqueContacts": 26,
+          "unmatchedCallbacks": 0,
+          "expiredPoseRestarts": 0,
+          "resyncs": 0
+        }
+      ]
+    },
+    {
+      "seats": 4,
+      "checks": [
+        {
+          "kind": "hit",
+          "holder": 0,
+          "facing": 1,
+          "connected": true
+        },
+        {
+          "kind": "hit",
+          "holder": 0,
+          "facing": 1,
+          "connected": true
+        },
+        {
+          "kind": "hit",
+          "holder": 0,
+          "facing": 1,
+          "connected": true
+        },
+        {
+          "kind": "shield",
+          "holder": 0,
+          "damageBefore": 8.353650000000002,
+          "damageAfter": 8.353650000000002
+        },
+        {
+          "kind": "throw",
+          "holder": 0,
+          "direction": "forward",
+          "facing": 1
+        },
+        {
+          "kind": "throw",
+          "holder": 0,
+          "direction": "back",
+          "facing": 1
+        },
+        {
+          "kind": "throw",
+          "holder": 0,
+          "direction": "up",
+          "facing": 1
+        },
+        {
+          "kind": "throw",
+          "holder": 0,
+          "direction": "down",
+          "facing": 1
+        },
+        {
+          "kind": "hit",
+          "holder": 1,
+          "facing": -1,
+          "connected": true
+        },
+        {
+          "kind": "hit",
+          "holder": 1,
+          "facing": -1,
+          "connected": true
+        },
+        {
+          "kind": "hit",
+          "holder": 1,
+          "facing": -1,
+          "connected": true
+        },
+        {
+          "kind": "shield",
+          "holder": 1,
+          "damageBefore": 8.353650000000002,
+          "damageAfter": 8.353650000000002
+        },
+        {
+          "kind": "throw",
+          "holder": 1,
+          "direction": "forward",
+          "facing": -1
+        },
+        {
+          "kind": "throw",
+          "holder": 1,
+          "direction": "back",
+          "facing": -1
+        },
+        {
+          "kind": "throw",
+          "holder": 1,
+          "direction": "up",
+          "facing": -1
+        },
+        {
+          "kind": "throw",
+          "holder": 1,
+          "direction": "down",
+          "facing": -1
+        }
+      ],
+      "views": [
+        {
+          "seat": 0,
+          "commands": 4034,
+          "missingAckResults": 0,
+          "rejected": [],
+          "retry": {
+            "retried": 0,
+            "exhausted": 0,
+            "expired": 0,
+            "untracked": 0,
+            "pending": 6
+          },
+          "contacts": 26,
+          "uniqueContacts": 26,
+          "unmatchedCallbacks": 0,
+          "expiredPoseRestarts": 0,
+          "resyncs": 0
+        },
+        {
+          "seat": 1,
+          "commands": 4039,
+          "missingAckResults": 0,
+          "rejected": [],
+          "retry": {
+            "retried": 0,
+            "exhausted": 0,
+            "expired": 0,
+            "untracked": 0,
+            "pending": 6
+          },
+          "contacts": 26,
+          "uniqueContacts": 26,
+          "unmatchedCallbacks": 0,
+          "expiredPoseRestarts": 0,
+          "resyncs": 0
+        },
+        {
+          "seat": 2,
+          "commands": 3978,
+          "missingAckResults": 0,
+          "rejected": [],
+          "retry": {
+            "retried": 0,
+            "exhausted": 0,
+            "expired": 0,
+            "untracked": 0,
+            "pending": 6
+          },
+          "contacts": 26,
+          "uniqueContacts": 26,
+          "unmatchedCallbacks": 0,
+          "expiredPoseRestarts": 0,
+          "resyncs": 0
+        },
+        {
+          "seat": 3,
+          "commands": 3955,
+          "missingAckResults": 0,
+          "rejected": [],
+          "retry": {
+            "retried": 0,
+            "exhausted": 0,
+            "expired": 0,
+            "untracked": 0,
+            "pending": 8
+          },
+          "contacts": 26,
+          "uniqueContacts": 26,
+          "unmatchedCallbacks": 0,
+          "expiredPoseRestarts": 0,
+          "resyncs": 0
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Server-stall up-throw recovery is deterministic real-authority/queue coverage, not a physical input-to-photon browser measurement.",
+    "Ordinary browser jitter may exercise no retries when all commands arrive within bounds.",
+    "Timeouts/too-old/exhausted attempts are not retimed or retried indefinitely; server correction remains authoritative.",
+    "Ack traffic and rare retry overhead still need main-scene/WAN profiling.",
+    "An earlier browser attempt had invalid acknowledgement trace due to injected timeout flags; excluded. Two/four-client runs here use the corrected fixture.",
+    "Full client tests overlapped an earlier browser attempt; no new frame-performance claim."
+  ]
+}

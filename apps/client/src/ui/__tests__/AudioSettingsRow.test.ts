@@ -13,6 +13,8 @@ describe('AudioSettingsRow', () => {
       toggleMuted: vi.fn(),
       getVolume: vi.fn().mockReturnValue(0.5),
       setVolume: vi.fn(),
+      getEffectsVolume: vi.fn().mockReturnValue(0.5),
+      setEffectsVolume: vi.fn(),
     };
   });
 
@@ -25,12 +27,13 @@ describe('AudioSettingsRow', () => {
       expect(container.id).toBe('audio-settings');
     });
 
-    it('should return two buttons: mute and volume', () => {
+    it('should return mute, music and effects controls', () => {
       const { buttons } = createAudioSettingsRows({
         audioManager: mockAudioManager as AudioManager,
         onChanged,
       });
-      expect(buttons.length).toBe(2);
+      expect(buttons.length).toBe(3);
+      expect(buttons[2]!.id).toBe('effects-row');
       expect(buttons[0]!.id).toBe('mute-btn');
       expect(buttons[1]!.id).toBe('volume-row');
     });
@@ -170,7 +173,7 @@ describe('AudioSettingsRow', () => {
       expect(muteBtn?.classList.contains('ui-btn')).toBe(true);
       expect(volumeRow?.classList.contains('ui-btn')).toBe(true);
       expect(volumeRow?.classList.contains('audio-volume-row')).toBe(true);
-      expect(volumeRow?.getAttribute('role')).toBe('button');
+      expect(volumeRow?.getAttribute('role')).toBe('slider');
       expect(volumeRow?.getAttribute('tabindex')).toBe('-1');
     });
 
@@ -180,7 +183,7 @@ describe('AudioSettingsRow', () => {
         onChanged,
       });
       const volumeRow = container.querySelector('#volume-row');
-      expect(volumeRow?.getAttribute('aria-label')).toBe('Volume');
+      expect(volumeRow?.getAttribute('aria-label')).toBe('Music volume');
     });
 
     it('should have margin-bottom 16px on container via CSS', () => {

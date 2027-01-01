@@ -1,3 +1,4 @@
+import {CanonicalRoomPilot} from './CanonicalRoomPilot.js';
 /**
  * @fileoverview Express + socket.io application factory.
  *
@@ -11,11 +12,12 @@
 
 import type * as http from "node:http";
 import express from "express";
+import { withMediaOpenRetry } from "./mediaOpenRetry.js";
 import { createServer } from "node:http";
 import { fileURLToPath } from "node:url";
 import { decode } from "@msgpack/msgpack";
 import type { CharacterId, InputEvent, PlayerId } from "@smash/shared";
-import { isCharacterId, isPack03PilotId, isPack04FighterId } from "@smash/shared";
+import { isPlayableCharacterId } from "@smash/shared";
 import { Server } from "socket.io";
 import { MatchSession } from "./MatchSession.js";
 import { RoomManager } from "./RoomManager.js";
@@ -56,7 +58,7 @@ import { RoomManager } from "./RoomManager.js";
  *   instance, and the `roomManager` — all three are exposed so tests can
  *   inspect internal state without going through the socket layer.
  */
-export function createApp(): {
+export function createApp(options:{canonicalInputPilot?:boolean;canonicalTimeoutMs?:number;canonicalRawSnapshots?:boolean}={}): {
 	httpServer: http.Server;
 	io: Server;
 	roomManager: RoomManager;
@@ -87,7 +89,8 @@ export function createApp(): {
 				next();
 			});
 		});
-		app.use(express.static(clientDistPath));
+		const serve = express.static(clientDistPath);
+		app.use(process.platform === "win32" ? withMediaOpenRetry(serve) : serve);
 		app.use((_req, res) => {
 			res.sendFile("index.html", { root: clientDistPath });
 		});
@@ -105,11 +108,13 @@ export function createApp(): {
 
 	const roomManager = new RoomManager();
 	const matchSessions = new Map<string, MatchSession>();
+  const canonicalPilots=new Map<string,CanonicalRoomPilot>();
 	const countdownTimers = new Map<string, ReturnType<typeof setTimeout>>();
   const disconnectTimers = new Map<PlayerId, ReturnType<typeof setTimeout>>();
   httpServer.on("close", () => {
     for (const timer of countdownTimers.values()) clearTimeout(timer);
     for (const timer of disconnectTimers.values()) clearTimeout(timer);
+    for(const pilot of canonicalPilots.values())pilot.dispose();canonicalPilots.clear();
     for (const session of matchSessions.values()) session.stop();
     countdownTimers.clear();
     disconnectTimers.clear();
@@ -183,7 +188,7 @@ export function createApp(): {
 				const roomInfo = roomManager.getRoomBySocketId(socket.id);
 				if (!roomInfo) return;
 
-				if (!isCharacterId(characterId) && !isPack03PilotId(characterId) && !isPack04FighterId(characterId) && characterId !== 'moonshine' && characterId !== 'hulk-hoagie') {
+				if (!isPlayableCharacterId(characterId)) {
 					callback?.({ error: "invalid characterId" });
 					return;
 				}
@@ -257,6 +262,13 @@ export function createApp(): {
       if (!("error" in result)) broadcastSelection(roomInfo.room.code);
     });
 
+    socket.on('game:rematch', (_code: unknown, ack?: (result: unknown) => void) => {
+      const info = roomManager.getRoomBySocketId(socket.id);
+      const result = info ? roomManager.readyForRematch(info.room.code, info.playerId) : { error: 'Not in room' };
+      if (typeof ack === 'function') ack(result);
+      if (info && !('error' in result)) broadcastSelection(info.room.code);
+    });
+
     socket.on('stage:prepared', (_code: unknown, preparationId: unknown, ack?: (result: unknown) => void) => {
       const roomInfo = roomManager.getRoomBySocketId(socket.id);
       if (!roomInfo) { if (typeof ack === 'function') ack({ error: 'Not in room' }); return; }
@@ -283,18 +295,28 @@ export function createApp(): {
           onPauseChange: paused => {
             io.to(code).emit(paused ? "game:paused" : "game:resumed");
           },
+          shouldBroadcast:()=>options.canonicalRawSnapshots===true||!canonicalPilots.get(code)?.readyForSnapshots,
           onBroadcast: binary => {
             io.to(code).emit("game:state", binary);
           },
           onMatchOver: winnerId => {
             roomManager.endMatch(code);
+            canonicalPilots.get(code)?.dispose();canonicalPilots.delete(code);
             matchSessions.delete(code);
-            io.to(code).emit("game:over", { winnerId });
+            const scores = Object.fromEntries(playerIds.map(id => [id, session.score.totals(id)]));
+            const room = roomManager.getRoom(code);
+            if (room) session.syncState(state => { room.result = { state, winnerId, scores }; });
+            io.to(code).emit("game:over", { winnerId, scores });
+            broadcastSelection(code);
           },
         });
 
         matchSessions.set(code, session);
         session.start();
+        if(options.canonicalInputPilot){
+          const pilot=new CanonicalRoomPilot(session,io,code,playerIds,options.canonicalTimeoutMs);canonicalPilots.set(code,pilot);
+          for(const player of roomManager.getRoom(code)!.players.values()){const peer=io.sockets.sockets.get(player.socketId);if(peer)pilot.attach(peer,player.playerId);}
+        }
       }, 3000);
 
       countdownTimers.set(code, timer);
@@ -333,7 +355,7 @@ export function createApp(): {
 			const session = matchSessions.get(roomInfo.room.code);
 			if (!session) return;
 
-			session.pause();
+      const pilot=canonicalPilots.get(roomInfo.room.code);if(pilot)pilot.pause();else session.pause();
 		});
 
 		socket.on("game:resume", () => {
@@ -346,7 +368,7 @@ export function createApp(): {
 			const session = matchSessions.get(roomInfo.room.code);
 			if (!session) return;
 
-			session.resume();
+      const pilot=canonicalPilots.get(roomInfo.room.code);if(pilot)pilot.resume();else session.resume();
 		});
 
   socket.on("room:rejoin", (data: unknown, callback?: (response: unknown) => void) => {
@@ -373,7 +395,12 @@ export function createApp(): {
     const session = matchSessions.get(code);
     callback({ ok: true, slotIndex: result.slotIndex, phase: room.phase, stageId:room.stageId, stageBackgroundVariant:room.stageBackgroundVariant??0, paused: session?.isPaused ?? false });
     socket.emit("room:stage",{stageId:room.stageId,stageBackgroundVariant:room.stageBackgroundVariant??0});
+    if (room.phase === 'RESULT' && room.result) {
+      socket.emit('game:state', room.result.state);
+      socket.emit('game:over', { winnerId: room.result.winnerId, scores: room.result.scores });
+    }
     socket.emit("room:selectionState",roomManager.getSelectionState(code));
+    canonicalPilots.get(code)?.reconnect(socket,playerId);
     session?.syncState(binary => socket.emit("game:state", binary));
     io.to(code).emit("room:playerRejoined", { playerId });
   });
@@ -393,10 +420,18 @@ export function createApp(): {
   function removeDepartedPlayer(socketId: string, roomCode: string, playerId: PlayerId) {
     clearTimeout(disconnectTimers.get(playerId));
     disconnectTimers.delete(playerId);
+    const hadCanonical=canonicalPilots.has(roomCode);
+    // Apply the trusted forfeit before disposing the pilot so a final result
+    // can be published before fallback/game:over. Non-final departures still
+    // transition the remaining roster to legacy immediately afterward.
+    matchSessions.get(roomCode)?.forfeitPlayer(playerId);
+    canonicalPilots.get(roomCode)?.dispose("roster-change");canonicalPilots.delete(roomCode);
+    // Paused survivors will not get another regular tick until resume. Send a
+    // fresh legacy handoff after fallback cleared their canonical caches.
+    if(hadCanonical)matchSessions.get(roomCode)?.syncState(binary=>io.to(roomCode).emit("game:state",binary));
     roomManager.removePlayer(socketId);
     const countdown = countdownTimers.get(roomCode);
     if (countdown) { clearTimeout(countdown); countdownTimers.delete(roomCode); }
-    matchSessions.get(roomCode)?.forfeitPlayer(playerId);
     if (!roomManager.getRoom(roomCode)) {
       matchSessions.get(roomCode)?.stop();
       matchSessions.delete(roomCode);
@@ -411,16 +446,17 @@ export function createApp(): {
 		const { room, playerId } = lookup;
 		const roomCode = room.code;
 
-		// For LOBBY/CHARACTER_SELECT/COUNTDOWN phases, use immediate removal
-		if (room.phase !== "MATCH") {
+		// Retain the seat during arena preparation, play and the rematch vote.
+		if (room.phase !== "MATCH" && room.phase !== "RESULT" && !(room.phase === "STAGE_SELECT" && room.stagePreparation)) {
 			removeDepartedPlayer(socketId, roomCode, playerId);
 			return;
 		}
 
-		// For MATCH phase, use grace window with disconnected state
+		// A reconnecting browser has to prove its own readiness again.
 		matchSessions.get(roomCode)?.releaseInput(playerId);
     const marked = roomManager.markDisconnected(playerId);
 		if ("error" in marked) return;
+    if (room.stagePreparation || room.phase === 'RESULT') broadcastSelection(roomCode);
 
 		// Notify remaining players of disconnection (with grace window)
 		io.to(roomCode).emit("room:playerDisconnected", {

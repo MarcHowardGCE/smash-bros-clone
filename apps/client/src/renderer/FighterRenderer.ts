@@ -1,3 +1,5 @@
+import { seatEmblem, markerHeight } from '../SeatIdentity';
+import {retainFighterTextures} from './fullbody/retainFighterTextures.js';
 /**
  * @fileoverview Part-based fighter renderer.
  *
@@ -9,7 +11,7 @@
  */
 import { Container, Graphics, Point } from 'pixi.js';
 import { FullBodyPilot, type FullBodyPilotAssets, type DojoArtId } from './fullbody/FullBodyPilot.js';
-import type { PlayerState, CharacterId } from '@smash/shared';
+import { getCharacterStats, type PlayerState, type CharacterId } from '@smash/shared';
 import { PHYSICS, lerp } from '@smash/shared';
 import { getAnimationPose } from './animations.js';
 import { KOEffect } from './KOEffect.js';
@@ -18,10 +20,10 @@ import { getPartTransforms } from './parts/poseAdapter.js';
 import type { FighterPart, IPartRenderer, PatternDescriptor } from './parts/IPartRenderer.js';
 import type { TextureProvider } from './parts/SpritePartRenderer.js';
 
-type RenderableFighterState = Pick<
+type RenderableFighterState = import('../network/PairedPoseTimeline.js').PairedPoseFields & Pick<
   PlayerState,
   'x' | 'y' | 'facing' | 'isInvincible' | 'isKnockedOut' | 'isShielding' | 'shieldHealth' | 'state' | 'stateFrame' | 'slotIndex' | 'currentMoveId'
-> & Partial<Pick<PlayerState, 'isGrounded' | 'stocks' | 'dodgeLevel' | 'dodgeKind' | 'tauntKind' | 'hitReaction' | 'artCue' | 'artCueFrame' | 'respawnTimer' | 'footstoolRole' | 'footstoolPartnerId' | 'footstoolFrame' | 'shieldReaction' | 'shieldReactionFrame' | 'hitstunFramesRemaining' | 'floorOrientation' | 'floorRollDirection' | 'isFastFalling' | 'airDodgeDirection' | 'vy' | 'hasDoubleJump' | 'isTumbling' | 'vx' | 'chargeFrames' | 'isGrabbing' | 'grabbedPlayerId'>> & {wallTechSide?:'left'|'right';impactVx?:number;result?:'win'|'lose';presentationVariant?:number;footstoolContact?:import('./fullbody/preparedHooks.js').PreparedContext['footstoolContact'];grabFacing?:1|-1;grabOwner?:import("./fullbody/FullBodyPilot.js").GrabContactContext;ledgeId?:string|null;ledgeContact?:{dx:number;dy:number}};
+> & Partial<Pick<PlayerState, 'isGrounded' | 'stocks' | 'dodgeLevel' | 'dodgeKind' | 'tauntKind' | 'hitReaction' | 'artCue' | 'artCueFrame' | 'respawnTimer' | 'footstoolRole' | 'footstoolPartnerId' | 'footstoolFrame' | 'shieldReaction' | 'shieldReactionFrame' | 'hitstunFramesRemaining' | 'floorOrientation' | 'floorRollDirection' | 'isFastFalling' | 'airDodgeDirection' | 'vy' | 'hasDoubleJump' | 'isTumbling' | 'vx' | 'chargeFrames' | 'isGrabbing' | 'grabbedPlayerId'>> & {markerOffset?:number;recovery?:-1|0|1;wallTechSide?:'left'|'right';impactVx?:number;result?:'win'|'lose';presentationVariant?:number;footstoolContact?:import('./fullbody/preparedHooks.js').PreparedContext['footstoolContact'];grabFacing?:1|-1;grabOwner?:import("./fullbody/FullBodyPilot.js").GrabContactContext;ledgeId?:string|null;ledgeContact?:{dx:number;dy:number};mainPlatform?:{x:number;y:number;width:number}};
 
 /** Hit flash: golden-yellow tint on white parts for 4 frames (67ms at 60fps). */
 const HIT_FLASH_FRAMES = 4;
@@ -43,6 +45,7 @@ const PART_DRAW_ORDER: readonly FighterPart[] = [
 type FighterRendererMode = 'polygon' | 'sprite';
 
 interface FighterRendererOptions {
+  readonly keepAtlasResident?: boolean;
   readonly mode?: FighterRendererMode;
   readonly textureProvider?: TextureProvider;
   readonly fullBodyPilot?: FullBodyPilotAssets;
@@ -74,13 +77,17 @@ export class FighterRenderer {
   readonly container: Container;
   private readonly partRenderer: IPartRenderer;
   private fullBodyPilot?: FullBodyPilot;
+  private releaseAtlasResidency?:()=>void;
   private readonly dojoArtId?: FighterRendererOptions['dojoArtId'];
   private readonly pattern: PatternDescriptor;
   private readonly shieldBubble: Graphics;
   private readonly playerMarker = new Graphics();
+  private readonly returnArrow = new Graphics();
+  private readonly spareJump = new Graphics();
   private readonly koEffect: KOEffect;
   private slotIndex: number;
   private characterId?: CharacterId;
+  private pairedTimeline=false;
   private lastState: string = '';
   private lastFrame: number = -1;
   private wasKnockedOut = false;
@@ -113,7 +120,9 @@ export class FighterRenderer {
     this.pattern = slotToPattern(slotIndex);
     this.container.addChild(this.partRenderer.container);
     if (options.fullBodyPilot) {
+      this.partRenderer.container.visible = false;
       this.fullBodyPilot = new FullBodyPilot(options.fullBodyPilot, characterId, options.dojoArtId);
+      if(options.keepAtlasResident)this.releaseAtlasResidency=retainFighterTextures(options.fullBodyPilot,[options.dojoArtId??characterId??'all-rounder']);
       this.container.addChild(this.fullBodyPilot.sprite);
       this.container.addChild(this.fullBodyPilot.effectSprite);
     }
@@ -127,11 +136,21 @@ export class FighterRenderer {
     this.koEffect = new KOEffect(this.container);
 
     this.playerMarker.label='player-marker';
-    const colors=[0xff595e,0x52a8ff,0xffd447,0x70d77a],slot=Math.max(0,Math.min(3,slotIndex));
-    this.playerMarker.roundRect(-13,-7,26,14,4).fill({color:0x151a24}).stroke({color:colors[slot],width:2});
-    for(let i=0;i<=slot;i++)this.playerMarker.circle((i-slot/2)*5,0,1.7).fill({color:colors[slot]});
-    this.playerMarker.position.set(0,characterId==='abe-lincoln'?-100:-80);
+    const {color, outline, digit} = seatEmblem(slotIndex);
+    this.playerMarker.poly(outline).stroke({color:0xfff0cc, width:5, join:'round'});
+    this.playerMarker.poly(outline).fill(color).stroke({color:0x1a1221, width:2.5, join:'round'});
+    this.playerMarker.poly(digit, false).stroke({color:0x1a1221, width:2.5, cap:'round', join:'round'});
+    this.playerMarker.position.set(0, -markerHeight(characterId));
     this.container.addChild(this.playerMarker);
+    // These are siblings so the arrow can face the deck independently of the fighter.
+    for (const arrow of [this.returnArrow, this.spareJump]) {
+      arrow.poly([-6,-6, 0,-6, 6,0, 0,6, -6,6, -1,0])
+        .fill(arrow === this.returnArrow ? 0xfff0cc : color)
+        .stroke({color:0x1a1221, width:2, join:'round'});
+      arrow.y = this.playerMarker.y - 22;
+      arrow.visible = false;
+      this.container.addChild(arrow);
+    }
     parentContainer.addChild(this.container);
   }
 
@@ -142,12 +161,29 @@ export class FighterRenderer {
    * @param player - Minimal player state slice needed for rendering
    */
   update(player: RenderableFighterState): void {
+    if(player.poseTimelineTick!==undefined){this.fullBodyPilot?.setPairedTimeline(player.state,player.stateFrame,player.pairedPose,player.pairedRelease);this.pairedTimeline=true;}
+    else if(this.pairedTimeline){this.fullBodyPilot?.clearPairedTimeline();this.pairedTimeline=false;}
     this.container.visible = player.stocks !== 0 || Boolean(player.result);
-    if (!this.container.visible) return;
+    if (!this.container.visible) {
+      this.playerMarker.visible = false;
+      this.returnArrow.visible = this.spareJump.visible = false;
+      return;
+    }
     this.container.x = player.result?([370,910,230,1050][player.slotIndex]??640):player.x;
-    this.container.y = player.result?472:player.y;
+    // Results share one floor. The simulation origin is a fighter-specific radius above it.
+    this.container.y = player.result ? 500 - getCharacterStats(this.characterId).hurtboxRadius : player.y;
     this.playerMarker.scale.x=player.facing;
+    this.playerMarker.x=(player.markerOffset ?? 0)*player.facing;
     this.playerMarker.visible=Boolean(this.fullBodyPilot)&&(Boolean(player.result)||!player.isKnockedOut);
+    const direction = player.recovery ?? 0;
+    this.returnArrow.visible = this.playerMarker.visible && !player.result && direction !== 0;
+    this.spareJump.visible = this.returnArrow.visible && player.hasDoubleJump === true;
+    if (this.returnArrow.visible) {
+      const facing = direction * player.facing;
+      this.returnArrow.scale.x = this.spareJump.scale.x = facing;
+      this.returnArrow.x = this.playerMarker.x + (this.spareJump.visible ? 5 * facing : 0);
+      this.spareJump.x = this.playerMarker.x - 5 * facing;
+    }
     this.container.scale.x = player.facing; // flip for direction
 
     // Invincibility flicker
@@ -163,8 +199,22 @@ export class FighterRenderer {
     this.updateShieldBubble(player.result?{...player,isShielding:false}:player);
 
     // Pilot selection must also react to move changes and KO/shield transitions.
-    const pilotVisible = this.fullBodyPilot?.update(player.state, player.stateFrame, player.currentMoveId, !player.isKnockedOut, player.vy, player.hasDoubleJump, player.isTumbling, player.state==='ROLL'?(player.floorRollDirection??player.facing)*player.facing as 1|-1:(player.vx ?? 0) * player.facing < 0 ? -1 : 1, player.chargeFrames ?? 0, player.isGrabbing===true&&!player.grabbedPlayerId, (player.grabFacing??player.facing)*player.facing, player.facing,player.grabOwner,player.ledgeId,{isGrounded:player.isGrounded,dodgeLevel:player.dodgeLevel,dodgeKind:player.dodgeKind,isTumbling:player.isTumbling,result:player.result,presentationVariant:player.presentationVariant,footstoolContact:player.footstoolContact,ledgeContact:player.ledgeContact,tauntKind:player.tauntKind,hitReaction:player.hitReaction,impactVx:player.impactVx,wallTechSide:player.wallTechSide,artCue:player.artCue,artCueFrame:player.artCueFrame,respawnTimer:player.respawnTimer,footstoolRole:player.footstoolRole,footstoolPartnerId:player.footstoolPartnerId,footstoolFrame:player.footstoolFrame,shieldReaction:player.shieldReaction,shieldReactionFrame:player.shieldReactionFrame,hitstunFramesRemaining:player.hitstunFramesRemaining,floorOrientation:player.floorOrientation,floorRollDirection:player.floorRollDirection,isFastFalling:player.isFastFalling,airDodgeDirection:player.airDodgeDirection}) ?? false;
-    this.partRenderer.container.visible = !pilotVisible && !(this.fullBodyPilot?.artId && player.isKnockedOut);
+    this.fullBodyPilot?.update(player.state, player.stateFrame, player.currentMoveId, !player.isKnockedOut, player.vy, player.hasDoubleJump, player.isTumbling, player.state==='ROLL'?(player.floorRollDirection??player.facing)*player.facing as 1|-1:(player.vx ?? 0) * player.facing < 0 ? -1 : 1, player.chargeFrames ?? 0, player.isGrabbing===true&&!player.grabbedPlayerId, (player.grabFacing??player.facing)*player.facing, player.facing,player.grabOwner,player.ledgeId,{isGrounded:player.isGrounded,dodgeLevel:player.dodgeLevel,dodgeKind:player.dodgeKind,isTumbling:player.isTumbling,result:player.result,presentationVariant:player.presentationVariant,footstoolContact:player.footstoolContact,ledgeContact:player.ledgeContact,tauntKind:player.tauntKind,hitReaction:player.hitReaction,impactVx:player.impactVx,wallTechSide:player.wallTechSide,artCue:player.artCue,artCueFrame:player.artCueFrame,respawnTimer:player.respawnTimer,footstoolRole:player.footstoolRole,footstoolPartnerId:player.footstoolPartnerId,footstoolFrame:player.footstoolFrame,shieldReaction:player.shieldReaction,shieldReactionFrame:player.shieldReactionFrame,hitstunFramesRemaining:player.hitstunFramesRemaining,floorOrientation:player.floorOrientation,floorRollDirection:player.floorRollDirection,isFastFalling:player.isFastFalling,airDodgeDirection:player.airDodgeDirection});
+    // Hitlag can freeze an airborne launch drawing at the previous grounded
+    // position. Keep its bottom on the solid deck until the launch clears it.
+    const body = this.fullBodyPilot?.sprite;
+    const deck = player.mainPlatform;
+    // Throw drawings can extend below the held root, especially on a down
+    // throw. Constrain the visible crop only while the body is above the deck.
+    if (deck && body?.visible &&
+        (body.label === 'hit_launch' || body.label === 'throw_victim' || body.label === 'grab_release') &&
+        player.x >= deck.x && player.x <= deck.x + deck.width &&
+        player.y + getCharacterStats(this.characterId).hurtboxRadius <= deck.y + 1) {
+      const bottom = player.y + body.y + (body.texture.frame.height - body.pivot.y) * body.scale.y;
+      if (bottom > deck.y) body.y -= bottom - deck.y;
+    }
+    // A hidden KO sprite or an unresolved pose must never reveal the legacy body underneath.
+    this.partRenderer.container.visible = !this.fullBodyPilot;
     if (this.fullBodyPilot) this.fullBodyPilot.sprite.tint = this.hitFlashFrames > 0 ? HIT_FLASH_TINT : DEFAULT_TINT;
 
     // Only redraw if state or frame changed
@@ -190,6 +240,7 @@ export class FighterRenderer {
       this.fullBodyPilot.setAssets(assets);
     } else if (assets.characters[this.dojoArtId ?? this.characterId ?? 'all-rounder']?.idle) {
       this.fullBodyPilot = new FullBodyPilot(assets, this.characterId, this.dojoArtId);
+      this.partRenderer.container.visible = false;
       const index = this.container.getChildIndex(this.partRenderer.container) + 1;
       this.container.addChildAt(this.fullBodyPilot.sprite, index);
       this.container.addChildAt(this.fullBodyPilot.effectSprite, index + 1);
@@ -286,9 +337,10 @@ export class FighterRenderer {
     return sprite?.visible && sprite.label === 'tumble' ? sprite : undefined;
   }
 
-  getArtDiagnostics():{slot:number;character:string|undefined;clip:string;frameRect:string;bodyVisible:boolean;markerVisible:boolean;markerFacing:number;bodyFacing:number;bodyX:number;bodyY:number}{return {bodyX:this.container.x+(this.fullBodyPilot?.sprite.x??0)*this.container.scale.x,bodyY:this.container.y+(this.fullBodyPilot?.sprite.y??0),slot:this.slotIndex,character:this.fullBodyPilot?.artId??this.characterId,clip:this.fullBodyPilot?.sprite.label??'',frameRect:this.fullBodyPilot?[this.fullBodyPilot.sprite.texture.frame.x,this.fullBodyPilot.sprite.texture.frame.y,this.fullBodyPilot.sprite.texture.frame.width,this.fullBodyPilot.sprite.texture.frame.height].join(','):'',bodyVisible:this.fullBodyPilot?.sprite.visible??false,markerVisible:this.playerMarker.visible,bodyFacing:Math.sign((this.fullBodyPilot?.sprite.scale.x ?? 0)*this.container.scale.x),markerFacing:this.playerMarker.scale.x*this.container.scale.x};}
+  getArtDiagnostics():{recovery:number;spareJump:boolean;slot:number;character:string|undefined;clip:string;frameRect:string;bodyVisible:boolean;markerX:number;markerY:number;markerVisible:boolean;markerFacing:number;bodyFacing:number;bodyX:number;bodyY:number}{return {recovery:this.returnArrow.visible?this.returnArrow.scale.x*this.container.scale.x:0,spareJump:this.spareJump.visible,bodyX:this.container.x+(this.fullBodyPilot?.sprite.x??0)*this.container.scale.x,bodyY:this.container.y+(this.fullBodyPilot?.sprite.y??0),slot:this.slotIndex,character:this.fullBodyPilot?.artId??this.characterId,clip:this.fullBodyPilot?.sprite.label??'',frameRect:this.fullBodyPilot?[this.fullBodyPilot.sprite.texture.frame.x,this.fullBodyPilot.sprite.texture.frame.y,this.fullBodyPilot.sprite.texture.frame.width,this.fullBodyPilot.sprite.texture.frame.height].join(','):'',bodyVisible:this.fullBodyPilot?.sprite.visible??false,markerX:this.container.x+this.playerMarker.x*this.container.scale.x,markerY:this.container.y+this.playerMarker.y,markerVisible:this.playerMarker.visible,bodyFacing:Math.sign((this.fullBodyPilot?.sprite.scale.x ?? 0)*this.container.scale.x),markerFacing:this.playerMarker.scale.x*this.container.scale.x};}
   /** Release PixiJS resources. Call when the fighter leaves the scene. */
   destroy(): void {
+    this.releaseAtlasResidency?.();this.releaseAtlasResidency=undefined;
     this.container.destroy({ children: true });
   }
 }

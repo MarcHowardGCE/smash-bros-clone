@@ -29,12 +29,12 @@ Player 1 uses **A/D** or **←/→** to move, **W/↑** to aim up, **↓** to ai
 | Workspace | Responsibility |
 | --- | --- |
 | [`apps/client`](apps/client/) | Vite and PixiJS client, menus, input, audio, rendering, prediction, and local match loop |
-| [`apps/server`](apps/server/) | Express and Socket.IO service, room lifecycle, authoritative match loop, and `GameEngine` |
-| [`packages/engine`](packages/engine/) | Runtime-independent fighter state machines, physics, moves, combat, and CPU logic |
+| [`apps/server`](apps/server/) | Express and Socket.IO service, room lifecycle, authoritative match loop, and transport |
+| [`packages/engine`](packages/engine/) | Runtime-independent full match simulation, fighter state machines, physics, combat, and CPU logic |
 | [`packages/shared`](packages/shared/) | State and input types, fighter stats, arena geometry, and shared constants |
 | [`packages/gamepad-input`](packages/gamepad-input/) | Browser gamepad sampling, mappings, and preference persistence |
 
-Local matches and Dojo reuse the browser-safe `@smash/server/engine` entry. Online, the server runs the simulation at **60 Hz** and sends MessagePack snapshots at a target **20 Hz**. The browser predicts local movement and interpolates remote snapshots. Combat and match results come from the server.
+Local matches, Dojo, and the authoritative server reuse `@smash/engine/simulation`. The old server engine entry remains a compatibility re-export. Online, the server runs the simulation at **60 Hz** and sends MessagePack snapshots at a target **20 Hz**. The browser predicts local movement and interpolates remote snapshots. Combat and match results come from the server.
 
 Full-body source sheets and manifests live in the [original roster pack](apps/client/public/fighter-art-pilot-v1/) and the [newcomer pack](apps/client/public/fighter-art-newcomers-v1/). The game uses packed full-body artwork by default. [`raw-assets/`](raw-assets/) supplies the articulated fallback parts. See the [full-body authoring guide](docs/assets/FULL-BODY-FIGHTER-ART.md) and [fallback parts guide](docs/assets/REPLACING-FIGHTER-ART.md). The `bonney/` directory is a separate project outside this workspace.
 

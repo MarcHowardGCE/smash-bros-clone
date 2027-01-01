@@ -259,6 +259,29 @@ describe('isThreatIncoming', () => {
 });
 
 describe('isPunishWindow', () => {
+  it.each(['velvet-reply','mr-wrong'] as const)('uses %s tilt startup and the FSM exit', characterId => {
+    const tilt = createPlayerFixture({ characterId, currentMoveId: MoveId.FORWARD_TILT });
+    for (const stateFrame of [9,10,11]) expect(isPunishWindow({ ...tilt, stateFrame })).toBe(false);
+    for (const stateFrame of [12,22,23]) expect(isPunishWindow({ ...tilt, stateFrame })).toBe(true);
+    expect(isPunishWindow({ ...tilt, stateFrame:24 })).toBe(false);
+    const activeHitbox = getMoveData(MoveId.FORWARD_TILT).hitboxPerActiveFrame[0]!;
+    expect(isThreatIncoming(tilt, { ...tilt, stateFrame:10, activeHitbox }, 2)).toBe(false);
+  });
+
+  it('waits for the real neutral special strike, grab and smash charge', () => {
+    const special = createPlayerFixture({ currentMoveId: MoveId.NEUTRAL_SPECIAL, stateFrame:8 });
+    expect(isPunishWindow(special)).toBe(false);
+    expect(isPunishWindow({ ...special, stateFrame:9 })).toBe(true);
+    expect(isPunishWindow({ ...special, currentMoveId: MoveId.GRAB, stateFrame:7 })).toBe(true);
+    const smash = createPlayerFixture({ currentMoveId: MoveId.FORWARD_SMASH, chargeFrames:25, stateFrame:40 });
+    expect(isPunishWindow(smash)).toBe(false);
+    expect(isPunishWindow({ ...smash, stateFrame:43 })).toBe(true);
+    expect(isPunishWindow({ ...smash, stateFrame:65 })).toBe(false);
+    const activeHitbox = getMoveData(MoveId.FORWARD_SMASH).hitboxPerActiveFrame[0]!;
+    expect(isThreatIncoming(smash, { ...smash, activeHitbox }, 1)).toBe(false);
+    expect(isPunishWindow({ ...special, stateFrame:12, activeHitbox })).toBe(false);
+  });
+
   it('should return false when opponent has no current move', () => {
     const opponent = createPlayerFixture({
       currentMoveId: null,

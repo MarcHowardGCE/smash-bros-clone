@@ -1,4 +1,5 @@
-import { CHARACTER_REGISTRY, isPack04FighterId, type CharacterId } from '@smash/shared';
+import { showcase, tiltComparison } from './SelectionShowcase';
+import { CHARACTER_REGISTRY, isPack04FighterId, isPlayableCharacterId } from '@smash/shared';
 import type { FighterChoice } from '../local/types';
 import { escapeHtml, fighterPortrait, FIGHTER_PRESENTATION } from './selectionContent';
 
@@ -42,13 +43,17 @@ export function fighterTile(fighter: FighterChoice, faceoff = false): string {
 }
 
 export function fighterComparison(root: HTMLElement, roster: readonly FighterChoice[], faceoff = false) {
+  const multi = root.querySelector('.fighter-picker-multiplayer') !== null;
+  let locked = false;
+  let rivalLocked = false;
   let current = roster[0];
   let reference = roster[1] ?? current;
   const artwork = faceoff ? '<picture><source media="(prefers-reduced-motion: no-preference)"><img alt=""></picture>' : '<img alt="">';
   const comparison = root.querySelector<HTMLElement>('.fighter-comparison')!;
+  const profile = `${artwork}<div><small data-role></small><h2></h2><p></p></div>`;
   comparison.innerHTML = `
-    <div class="fighter-hero">${artwork}<div><small data-role></small><h2></h2><p></p></div></div>
-    ${faceoff ? `<div class="fighter-rival">${artwork}<h2></h2></div>` : ''}
+    <div class="fighter-hero">${profile}</div>
+    ${faceoff ? `<div class="fighter-rival">${profile}</div>` : ''}
     <div class="fighter-stat-sheet"><div class="fighter-stat-heading"><span class="menu-kicker">Fighter comparison</span>
       <button type="button" class="menu-quiet" id="fighter-compare-next" title="Cycle comparison fighter">Next fighter ▸</button></div>
       <div data-comparison-values aria-live="polite"></div>
@@ -57,25 +62,24 @@ export function fighterComparison(root: HTMLElement, roster: readonly FighterCho
   const values = comparison.querySelector<HTMLElement>('[data-comparison-values]')!;
   const next = comparison.querySelector<HTMLButtonElement>('#fighter-compare-next')!;
   next.disabled = roster.length < 2;
-  function updateArtwork(panel: Element, id: string): void {
+  function updateProfile(panel: Element, { id, displayName }: FighterChoice, ready: boolean, replay: boolean): void {
+    const info = FIGHTER_PRESENTATION[id];
+    panel.querySelector('[data-role]')!.textContent = info?.role ?? '';
+    panel.querySelector('h2')!.textContent = displayName;
+    panel.querySelector('p')!.textContent = info?.pitch ?? '';
     const image = panel.querySelector('img')!;
     const portrait = faceoff ? selectionPortrait(id, 'hero') : fighterPortrait(id);
     updateSelectionArtwork(image, portrait, faceoff ? selectionIdle(id) : '');
+    if (faceoff && !multi) showcase(panel.querySelector('picture'), id, ready, replay);
   }
-  function render(): void {
+  function render(replay = false): void {
     if (!current || !reference) return;
     const info = FIGHTER_PRESENTATION[current.id];
-    updateArtwork(hero, current.id);
-    hero.querySelector('[data-role]')!.textContent = info?.role ?? '';
-    hero.querySelector('h2')!.textContent = current.displayName;
-    hero.querySelector('p')!.textContent = info?.pitch ?? '';
+    updateProfile(hero, current, locked, replay);
     const rival = comparison.querySelector('.fighter-rival');
-    if (rival) {
-      updateArtwork(rival, reference.id);
-      rival.querySelector('h2')!.textContent = reference.displayName;
-    }
+    if (rival) updateProfile(rival, reference, rivalLocked, replay);
     const ids = [current.id, reference.id];
-    const stats = ids.map(id => Object.hasOwn(CHARACTER_REGISTRY, id) ? CHARACTER_REGISTRY[id as CharacterId] : undefined);
+    const stats = ids.map(id => isPlayableCharacterId(id) ? CHARACTER_REGISTRY[id] : undefined);
     values.innerHTML = `<table><caption class="menu-visually-hidden">Fighter gameplay stats</caption><thead><tr><th scope="col">Stat</th>
       <th scope="col">${escapeHtml(current.displayName)}</th><th scope="col">${escapeHtml(reference.displayName)}</th></tr></thead>
       <tbody>${metrics.map(({label,key,decimals}) => {
@@ -86,7 +90,7 @@ export function fighterComparison(root: HTMLElement, roster: readonly FighterCho
           return `<td><b>${value.toFixed(decimals)}</b><span class="fighter-stat-meter" aria-hidden="true" style="--fill:${value / max * 100}%"></span></td>`;
         });
         return `<tr><th scope="row">${label}</th>${cells.join('')}</tr>`;
-      }).join('')}</tbody></table>
+      }).join('')}${faceoff ? tiltComparison(ids) : ''}</tbody></table>
       ${info ? `<p class="fighter-tradeoff"><span><b>Strength</b> ${escapeHtml(info.strength)}</span><span><b>Tradeoff</b> ${escapeHtml(info.trade)}</span></p>` : ''}`;
   }
   function cycle(delta = 1): void {
@@ -94,6 +98,7 @@ export function fighterComparison(root: HTMLElement, roster: readonly FighterCho
     const index = reference ? roster.indexOf(reference) : 0;
     const nextIndex = (index + delta + roster.length) % roster.length;
     const nextFighter = roster[nextIndex];
+    rivalLocked = false;
     reference = nextFighter?.id === current?.id
       ? roster[(nextIndex + delta + roster.length) % roster.length]
       : nextFighter;
@@ -101,5 +106,14 @@ export function fighterComparison(root: HTMLElement, roster: readonly FighterCho
   }
   next.addEventListener('click', () => cycle());
   render();
-  return { next, cycle, show(fighter: FighterChoice, opponent?: FighterChoice) { current = fighter; if (opponent) reference = opponent; render(); } };
+  return {
+    next, cycle,
+    show(fighter: FighterChoice, opponent?: FighterChoice, ready = false, otherReady = false, replay = false) {
+      current = fighter;
+      if (opponent) reference = opponent;
+      locked = ready;
+      rivalLocked = otherReady;
+      render(replay);
+    },
+  };
 }

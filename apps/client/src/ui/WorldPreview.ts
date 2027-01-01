@@ -1,12 +1,20 @@
+import { seatBadge } from '../SeatIdentity';
 import { getStageLayout } from '@smash/shared';
 import { selectionPortrait } from './FighterComparison';
-import type { StageConfig } from '../stages/stageConfig';
+import { STAGES, type StageConfig } from '../stages/stageConfig';
 import { escapeHtml, WORLD_STORIES } from './selectionContent';
 
 export function worldArtwork(stage: StageConfig): string {
   const base = import.meta.env.BASE_URL || '/';
   if(stage.menuImage)return base+'menu-art/'+stage.menuImage;
   return base + (WORLD_STORIES[stage.id] ? 'menu-art/'+stage.id+'.webp' : 'backgrounds/'+stage.backgroundImage);
+}
+
+function worldLabel(stage: StageConfig, index: number): string {
+  const number = index >= 0 ? 'World ' + String(index + 1).padStart(2, '0') : 'Arena';
+  if (stage.id !== 'stage10') return number;
+  const edition = ['Studio', 'Archive', 'Broadcast'][stage.backgroundVariant ?? 0];
+  return edition ? number + ' · ' + edition : number;
 }
 
 function arenaDiagram(stage: StageConfig): string {
@@ -41,7 +49,7 @@ export function renderWorldPreview(
   }
   const info = WORLD_STORIES[stage.id];
   panel.innerHTML = `<div class="world-art-slot" data-world="${escapeHtml(stage.id)}"><img src="${escapeHtml(worldArtwork(stage))}" alt=""></div>
-    <div class="world-preview-summary"><span class="menu-kicker">World ${String(index+1).padStart(2,'0')}</span>
+    <div class="world-preview-summary"><span class="menu-kicker">${worldLabel(stage, index)}</span>
       <h2>${escapeHtml(stage.displayName)}</h2><p class="world-hook">${escapeHtml(info?.hook ?? '')}</p>
       ${arenaDiagram(stage)}
       ${info ? `<p id="stage-story">${escapeHtml(info.story)}</p>` : ''}
@@ -55,12 +63,13 @@ export interface MatchIntro {
 
 export function matchIntro(intro: MatchIntro): string {
   const fighters = intro.fighters;
+  const world = worldLabel(intro.stage, STAGES.findIndex(stage => stage.id === intro.stage.id));
   return `<section class="menu-workspace match-intro" aria-label="Match intro">
     <div class="match-intro-art" style="--intro-art:url('${escapeHtml(worldArtwork(intro.stage))}')"></div>
-    <header><span class="menu-kicker">Entering the arena</span><h1>${escapeHtml(intro.stage.displayName)}</h1></header>
+    <header><span class="menu-kicker">${world}</span><h1>${escapeHtml(intro.stage.displayName)}</h1></header>
     <div class="match-lineup" data-seats="${fighters.length}">
     ${fighters.map((fighter,index) => `<div class="match-intro-fighter" data-seat="${fighter.slotIndex}">
-      <img src="${escapeHtml(selectionPortrait(fighter.id, 'hero'))}" alt=""><span>P${fighter.slotIndex+1}</span><strong>${escapeHtml(fighter.displayName)}</strong>
+      <img src="${escapeHtml(selectionPortrait(fighter.id, 'hero'))}" alt=""><div class="bout-name">${seatBadge(fighter.slotIndex)}<strong><span class="menu-visually-hidden">Player ${fighter.slotIndex+1} </span>${escapeHtml(fighter.displayName)}</strong></div>
     </div>${index===0 && fighters.length===2 ? '<strong class="match-versus" aria-label="versus">VS</strong>' : ''}`).join('')}</div>
     <div class="match-intro-count" role="status"></div>
   </section>`;

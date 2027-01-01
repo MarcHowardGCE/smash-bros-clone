@@ -245,3 +245,53 @@ describe('RoomManager rejoin spike', () => {
     expect(rejoin).toEqual({ error: 'Rejoin grace window expired' });
   });
 });
+
+describe('private rematch', () => {
+  it('requires fresh votes and fresh artwork acknowledgements, preserving the stage and seats', () => {
+    const manager = new RoomManager();
+    const { roomCode: code, hostPlayerId: a, guestPlayerId: b } = createTwoPlayerRoom(manager);
+    for (const id of [a, b]) manager.setReady(code, id);
+    manager.selectCharacter(code, a, 'abe-lincoln');
+    for (const id of [a, b]) manager.confirmCharacter(code, id);
+    manager.selectStage(code, a, { id: 'stage10', backgroundVariant: 2 });
+    manager.confirmStage(code, a);
+    const old = manager.getSelectionState(code)!.preparation!.id;
+    for (const id of [a, b]) manager.markStagePrepared(code, id, old);
+    manager.startMatch(code);
+    expect(manager.readyForRematch(code, a)).toHaveProperty('error');
+    manager.endMatch(code);
+    expect(manager.readyForRematch(code, 'outsider')).toHaveProperty('error');
+    for (let i = 0; i < 2; i++) expect(manager.readyForRematch(code, b)).toEqual({ ok: true });
+    expect(manager.getSelectionState(code)).toMatchObject({ phase: 'RESULT', players: [{ ready: false }, { ready: true }] });
+    manager.readyForRematch(code, a);
+    const next = manager.getSelectionState(code)!;
+    expect(next).toMatchObject({ phase: 'STAGE_SELECT', stageId: 'stage10', stageBackgroundVariant: 2,
+      players: [{ playerId: a, characterId: 'abe-lincoln' }, { playerId: b }], preparation: { readyPlayerIds: [] } });
+    expect(manager.markStagePrepared(code, a, old)).toHaveProperty('error');
+    expect(manager.markStagePrepared(code, b, next.preparation!.id)).toMatchObject({ allPrepared: false });
+    expect(manager.markStagePrepared(code, a, next.preparation!.id)).toMatchObject({ allPrepared: true });
+  });
+
+  it('keeps the old result seats until consent and aligns a smaller rematch with the next simulation', () => {
+    const manager = new RoomManager();
+    const { roomCode: code } = createTwoPlayerRoom(manager);
+    manager.joinRoom(code, 'third');
+    manager.endMatch(code);
+    manager.removePlayer('socket-guest');
+    expect(manager.getSelectionState(code)!.players.map(p => p.slotIndex)).toEqual([0,2]);
+    for (const id of manager.getPlayerIds(code)) manager.readyForRematch(code,id);
+    expect(manager.getSelectionState(code)!.players.map(p => p.slotIndex)).toEqual([0,1]);
+  });
+
+  it('withdraws consent when a player leaves and disallows solo rematches', () => {
+    const manager = new RoomManager();
+    const { roomCode: code, hostPlayerId: a } = createTwoPlayerRoom(manager);
+    manager.joinRoom(code, 'third');
+    manager.endMatch(code);
+    manager.readyForRematch(code, a);
+    manager.removePlayer('third');
+    expect(manager.getSelectionState(code)!.players.every(p => !p.ready)).toBe(true);
+    manager.removePlayer('socket-guest');
+    expect(manager.readyForRematch(code, a)).toHaveProperty('error');
+  });
+});

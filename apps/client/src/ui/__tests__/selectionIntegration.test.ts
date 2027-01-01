@@ -8,13 +8,35 @@ import {WORLD_STORIES} from '../selectionContent';
 const fighters=[{id:'all-rounder',displayName:'All-Rounder'},{id:'abe-lincoln',displayName:'Abe Lincoln'},{id:'swift',displayName:'Swift'}];
 afterEach(()=>{vi.useRealTimers();document.body.innerHTML='';});
 describe('illustrated selection integration',()=>{
+ it('fills open CPU seats without changing explicit mirrors or the lineup sent to the match', () => {
+  vi.useFakeTimers();
+  const el = document.body.appendChild(document.createElement('div'));
+  const ui = new UIManager(el);
+  const done = vi.fn();
+  const back = vi.fn();
+  const pick = (id: string) => el.querySelector<HTMLButtonElement>('[data-id="' + id + '"]')!.click();
+  ui.showCharacterSelect(fighters, 3, done, [1, 2], back);
+  expect([...el.querySelectorAll('.fighter-seat-title strong')].map(el => el.textContent))
+    .toEqual(fighters.map(fighter => fighter.displayName));
+  pick('swift');
+  el.querySelector<HTMLButtonElement>('#charsel-back-btn')!.click();
+  expect(back).toHaveBeenCalledWith([fighters[2], fighters[1], fighters[2]]);
+  ui.showCharacterSelect(fighters, 3, done, [1, 2], back, undefined, back.mock.calls[0]![0]);
+  vi.advanceTimersByTime(500);
+  expect(done).not.toHaveBeenCalled();
+  el.querySelector<HTMLButtonElement>('[data-ready-slot="0"]')!.click();
+  expect(done).toHaveBeenCalledTimes(1);
+  expect(done).toHaveBeenCalledWith([fighters[2], fighters[1], fighters[2]]);
+  ui.showMatch();
+ });
+
  it('tracks overlapping controller cursors and independently unlocks seats',()=>{
   vi.useFakeTimers();
   const el=document.createElement('div');document.body.append(el);
   const ui=new UIManager(el),done=vi.fn();
   const pads=new Map([[4,{bits:0}],[7,{bits:0}]]);
   ui._gamepadPoller={poll:()=>pads} as unknown as NonNullable<typeof ui._gamepadPoller>;
-  ui.showCharacterSelect(fighters,4,done,[2,3],undefined,new Map([[4,0],[7,1]]),[fighters[0]!,fighters[0]!]);
+  ui.showCharacterSelect(fighters,4,done,[2,3],undefined,new Map([[4,0],[7,1]]),Array(4).fill(fighters[0]!));
   const tile=(id:string)=>el.querySelector(`.fighter-roster-shared [data-id="${id}"]`)!;
   const press=(index:number,bits:number)=>{
    pads.get(index)!.bits=bits;vi.advanceTimersByTime(32);

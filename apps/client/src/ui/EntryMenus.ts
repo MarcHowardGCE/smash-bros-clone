@@ -1,3 +1,5 @@
+import { selectionPortrait } from './FighterComparison';
+import { seatBadge } from '../SeatIdentity';
 import { escapeHtml } from './selectionContent';
 
 export interface LobbySeat {
@@ -6,10 +8,36 @@ export interface LobbySeat {
   ready?: boolean;
 }
 
+const features = [
+  ['stage1', 'zane-corvo', 'velvet-reply'],
+  ['stage10-broadcast', 'mr-wrong', 'hulk-hoagie'],
+  ['stage7', 'swift', 'all-rounder'],
+] as const;
+
+function illustration(index: number): string {
+  const [world, left, right] = features[index]!;
+  return `<div class="home-feature" aria-hidden="true" data-mode="${index}">
+    <img class="home-world" alt="" src="${import.meta.env.BASE_URL}menu-art/${world}.webp">
+    <img class="home-contender left" alt="" src="${selectionPortrait(left, 'hero')}">
+    <img class="home-contender right" alt="" src="${selectionPortrait(right, 'hero')}">
+  </div>`;
+}
+
+// Request the other illustrations only when visited. A slower previous
+// selection cannot replace the current one once its images finish decoding.
+export function featureMode(home: HTMLElement, index: number): void {
+  if (index >= features.length || home.dataset.mode === String(index)) return;
+  home.dataset.mode = String(index);
+  const brand = home.querySelector('.home-brand')!;
+  if (!brand.querySelector(`[data-mode="${index}"]`)) {
+    brand.insertAdjacentHTML('beforeend', illustration(index));
+  }
+}
+
 export function homeMenu(confirmPrompt: string): string {
-  return `<section class="menu-workspace home-menu" aria-label="Main menu">
-    <div class="home-brand"><span class="menu-kicker">The arcade is open</span>
-      <img src="${import.meta.env.BASE_URL}branding/everybody-throws-hands-arcade.png" width="1536" height="1024" alt="Everybody Throws Hands">
+  return `<section class="menu-workspace home-menu" data-mode="0" aria-label="Main menu">
+    <div class="home-brand">${illustration(0)}
+      <img class="home-logo" src="${import.meta.env.BASE_URL}branding/everybody-throws-hands-arcade.png" width="1536" height="1024" alt="Everybody Throws Hands">
     </div>
     <div class="home-choices"><header><span class="menu-kicker">Main menu</span><h1>Choose a mode</h1></header>
       <button class="menu-quiet home-mode" id="local-play-btn"><span>01</span><strong>Local Play</strong><small>Fight on one screen with friends or CPU opponents.</small></button>
@@ -20,7 +48,7 @@ export function homeMenu(confirmPrompt: string): string {
         <button class="menu-quiet" id="visual-settings-btn">Accessibility</button>
         <button class="menu-quiet" id="home-audio-btn">Sound</button>
       </div>
-      <p class="menu-hint">↑↓ Navigate · ←→ Adjust · Enter / ${confirmPrompt} Select</p>
+      <p class="menu-hint"><kbd>↑</kbd> <kbd>↓</kbd> Navigate <em>·</em> <kbd>Enter</kbd><span data-home-pad> / ${confirmPrompt}</span> Select</p>
     </div>
   </section>`;
 }
@@ -58,7 +86,7 @@ export function roomLobby(code: string): string {
 export function roomSeats(players: readonly LobbySeat[], localId: string | null, hostId?: string): string {
   return [0,1,2,3].map(slotIndex => {
     const player = players.find(seat => seat.slotIndex === slotIndex);
-    const number = '<span class="room-seat-number">P'+(slotIndex+1)+'</span>';
+    const number = '<span class="room-seat-number">'+seatBadge(slotIndex)+'P'+(slotIndex+1)+'</span>';
     if (!player) return `<span class="room-seat room-seat-open">${number} Open seat</span>`;
     const tags = [player.playerId === localId ? 'You' : '', player.playerId === hostId ? 'Host' : ''].filter(Boolean);
     return `<div class="room-seat" data-ready="${Boolean(player.ready)}">${number}

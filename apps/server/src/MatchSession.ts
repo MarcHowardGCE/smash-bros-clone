@@ -11,6 +11,7 @@ import { Buffer } from 'node:buffer';
 import { performance } from 'node:perf_hooks';
 import { decode, encode, ExtensionCodec } from '@msgpack/msgpack';
 import type { CharacterId, InputEvent, PlayerId } from '@smash/shared';
+import { MatchScore } from '@smash/shared';
 import { GameEngine } from './GameEngine.js';
 
 const TICK_MS = 1000 / 60;
@@ -38,6 +39,8 @@ extensionCodec.register({
  * createApp owns socket routing, disconnect expiry and shutdown cleanup.
  */
 interface MatchSessionConfig {
+  /** Routine raw delivery only; sync and final-result packets always remain available. */
+  shouldBroadcast?:()=>boolean;
   stageId?:string;
 	playerIds: PlayerId[];
 	characterIds: Record<PlayerId, CharacterId>;
@@ -49,9 +52,17 @@ interface MatchSessionConfig {
 
 /** @see {@link MatchSessionConfig} for constructor options. */
 export class MatchSession {
+  private canonicalDriver:(()=>{simulation:ReturnType<GameEngine['createCheckpoint']>;confirmedSeq:Record<string,number>;events:{tick:number;hits:import('@smash/shared').HitEventData[];kos:import('@smash/shared').KOEventData[]}[]})|undefined;
+  private readonly canonicalPendingHits:import('@smash/shared').HitEventData[]=[];
+  setCanonicalDriver(driver:typeof this.canonicalDriver):void{this.canonicalDriver=driver;this.canonicalPendingHits.length=0;}
+  private canonicalAfterBroadcast:(()=>void)|undefined;
+  private canonicalInputSource:((tick:number)=>Map<string,{input:InputEvent;predicted:boolean}>)|undefined;
+  canonicalCheckpoint(){return this.engine.createCheckpoint();}
+  setCanonicalInputSource(source:typeof this.canonicalInputSource,afterBroadcast?:()=>void):void{this.canonicalAfterBroadcast=afterBroadcast;this.canonicalInputSource=source;for(const queue of this.inputQueue.values())queue.length=0;this.lastHeldInput.clear();this.inputReceivedAt.clear();}
   private readonly engine: GameEngine;
   private readonly inputQueue = new Map<PlayerId, InputEvent[]>();
   private readonly lastConfirmedSeq: Record<PlayerId, number> = {};
+  private readonly shouldBroadcast?:()=>boolean;
   private readonly onBroadcast: (data: Uint8Array | Buffer) => void;
   private readonly onMatchOver: (winnerId: PlayerId | null) => void;
   private readonly onPauseChange?: (paused: boolean) => void;
@@ -60,6 +71,7 @@ export class MatchSession {
   private readonly inputReceivedAt = new Map<PlayerId, number>();
   private ticksSinceBroadcast = 0;
   private tickCount = 0;
+  readonly score = new MatchScore();
   private isRunning = false;
   private paused = false;
   private accumulator = 0;
@@ -74,6 +86,7 @@ export class MatchSession {
   constructor(config: MatchSessionConfig) {
     this.engine = new GameEngine({ playerIds: config.playerIds, characterIds: config.characterIds,stageId:config.stageId });
     this.onBroadcast = config.onBroadcast;
+    this.shouldBroadcast=config.shouldBroadcast;
     this.onMatchOver = config.onMatchOver;
     this.onPauseChange = config.onPauseChange;
     this.inputNow = config.now ?? (() => performance.now());
@@ -168,7 +181,7 @@ export class MatchSession {
     // Drop inputs when paused. Buffering them would cause a burst of stale inputs on
     // resume (e.g., 10 seconds of accumulated "held RIGHT" would replay and desync the
     // client's prediction). Dropping ensures clean state on resume.
-    if (this.paused) return;
+    if (this.paused || this.canonicalInputSource || this.canonicalDriver) return;
 
     const queue = this.inputQueue.get(playerId);
     if (!queue) return;
@@ -266,7 +279,14 @@ export class MatchSession {
    */
   private processTick(): void {
     const inputs = new Map<PlayerId, InputEvent | null>();
-    for (const [playerId, queue] of this.inputQueue.entries()) {
+    if(this.canonicalDriver){
+      const frame=this.canonicalDriver();
+      for(const output of frame.events)this.canonicalPendingHits.push(...output.hits);
+      frame.simulation.data.hitEvents=[...this.canonicalPendingHits];
+      this.engine.restoreCheckpoint(frame.simulation);Object.assign(this.lastConfirmedSeq,frame.confirmedSeq);
+    }else if(this.canonicalInputSource){
+      for(const [id,frame]of this.canonicalInputSource(this.engine.getCurrentTick()+1)){inputs.set(id,frame.input);if(!frame.predicted)this.lastConfirmedSeq[id]=frame.input.seq;}
+    }else for (const [playerId, queue] of this.inputQueue.entries()) {
 			const input = this.consumeLatestInput(queue);
       if (input) this.lastHeldInput.set(playerId, input);
       const previous = this.lastHeldInput.get(playerId);
@@ -280,7 +300,7 @@ export class MatchSession {
 			}
     }
 
-    this.engine.tickGame(inputs);
+    if(!this.canonicalDriver)this.engine.tickGame(inputs);
 
 		// Determinism check: server and client both log this hash at the same tick count.
 		// A mismatch between server and client logs means the simulations have diverged.
@@ -325,14 +345,18 @@ export class MatchSession {
   }
 
   private broadcastState(): void {
+    // Even when the pilot suppresses raw delivery, score the resolved batch
+    // that is about to be drained. syncState never consumes this batch.
     const snapshot = this.engine.getSnapshot(performance.now(), this.lastConfirmedSeq);
-    // msgpack binary encoding is ~3× smaller than JSON for PlayerState structs
-    // (binary ints vs. string-encoded numbers). At 20 Hz × 4 players this is the
-    // hottest network write in the server; every byte saved reduces bandwidth and
-    // client decode time.
-		const encoded = encode(snapshot, { extensionCodec });
-    this.onBroadcast(Buffer.from(encoded.buffer, encoded.byteOffset, encoded.byteLength));
+    this.score.record(snapshot.hitEvents);
+    if(this.engine.isMatchOver()||this.shouldBroadcast?.()!==false){
+      const encoded=encode(snapshot,{extensionCodec});
+      this.onBroadcast(Buffer.from(encoded.buffer,encoded.byteOffset,encoded.byteLength));
+    }
+
 		this.engine.clearHitEvents();
+    this.canonicalPendingHits.length=0;
+    this.canonicalAfterBroadcast?.();
   }
 
   /**

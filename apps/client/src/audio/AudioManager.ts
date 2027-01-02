@@ -169,7 +169,7 @@ export class AudioManager {
     this.outgoing = previous;
     this.tailGain = previous ? previousGain : 0;
 
-    const audio = new Audio(`/audio/${track}.mp3`);
+    const audio = new Audio(`${import.meta.env.BASE_URL}audio/${track}.mp3`);
     this.currentTrack = audio;
     this.currentTrackName = track;
     this.gain = fading ? 0 : 1;

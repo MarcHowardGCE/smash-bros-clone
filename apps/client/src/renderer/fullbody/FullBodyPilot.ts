@@ -49,7 +49,7 @@ export async function preloadFullBodyPilot(dojo=false, selected?: readonly Chara
  try {
   const pack04 = dojo && selected?.some(isPack04FighterId);
   const pack03 = dojo && selected?.some(isPack03PilotId);
-  const base = pack04 ? '/fighter-art-pack-04-v1/' : pack03 ? '/fighter-art-pack-03-v1/' : dojo ? '/fighter-art-newcomers-v1/' : '/fighter-art-pilot-v1/';
+  const base = import.meta.env.BASE_URL + (pack04 ? 'fighter-art-pack-04-v1/' : pack03 ? 'fighter-art-pack-03-v1/' : dojo ? 'fighter-art-newcomers-v1/' : 'fighter-art-pilot-v1/');
   const sourceUrl = base + (dojo && !pack03 && !pack04 ? 'dojo/manifest.json' : 'manifest.json');
   let manifest: Manifest | undefined;
   if ((!dojo || pack03 || pack04) && new URLSearchParams(window.location.search).get('atlas') !== 'source') {

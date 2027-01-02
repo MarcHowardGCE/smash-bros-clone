@@ -1,0 +1,8 @@
+# The arcade, one folder up, sends unknown paths to its own page. These rules replace its rules here,
+# so a missing game file is reported as missing.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</IfModule>

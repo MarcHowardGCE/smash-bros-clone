@@ -1,3 +1,4 @@
+import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { AssetPack } from '@assetpack/core';
@@ -50,10 +51,27 @@ function assetPackVitePlugin(): Plugin {
   };
 }
 
+// The loader's file list names every file from the site root, so it has to follow the game into a folder.
+function basedManifestPlugin(): Plugin {
+  let base = '/';
+  return {
+    name: 'smash-based-asset-manifest',
+    apply: 'build',
+    configResolved(config) { base = config.base; },
+    async writeBundle({ dir }) {
+      if (base === '/' || !dir) return;
+      const file = path.join(dir, 'assets', 'manifest.json');
+      await writeFile(file, (await readFile(file, 'utf8')).replaceAll('"/assets/', `"${base}assets/`));
+    },
+  };
+}
+
 export default defineConfig({
+  // Where the game sits on its site, such as /hands/. Needs a slash at both ends.
+  base: process.env.SMASH_BASE ?? '/',
   envDir: process.env.SMASH_ENV_DIR,
   publicDir: process.env.SMASH_PUBLIC_DIR,
-  plugins: [assetPackVitePlugin(), compactAtlasPlugin()],
+  plugins: [assetPackVitePlugin(), compactAtlasPlugin(), basedManifestPlugin()],
   server: {
     port: 5173,
     proxy: {

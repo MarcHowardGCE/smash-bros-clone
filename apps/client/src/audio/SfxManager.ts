@@ -67,7 +67,7 @@ export class SfxManager {
     options: SfxManagerOptions = {},
   ) {
     this.audioManager = audioManager;
-    const basePath = (options.basePath ?? "/audio/sfx").replace(/\/+$/, "");
+    const basePath = (options.basePath ?? `${import.meta.env.BASE_URL}audio/sfx`).replace(/\/+$/, "");
     const poolSize = Math.max(
       1,
       Math.floor(options.poolSize ?? DEFAULT_POOL_SIZE),

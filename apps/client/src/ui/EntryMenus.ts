@@ -2,6 +2,9 @@ import { selectionPortrait } from './FighterComparison';
 import { seatBadge } from '../SeatIdentity';
 import { escapeHtml } from './selectionContent';
 
+/** The arcade is the site's front page, so there is one to return to only when the game runs in a folder. */
+export const IN_ARCADE = import.meta.env.BASE_URL !== '/';
+
 export interface LobbySeat {
   playerId: string;
   slotIndex: number;
@@ -47,6 +50,7 @@ export function homeMenu(confirmPrompt: string): string {
         <button class="menu-quiet" id="controls-btn">Controls</button>
         <button class="menu-quiet" id="visual-settings-btn">Accessibility</button>
         <button class="menu-quiet" id="home-audio-btn">Sound</button>
+        ${IN_ARCADE ? '<button class="menu-quiet" id="arcade-btn">Back to arcade</button>' : ''}
       </div>
       <p class="menu-hint"><kbd>↑</kbd> <kbd>↓</kbd> Navigate <em>·</em> <kbd>Enter</kbd><span data-home-pad> / ${confirmPrompt}</span> Select</p>
     </div>

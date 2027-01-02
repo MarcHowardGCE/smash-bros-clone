@@ -16,6 +16,7 @@ on:
       - 'packages/**'
       - 'pnpm-lock.yaml'
       - 'scripts/stage-bluehost-client.mjs'
+      - 'scripts/deploy-eth-bluehost.mjs'
 
 permissions:
   contents: read
@@ -39,6 +40,7 @@ jobs:
         env:
           SMASH_ATLAS_QUALITY_96: ${{ (github.event_name != 'workflow_dispatch' || inputs.atlas_quality_96) && '1' || '0' }}
           VITE_SERVER_URL: https://everybody-throws-hands.onrender.com
+          SMASH_BASE: /hands/
       - run: node scripts/stage-bluehost-client.mjs bluehost-client "$(git rev-parse HEAD)"
       - name: Verify staged online endpoint
         run: grep -Fl 'https://everybody-throws-hands.onrender.com' bluehost-client/assets/index-*.js
@@ -51,6 +53,7 @@ jobs:
         with:
           name: eth-bluehost-client-${{ github.event.pull_request.head.sha || github.sha }}
           path: bluehost-client/
+          include-hidden-files: true
           if-no-files-found: error
 
   publish:
@@ -77,7 +80,7 @@ jobs:
         run: node scripts/deploy-render-release.mjs
         env:
           RENDER_DEPLOY_HOOK_URL: ${{ secrets.RENDER_DEPLOY_HOOK_URL }}
-      - run: node scripts/deploy-eth-bluehost.mjs bluehost-client
+      - run: node scripts/deploy-eth-bluehost.mjs bluehost-client hands
         env:
           ETH_FTP_HOST: ${{ secrets.ETH_FTP_HOST }}
           ETH_FTP_USER: ${{ secrets.ETH_FTP_USER }}

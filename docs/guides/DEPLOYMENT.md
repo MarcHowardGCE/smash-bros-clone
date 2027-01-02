@@ -47,7 +47,7 @@ Socket.IO is configured for WebSocket transport. A page load only proves static 
 
 ## Post-deploy smoke test
 
-The public client is hosted on Bluehost and Render runs online matches. Confirm the target URL and deployed revision for each release check. [Deployed game](https://play.zandarecords.com/)
+The public client is hosted on Bluehost and Render runs online matches. Confirm the target URL and deployed revision for each release check. [Deployed game](https://play.zandarecords.com/hands/)
 
 1. Open the hosted URL in a fresh browser session. Confirm that the main menu appears, start a local match, and check both fighter sprites and the selected arena.
 2. Use two independent browser contexts. Create a room, join by invite, confirm fighters and a world, and wait for both clients to enter live play. Check that artwork loads before the countdown and inputs update both clients.
@@ -87,8 +87,8 @@ The pilot pull request workflow builds and tests the game and attaches
 Local and Dojo simulation run in the browser. Online rooms and matches use Render.
 
 Download the artifact for the exact game revision paired with the Render server.
-The intended Bluehost destination is `play.zandarecords.com` at
-`~/public_html/website_9ed378d6`. The pilot branch builds and publishes to Bluehost from this repository.
+The Bluehost destination is `https://play.zandarecords.com/hands/` at
+`~/public_html/website_9ed378d6/hands`. The pilot branch builds and publishes to Bluehost from this repository.
 
 The local build produced 978 files and 1,488,072,053 bytes. The staging script
 copies the runtime manifests, their referenced images, Pack 03 idle art, and
@@ -148,6 +148,25 @@ both clients to online room entry. They created and joined a fresh room,
 reselected the same lineup and world, and reached live play again. Online
 Play Again uses a fresh room and requires selection again.
 
+### The /hands/ address
+
+The site's top page belongs to the arcade (zanda-arcade repository), which links
+to this game at `/hands/`. The workflow builds with `SMASH_BASE=/hands/`, and the
+upload script writes only inside the `hands` folder of the FTP account's
+directory. It never touches the top folder, where the files released before the
+move remain. Without `SMASH_BASE`, the client builds for `/`, which is what
+development and the Fly image use.
+
+Build asset addresses from `import.meta.env.BASE_URL`, not from `/`. An address
+that starts with `/` works in development and is missing on the live site.
+
+The first release after the move uploads every file, about 1.3 GB. Later ones
+upload only what changed.
+
+At `/hands/` the game skips its splash when the browser already allows sound,
+which Chrome does after a click in the arcade. Otherwise the splash appears and
+collects that click. The entry screen has a Back to arcade button.
+
 ### Coordinated release from main
 
 The release workflow builds and tests the client from the pushed commit.
@@ -176,8 +195,8 @@ remove it from the Render build and redirect old entry links.
 ### Render backend-only cutover
 
 Render serves /healthz and the online WebSocket endpoint. Legacy game links
-to the Render root redirect temporarily to Bluehost with the original query
-string. The root Dockerfile builds the server and its workspace dependencies.
+to the Render root redirect temporarily to `/hands/` on Bluehost with the
+original query string. The root Dockerfile builds the server and its workspace dependencies.
 The Fly Dockerfile still builds the combined application.
 
 On 2026-11-13, GitHub Actions run 43471767100 verified Render commit

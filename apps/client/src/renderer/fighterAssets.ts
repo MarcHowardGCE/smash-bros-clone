@@ -4,7 +4,7 @@ import type { AssetInitOptions, Spritesheet } from 'pixi.js';
 import type { FighterPart } from './parts/IPartRenderer.js';
 import type { TextureProvider } from './parts/SpritePartRenderer.js';
 
-const FIGHTERS_MANIFEST_URL = '/assets/manifest.json';
+const FIGHTERS_MANIFEST_URL = `${import.meta.env.BASE_URL}assets/manifest.json`;
 const FIGHTERS_BUNDLE_NAME = 'fighters';
 const PRELOAD_TIMEOUT_MS = 5000;
 

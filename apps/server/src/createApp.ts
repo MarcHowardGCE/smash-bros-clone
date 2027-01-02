@@ -72,7 +72,7 @@ export function createApp(options:{canonicalInputPilot?:boolean;canonicalTimeout
 	if (process.env.RENDER === "true" || process.env.SMASH_BACKEND_ONLY === "1") {
 		app.get("/", (req, res) => {
 			const query = req.originalUrl.indexOf("?");
-			res.set("Cache-Control", "no-store").redirect(302, "https://play.zandarecords.com/" +
+			res.set("Cache-Control", "no-store").redirect(302, "https://play.zandarecords.com/hands/" +
 				(query === -1 ? "" : req.originalUrl.slice(query)));
 		});
 	} else if (process.env.NODE_ENV === "production") {

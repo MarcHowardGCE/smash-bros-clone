@@ -10,7 +10,7 @@ import {renderVisualSettingsScreen} from './VisualSettingsScreen';
 import type {StageBackdrop} from '../renderer/StageBackdrop';
 import { fighterComparison, fighterTile, selectionIdle, updateSelectionArtwork } from './FighterComparison';
 import { renderDojoPause } from './DojoPause';
-import { featureMode, homeMenu, onlineEntry, roomLobby, roomSeats, type LobbySeat } from './EntryMenus';
+import { IN_ARCADE, featureMode, homeMenu, onlineEntry, roomLobby, roomSeats, type LobbySeat } from './EntryMenus';
 import { FIGHTER_PRESENTATION, escapeHtml, fighterPortrait } from './selectionContent';
 import { arenaArtwork, STAGES } from '../stages/stageConfig';
 import { matchIntro, renderWorldPreview, type MatchIntro } from './WorldPreview';
@@ -203,7 +203,7 @@ export class UIManager {
 
     this.overlay.innerHTML = `
       <div class="splash-screen" id="splash-screen">
-        <img src="/branding/zanda-logo.png" alt="Zanda Entertainment" class="splash-logo">
+        <img src="${import.meta.env.BASE_URL}branding/zanda-logo.png" alt="Zanda Entertainment" class="splash-logo">
         <div class="splash-continue">Press any button to continue</div>
       </div>`;
 
@@ -297,6 +297,7 @@ export class UIManager {
     };
     const entries = this.bindMenuActions(actions);
     entries.push(...this.bindMenuActions({ 'home-audio-btn': () => this.onOpenSound?.() }));
+    if (IN_ARCADE) entries.push(...this.bindMenuActions({ 'arcade-btn': () => window.location.assign('/') }));
     const home = this.overlay.querySelector<HTMLElement>('.home-menu')!;
     this.refreshControllerHints();
     let selected = 0;

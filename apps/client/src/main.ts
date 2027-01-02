@@ -1,3 +1,5 @@
+import { soundAllowed } from './audio/soundAllowed.js';
+import { IN_ARCADE } from './ui/EntryMenus.js';
 import { markerOffsets, recoveryDirection } from './SeatIdentity';
 import {createCanonicalPresentationLoop} from './renderer/CanonicalPresentationLoop.js';
 import 'pixi.js/prepare';
@@ -937,11 +939,19 @@ async function main() {
         return;
       }
 
-      uiManager.showSplash(() => {
+      const enter = (): void => {
+        if (hasShownSplashOnThisPageLoad) return;
         hasShownSplashOnThisPageLoad = true;
         // Reveal game canvas now that splash is dismissed
         app.canvas.style.visibility = "visible";
         enterLobby();
+      };
+      // The splash exists to collect the click that unlocks sound. The arcade already collected one.
+      if (!IN_ARCADE) uiManager.showSplash(enter);
+      else void soundAllowed().then((allowed) => {
+        if (hasShownSplashOnThisPageLoad) return;
+        if (allowed) enter();
+        else uiManager.showSplash(enter);
       });
     },
     onPlayerAssigned: (playerId, roomCode) => {

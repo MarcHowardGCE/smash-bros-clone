@@ -9,7 +9,7 @@ export const illustratedMenuStyles = `
  padding:32px;
 }
 .menu-shell:not([data-menu-surface="game"]) .ui-btn {
- background:#302635 url('/menu-ui/secondary-button.png') center/100% 100% no-repeat;
+ background:#302635 url('${import.meta.env.BASE_URL}menu-ui/secondary-button.png') center/100% 100% no-repeat;
  color:#f1e3bf;border:0;border-radius:10px;min-height:46px;
  padding:12px 26px;line-height:1.35;font-weight:650;
 }
@@ -21,13 +21,13 @@ export const illustratedMenuStyles = `
 }
 .menu-shell:not([data-menu-surface="game"]) :is(.ui-btn,.fighter-option,.network-fighter-option):hover {filter:brightness(1.1);}
 .menu-shell :is(#network-charselect-confirm-btn,.fighter-ready) {
- background-image:url('/menu-ui/primary-button.png')!important;color:#201a27!important;
+ background-image:url('${import.meta.env.BASE_URL}menu-ui/primary-button.png')!important;color:#201a27!important;
 }
 .menu-shell .menu-hint {border:2px double #96764f;border-radius:8px;}
 .menu-shell .selection-heading {grid-column:1/-1;text-align:center;}
 .menu-shell .selection-heading h1 {
  display:inline-flex;align-items:center;justify-content:center;
- background:url('/menu-ui/title-ribbon.png') center/100% 100% no-repeat;
+ background:url('${import.meta.env.BASE_URL}menu-ui/title-ribbon.png') center/100% 100% no-repeat;
  min-height:68px;width:min(460px,100%);padding:16px 36px;color:#201a27;
  font:700 27px/1.15 Georgia,serif;margin:0 0 8px;
 }
@@ -39,11 +39,11 @@ export const illustratedMenuStyles = `
 }
 .fighter-seat-title {font:700 19px Georgia,serif;margin-bottom:12px;color:#f1e3bf;}
 .menu-shell .fighter-player-panel .fighter-option {
- position:relative;min-height:44px;background:#302635 url('/menu-ui/secondary-button.png') center/100% 100% no-repeat;
+ position:relative;min-height:44px;background:#302635 url('${import.meta.env.BASE_URL}menu-ui/secondary-button.png') center/100% 100% no-repeat;
  border-radius:9px;padding:10px 24px;margin:9px 0;line-height:1.3;
 }
 .menu-shell .fighter-option[aria-pressed="true"] {
- background-image:url('/menu-ui/primary-button.png');color:#201a27;font-weight:750;
+ background-image:url('${import.meta.env.BASE_URL}menu-ui/primary-button.png');color:#201a27;font-weight:750;
 }
 .menu-shell .fighter-option[aria-pressed="true"]::after {
  content:'✓';position:absolute;right:12px;top:50%;transform:translateY(-50%);font-weight:bold;
@@ -58,7 +58,7 @@ export const illustratedMenuStyles = `
 }
 .menu-shell .network-fighter-option[aria-pressed="true"] {background:#594051;border-color:#e0b567!important;}
 .menu-shell .setup-seat {border:1px solid #96764f!important;background:#302635;border-radius:10px!important;}
-.menu-shell .lps-count-btn[aria-pressed="true"] {background-image:url('/menu-ui/primary-button.png')!important;color:#201a27;font-weight:bold;}
+.menu-shell .lps-count-btn[aria-pressed="true"] {background-image:url('${import.meta.env.BASE_URL}menu-ui/primary-button.png')!important;color:#201a27;font-weight:bold;}
 .menu-shell #network-charselect-error {color:#ffb5ac!important;}
 @media(max-height:800px){
  .menu-shell:not([data-menu-surface="game"]) .overlay-center {padding:24px;}
